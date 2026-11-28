@@ -1,7 +1,511 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T14:31:16.165128Z",
+  "updatedAt": "2026-11-28T21:53:19.122046Z",
   "articles": [
+    {
+      "id": "radar-c14f7f7a6f2e69fc",
+      "publishedAt": "2026-11-28T21:42:00Z",
+      "title": "Vingadores: Doutor Destino | Sienna Spiro dá a entender que estará na trilha sonora do filme",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-sienna-spiro-trilha-sonora",
+      "originalTitle": "Vingadores: Doutor Destino | Sienna Spiro dá a entender que estará na trilha sonora do filme",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e2a01379c82af85f",
+      "publishedAt": "2026-11-28T21:40:21Z",
+      "title": "Dragon Ball Super dificilmente deixará Goku como o mais forte",
+      "sourceUrl": "https://criticalhits.com.br/anime/dragon-ball-super-dificilmente-deixara-goku-como-o-mais-forte",
+      "originalTitle": "Dragon Ball Super dificilmente deixará Goku como o mais forte",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e4a44985f1897dae",
+      "publishedAt": "2026-11-28T21:35:45Z",
+      "title": "Shrek 5: novo teaser revela o visual da Dragona",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/shrek-5-novo-teaser-revela-o-visual-da-dragona.html",
+      "originalTitle": "Shrek 5: novo teaser revela o visual da Dragona",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e079126995133bcf",
+      "publishedAt": "2026-11-28T21:28:20Z",
+      "title": "Fã conclui primeira missão de GTA 6 após download de quase uma semana",
+      "sourceUrl": "https://criticalhits.com.br/games/fa-conclui-primeira-missao-de-gta-6-apos-download-de-quase-uma-semana",
+      "originalTitle": "Fã conclui primeira missão de GTA 6 após download de quase uma semana",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0ca6997653aa3201",
+      "publishedAt": "2026-11-28T21:17:00Z",
+      "title": "Pré-venda de Vingadores: Doutor Destino supera US$ 200 milhões",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/pre-venda-de-vingadores-doutor-destino-supera-us-200-milhoes",
+      "originalTitle": "Pré-venda de Vingadores: Doutor Destino supera US$ 200 milhões",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8e86ff8d67283edf",
+      "publishedAt": "2026-11-28T21:15:05Z",
+      "title": "Harry Potter vai do Natal em Hogwarts à virada em Copacabana",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/harry-potter-vai-do-natal-em-hogwarts-a-virada-em-copacabana.html",
+      "originalTitle": "Harry Potter vai do Natal em Hogwarts à virada em Copacabana",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2d028e862183e544",
+      "publishedAt": "2026-11-28T21:10:14Z",
+      "title": "Mod leva combate em tempo real a Star Wars: Knights of the Old Republic",
+      "sourceUrl": "https://criticalhits.com.br/games/mod-leva-combate-em-tempo-real-a-star-wars-knights-of-the-old-republic",
+      "originalTitle": "Mod leva combate em tempo real a Star Wars: Knights of the Old Republic",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-42c6c87c29aff56f",
+      "publishedAt": "2026-11-28T21:10:00Z",
+      "title": "Take-Two freia Leonida, um projeto que pretendia levar 'GTA VI' ao Windows a partir de uma versão vazada de Xbox",
+      "sourceUrl": "https://www.terra.com.br/byte/take-two-freia-leonida-um-projeto-que-pretendia-levar-gta-vi-ao-windows-a-partir-de-uma-versao-vazada-de-xbox,281c505afd2e85c7aa8f944227891b51huv8ug4u.html",
+      "originalTitle": "Take-Two freia Leonida, um projeto que pretendia levar 'GTA VI' ao Windows a partir de uma versão vazada de Xbox",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-298add6171c1adbf",
+      "publishedAt": "2026-11-28T21:07:47Z",
+      "title": "One Piece ameaça a liberdade de Luffy após 18 anos",
+      "sourceUrl": "https://criticalhits.com.br/anime/one-piece-ameaca-a-liberdade-de-luffy-apos-18-anos",
+      "originalTitle": "One Piece ameaça a liberdade de Luffy após 18 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bef54c780495f961",
+      "publishedAt": "2026-11-28T21:00:18Z",
+      "title": "Paprika completa 20 anos como último longa de Satoshi Kon",
+      "sourceUrl": "https://criticalhits.com.br/anime/paprika-completa-20-anos-como-ultimo-longa-de-satoshi-kon",
+      "originalTitle": "Paprika completa 20 anos como último longa de Satoshi Kon",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6e1925fbdf9cb21d",
+      "publishedAt": "2026-11-28T20:56:56Z",
+      "title": "As Novas Desventuras de Cliff Booth tem cena no meio dos créditos",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/as-novas-desventuras-de-cliff-booth-tem-cena-no-meio-dos-creditos",
+      "originalTitle": "As Novas Desventuras de Cliff Booth tem cena no meio dos créditos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1aac01e442f43c10",
+      "publishedAt": "2026-11-28T20:56:19Z",
+      "title": "Scott Caan e Casey Affleck querem voltar em Ocean’s 14",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/scott-caan-e-casey-affleck-querem-voltar-em-oceans-14",
+      "originalTitle": "Scott Caan e Casey Affleck querem voltar em Ocean’s 14",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a7b7696f9b3c35cc",
+      "publishedAt": "2026-11-28T20:55:57Z",
+      "title": "6 Mangás Premiados no Prêmio Internacional de Mangá do Japão do Menos ao Mais Marcante",
+      "sourceUrl": "https://criticalhits.com.br/anime/6-mangas-premiados-no-premio-internacional-de-manga-do-japao-do-menos-ao-mais-marcante",
+      "originalTitle": "6 Mangás Premiados no Prêmio Internacional de Mangá do Japão do Menos ao Mais Marcante",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9e903f62ec22c299",
+      "publishedAt": "2026-11-28T20:54:51Z",
+      "title": "Capcom define quando será o fim de Exoprimal",
+      "sourceUrl": "https://criticalhits.com.br/games/capcom-define-quando-sera-o-fim-de-exoprimal",
+      "originalTitle": "Capcom define quando será o fim de Exoprimal",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e82c3fc6012231ca",
+      "publishedAt": "2026-11-28T20:53:49Z",
+      "title": "The Witcher 4 promete salto visual comparável ao de GTA 5 para GTA 6",
+      "sourceUrl": "https://criticalhits.com.br/games/the-witcher-4-promete-salto-visual-comparavel-ao-de-gta-5-para-gta-6",
+      "originalTitle": "The Witcher 4 promete salto visual comparável ao de GTA 5 para GTA 6",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6e369cfcde9a3d8c",
+      "publishedAt": "2026-11-28T20:50:00Z",
+      "title": "Nathan Fillion diz que série animada de Firefly segue em desenvolvimento",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/nathan-fillion-diz-que-serie-animada-de-firefly-segue-em-desenvolvimento",
+      "originalTitle": "Nathan Fillion diz que série animada de Firefly segue em desenvolvimento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-80e3e190e9a1a889",
+      "publishedAt": "2026-11-28T20:43:36Z",
+      "title": "CCXP26 terá torneio de cosplay com 60 competidores e Honda Biz Kuromi como prêmio",
+      "sourceUrl": "https://www.itatiaia.com.br/entretenimento/ccxp26-tera-torneio-de-cosplay-com-60-competidores-e-honda-biz-kuromi-como-premio",
+      "originalTitle": "CCXP26 terá torneio de cosplay com 60 competidores e Honda Biz Kuromi como prêmio",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8956403f90671ad8",
+      "publishedAt": "2026-11-28T20:30:00Z",
+      "title": "Percy Jackson e os Olimpianos bate recorde com morte devastadora",
+      "sourceUrl": "https://mixdeseries.com.br/percy-jackson-e-os-olimpianos-bate-recorde",
+      "originalTitle": "Percy Jackson e os Olimpianos bate recorde com morte devastadora",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bcab584d03b36b10",
+      "publishedAt": "2026-11-28T20:29:51Z",
+      "title": "O criador do mangá levou sua partida de basquete ao cinema e venceu o prêmio de melhor animação do Japão",
+      "sourceUrl": "https://www.revistabula.com/178947-the-first-slam-dunk-netflix",
+      "originalTitle": "O criador do mangá levou sua partida de basquete ao cinema e venceu o prêmio de melhor animação do Japão",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b3d9b3ef91201be5",
+      "publishedAt": "2026-11-28T20:25:00Z",
+      "title": "CL lança MV da faixa \"SAY IT TO MY FACE\", do single álbum ICONIC; assista",
+      "sourceUrl": "https://www.omelete.com.br/korea/cl-mv-say-it-to-my-face-iconic-album",
+      "originalTitle": "CL lança MV da faixa \"SAY IT TO MY FACE\", do single álbum ICONIC; assista",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-93651e858175c765",
+      "publishedAt": "2026-11-28T20:23:51Z",
+      "title": "Produtores explicam espera de 13 anos por novo filme de Madoka Magica",
+      "sourceUrl": "https://criticalhits.com.br/anime/produtores-explicam-espera-de-13-anos-por-novo-filme-de-madoka-magica",
+      "originalTitle": "Produtores explicam espera de 13 anos por novo filme de Madoka Magica",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8c6946adaf50ff61",
+      "publishedAt": "2026-11-28T20:15:00Z",
+      "title": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/como-mudar-o-volume-do-radio-em-gta-6-confira-o-tutorial",
+      "originalTitle": "Como mudar o volume do rádio em GTA 6? Confira o tutorial",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b35988e638d16078",
+      "publishedAt": "2026-11-28T20:11:40Z",
+      "title": "World of Warcraft: Forever recebe primeiras raides de WoW em 9 de dezembro",
+      "sourceUrl": "https://criticalhits.com.br/games/world-of-warcraft-forever-recebe-primeiras-raides-de-wow-em-9-de-dezembro",
+      "originalTitle": "World of Warcraft: Forever recebe primeiras raides de WoW em 9 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-21d0d4aaed5a4b3a",
+      "publishedAt": "2026-11-28T20:10:10Z",
+      "title": "Fortnite dará uma skin dourada rara a quem participar do evento Out of Time",
+      "sourceUrl": "https://criticalhits.com.br/games/fortnite-dara-uma-skin-dourada-rara-a-quem-participar-do-evento-out-of-time",
+      "originalTitle": "Fortnite dará uma skin dourada rara a quem participar do evento Out of Time",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-52de2288dbdd551e",
+      "publishedAt": "2026-11-28T19:53:28Z",
+      "title": "David Harbour prevê final surpreendente em Vingadores: Doutor Destino",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/david-harbour-preve-final-surpreendente-em-vingadores-doutor-destino",
+      "originalTitle": "David Harbour prevê final surpreendente em Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c62d07d3999bbc34",
+      "publishedAt": "2026-11-28T19:49:55Z",
+      "title": "Mulher raspa a cabeça em troca de um PlayStation 5 e vídeo viraliza",
+      "sourceUrl": "https://cadernodenoticias.com.br/entretenimento/mulher-raspa-a-cabeca-em-troca-de-um-playstation-5-e-video-viraliza",
+      "originalTitle": "Mulher raspa a cabeça em troca de um PlayStation 5 e vídeo viraliza",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e329abe579938f13",
+      "publishedAt": "2026-11-28T19:47:00Z",
+      "title": "Star Wars | Bob Iger recusou três filmes planejados por George Lucas; entenda",
+      "sourceUrl": "https://www.omelete.com.br/filmes/star-wars-bob-iger-filmes-george-lucas",
+      "originalTitle": "Star Wars | Bob Iger recusou três filmes planejados por George Lucas; entenda",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2c45fb546f2b9a73",
+      "publishedAt": "2026-11-28T19:45:36Z",
+      "title": "Análise | Homem-Aranha: Um Novo Dia",
+      "sourceUrl": "https://pop.proddigital.com.br/analises/analises-de-filmes/analise-homem-aranha-um-novo-dia",
+      "originalTitle": "Análise | Homem-Aranha: Um Novo Dia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-516a050857e3dbff",
+      "publishedAt": "2026-11-28T19:45:00Z",
+      "title": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/28/anime-black-clover-temporada-2-arte-yuno",
+      "originalTitle": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-639d470fae2560c6",
+      "publishedAt": "2026-11-28T19:40:34Z",
+      "title": "The Guy She Was Interested in Wasn’t a Guy at All viraliza antes da estreia em 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/the-guy-she-was-interested-in-wasnt-a-guy-at-all-viraliza-antes-da-estreia-em-2027",
+      "originalTitle": "The Guy She Was Interested in Wasn’t a Guy at All viraliza antes da estreia em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d65c9e3ea6048265",
+      "publishedAt": "2026-11-28T18:48:00Z",
+      "title": "Jason Priestley associa problemas com álcool à pressão de Barrados no Baile",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/jason-priestley-associa-problemas-com-alcool-a-pressao-de-barrados-no-baile",
+      "originalTitle": "Jason Priestley associa problemas com álcool à pressão de Barrados no Baile",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f0694c5cb3dcc87f",
+      "publishedAt": "2026-11-28T18:26:00Z",
+      "title": "Thunderbolts: Sebastian Stan defende filme, afirmando que o mesmo foi um sucesso",
+      "sourceUrl": "https://anmtv.com.br/thunderbolts-sebastian-stan-defende-filme-afirmando-que-o-mesmo-foi-um-sucesso",
+      "originalTitle": "Thunderbolts: Sebastian Stan defende filme, afirmando que o mesmo foi um sucesso",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-57353800b3b6b113",
+      "publishedAt": "2026-11-28T18:06:30Z",
+      "title": "Review | The Legend of Zelda: Ocarina of Time prova que não é preciso nostalgia para reconhecer um clássico",
+      "sourceUrl": "https://selectgame.gamehall.com.br/review-zelda-ocarina-of-time-switch-2",
+      "originalTitle": "Review | The Legend of Zelda: Ocarina of Time prova que não é preciso nostalgia para reconhecer um clássico",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b29ff3bcf97efdad",
+      "publishedAt": "2026-11-28T17:58:00Z",
+      "title": "Review: Quarteto Fantástico: Primeiros Passos tinha tudo para dar certo, mas ficou devendo",
+      "sourceUrl": "https://naoseinada.com.br/2026/11/28/quarteto-fantastico-primeiros-passos-review",
+      "originalTitle": "Review: Quarteto Fantástico: Primeiros Passos tinha tudo para dar certo, mas ficou devendo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-07d680373667d099",
+      "publishedAt": "2026-11-28T17:41:28Z",
+      "title": "‘Shrek’ retorna com sua família em teaser INÉDITO do 5º filme; Confira!",
+      "sourceUrl": "https://cinepop.com.br/shrek-retorna-com-sua-familia-em-teaser-inedito-do-5o-filme-confira-777742",
+      "originalTitle": "‘Shrek’ retorna com sua família em teaser INÉDITO do 5º filme; Confira!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c81e50fc412c6391",
+      "publishedAt": "2026-11-28T17:13:00Z",
+      "title": "Shrek 5 | Novo teaser do filme mostra personagens clássicos da franquia",
+      "sourceUrl": "https://www.omelete.com.br/filmes/shrek-5-teaser-trailer-mostra-personagens-classicos",
+      "originalTitle": "Shrek 5 | Novo teaser do filme mostra personagens clássicos da franquia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5d09501547c69f88",
+      "publishedAt": "2026-11-28T17:09:22Z",
+      "title": "Square Enix celebra 10 anos de Final Fantasy XV com vídeo especial",
+      "sourceUrl": "https://criticalhits.com.br/games/square-enix-celebra-10-anos-de-final-fantasy-xv-com-video-especial",
+      "originalTitle": "Square Enix celebra 10 anos de Final Fantasy XV com vídeo especial",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c7a545e8c7e57410",
+      "publishedAt": "2026-11-28T17:00:16Z",
+      "title": "‘Karters’: animação pré-escolar chega à HBO Max e ao Discovery Kids",
+      "sourceUrl": "https://www.einerd.com/karters-animacao-pre-escolar-chega-a-hbo-max-e-ao-discovery-kids",
+      "originalTitle": "‘Karters’: animação pré-escolar chega à HBO Max e ao Discovery Kids",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d2c74fb331059f6a",
+      "publishedAt": "2026-11-28T16:15:00Z",
+      "title": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-novos-jogos-esta-semana-veja-os-lancamentos-28",
+      "originalTitle": "Xbox Game Pass recebe novos jogos esta semana! Veja os lançamentos (28)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-98798571d8f35488",
+      "publishedAt": "2026-11-28T15:58:03Z",
+      "title": "Além de participar da CCXP, David Sala fará lançamento de \"Frankenstein\" em São Paulo, no Rio e em Recife",
+      "sourceUrl": "https://foradoplastico.com.br/alem-de-participar-da-ccxp-david-sala-fara-lancamento-de-frankenstein-em-sao-paulo-no-rio-e-em-recife",
+      "originalTitle": "Além de participar da CCXP, David Sala fará lançamento de \"Frankenstein\" em São Paulo, no Rio e em Recife",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e93d92f1a3ef68dc",
+      "publishedAt": "2026-11-28T15:50:28Z",
+      "title": "Xbox Game Pass revela os primeiros 6 jogos que chegam ao catálogo em dezembro de 2026",
+      "sourceUrl": "https://gamecentral.com.br/post/xbox-game-pass-revela-os-primeiros-6-jogos-que-chegam-ao-catalogo-em-dezembro-de-2026",
+      "originalTitle": "Xbox Game Pass revela os primeiros 6 jogos que chegam ao catálogo em dezembro de 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-55a2ccbc539cee11",
+      "publishedAt": "2026-11-28T15:46:00Z",
+      "title": "Vingadores: Doutor Destino | Show de drones na Coreia do Sul recria cena de batalha com Thor e Doom",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-thor-doom-show-drones-coreia-do-sul",
+      "originalTitle": "Vingadores: Doutor Destino | Show de drones na Coreia do Sul recria cena de batalha com Thor e Doom",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-cd1c05d059c859a5",
       "publishedAt": "2026-11-28T14:11:54Z",
@@ -104,6 +608,18 @@
       "title": "One-Punch Man revela capa do volume 38 do mangá",
       "sourceUrl": "https://criticalhits.com.br/anime/one-punch-man-revela-capa-do-volume-38-do-manga",
       "originalTitle": "One-Punch Man revela capa do volume 38 do mangá",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5ec74b19fb8d959f",
+      "publishedAt": "2026-11-28T13:23:29Z",
+      "title": "Capa do novo volume do mangá de One Punch-Man é revelada",
+      "sourceUrl": "https://animeflix.com.br/capa-do-novo-volume-do-manga-de-one-punch-man-e-revelada",
+      "originalTitle": "Capa do novo volume do mangá de One Punch-Man é revelada",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -488,6 +1004,18 @@
       "title": "Joe Russo vê espaço para adaptar Dinastia M no MCU",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/joe-russo-ve-espaco-para-adaptar-dinastia-m-no-mcu",
       "originalTitle": "Joe Russo vê espaço para adaptar Dinastia M no MCU",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8c8f841a78b15826",
+      "publishedAt": "2026-11-28T00:30:00Z",
+      "title": "Absolum está grátis no Nintendo Switch Online até 3 de dezembro",
+      "sourceUrl": "https://www.eurogamer.pt/absolum-esta-gratis-no-nintendo-switch-online-ate-3-de-dezembro",
+      "originalTitle": "Absolum está grátis no Nintendo Switch Online até 3 de dezembro",
       "translated": false,
       "editorialReview": {
         "status": "native",
