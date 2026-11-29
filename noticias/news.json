@@ -1,27 +1,553 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T12:35:23.583048Z",
+  "updatedAt": "2026-11-29T20:53:54.157170Z",
   "articles": [
     {
-      "id": "radar-f6d2223b6b748365",
-      "title": "Bleach pode ter RPG de mundo aberto para 2028, aponta rumor",
+      "id": "radar-9ab87577616dc03d",
+      "title": "Harry Potter | John Lithgow recebe selo de aprovação de especialista na saga como novo Dumbledore",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T20:48:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/harry-potter-john-lithgow-novo-dumbledore-selo-aprovacao",
+      "image": "https://cdn.ome.lt/CUov7Wn4RHidzsvIbkdAMpWriII=/1200x630/smart/filters:format(webp)/extras/conteudos/dumbledore.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Harry Potter | John Lithgow recebe selo de aprovação de especialista na saga como novo Dumbledore",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-578d691b810877ee",
+      "title": "LEGO Yoshi gigante vem aí: o que sabemos e os sets do Yoshi para comprar agora",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Project N. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-11-29T20:34:45Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Project N",
+      "sourceUrl": "https://projectn.com.br/lego-yoshi-gigante-teaser-sets-do-yoshi-para-comprar",
+      "image": "https://projectn.com.br/wp-content/uploads/2026/11/lego-yoshi-teaser.jpg",
+      "alt": "Imagem publicada por Project N",
+      "imageCredit": "Imagem: Project N",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "LEGO Yoshi gigante vem aí: o que sabemos e os sets do Yoshi para comprar agora",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9248bdd26ca485ed",
+      "title": "Shallot e Giblet merecem estrear no anime de Dragon Ball",
+      "excerpt": "Shallot e Giblet ainda não apareceram no anime de Dragon Ball, mas a história dos irmãos saiyajins poderia revelar uma parte pouco explorada do passado da raça.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T20:31:02Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/shallot-e-giblet-merecem-estrear-no-anime-de-dragon-ball",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/shallot-e-giblet-merecem-estrear-no-anime-de-dragon-ball-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Shallot e Giblet merecem estrear no anime de Dragon Ball",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e0481195beb4c149",
+      "title": "Humble Bundle vende expansões de Destiny 2 por US$ 17 até 1º de dezembro",
+      "excerpt": "A Humble Bundle está oferecendo nove expansões de Destiny 2 por US$ 17 até 1º de dezembro.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T20:30:03Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/ofertas/humble-bundle-vende-expansoes-de-destiny-2-por-us-17-ate-1o-de-dezembro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/humble-bundle-vende-expansoes-de-destiny-2-por-us-17-ate-1o-de-dezembro-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Humble Bundle vende expansões de Destiny 2 por US$ 17 até 1º de dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fd3d7f811620e524",
+      "title": "Fãs de GTA Online querem começar do zero em GTA 6",
+      "excerpt": "Começar do zero em GTA 6 é a preferência de muitos jogadores que passaram anos construindo seus personagens em GTA Online.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T20:27:18Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/fas-de-gta-online-querem-comecar-do-zero-em-gta-6",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/fas-de-gta-online-querem-comecar-do-zero-em-gta-6-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Fãs de GTA Online querem começar do zero em GTA 6",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6888f8cbf18330ca",
+      "title": "5 Jogos de Mundo Aberto Que Superam GTA 6 em Liberdade e Jogabilidade",
+      "excerpt": "Entre os jogos de mundo aberto, GTA 6 impressiona pela escala e pelo realismo, mas nem todos os aspectos da aventura da Rockstar são superiores aos de outros títulos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T20:25:54Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/5-jogos-de-mundo-aberto-que-superam-gta-6-em-liberdade-e-jogabilidade",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/red-dead-redemption-3-segue-sem-confirmacao-apos-fala-de-ceo-da-take-two-2.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "5 Jogos de Mundo Aberto Que Superam GTA 6 em Liberdade e Jogabilidade",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5f053ac18137eebc",
+      "title": "Metro 2039 chega em 4 de fevereiro de 2027 com ray tracing obrigatório",
+      "excerpt": "A 4A Games lança Metro 2039 em 4 de fevereiro de 2027 para PC, PlayStation 5 e Xbox Series X|S.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T20:25:48Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/metro-2039-chega-em-4-de-fevereiro-de-2027-com-ray-tracing-obrigatorio",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/metro-2039-chega-em-4-de-fevereiro-de-2027-com-ray-tracing-obrigatorio-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Metro 2039 chega em 4 de fevereiro de 2027 com ray tracing obrigatório",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-96dce65f18594f7d",
+      "title": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
+      "excerpt": "Assim como na vida real, em GTA 6 Jason e Lucia têm seus próprios celulares para realizar atividades cotidianas em Leonida.",
+      "body": [
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T20:15:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/conheca-todos-os-aplicativos-de-gta-6-e-suas-inspiracoes-reais",
+      "image": "https://www.estadao.com.br/resizer/v2/VK6YHQ7OZVDUTH3CRCVIHTPN3M.jpg?quality=80&auth=4132c38b12b1b6f8880e5c9dee962e0204b9848aeee0c2c176eab8958f6fc2fc&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Conheça todos os aplicativos de GTA 6 e suas inspirações reais",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-df0ecfd39edf16eb",
+      "title": "Nolan chama Digger de obra-prima e destaca debate sobre IA",
+      "excerpt": "Christopher Nolan chamou Digger de obra-prima e elogiou a forma como o filme aborda temas como mudanças climáticas e inteligência artificial.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T20:08:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/nolan-chama-digger-de-obra-prima-e-destaca-debate-sobre-ia",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/nolan-chama-digger-de-obra-prima-e-destaca-debate-sobre-ia-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Nolan chama Digger de obra-prima e destaca debate sobre IA",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3f1be279ed5164ca",
+      "title": "Arquivos de GTA 6 indicam menu planejado para replay de missões",
+      "excerpt": "Arquivos de GTA 6 indicam que a Rockstar chegou a planejar um menu de replay de missões, embora o recurso não esteja disponível no jogo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T19:54:57Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/arquivos-de-gta-6-indicam-menu-planejado-para-replay-de-missoes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/arquivos-de-gta-6-indicam-menu-planejado-para-replay-de-missoes-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Arquivos de GTA 6 indicam menu planejado para replay de missões",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3f305756dd4e07d8",
+      "title": "Análise: Marvel Cosmic Invasion: Siege of Castle Doom DLC",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Central Comics. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T19:39:02Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Central Comics",
+      "sourceUrl": "https://www.centralcomics.com/analise-marvel-cosmic-invasion-siege-of-castle-doom-dlc",
+      "image": "https://www.centralcomics.com/wp-content/uploads/2026/11/doctordoomandsue.jpg",
+      "alt": "Imagem publicada por Central Comics",
+      "imageCredit": "Imagem: Central Comics",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Análise: Marvel Cosmic Invasion: Siege of Castle Doom DLC",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-96374e9c2a97ee5d",
+      "title": "John Romero elogia Doom e pede mais atenção para Quake",
+      "excerpt": "John Romero, cofundador da id Software e um dos criadores de Doom e Quake, elogiou a direção dos jogos recentes da desenvolvedora, mas defendeu mais atenção para Quake.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T19:36:29Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/john-romero-elogia-doom-e-pede-mais-atencao-para-quake",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/john-romero-elogia-doom-e-pede-mais-atencao-para-quake-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "John Romero elogia Doom e pede mais atenção para Quake",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bc1bb6fce692943d",
+      "title": "Os 15 Animes de Ambiente de Trabalho Mais Lembrados em Pesquisa no Japão",
+      "excerpt": "Uma pesquisa anual no Japão colocou Cells at Work!",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T19:25:53Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-15-animes-de-ambiente-de-trabalho-mais-lembrados-em-pesquisa-no-japao",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/os-15-animes-de-ambiente-de-trabalho-mais-bem-avaliados-no-japao-em-2026-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 15 Animes de Ambiente de Trabalho Mais Lembrados em Pesquisa no Japão",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e7c8aaa289d6427f",
+      "title": "Trigun terá estátua de Vash por US$ 76,99 em julho de 2027",
+      "excerpt": "A Good Smile Company abriu a pré-venda de uma estátua de Vash the Stampede inspirada no visual clássico de Trigun.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T19:25:48Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/trigun-tera-estatua-de-vash-por-us-7699-em-julho-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/trigun-tera-estatua-de-vash-por-us-7699-em-julho-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trigun terá estátua de Vash por US$ 76,99 em julho de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9d8f471921cbf165",
+      "title": "Homem-Aranha | Saiba em QUAIS streamings assistir os filmes do maior herói da Marvel",
+      "excerpt": "Homem-Aranha: Um Novo Dia se tornou a grande bilheteria de 2026 e levantou um debate interessante nas redes sociais: seria o Cabeça de Teia o super-herói mais popular e amado do mundo?",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T19:20:45Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/homem-aranha-saiba-em-quais-streamings-assistir-os-filmes-do-maior-heroi-da-marvel-761265",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-01-at-21.15.54.jpeg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem-Aranha | Saiba em QUAIS streamings assistir os filmes do maior herói da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f0be45a433c6f20d",
+      "title": "Homem-Aranha: Sem Volta Para Casa quase teve final alternativo",
+      "excerpt": "Storyboards inéditos mostram que Homem-Aranha: Sem Volta Para Casa quase teve um final alternativo, com cenas que mudariam o destino de Peter Parker e de alguns vilões.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T19:15:51Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/homem-aranha-sem-volta-para-casa-quase-teve-final-alternativo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/homem-aranha-sem-volta-para-casa-quase-teve-final-alternativo-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem-Aranha: Sem Volta Para Casa quase teve final alternativo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-44e7b9efa8984d26",
+      "title": "No Rest for the Wicked testa classes reformuladas em beta aberta",
+      "excerpt": "Moon Studios abrirá uma beta de No Rest for the Wicked entre 17 de dezembro de 2026 e 4 de janeiro de 2027 para testar as classes reformuladas do RPG de ação.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T19:13:45Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/no-rest-for-the-wicked-testa-classes-reformuladas-em-beta-aberta",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/no-rest-for-the-wicked-testa-classes-reformuladas-em-beta-aberta-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "No Rest for the Wicked testa classes reformuladas em beta aberta",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c855a77b2395ab34",
+      "title": "Análise: Resident Evil 2 Deluxe Edition entrega uma experiência angustiante e recompensadora",
+      "excerpt": "Resident Evil 2 Deluxe Edition é um dos jogos mais importantes da história do survival horror.",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T19:00:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/11/analise-resident-evil-2-deluxe-edition-switch-2.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjk0P8yeGyKTvJVbT9NMHzMBJcHjkEdmIcIRaNqDQmZT1x0YkSuYJjqVh06vPp9B7KFEMlD-xnY84tKYgK7cPsT4Lks1OuUGRYh22iVCyioNMnb-PFEWmLKKIvm2sTD-hAxqa_esxKuAgm32abI-L5ga9Nb1mhDV4cm78Rd6L8flxtq-9Jq-DFgz2kzUlBO/s72-w640-h360-c/residentevil2.jpeg",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Análise: Resident Evil 2 Deluxe Edition entrega uma experiência angustiante e recompensadora",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-589163752649f36d",
+      "title": "Metrô de São Paulo recebe divulgação da série de Harry Potter",
+      "excerpt": "A série de Harry Potter ganhou uma ação de divulgação na estação Jabaquara do metrô de São Paulo, que recebeu decoração com os brasões das casas de Hogwarts.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T18:54:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/metro-de-sao-paulo-recebe-divulgacao-da-serie-de-harry-potter",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/metro-de-sao-paulo-recebe-divulgacao-da-serie-de-harry-potter-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Metrô de São Paulo recebe divulgação da série de Harry Potter",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-33886b35f82dc363",
+      "title": "Análise de Pikmin 4 Switch 2 Edition + Dandori Academy: Mais Dandori, mas nada mais",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Segunda Base. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T18:51:28Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Segunda Base",
+      "sourceUrl": "https://www.segundabase.com.br/noticias/analise-de-pikmin-4-switch-2-edition-dandori-academy-mais-dandori-mas-nada-mais/373265",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ybf6zFYmTGVapMCQd79MDk-1920-80.jpg",
+      "alt": "Imagem publicada por Segunda Base",
+      "imageCredit": "Imagem: Segunda Base",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Análise de Pikmin 4 Switch 2 Edition + Dandori Academy: Mais Dandori, mas nada mais",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-24cc60cc4d834491",
+      "title": "Xenomorph de Alien: Isolation 2 não pode ser morto",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em GameVicio. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T12:28:15Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T18:40:14Z",
       "displayDate": "29 nov. 2026",
       "sourceName": "GameVicio",
-      "sourceUrl": "https://www.gamevicio.com/noticias/2026/11/rumor-rpg-mundo-aberto-bleach-2028-rumor",
-      "image": "https://www.gamevicio.com/wp-content/uploads/2026/11/rumor-rpg-mundo-aberto-bleach-2028-2-e1795955062985.jpg",
+      "sourceUrl": "https://www.gamevicio.com/noticias/2026/11/alien-isolation-2-xenomorfo-impossivel-matar",
+      "image": "https://www.gamevicio.com/wp-content/uploads/2026/11/Alien-Isolation-2-nao-permitira-matar-o-Xenomorfo-mas-clima-dinamico-ajudara-na-sobrevivencia-scaled-e1795977586333.avif",
       "alt": "Imagem publicada por GameVicio",
       "imageCredit": "Imagem: GameVicio",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Bleach pode ter RPG de mundo aberto para 2028, aponta rumor",
+      "originalTitle": "Xenomorph de Alien: Isolation 2 não pode ser morto",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,77 +555,25 @@
       }
     },
     {
-      "id": "radar-a76b0e17cfe64f73",
-      "title": "As 7 Melhores Missões Secundárias de GTA 6",
-      "excerpt": "Sete missões secundárias de GTA 6 se destacam pela mistura de humor, mistério e atividades que fogem dos objetivos principais de Jason e Lucia.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:25:45Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/as-7-melhores-missoes-secundarias-de-gta-6",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/os-8-finais-de-gta-do-mais-fraco-ao-melhor-8.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 7 Melhores Missões Secundárias de GTA 6",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0d3c8cc345515213",
-      "title": "The Elder Scrolls 6 avança em bom ritmo e terá cenário em Hammerfell",
-      "excerpt": "Em desenvolvimento diário e dentro do cronograma planejado, The Elder Scrolls 6 já está sendo criado em ritmo acelerado pela Bethesda, afirmou Todd Howard.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:23:17Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/the-elder-scrolls-6-avanca-em-bom-ritmo-e-tera-cenario-em-hammerfell",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/the-elder-scrolls-6-avanca-em-bom-ritmo-e-tera-cenario-em-hammerfell-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Elder Scrolls 6 avança em bom ritmo e terá cenário em Hammerfell",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e85e7c9153337554",
-      "title": "Aos Meus Antigos Amigos | Filme teen com Marina Person começa filmagens em Florianópolis",
+      "id": "radar-130f860a3cc523a5",
+      "title": "Duna: Parte 3 | Denis Villeneuve fala sobre adaptação do material original e importância pessoal do filme",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-29T12:15:00Z",
+      "publishedAt": "2026-11-29T18:36:00Z",
       "displayDate": "29 nov. 2026",
       "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/aos-meus-antigos-amigos-filme-teen-marina-person",
-      "image": "https://cdn.ome.lt/Nafg-2PDVw2rLzzjWHcEGFexpb4=/1200x630/smart/filters:format(webp)/extras/conteudos/AMAA_Elenco.png",
+      "sourceUrl": "https://www.omelete.com.br/filmes/denis-villeneuve-duna-parte-3-adaptacao-importancia-pessoal",
+      "image": "https://cdn.ome.lt/mFQ7OYZyRlSIanosr9SexQw-g_w=/1200x630/smart/filters:format(webp)/extras/conteudos/duna3.webp",
       "alt": "Imagem publicada por Omelete",
       "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Aos Meus Antigos Amigos | Filme teen com Marina Person começa filmagens em Florianópolis",
+      "originalTitle": "Duna: Parte 3 | Denis Villeneuve fala sobre adaptação do material original e importância pessoal do filme",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,25 +581,25 @@
       }
     },
     {
-      "id": "radar-31dba5a1dea7b089",
-      "title": "Bruxos de WoW: Forever recebem bônus e montaria grátis",
-      "excerpt": "Com a atualização de 25 de novembro, os bruxos de WoW: Forever ganharam melhorias para seus demônios e acesso gratuito à habilidade de montaria Journeyman Riding.",
+      "id": "radar-3e3df498fdd74d3d",
+      "title": "Diretor aponta desafios por trás do fracasso de bilheteria de A Guerra dos Rohirrim",
+      "excerpt": "O fracasso de bilheteria de O Senhor dos Anéis: A Guerra dos Rohirrim foi associado pelo diretor Kenji Kamiyama a problemas de cronograma e orçamento.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:10:33Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T18:29:42Z",
       "displayDate": "29 nov. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/bruxos-de-wow-forever-recebem-bonus-e-montaria-gratis",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/bruxos-de-wow-forever-recebem-bonus-e-montaria-gratis-featured-scaled.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/diretor-aponta-desafios-por-tras-do-fracasso-de-bilheteria-de-a-guerra-dos-rohirrim",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/diretor-aponta-desafios-por-tras-do-fracasso-de-bilheteria-de-a-guerra-dos-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Bruxos de WoW: Forever recebem bônus e montaria grátis",
+      "originalTitle": "Diretor aponta desafios por trás do fracasso de bilheteria de A Guerra dos Rohirrim",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -133,25 +607,103 @@
       }
     },
     {
-      "id": "radar-645a690b5fac9adc",
-      "title": "Zelda Maker: Ocarina of Time Remastered é uma ponte para o futuro",
+      "id": "radar-bced8710378129b1",
+      "title": "7 Animes Mecha da Crunchyroll Que Merecem Mais Atenção",
+      "excerpt": "Entre os animes mecha da Crunchyroll, há produções que vão além das batalhas entre robôs gigantes: algumas brincam com as convenções do gênero, enquanto outras usam a ficção científica para falar de guerra, desigualdade e trauma.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T18:25:52Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/7-animes-mecha-da-crunchyroll-que-merecem-mais-atencao",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/7-animes-mecha-da-crunchyroll-que-merecem-mais-atencao-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "7 Animes Mecha da Crunchyroll Que Merecem Mais Atenção",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3802468853425ee9",
+      "title": "YOASOBI lança videoclipe oficial de KILLA com mistura de animação e live-action",
+      "excerpt": "O duo YOASOBI lançou no YouTube o videoclipe oficial de KILLA, música inspirada no romance de estreia de Yoa Mabyo.",
+      "body": [
+        "Confira a cobertura completa em Anime United. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T18:09:49Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Anime United",
+      "sourceUrl": "https://www.animeunited.com.br/noticias/musica/yoasobi-lanca-videoclipe-killa-youtube",
+      "image": "https://www.animeunited.com.br/wp-content/uploads/2026/11/01-yoasobi-killa-capa.jpg",
+      "alt": "Imagem publicada por Anime United",
+      "imageCredit": "Imagem: Anime United",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "YOASOBI lança videoclipe oficial de KILLA com mistura de animação e live-action",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e42f315acbcea2d7",
+      "title": "‘Enfeitiçadas: Bem-vindos a Hexe’: Animação da Disney não encanta e FRACASSA em estreia nos EUA",
+      "excerpt": "De acordo com o Deadline, a animação ‘Enfeitiçadas: Bem-vindos a Hexe‘ (Hexed) fracassou em sua estreia nos EUA.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T17:43:10Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/enfeiticadas-bem-vindos-a-hexe-animacao-da-disney-nao-encanta-e-fracassa-em-estreia-nos-eua-777807",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/11/enfeiticadas-hexed.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "‘Enfeitiçadas: Bem-vindos a Hexe’: Animação da Disney não encanta e FRACASSA em estreia nos EUA",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-66699fea5d5e3907",
+      "title": "James Gunn DCU: ranking dos 7 filmes e séries",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em www.segundabase.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:10:27Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T17:28:39Z",
       "displayDate": "29 nov. 2026",
-      "sourceName": "www.segundabase.com.br",
-      "sourceUrl": "https://www.segundabase.com.br/noticias/zelda-maker-ocarina-of-time-remastered-e-uma-ponte-para-o-futuro/373191",
-      "image": "https://www.cnet.com/wp-content/uploads/sites/2/Zelda.Ocarina.Switch.2.2.jpg",
-      "alt": "Imagem publicada por www.segundabase.com.br",
-      "imageCredit": "Imagem: www.segundabase.com.br",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/james-gunn-dcu-ranking-dos-7-filmes-e-series",
+      "image": "https://culpadolag.com.br/storage/posts/50c34e69-a0f1-46c2-a0e0-0b416016fdc4.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Zelda Maker: Ocarina of Time Remastered é uma ponte para o futuro",
+      "originalTitle": "James Gunn DCU: ranking dos 7 filmes e séries",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -159,103 +711,265 @@
       }
     },
     {
-      "id": "radar-bf81ded48f5b13bc",
-      "title": "Ken Kutaragi vê o fim dos consoles dedicados se aproximar",
-      "excerpt": "Ken Kutaragi, criador do PlayStation, avalia que o fim dos consoles dedicados pode estar mais perto do que se imagina.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:08:52Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/ken-kutaragi-ve-o-fim-dos-consoles-dedicados-se-aproximar",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/ken-kutaragi-ve-o-fim-dos-consoles-dedicados-se-aproximar-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ken Kutaragi vê o fim dos consoles dedicados se aproximar",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-cd38a15a5a92b10b",
-      "title": "Pokémon Scorched Silver leva Johto 20 anos adiante em sequência feita por fãs",
-      "excerpt": "Pokémon Scorched Silver imagina uma nova aventura em Johto duas décadas depois dos acontecimentos de Pokémon Gold e Silver.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:07:28Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/pokemon-scorched-silver-leva-johto-20-anos-adiante-em-sequencia-feita-por-fas",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/pokemon-scorched-silver-leva-johto-20-anos-adiante-em-sequencia-feita-por-fas-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pokémon Scorched Silver leva Johto 20 anos adiante em sequência feita por fãs",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e66566f15bdd9655",
-      "title": "Peter Knetter transforma Xbox 360 em portátil com carcaça 3D",
-      "excerpt": "Peter Knetter transformou um Xbox 360 em portátil usando os componentes originais do console e uma carcaça feita em impressora 3D.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:03:48Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/peter-knetter-transforma-xbox-360-em-portatil-com-carcaca-3d",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/peter-knetter-transforma-xbox-360-em-portatil-com-carcaca-3d-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Peter Knetter transforma Xbox 360 em portátil com carcaça 3D",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-189a8f8fc58bc83c",
-      "title": "Criador do PlayStation acredita que o “fim da era dos consoles” pode estar próximo",
+      "id": "radar-b7b709d4895f9790",
+      "title": "Já fez de tudo! 5 empregos que o Homem-Aranha já teve nos quadrinhos",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Hardware.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Salada de Cinema. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T12:01:17Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T17:09:03Z",
       "displayDate": "29 nov. 2026",
-      "sourceName": "Hardware.com.br",
-      "sourceUrl": "https://www.hardware.com.br/games/playstation-fim-consoles",
-      "image": "https://www.hardware.com.br/wp-content/uploads/2026/11/Criador-do-PlayStation-acredita-que-o-fim-da-era-dos-consoles-pode-estar-proximo.jpg",
-      "alt": "Imagem publicada por Hardware.com.br",
-      "imageCredit": "Imagem: Hardware.com.br",
+      "sourceName": "Salada de Cinema",
+      "sourceUrl": "https://saladadecinema.com.br/ja-fez-de-tudo-5-empregos-que-o-homem-aranha-ja-teve-nos-quadrinhos",
+      "image": "https://saladadecinema.com.br/wp-content/uploads/2026/06/por-que-o-hulk-selvagem-voltou-e-o-que-isso-significa-para-o-863dee.png",
+      "alt": "Imagem publicada por Salada de Cinema",
+      "imageCredit": "Imagem: Salada de Cinema",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Criador do PlayStation acredita que o “fim da era dos consoles” pode estar próximo",
+      "originalTitle": "Já fez de tudo! 5 empregos que o Homem-Aranha já teve nos quadrinhos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-877af698733c9840",
+      "title": "Como o VRR e o LFC do Xbox melhoram a fluidez em jogos travados a 30 FPS",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Canaltech. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T17:00:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Canaltech",
+      "sourceUrl": "https://canaltech.com.br/games/xbox-como-vrr-e-lfc-melhoram-jogos-travados-30-fps",
+      "image": "https://tl.ctcdn.com.br/u33EjriLjq681coiJa7qqryCzms=/1200x675/smart/filters:format(webp):quality(85)/49381a5a-606c-47f7-b453-d75675f5a2e4.jpeg",
+      "alt": "Imagem publicada por Canaltech",
+      "imageCredit": "Imagem: Canaltech",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Como o VRR e o LFC do Xbox melhoram a fluidez em jogos travados a 30 FPS",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8f0b2589e4fd63d6",
+      "title": "Jogos Vorazes: por que o filme se chama Amanhecer na Colheita?",
+      "excerpt": "O aniversário de Haymitch dá outro sentido ao título",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T15:15:40Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/jogos-vorazes-por-que-o-filme-se-chama-amanhecer-na-colheita.html",
+      "image": "https://cdn.mos.cms.futurecdn.net/ELdqwSNGZB7jxhQoSUaSgL.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jogos Vorazes: por que o filme se chama Amanhecer na Colheita?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-eb68bc57949dffaa",
+      "title": "Onde estão as Tartarugas Ninja em GTA 6? Encontre o Easter Egg dos personagens no game",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T15:00:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Arkade",
+      "sourceUrl": "https://arkade.com.br/onde-estao-as-tartarugas-ninja-em-gta-6-encontre-o-easter-egg-dos-personagens-no-game",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/11/onde-estao-as-tartarugas-ninja-em-gta-6-encontre-o-easter-egg-dos-personagens-no.webp",
+      "alt": "Imagem publicada por Arkade",
+      "imageCredit": "Imagem: Arkade",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Onde estão as Tartarugas Ninja em GTA 6? Encontre o Easter Egg dos personagens no game",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6464b936d2d0a3f3",
+      "title": "Morre Pádua Moreira, dublador de Darth Vader e Zazu, aos 84 anos",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Portal POP Mais. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T14:17:06Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Portal POP Mais",
+      "sourceUrl": "https://portalpopmais.com.br/morre-o-dublador-padua-moreira",
+      "image": "https://portalpopmais.com.br/wp-content/uploads/2026/11/Morre-Padua-Moreira.png",
+      "alt": "Imagem publicada por Portal POP Mais",
+      "imageCredit": "Imagem: Portal POP Mais",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Morre Pádua Moreira, dublador de Darth Vader e Zazu, aos 84 anos",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5fd94d72487e6efe",
+      "title": "Cyberpunk 2077 e Silent Hill 2 muito baratos, e mais! Veja as indicações de games",
+      "excerpt": "Domingo é o dia da nossa tradicional lista de indicações de games da semana, para que você possa escolher o que jogar nos próximos dias.",
+      "body": [
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T14:00:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/cyberpunk-2077-e-silent-hill-2-muito-baratos-e-mais-veja-as-indicacoes-de-games",
+      "image": "https://www.estadao.com.br/resizer/v2/JDS2GZ6JQBNTLFLQDXFMKRJAAE.jpg?quality=80&auth=cb574b3b970cbf7325daae0f3e8ba546ed3c9d0669a7ee77661bc0bc41212d35&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Cyberpunk 2077 e Silent Hill 2 muito baratos, e mais! Veja as indicações de games",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-375ba3aa1a50fe81",
+      "title": "JUSTIÇA SEJA FEITA - Crítica de Demolidor - O Homem Sem Medo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T13:58:55Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/filmes/filme-28869/criticas-adorocinema?_filters_0_pattern=%28%3FP%3C_format%3Eamp%29",
+      "image": "https://br.web.img3.acsta.net/pictures/210/386/21038620_20130910185605814.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "JUSTIÇA SEJA FEITA - Crítica de Demolidor - O Homem Sem Medo",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3e36e8744c89c4e8",
+      "title": "Mike Love, cofundador dos Beach Boys, morre aos 85 anos;",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-11-29T13:22:00Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/musica/mike-love-beach-boys-morre-85-anos",
+      "image": "https://cdn.ome.lt/A3Edty_ATC4-3lerNNmsaXPzglM=/1200x630/smart/filters:format(webp)/extras/conteudos/mikelove.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mike Love, cofundador dos Beach Boys, morre aos 85 anos;",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b3e1730d138138dc",
+      "title": "Harry Potter confirma horário de estreia na HBO Max",
+      "excerpt": "A série de Harry Potter estreia em 25 de dezembro na HBO Max.",
+      "body": [
+        "Confira a cobertura completa em Mix de Séries. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-11-29T12:47:26Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "Mix de Séries",
+      "sourceUrl": "https://mixdeseries.com.br/harry-potter-confirma-horario-de-estreia-na-hbo",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/11/legiao_gy3T7i8flHWC.jpeg",
+      "alt": "Imagem publicada por Mix de Séries",
+      "imageCredit": "Imagem: Mix de Séries",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Harry Potter confirma horário de estreia na HBO Max",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8c1e129f9093778a",
+      "title": "Middle-earth: The Shadow Bundle pode chegar ao PS5 e Xbox Series X|S",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em GameVicio. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T12:43:58Z",
+      "displayDate": "29 nov. 2026",
+      "sourceName": "GameVicio",
+      "sourceUrl": "https://www.gamevicio.com/noticias/2026/11/middle-earth-shadow-bundle-ps5-xbox-series",
+      "image": "https://www.gamevicio.com/wp-content/uploads/2026/11/middle-earth-shadow-bundle-ps5-xbox-series.jpg",
+      "alt": "Imagem publicada por GameVicio",
+      "imageCredit": "Imagem: GameVicio",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Middle-earth: The Shadow Bundle pode chegar ao PS5 e Xbox Series X|S",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -289,233 +1003,25 @@
       }
     },
     {
-      "id": "radar-1b4398db45e46c37",
-      "title": "Os 10 Jogos de Anime Para Quem Quer Conhecer a Série Sem Maratonar",
-      "excerpt": "Quem quer conhecer uma série, mas se assusta com centenas de episódios, pode começar pelos jogos de anime que recontam seus principais arcos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T11:56:21Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/os-10-jogos-de-anime-para-quem-quer-conhecer-a-serie-sem-maratonar",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/10-jogos-de-anime-para-conhecer-as-franquias-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 10 Jogos de Anime Para Quem Quer Conhecer a Série Sem Maratonar",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0869f1790bb14357",
-      "title": "Dragon Ball Super pode levar avatar gigante de Goku ao anime",
-      "excerpt": "A produção de Dragon Ball Super: The Galactic Patrol abre caminho para uma das cenas mais grandiosas de Goku: a criação de um avatar gigante de Goku durante a luta contra Moro.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T11:52:26Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/dragon-ball-super-pode-levar-avatar-gigante-de-goku-ao-anime",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/dragon-ball-super-pode-levar-avatar-gigante-de-goku-ao-anime-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dragon Ball Super pode levar avatar gigante de Goku ao anime",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c5e084061c901241",
-      "title": "Netflix | Serviço promete reforçar a sua proposta de anime",
+      "id": "radar-86c73cef8df5ef8d",
+      "title": "Wave Race: Blue Storm chega de surpresa ao Nintendo Switch Online",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Squared Potato. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T11:42:50Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Squared Potato",
-      "sourceUrl": "https://squared-potato.pt/netflix-servico-promete-reforcar-a-sua-proposta-de-anime",
-      "image": "https://squared-potato.pt/wp-content/uploads/2020/03/Demon-Slayer.jpg",
-      "alt": "Imagem publicada por Squared Potato",
-      "imageCredit": "Imagem: Squared Potato",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix | Serviço promete reforçar a sua proposta de anime",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a4575bed60410984",
-      "title": "Ao Ashi lança episódio 10 da 2ª temporada em 6 de dezembro",
-      "excerpt": "O episódio 10 da 2ª temporada de Ao Ashi estreia no domingo, 6 de dezembro, às 5h da manhã, no horário de Brasília.",
-      "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T11:37:01Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-11-29T11:53:49Z",
       "displayDate": "29 nov. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/ao-ashi-lanca-episodio-10-da-2a-temporada-em-6-de-dezembro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/ao-ashi-lanca-episodio-10-da-2a-temporada-em-6-de-dezembro-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/games/wave-race-blue-storm-chega-de-surpresa-ao-nintendo-switch-online",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/wave-race-blue-storm-entra-no-catalogo-do-switch-2-pelo-nintendo-switch-online-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Ao Ashi lança episódio 10 da 2ª temporada em 6 de dezembro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-164bb31545788e93",
-      "title": "Blade Runner 2099 tem figurinos inspirados em Rachael, Deckard e até Prince",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-29T11:00:00Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/blade-runner-2099-tem-figurinos-inspirados-em-rachael-deckard-e-ate-prince",
-      "image": "https://cdn.ome.lt/NzKUCwv0ZvFLyIuZBjTEj_QwWu4=/1200x630/smart/filters:format(webp)/extras/conteudos/BLDR_S1_UT_240802_ENOCLA_00069_R1_yshFbg1.jpg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Blade Runner 2099 tem figurinos inspirados em Rachael, Deckard e até Prince",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c3aac198af0acd52",
-      "title": "Os 7 Power-Ups Finais Mais Fortes de Demon Slayer",
-      "excerpt": "A reta final de Demon Slayer reúne alguns dos power-ups finais mais decisivos da obra, capazes de mudar o rumo dos confrontos entre caçadores e demônios.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T10:56:18Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-7-power-ups-finais-mais-fortes-de-demon-slayer",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/os-7-power-ups-finais-mais-fortes-de-demon-slayer-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 7 Power-Ups Finais Mais Fortes de Demon Slayer",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-534c47fc349e565b",
-      "title": "Obsession intensifica campanha ao Oscar com outdoor em Los Angeles",
-      "excerpt": "A campanha ao Oscar de Obsession ganhou destaque em Los Angeles com um outdoor estrelado por Nikki, personagem de Inde Navarrette.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-29T10:42:42Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/obsession-intensifica-campanha-ao-oscar-com-outdoor-em-los-angeles",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/obsession-intensifica-campanha-ao-oscar-com-outdoor-em-los-angeles-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Obsession intensifica campanha ao Oscar com outdoor em Los Angeles",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-95376f5853c01aba",
-      "title": "Doutor Destino surge na WWE para promover novo filme dos Vingadores",
-      "excerpt": "A divulgação de Vingadores: Doutor Destino ganhou uma participação inesperada: Doutor Destino surge na WWE durante o evento Survivor Series: WarGames, realizado em Houston, no Texas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-29T10:39:08Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/doutor-destino-surge-na-wwe-para-promover-novo-filme-dos-vingadores",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/doutor-destino-surge-na-wwe-para-promover-novo-filme-dos-vingadores-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Doutor Destino surge na WWE para promover novo filme dos Vingadores",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-904775e54e9c531a",
-      "title": "2ª temporada de Oblivion Battery estreia em abril de 2027",
-      "excerpt": "Kadokawa confirmou que a 2ª temporada de Oblivion Battery estreia em abril de 2027 na TV Tokyo e em outras emissoras afiliadas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T10:38:08Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/2a-temporada-de-oblivion-battery-estreia-em-abril-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/2a-temporada-de-oblivion-battery-estreia-em-abril-de-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "2ª temporada de Oblivion Battery estreia em abril de 2027",
+      "originalTitle": "Wave Race: Blue Storm chega de surpresa ao Nintendo Switch Online",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -545,110 +1051,6 @@
       "tags": [
         "analise"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e82cc39741826f85",
-      "title": "As 5 Mortes Devastadoras de Anime Que Mudaram Tudo",
-      "excerpt": "Algumas mortes devastadoras de anime não apenas comovem o público: elas mudam o rumo da história e transformam quem fica.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T10:25:44Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/as-5-mortes-devastadoras-de-anime-que-mudaram-tudo",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/as-5-mortes-devastadoras-de-anime-que-mudaram-tudo-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 5 Mortes Devastadoras de Anime Que Mudaram Tudo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1f3c167bd2bb1e94",
-      "title": "Rian Johnson descarta revival de Poker Face com Peter Dinklage",
-      "excerpt": "Rian Johnson afirmou que o revival de Poker Face com Peter Dinklage não está mais nos planos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-29T10:20:00Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/rian-johnson-descarta-revival-de-poker-face-com-peter-dinklage",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/rian-johnson-descarta-revival-de-poker-face-com-peter-dinklage-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Rian Johnson descarta revival de Poker Face com Peter Dinklage",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ab42ead54a2194ee",
-      "title": "5 castings de filmes de super-heróis que envelheceram mal",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Itamaraju Notícias. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-29T10:18:59Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Itamaraju Notícias",
-      "sourceUrl": "https://itamarajunoticias.com.br/editorial/entretenimento/5-superhero-movie-castings-that-have-aged-horribly",
-      "image": "https://itamarajunoticias.com.br/wp-content/uploads/in-share-previews/626348-6e45aa1f167e5727.jpg",
-      "alt": "Imagem publicada por Itamaraju Notícias",
-      "imageCredit": "Imagem: Itamaraju Notícias",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "5 castings de filmes de super-heróis que envelheceram mal",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-17f32944aadb671b",
-      "title": "Demon Slayer pode terminar sem aprofundar os Hashira",
-      "excerpt": "A reta final de Demon Slayer pode chegar ao anime sem aprofundar os Hashira, um dos pontos que mais divide opiniões sobre o desfecho do mangá.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-29T10:17:10Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/demon-slayer-pode-terminar-sem-aprofundar-os-hashira",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/demon-slayer-pode-terminar-sem-aprofundar-os-hashira-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Demon Slayer pode terminar sem aprofundar os Hashira",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -709,25 +1111,25 @@
       }
     },
     {
-      "id": "radar-693dfeb1d74726b4",
-      "title": "Charlie Cox não se preocupa com outro ator como Demolidor no MCU",
-      "excerpt": "Charlie Cox afirma que não se preocupa com a possibilidade de outro ator como Demolidor no Universo Cinematográfico da Marvel.",
+      "id": "radar-c6ab9fa98fea78bd",
+      "title": "Charlie Cox fala sobre a possibilidade de outro ator assumir o Demolidor no MCU",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-11-29T09:29:00Z",
       "displayDate": "29 nov. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/charlie-cox-nao-se-preocupa-com-outro-ator-como-demolidor-no-mcu",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/charlie-cox-nao-se-preocupa-com-outro-ator-como-demolidor-no-mcu-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/charlie-cox-fala-sobre-a-possibilidade-de-outro-ator-assumir-o-demolidor-no-mcu",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/10/20261014-awsometrailerfordaredevil-bornagainseason2teaseswarforthesoulofnewyork.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Charlie Cox não se preocupa com outro ator como Demolidor no MCU",
+      "originalTitle": "Charlie Cox fala sobre a possibilidade de outro ator assumir o Demolidor no MCU",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -735,25 +1137,25 @@
       }
     },
     {
-      "id": "radar-1df3bf763bd5852c",
-      "title": "Cidade de Deus | “Existe um Delano antes e um depois do 4º episódio”, diz Dhonata Augusto",
-      "excerpt": "",
+      "id": "radar-ccb4afaf0009feac",
+      "title": "Anime original LONA, do WIT Studio, estreia em abril de 2027",
+      "excerpt": "Sete novos membros do elenco também foram anunciados",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-29T09:00:00Z",
-      "displayDate": "29 nov. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/cidade-de-deus-a-luta-nao-para-delano-entrevista-episodio-4",
-      "image": "https://cdn.ome.lt/dadFdHjNrFPW050OW7W548Pr1Ls=/1200x630/smart/filters:format(webp)/extras/conteudos/SnapInsta.to_901942855_18665964841002216_8609726010756498704_n.jpg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-11-29T02:55:00Z",
+      "displayDate": "28 nov. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/29/anime-original-lona-wit-studio-estreia-abril-2027",
+      "image": "https://a.storyblok.com/f/178900/1801x1013/0b6725ec62/lona.png",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Cidade de Deus | “Existe um Delano antes e um depois do 4º episódio”, diz Dhonata Augusto",
+      "originalTitle": "Anime original LONA, do WIT Studio, estreia em abril de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -787,110 +1189,6 @@
       }
     },
     {
-      "id": "radar-d0231a69d6d8e357",
-      "title": "Série de Assassin’s Creed na Netflix termina filmagens",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-29T00:30:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/serie-assassins-creed-netflix-termina-filmagens",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/07/Assassins-Creed.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Série de Assassin’s Creed na Netflix termina filmagens",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-818fbeb01e16d546",
-      "title": "Build a Rocket Boy processa suspeitos de sabotar MindsEye",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-29T00:09:16Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/build-a-rocket-boy-processa-supostos-sabotadores-mindseye",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/07/MindsEye.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Build a Rocket Boy processa suspeitos de sabotar MindsEye",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-410f0a5ce2d6d1a3",
-      "title": "GTA 6 usa FSR no Xbox Series S, mas recurso não chegou ao Series X",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TecStudio. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-28T23:27:16Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "TecStudio",
-      "sourceUrl": "https://www.tecstudio.com.br/tecnologia/gta-6-usa-fsr-no-xbox-series-s-mas-recurso-nao-chegou-ao-series-x",
-      "image": "https://i0.wp.com/www.tecstudio.com.br/wp-content/uploads/2026/11/Vice_City_10-scaled-1.webp",
-      "alt": "Imagem publicada por TecStudio",
-      "imageCredit": "Imagem: TecStudio",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 usa FSR no Xbox Series S, mas recurso não chegou ao Series X",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c77548f8ed2c0f99",
-      "title": "‘Vingadores: Doutor Destino’ vai incorporar elementos de ‘Dinastia M’ com a Feiticeira Escarlate, revela Joe Russo",
-      "excerpt": "A história em que a Feiticeira Escarlate reescreve a realidade serviu de inspiração para ‘Vingadores: Doutor Destino’.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-28T22:36:15Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-vai-incorporar-elementos-de-dinastia-m-com-a-feiticeira-escarlate-revela-joe-russo-777746",
-      "image": "https://cinepop.com.br/wp-content/uploads/2022/04/feiticeira-escarlate-wanda.webp",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ vai incorporar elementos de ‘Dinastia M’ com a Feiticeira Escarlate, revela Joe Russo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-e4a44985f1897dae",
       "title": "Shrek 5: novo teaser revela o visual da Dragona",
       "excerpt": "Carruagem de cebola reúne velhos conhecidos da franquia Shrek 5 ganhou um teaser neste sábado (28) que traz a Dragona de volta ao pântano.",
@@ -911,302 +1209,6 @@
       "translated": false,
       "originalTitle": "Shrek 5: novo teaser revela o visual da Dragona",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1029e0b10e238ba1",
-      "title": "Vingadores: Doutor Destino | Pré-venda de ingressos ultrapassa US$ 200 milhões",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-28T21:17:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-pre-venda-200-milhoes",
-      "image": "https://cdn.ome.lt/jpLetz0FcmjrFB-Vk9RODLxab3o=/1200x630/smart/filters:format(webp)/extras/conteudos/doomsday_EkawADm.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Pré-venda de ingressos ultrapassa US$ 200 milhões",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-88b875f38926b58e",
-      "title": "Firefly | Nathan Fillion dá novas atualizações sobre série animada",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-28T20:50:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/firefly-nathan-fillion-atualizacoes-serie-animada",
-      "image": "https://cdn.ome.lt/xlB0orqdJoPghEOgZLO4tsrIFP8=/1200x630/smart/filters:format(webp)/extras/conteudos/xERtu9JpGZZfwsDDep2iGf.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Firefly | Nathan Fillion dá novas atualizações sobre série animada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c62d07d3999bbc34",
-      "title": "Mulher raspa a cabeça em troca de um PlayStation 5 e vídeo viraliza",
-      "excerpt": "",
-      "body": [
-        "Confira o meme completo na publicação original de Caderno de Notícias."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-28T19:49:55Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Caderno de Notícias",
-      "sourceUrl": "https://cadernodenoticias.com.br/entretenimento/mulher-raspa-a-cabeca-em-troca-de-um-playstation-5-e-video-viraliza",
-      "image": "https://cadernodenoticias.com.br/wp-content/uploads/2026/11/IMG_2837.jpeg",
-      "alt": "Imagem publicada por Caderno de Notícias",
-      "imageCredit": "Imagem: Caderno de Notícias",
-      "syndicated": true,
-      "meme": true,
-      "translated": false,
-      "originalTitle": "Mulher raspa a cabeça em troca de um PlayStation 5 e vídeo viraliza",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2c45fb546f2b9a73",
-      "title": "Análise | Homem-Aranha: Um Novo Dia",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Proddigital POP. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-28T19:45:36Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Proddigital POP",
-      "sourceUrl": "https://pop.proddigital.com.br/analises/analises-de-filmes/analise-homem-aranha-um-novo-dia",
-      "image": "https://pop.proddigital.com.br/wp-content/uploads/sites/8/2026/11/img-20261127-120726-1180-x-623-pixel.png",
-      "alt": "Imagem publicada por Proddigital POP",
-      "imageCredit": "Imagem: Proddigital POP",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise | Homem-Aranha: Um Novo Dia",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-516a050857e3dbff",
-      "title": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
-      "excerpt": "Yuno mostra seu espírito de luta conforme ele parte para cima de Zenon",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-28T19:45:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/28/anime-black-clover-temporada-2-arte-yuno",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/0b602c212e/yuno-black-clovers2.jpg",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "2ª temporada de Black Clover mostra Yuno pronto para acabar com a batalha em nova arte",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-57353800b3b6b113",
-      "title": "Review | The Legend of Zelda: Ocarina of Time prova que não é preciso nostalgia para reconhecer um clássico",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Select Game. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-28T18:06:30Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Select Game",
-      "sourceUrl": "https://selectgame.gamehall.com.br/review-zelda-ocarina-of-time-switch-2",
-      "image": "https://cdn.selectgame.net/wp-content/uploads/2026/11/zelda-ocarina-of-time-switch-2-review.webp",
-      "alt": "Imagem publicada por Select Game",
-      "imageCredit": "Imagem: Select Game",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Review | The Legend of Zelda: Ocarina of Time prova que não é preciso nostalgia para reconhecer um clássico",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b29ff3bcf97efdad",
-      "title": "Review: Quarteto Fantástico: Primeiros Passos tinha tudo para dar certo, mas ficou devendo",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em NãoSeiNada. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-11-28T17:58:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "NãoSeiNada",
-      "sourceUrl": "https://naoseinada.com.br/2026/11/28/quarteto-fantastico-primeiros-passos-review",
-      "image": "https://i0.wp.com/naoseinada.com.br/wp-content/uploads/2024/03/6bd34-quarteto-fantastico-14132629051123.jpg",
-      "alt": "Imagem publicada por NãoSeiNada",
-      "imageCredit": "Imagem: NãoSeiNada",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Review: Quarteto Fantástico: Primeiros Passos tinha tudo para dar certo, mas ficou devendo",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c81e50fc412c6391",
-      "title": "Shrek 5 | Novo teaser do filme mostra personagens clássicos da franquia",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-28T17:13:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/shrek-5-teaser-trailer-mostra-personagens-classicos",
-      "image": "https://cdn.ome.lt/qB08QBj0KzbZpr1WvPuNsJ6DybU=/1200x630/smart/filters:format(webp)/extras/conteudos/Shrek5-1140x750.jpg.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Shrek 5 | Novo teaser do filme mostra personagens clássicos da franquia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c7a545e8c7e57410",
-      "title": "‘Karters’: animação pré-escolar chega à HBO Max e ao Discovery Kids",
-      "excerpt": "A criançada vai ganhar uma nova aventura cheia de velocidade e magia na telinha.",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-11-28T17:00:16Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/karters-animacao-pre-escolar-chega-a-hbo-max-e-ao-discovery-kids",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/11/Karters.png",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Karters’: animação pré-escolar chega à HBO Max e ao Discovery Kids",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-98798571d8f35488",
-      "title": "Além de participar da CCXP, David Sala fará lançamento de \"Frankenstein\" em São Paulo, no Rio e em Recife",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Fora do Plástico. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-11-28T15:58:03Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Fora do Plástico",
-      "sourceUrl": "https://foradoplastico.com.br/alem-de-participar-da-ccxp-david-sala-fara-lancamento-de-frankenstein-em-sao-paulo-no-rio-e-em-recife",
-      "image": "https://foradoplastico.com.br/wp-content/uploads/2026/11/DavidSala.webp",
-      "alt": "Imagem publicada por Fora do Plástico",
-      "imageCredit": "Imagem: Fora do Plástico",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Além de participar da CCXP, David Sala fará lançamento de \"Frankenstein\" em São Paulo, no Rio e em Recife",
-      "tags": [
-        "evento"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6aef2002483bbd82",
-      "title": "Análise Arkade: Fallen City Brawl, um beat ‘em up genérico que nem tenta inovar",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-11-28T14:00:00Z",
-      "displayDate": "28 nov. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/analise-arkade-fallen-city-brawl",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/11/analise-arkade-fallen-city-brawl-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise Arkade: Fallen City Brawl, um beat ‘em up genérico que nem tenta inovar",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
