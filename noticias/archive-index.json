@@ -1,7 +1,583 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-30T02:56:41.394592Z",
+  "updatedAt": "2026-11-30T14:27:24.744400Z",
   "articles": [
+    {
+      "id": "radar-7b691c8dba2a6ac4",
+      "publishedAt": "2026-11-30T14:18:00Z",
+      "title": "Vingadores: Doutor Destino chega aos cinemas em 2026; saiba tudo sobre o filme",
+      "sourceUrl": "https://www.clubefm.com.br/noticias/vingadores-doutor-destino-chega-aos-cinemas-em-2026-saiba-tudo-sobre-o-filme",
+      "originalTitle": "Vingadores: Doutor Destino chega aos cinemas em 2026; saiba tudo sobre o filme",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b91331eabce9c20a",
+      "publishedAt": "2026-11-30T14:16:54Z",
+      "title": "Ciclope, Mulher Invisível e MAIS no novo teaser promocional de ‘Vingadores: Doutor Destino’; Confira!",
+      "sourceUrl": "https://cinepop.com.br/ciclope-mulher-invisivel-e-mais-no-novo-teaser-promocional-de-vingadores-doutor-destino-confira-777865",
+      "originalTitle": "Ciclope, Mulher Invisível e MAIS no novo teaser promocional de ‘Vingadores: Doutor Destino’; Confira!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dd3ee2c19e4bdc69",
+      "publishedAt": "2026-11-30T14:15:39Z",
+      "title": "Pokémon celebrates its anniversary with music video featuring Official HIGE DANdism",
+      "sourceUrl": "https://universonintendo.com/pokemon-ganha-videoclipe-comemorativo-ao-som-de-official-hige-dandism",
+      "originalTitle": "Pokémon celebrates its anniversary with music video featuring Official HIGE DANdism",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c1907c5dbcbcf9df",
+      "publishedAt": "2026-11-30T14:15:00Z",
+      "title": "Mike Love, vocalista e cofundador dos Beach Boys, morre aos 85 anos",
+      "sourceUrl": "https://arkade.com.br/mike-love-vocalista-e-cofundador-dos-beach-boys-morre-aos-85-anos",
+      "originalTitle": "Mike Love, vocalista e cofundador dos Beach Boys, morre aos 85 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8c1ba2193ad5ded6",
+      "publishedAt": "2026-11-30T14:15:00Z",
+      "title": "Novo teaser de Vingadores: Doutor Destino reforça teoria de que Cillian Murphy está no filme",
+      "sourceUrl": "https://www.estadao.com.br/minha-serie/radar-pop/novo-teaser-de-vingadores-doutor-destino-reforca-teoria-de-que-cillian-murphy-esta-no-filme",
+      "originalTitle": "Novo teaser de Vingadores: Doutor Destino reforça teoria de que Cillian Murphy está no filme",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d18ec361d4187cb8",
+      "publishedAt": "2026-11-30T14:14:46Z",
+      "title": "CCXP26 | Nintendo trará ativações de The Legend of Zelda: Ocarina of Time e Pokémon Pokopia",
+      "sourceUrl": "https://www.jwave.com.br/2026/11/ccxp26-nintendo-zelda-pokemon-pokopia",
+      "originalTitle": "CCXP26 | Nintendo trará ativações de The Legend of Zelda: Ocarina of Time e Pokémon Pokopia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-194a4cb3bbcaccfd",
+      "publishedAt": "2026-11-30T14:13:24Z",
+      "title": "Dune Messiah: Book 1 Graphic Novel Preview Gallery",
+      "sourceUrl": "https://br.ign.com/gallery/158067/dune-messiah-book-1-graphic-novel-preview-gallery",
+      "originalTitle": "Dune Messiah: Book 1 Graphic Novel Preview Gallery",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6602780bd0c758d2",
+      "publishedAt": "2026-11-30T14:13:24Z",
+      "title": "Denis Villeneuve tem resposta para fãs puristas de Duna: \"não é o livro. É o meu filme, inspirado no livro, com enorme respeito\"",
+      "sourceUrl": "https://br.ign.com/duna-parte-3/158066/denis-villeneuve-tem-resposta-para-fas-puristas-de-duna-nao-e-o-livro-e-o-meu-filme-inspirado-no-liv",
+      "originalTitle": "Denis Villeneuve tem resposta para fãs puristas de Duna: \"não é o livro. É o meu filme, inspirado no livro, com enorme respeito\"",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4b13ab97cb8947f7",
+      "publishedAt": "2026-11-30T14:13:00Z",
+      "title": "Filme da série O Verão que Mudou Minha Vida chega aos cinemas em 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/filme-da-serie-o-verao-que-mudou-minha-vida-chega-aos-cinemas-em-2027",
+      "originalTitle": "Filme da série O Verão que Mudou Minha Vida chega aos cinemas em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-444043a746653c42",
+      "publishedAt": "2026-11-30T14:12:43Z",
+      "title": "“Videogame não dá futuro”: conheça Bemmz, o iguaçuense convocado pela CBF para a Seleção de Rocket League",
+      "sourceUrl": "https://clickfozdoiguacu.com.br/videogame-nao-da-futuro-conheca-bemmz-o-iguacuense-convocado-pela-cbf-para-a-selecao-de-rocket-league",
+      "originalTitle": "“Videogame não dá futuro”: conheça Bemmz, o iguaçuense convocado pela CBF para a Seleção de Rocket League",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d7f3ddf0de806075",
+      "publishedAt": "2026-11-30T14:12:29Z",
+      "title": "Netflix divulga pôster de Nárnia com Aslan em visual multicolorido",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-divulga-poster-de-narnia-com-aslan-em-visual-multicolorido",
+      "originalTitle": "Netflix divulga pôster de Nárnia com Aslan em visual multicolorido",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cf3092417a4b274a",
+      "publishedAt": "2026-11-30T14:11:48Z",
+      "title": "Jogar GTA 6 por horas pode tornar algumas mecânicas repetitivas",
+      "sourceUrl": "https://criticalhits.com.br/games/jogar-gta-6-por-horas-pode-tornar-algumas-mecanicas-repetitivas",
+      "originalTitle": "Jogar GTA 6 por horas pode tornar algumas mecânicas repetitivas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e328ec9cabad16ea",
+      "publishedAt": "2026-11-30T14:07:00Z",
+      "title": "Artistas do ES representam o Estado na CCXP 2026 com quadrinhos e animes",
+      "sourceUrl": "https://www.agazeta.com.br/hz/cultura/artistas-do-espirito-santo-levam-a-arte-dos-quadrinhos-e-dos-animes-para-a-ccxp-1126",
+      "originalTitle": "Artistas do ES representam o Estado na CCXP 2026 com quadrinhos e animes",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-324725cca7b738f9",
+      "publishedAt": "2026-11-30T14:01:00Z",
+      "title": "NBA lança documentário sobre Tiago Splitter, primeiro técnico brasileiro da história da liga",
+      "sourceUrl": "https://www.omelete.com.br/esporte/nba-lanca-documentario-tiago-splitter-primeiro-tecnico-brasileiro",
+      "originalTitle": "NBA lança documentário sobre Tiago Splitter, primeiro técnico brasileiro da história da liga",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7354013fe8bb7cbb",
+      "publishedAt": "2026-11-30T14:00:28Z",
+      "title": "Review de O Alquimista (versão mangá)",
+      "sourceUrl": "https://sucodemanga.com.br/o-alquimista-manga-review",
+      "originalTitle": "Review de O Alquimista (versão mangá)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fbc6512c4a63d8b6",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "title": "Tougen Anki ganha coleção oficial e mostra que o licenciamento de anime acelerou, mas ainda arrisca pouco",
+      "sourceUrl": "https://gkpb.com.br/201635/tougen-anki-licenciamento",
+      "originalTitle": "Tougen Anki ganha coleção oficial e mostra que o licenciamento de anime acelerou, mas ainda arrisca pouco",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-008e178ec0c46b78",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "title": "Análise Arkade: Mais uma forte dose de nostalgia em Croc 2: Kingdom of the Gobbos",
+      "sourceUrl": "https://arkade.com.br/analise-arkade-mais-uma-forte-dose-de-nostalgia-em-croc-2-kingdom-of-the-gobbos",
+      "originalTitle": "Análise Arkade: Mais uma forte dose de nostalgia em Croc 2: Kingdom of the Gobbos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c402bfe61a371a5f",
+      "publishedAt": "2026-11-30T14:00:00Z",
+      "title": "Homem do Amanhã: arte revela visual de John Stewart",
+      "sourceUrl": "https://www.einerd.com/superman-homem-do-amanha-john-stewart-traje",
+      "originalTitle": "Homem do Amanhã: arte revela visual de John Stewart",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f8ba7caa93f91299",
+      "publishedAt": "2026-11-30T13:58:47Z",
+      "title": "Hype à parte: ranking de 2026 mostra que o anime mais comentado no Japão não é o mais assistido no mundo",
+      "sourceUrl": "https://radiogeekbr.com.br/hype-ranking-2026-anime-mais-comentado-vs-mais-assistido",
+      "originalTitle": "Hype à parte: ranking de 2026 mostra que o anime mais comentado no Japão não é o mais assistido no mundo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-417b91887a2cdc19",
+      "publishedAt": "2026-11-30T13:52:00Z",
+      "title": "Nárnia | Filme de Greta Gerwig na Netflix ganha novo pôster com Aslan",
+      "sourceUrl": "https://www.omelete.com.br/filmes/narnia-filme-greta-gerwig-netflix-novo-poster-internacional-aslan",
+      "originalTitle": "Nárnia | Filme de Greta Gerwig na Netflix ganha novo pôster com Aslan",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e39d40159fcc8d4f",
+      "publishedAt": "2026-11-30T13:50:22Z",
+      "title": "CCXP: Candide apresenta Funkos Pop inéditos e atrações exclusivas",
+      "sourceUrl": "https://epgrupo.com.br/ccxp-candide-apresenta-funkos-pop-ineditos-e-atracoes-exclusivas",
+      "originalTitle": "CCXP: Candide apresenta Funkos Pop inéditos e atrações exclusivas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2e8b842511dea9a2",
+      "publishedAt": "2026-11-30T13:45:00Z",
+      "title": "Série Animada de Absolute Batman segue em desenvolvimento com atualização de Scott Snyder",
+      "sourceUrl": "https://arkade.com.br/serie-animada-de-absolute-batman-segue-em-desenvolvimento-com-atualizacao-de-scott-snyder",
+      "originalTitle": "Série Animada de Absolute Batman segue em desenvolvimento com atualização de Scott Snyder",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-514759f74c133e65",
+      "publishedAt": "2026-11-30T13:41:08Z",
+      "title": "Vingadores: Doutor Destino destaca Thor em batalha contra Sentinelas",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-destaca-thor-em-batalha-contra-sentinelas",
+      "originalTitle": "Vingadores: Doutor Destino destaca Thor em batalha contra Sentinelas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ff34a9033c71e858",
+      "publishedAt": "2026-11-30T13:41:00Z",
+      "title": "Rivalidade Ardente comemora 1 ano de lançamento com vídeo inédito de erros de gravação; veja",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/rivalidade-ardente-1-ano-lancamento-video-erros-de-gravacao",
+      "originalTitle": "Rivalidade Ardente comemora 1 ano de lançamento com vídeo inédito de erros de gravação; veja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-66d0d136eb7f064f",
+      "publishedAt": "2026-11-30T13:36:27Z",
+      "title": "Sanrio anuncia ativações de ‘Hello Kitty and Friends’ na CCXP 2026",
+      "sourceUrl": "https://www.jbox.com.br/2026/11/30/sanrio-anuncia-ativacoes-de-hello-kitty-and-friends-na-ccxp-2026",
+      "originalTitle": "Sanrio anuncia ativações de ‘Hello Kitty and Friends’ na CCXP 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b2140b986430dada",
+      "publishedAt": "2026-11-30T13:13:19Z",
+      "title": "Guerra dos Rohirrim: Senhor dos Anéis ganhará filme em anime",
+      "sourceUrl": "https://www.estadao.com.br/minha-serie/play/219045-guerra-rohirrim-senhor-dos-aneis-ganhara-filme-anime",
+      "originalTitle": "Guerra dos Rohirrim: Senhor dos Anéis ganhará filme em anime",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-43510fb264692983",
+      "publishedAt": "2026-11-30T13:09:46Z",
+      "title": "5 Novas Séries da Netflix Para Assistir na Semana de 30 de Novembro a 4 de Dezembro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/5-novas-series-da-netflix-para-assistir-na-semana-de-30-de-novembro-a-4-de-dezembro",
+      "originalTitle": "5 Novas Séries da Netflix Para Assistir na Semana de 30 de Novembro a 4 de Dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4e37c7e3db8fbdfb",
+      "publishedAt": "2026-11-30T13:07:50Z",
+      "title": "Mangá de Frieren e a Jornada para o Além retornará em 2027 após hiato",
+      "sourceUrl": "https://br.ign.com/frieren-e-a-jornada-para-o-alem/158074/manga-de-frieren-e-a-jornada-para-o-alem-retornara-em-2027-apos-hiato",
+      "originalTitle": "Mangá de Frieren e a Jornada para o Além retornará em 2027 após hiato",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-94679a7c0ebcbacb",
+      "publishedAt": "2026-11-30T13:06:00Z",
+      "title": "Astro de ‘Outlander’ é escalado para o elenco de ‘O Senhor dos Anéis: A Caçada por Gollum’",
+      "sourceUrl": "https://cinepop.com.br/astro-de-outlander-e-escalado-para-o-elenco-de-o-senhor-dos-aneis-a-cacada-por-gollum-777867",
+      "originalTitle": "Astro de ‘Outlander’ é escalado para o elenco de ‘O Senhor dos Anéis: A Caçada por Gollum’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-77fb5f8e49671c3a",
+      "publishedAt": "2026-11-30T13:00:01Z",
+      "title": "X-Men: por que as rajadas do Ciclope não são laser?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/x-men-por-que-as-rajadas-do-ciclope-nao-sao-laser.html",
+      "originalTitle": "X-Men: por que as rajadas do Ciclope não são laser?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4a869425d803fa94",
+      "publishedAt": "2026-11-30T13:00:00Z",
+      "title": "Doutor Destino: Joe Russo fala sobre as Bruxas da Latvéria",
+      "sourceUrl": "https://www.einerd.com/joe-russo-bruxas-latveria-doutor-destino",
+      "originalTitle": "Doutor Destino: Joe Russo fala sobre as Bruxas da Latvéria",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e2a0962a65be5206",
+      "publishedAt": "2026-11-30T13:00:00Z",
+      "title": "Evo Brazil 2027 terá Guilty Gear, Marvel Tōkon e Avatar na estreia em São Paulo",
+      "sourceUrl": "https://www.animeunited.com.br/blog/evo-brazil-2027-tera-guilty-gear-marvel-tokon-e-avatar-na-estreia-em-sao-paulo",
+      "originalTitle": "Evo Brazil 2027 terá Guilty Gear, Marvel Tōkon e Avatar na estreia em São Paulo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9e6873aeb658ea1c",
+      "publishedAt": "2026-11-30T12:57:00Z",
+      "title": "Trilha sonora de GTA VI se torna a primeira de um videogame a liderar a parada Billboard 200",
+      "sourceUrl": "https://www.diariodepernambuco.com.br/trilha-sonora-de-gta-vi-se-torna-a-primeira-de-um-videogame-a-liderar-a-parada-billboard-200.html",
+      "originalTitle": "Trilha sonora de GTA VI se torna a primeira de um videogame a liderar a parada Billboard 200",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4a7450d7cec42426",
+      "publishedAt": "2026-11-30T12:56:00Z",
+      "title": "The Legend of Zelda: Ocarina of Time será o destaque do estande da Nintendo na CCXP26",
+      "sourceUrl": "https://www.terra.com.br/gameon/plataformas-e-consoles/the-legend-of-zelda-ocarina-of-time-sera-o-destaque-do-estande-da-nintendo-na-ccxp26,b37381cd0f1cc605e20040eafce1319eii8iad7m.html",
+      "originalTitle": "The Legend of Zelda: Ocarina of Time será o destaque do estande da Nintendo na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6328e4b10258e4a8",
+      "publishedAt": "2026-11-30T12:54:26Z",
+      "title": "Como terminou o desenho As Aventuras de Jackie Chan?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/como-terminou-o-desenho-as-aventuras-de-jackie-chan.html",
+      "originalTitle": "Como terminou o desenho As Aventuras de Jackie Chan?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-951570e7bd00a7ff",
+      "publishedAt": "2026-11-30T12:53:33Z",
+      "title": "Netflix reúne os filmes Rebuild de Evangelion no catálogo em dezembro",
+      "sourceUrl": "https://criticalhits.com.br/anime/netflix-reune-os-filmes-rebuild-de-evangelion-no-catalogo-em-dezembro",
+      "originalTitle": "Netflix reúne os filmes Rebuild de Evangelion no catálogo em dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-74fbad3e5620ca9a",
+      "publishedAt": "2026-11-30T12:40:05Z",
+      "title": "Kouji Mori explica seu papel em Berserk após críticas nas redes",
+      "sourceUrl": "https://criticalhits.com.br/anime/kouji-mori-explica-seu-papel-em-berserk-apos-criticas-nas-redes",
+      "originalTitle": "Kouji Mori explica seu papel em Berserk após críticas nas redes",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d6231ca232ac999d",
+      "publishedAt": "2026-11-30T12:10:29Z",
+      "title": "Trilha sonora de GTA 6 é o primeiro álbum de videogame a alcançar o 1º lugar na Billboard",
+      "sourceUrl": "https://br.ign.com/grand-theft-auto-vi/158068/trilha-sonora-de-gta-6-e-o-primeiro-album-de-videogame-a-alcancar-o-1o-lugar-na-billboard",
+      "originalTitle": "Trilha sonora de GTA 6 é o primeiro álbum de videogame a alcançar o 1º lugar na Billboard",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-548bef3ef0d1c730",
+      "publishedAt": "2026-11-30T12:09:45Z",
+      "title": "Os 6 Animes Originais da Netflix com 100% no Rotten Tomatoes",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-animes-originais-da-netflix-com-100-no-rotten-tomatoes",
+      "originalTitle": "Os 6 Animes Originais da Netflix com 100% no Rotten Tomatoes",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f1ba390ed9156419",
+      "publishedAt": "2026-11-30T12:08:54Z",
+      "title": "Animação “Super Charlie” ganha painel especial na CCXP 2026 comandado por Natan Por Aí",
+      "sourceUrl": "https://epgrupo.com.br/animacao-super-charlie-ganha-painel-especial-na-ccxp-2026-comandado-por-natan-por-ai",
+      "originalTitle": "Animação “Super Charlie” ganha painel especial na CCXP 2026 comandado por Natan Por Aí",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0925d072d5fa1a2e",
+      "publishedAt": "2026-11-30T12:02:02Z",
+      "title": "Petição para manter James Gunn e Peter Safran à frente da DC Studios alcança 300 mil assinaturas",
+      "sourceUrl": "https://ovicio.com.br/peticao-para-manter-james-gunn-e-peter-safran-a-frente-da-dc-studios-alcanca-300-mil-assinaturas",
+      "originalTitle": "Petição para manter James Gunn e Peter Safran à frente da DC Studios alcança 300 mil assinaturas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b44a1d7fa7ae7dd6",
+      "publishedAt": "2026-11-30T12:00:00Z",
+      "title": "Criador de Miles Morales diz o que espera da CCXP e detalha novos projetos",
+      "sourceUrl": "https://www.em.com.br/cultura/2026/11/7546386-criador-de-miles-morales-diz-o-que-espera-da-ccxp-e-detalha-novos-projetos.html",
+      "originalTitle": "Criador de Miles Morales diz o que espera da CCXP e detalha novos projetos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e51cad574be9f74a",
+      "publishedAt": "2026-11-30T11:57:57Z",
+      "title": "Lexar PLAY PRO microSDXC Express 256 GB: review para Nintendo Switch 2",
+      "sourceUrl": "https://games.gg/pt-BR/news/lexar-play-pro-microsdxc-express-256-gb-review-para-nintendo-switch-2",
+      "originalTitle": "Lexar PLAY PRO microSDXC Express 256 GB: review para Nintendo Switch 2",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5e8849b75f14a9cf",
+      "publishedAt": "2026-11-30T11:49:33Z",
+      "title": "KLab lança Magic Thief RAN, um anime vertical criado com IA",
+      "sourceUrl": "https://www.otakupt.com/anime/klab-lanca-magic-thief-ran-anime-vertical-criado-ia",
+      "originalTitle": "KLab lança Magic Thief RAN, um anime vertical criado com IA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fa15062d5d8f7466",
+      "publishedAt": "2026-11-30T11:15:30Z",
+      "title": "GTA 6 recebe nova atualização na PS5 e Xbox Series com centenas de correções",
+      "sourceUrl": "https://www.eurogamer.pt/gta-6-recebe-nova-atualizacao-na-ps5-e-xbox-series-com-centenas-de-correcoes",
+      "originalTitle": "GTA 6 recebe nova atualização na PS5 e Xbox Series com centenas de correções",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-234281cd6563c605",
+      "publishedAt": "2026-11-30T09:53:48Z",
+      "title": "Cappuccino Harry Potter da 3 Corações estreia na CCXP",
+      "sourceUrl": "https://bhbfood.com/lancamentos/cappuccino-harry-potter",
+      "originalTitle": "Cappuccino Harry Potter da 3 Corações estreia na CCXP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1eb7e4e98c27b0bd",
+      "publishedAt": "2026-11-30T09:13:31Z",
+      "title": "Como os spin-offs de anime salvaram grades vazias do Cartoon Network — e viraram fenômeno de culto",
+      "sourceUrl": "https://radiogeekbr.com.br/spin-offs-anime-cartoon-network-estrategia-nostalgia",
+      "originalTitle": "Como os spin-offs de anime salvaram grades vazias do Cartoon Network — e viraram fenômeno de culto",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f6bfe31969615ef9",
+      "publishedAt": "2026-11-30T03:21:12Z",
+      "title": "Análise | Pikmin 4 chega ao Nintendo Switch 2 com poucas novidades",
+      "sourceUrl": "https://www.estadao.com.br/em-alta/tecmundo/voxel/pikmin-4-de-nintendo-switch-2-recoloca-o-cerebro-para-trabalhar-com-poucas-novidades",
+      "originalTitle": "Análise | Pikmin 4 chega ao Nintendo Switch 2 com poucas novidades",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-e47a2071f14e68ed",
       "publishedAt": "2026-11-30T02:30:10Z",
@@ -92,6 +668,18 @@
       "title": "O Castelo Animado ganhará edição ilustrada de capa dura em 2027",
       "sourceUrl": "https://criticalhits.com.br/anime/o-castelo-animado-ganhara-edicao-ilustrada-de-capa-dura-em-2027",
       "originalTitle": "O Castelo Animado ganhará edição ilustrada de capa dura em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0656d861528cd4f4",
+      "publishedAt": "2026-11-30T01:06:42Z",
+      "title": "John Stewart aparece com traje do Lanterna Verde em nova arte de Man of Tomorrow",
+      "sourceUrl": "https://ovicio.com.br/john-stewart-aparece-com-traje-do-lanterna-verde-em-nova-arte-de-man-of-tomorrow",
+      "originalTitle": "John Stewart aparece com traje do Lanterna Verde em nova arte de Man of Tomorrow",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -272,6 +860,30 @@
       "title": "Violent Night 2 estreia em 4 de dezembro nos EUA com David Harbour",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/violent-night-2-estreia-em-4-de-dezembro-nos-eua-com-david-harbour",
       "originalTitle": "Violent Night 2 estreia em 4 de dezembro nos EUA com David Harbour",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6f295023fc2486f6",
+      "publishedAt": "2026-11-29T22:30:00Z",
+      "title": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/rayman-legends-retold-dragon-quest-monsters-e-mais-veja-os-lancamentos-de-games-da-semana",
+      "originalTitle": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5dcc82ddc411b1e4",
+      "publishedAt": "2026-11-29T22:05:00Z",
+      "title": "Anime Bride of the Barrier Master divulga trailer da personagem Nozomu Ichinomiya",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/29/bride-of-the-barrier-master-anime-trailer-nozomu-ichinomiya",
+      "originalTitle": "Anime Bride of the Barrier Master divulga trailer da personagem Nozomu Ichinomiya",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -603,6 +1215,18 @@
       }
     },
     {
+      "id": "radar-76aeb07794fc839b",
+      "publishedAt": "2026-11-29T18:32:25Z",
+      "title": "Anime Dengeki Daisy revela data de estreia e músicas-tema em novo trailer",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/29/dengeki-daisy-anime-data-estreia-musicas-tema-novo-trailer",
+      "originalTitle": "Anime Dengeki Daisy revela data de estreia e músicas-tema em novo trailer",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-3e3df498fdd74d3d",
       "publishedAt": "2026-11-29T18:29:42Z",
       "title": "Diretor aponta desafios por trás do fracasso de bilheteria de A Guerra dos Rohirrim",
@@ -723,11 +1347,47 @@
       }
     },
     {
+      "id": "radar-b8fcec671282186d",
+      "publishedAt": "2026-11-29T15:13:50Z",
+      "title": "Umineko When They Cry ganha novo projeto de anime",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/11/29/umineko-when-they-cry-novo-projeto-anime",
+      "originalTitle": "Umineko When They Cry ganha novo projeto de anime",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-eb68bc57949dffaa",
       "publishedAt": "2026-11-29T15:00:00Z",
       "title": "Onde estão as Tartarugas Ninja em GTA 6? Encontre o Easter Egg dos personagens no game",
       "sourceUrl": "https://arkade.com.br/onde-estao-as-tartarugas-ninja-em-gta-6-encontre-o-easter-egg-dos-personagens-no-game",
       "originalTitle": "Onde estão as Tartarugas Ninja em GTA 6? Encontre o Easter Egg dos personagens no game",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-22c91ee9a0c153b3",
+      "publishedAt": "2026-11-29T14:41:40Z",
+      "title": "Morre o dublador brasileiro do Darth Vader, de 'Star Wars', aos 84 anos",
+      "sourceUrl": "https://extra.globo.com/google/amp/famosos/noticia/2026/11/morre-o-dublador-brasileiro-do-darth-vader-de-star-wars-aos-84-anos.ghtml",
+      "originalTitle": "Morre o dublador brasileiro do Darth Vader, de 'Star Wars', aos 84 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7707cdf2f900a054",
+      "publishedAt": "2026-11-29T14:35:59Z",
+      "title": "Morre Pádua Moreira, dublador de ‘O Rei Leão’, ‘Aladdin’ e ‘Ratatouille’",
+      "sourceUrl": "https://cinepop.com.br/morre-padua-moreira-dublador-de-o-rei-leao-aladdin-e-ratatouille-777780",
+      "originalTitle": "Morre Pádua Moreira, dublador de ‘O Rei Leão’, ‘Aladdin’ e ‘Ratatouille’",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -764,18 +1424,6 @@
       "title": "JUSTIÇA SEJA FEITA - Crítica de Demolidor - O Homem Sem Medo",
       "sourceUrl": "https://www.adorocinema.com/filmes/filme-28869/criticas-adorocinema?_filters_0_pattern=%28%3FP%3C_format%3Eamp%29",
       "originalTitle": "JUSTIÇA SEJA FEITA - Crítica de Demolidor - O Homem Sem Medo",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6f295023fc2486f6",
-      "publishedAt": "2026-11-29T13:53:06Z",
-      "title": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/rayman-legends-retold-dragon-quest-monsters-e-mais-veja-os-lancamentos-de-games-da-semana",
-      "originalTitle": "Rayman Legends Retold, Dragon Quest Monsters e mais! Veja os lançamentos de games da semana",
       "translated": false,
       "editorialReview": {
         "status": "native",
