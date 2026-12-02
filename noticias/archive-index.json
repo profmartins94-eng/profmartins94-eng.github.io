@@ -1,7 +1,547 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T05:04:53.561010Z",
+  "updatedAt": "2026-12-02T00:21:43.310307Z",
   "articles": [
+    {
+      "id": "radar-79c77983b512c481",
+      "publishedAt": "2026-12-02T00:03:20Z",
+      "title": "“Comecei a colecionar e agora tenho mais de 1.000\": usuário usa baterias de notebook para energia elétrica de sua casa desde 2016",
+      "sourceUrl": "https://br.ign.com/tech/158131/comecei-a-colecionar-e-agora-tenho-mais-de-1000-usuario-usa-baterias-de-notebook-para-energia-eletri",
+      "originalTitle": "“Comecei a colecionar e agora tenho mais de 1.000\": usuário usa baterias de notebook para energia elétrica de sua casa desde 2016",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1020dac0bac875e0",
+      "publishedAt": "2026-12-02T00:03:07Z",
+      "title": "Vingadores: Doutor Destino terá cover de The End Of The World cantado por Sienna Spiro",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-cover-the-end-of-the-world",
+      "originalTitle": "Vingadores: Doutor Destino terá cover de The End Of The World cantado por Sienna Spiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3056fe17fcd24008",
+      "publishedAt": "2026-12-01T23:58:35Z",
+      "title": "The Sorcery Emperor’s Aide ganhará mangá",
+      "sourceUrl": "https://animenew.com.br/the-sorcery-emperors-aide-manga",
+      "originalTitle": "The Sorcery Emperor’s Aide ganhará mangá",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e57d5be5f10bacb0",
+      "publishedAt": "2026-12-01T23:53:06Z",
+      "title": "68 Lançamentos de Streaming Para Assistir em Dezembro de 2026",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/68-lancamentos-de-streaming-para-assistir-em-dezembro-de-2026",
+      "originalTitle": "68 Lançamentos de Streaming Para Assistir em Dezembro de 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-179e995193e2ed7f",
+      "publishedAt": "2026-12-01T23:52:30Z",
+      "title": "Star Wars: Starfighter bate recorde de visualizações da Lucasfilm",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/star-wars-starfighter-bate-recorde-de-visualizacoes-da-lucasfilm",
+      "originalTitle": "Star Wars: Starfighter bate recorde de visualizações da Lucasfilm",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-99164f790face9f9",
+      "publishedAt": "2026-12-01T23:37:30Z",
+      "title": "Star Wars: Starfighter, novo filme da saga para 2027, ganha primeiro trailer; confira",
+      "sourceUrl": "https://www.folhape.com.br/cultura/star-wars-starfighter-trailer/527303",
+      "originalTitle": "Star Wars: Starfighter, novo filme da saga para 2027, ganha primeiro trailer; confira",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b9148d52f31af8fe",
+      "publishedAt": "2026-12-01T23:22:00Z",
+      "title": "HBO Max divulga estreias de dezembro com Harry Potter e finais de séries",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/hbo-max-divulga-estreias-de-dezembro-com-harry-potter-e-finais-de-series",
+      "originalTitle": "HBO Max divulga estreias de dezembro com Harry Potter e finais de séries",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-76539d413d110505",
+      "publishedAt": "2026-12-01T23:08:42Z",
+      "title": "Vingadores: Doutor Destino terá primeiras reações em 15 de dezembro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-primeiras-reacoes-em-15-de-dezembro",
+      "originalTitle": "Vingadores: Doutor Destino terá primeiras reações em 15 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0a14e2d4c8035f44",
+      "publishedAt": "2026-12-01T23:05:00Z",
+      "title": "007 | Olivia Colman quer viver M em filme com Robert Pattinson: “Estou implorando”",
+      "sourceUrl": "https://www.omelete.com.br/filmes/007-olivia-colman-quer-viver-m-em-filme-com-robert-pattinson-implorando",
+      "originalTitle": "007 | Olivia Colman quer viver M em filme com Robert Pattinson: “Estou implorando”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1f6abfbb12e1277a",
+      "publishedAt": "2026-12-01T23:04:16Z",
+      "title": "Curta de IA viraliza com visual de sci-fi dos anos 1970",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/the-everhalls-curta-ia-viral",
+      "originalTitle": "Curta de IA viraliza com visual de sci-fi dos anos 1970",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e272d673e61c6157",
+      "publishedAt": "2026-12-01T23:00:27Z",
+      "title": "Quase 40 milhões de visualizações: após dois anos, anime de sucesso retorna à Netflix para a segunda temporada",
+      "sourceUrl": "https://br.ign.com/sakamoto-days/158132/quase-40-milhoes-de-visualizacoes-apos-dois-anos-anime-de-sucesso-retorna-a-netflix-para-a-segunda-t",
+      "originalTitle": "Quase 40 milhões de visualizações: após dois anos, anime de sucesso retorna à Netflix para a segunda temporada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a564a6acaeea97ea",
+      "publishedAt": "2026-12-01T22:56:51Z",
+      "title": "Ahsoka mostra novo visual de Rory McCann como Baylan Skoll",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ahsoka-mostra-novo-visual-de-rory-mccann-como-baylan-skoll",
+      "originalTitle": "Ahsoka mostra novo visual de Rory McCann como Baylan Skoll",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-95785451e7c47665",
+      "publishedAt": "2026-12-01T22:53:46Z",
+      "title": "Vingadores 5 define data e horário das primeiras reações",
+      "sourceUrl": "https://ovicio.com.br/vingadores-5-define-data-e-horario-das-primeiras-reacoes",
+      "originalTitle": "Vingadores 5 define data e horário das primeiras reações",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e312da2d75e1d51e",
+      "publishedAt": "2026-12-01T22:20:00Z",
+      "title": "Hugh Jackman se despede de Michael Caine: \"Não havia ninguém como ele\"",
+      "sourceUrl": "https://www.omelete.com.br/filmes/hugh-jackman-se-despede-michael-caine-nao-havia-ninguem-como-ele",
+      "originalTitle": "Hugh Jackman se despede de Michael Caine: \"Não havia ninguém como ele\"",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a86fcbedb5f26d40",
+      "publishedAt": "2026-12-01T22:09:57Z",
+      "title": "I Will Find You vira série mais vista da Netflix em 2026",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/i-will-find-you-vira-serie-mais-vista-da-netflix-em-2026",
+      "originalTitle": "I Will Find You vira série mais vista da Netflix em 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-33cd00ee5fae1d92",
+      "publishedAt": "2026-12-01T22:03:00Z",
+      "title": "Miss Simpatia | Sandra Bullock homenageia Michael Caine: “A coroa é sua agora”",
+      "sourceUrl": "https://www.omelete.com.br/filmes/miss-simpatia-sandra-bullock-homenageia-michael-caine",
+      "originalTitle": "Miss Simpatia | Sandra Bullock homenageia Michael Caine: “A coroa é sua agora”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e9531ebca69b5281",
+      "publishedAt": "2026-12-01T22:02:00Z",
+      "title": "Sony Pictures confirma Homem-Aranha Além do Aranhaverso na CCXP26",
+      "sourceUrl": "https://www.omelete.com.br/ccxp/sony-pictures-aranhaverso-ccxp-26",
+      "originalTitle": "Sony Pictures confirma Homem-Aranha Além do Aranhaverso na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-04fe3a824f3ed321",
+      "publishedAt": "2026-12-01T21:52:17Z",
+      "title": "Metacritic remove quase 30 mil avaliações de GTA 6 e Zelda",
+      "sourceUrl": "https://criticalhits.com.br/games/metacritic-remove-quase-30-mil-avaliacoes-de-gta-6-e-zelda",
+      "originalTitle": "Metacritic remove quase 30 mil avaliações de GTA 6 e Zelda",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-74ae968b01d3ee7a",
+      "publishedAt": "2026-12-01T21:42:27Z",
+      "title": "Marvel confirma música de Sienna Spiro em Vingadores 5; veja",
+      "sourceUrl": "https://ovicio.com.br/marvel-confirma-musica-de-sienna-spiro-em-vingadores-5-veja",
+      "originalTitle": "Marvel confirma música de Sienna Spiro em Vingadores 5; veja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cf4530df15c6bcb6",
+      "publishedAt": "2026-12-01T21:25:38Z",
+      "title": "Batman: Parte II mostra novo visual de Bruce Wayne",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/batman-parte-ii-mostra-novo-visual-de-bruce-wayne.html",
+      "originalTitle": "Batman: Parte II mostra novo visual de Bruce Wayne",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e73a1a2ac81f92b1",
+      "publishedAt": "2026-12-01T20:43:00Z",
+      "title": "CCXP26 terá exposição exclusiva de Batman celebrando o Cavaleiro das Trevas",
+      "sourceUrl": "https://www.omelete.com.br/ccxp/ccxp26-exposicao-exclusiva-batman-celebrando-cavaleiro-das-trevas",
+      "originalTitle": "CCXP26 terá exposição exclusiva de Batman celebrando o Cavaleiro das Trevas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-663ac1689172649d",
+      "publishedAt": "2026-12-01T19:51:00Z",
+      "title": "Tudo Pode Ser Visto vence prêmio da crítica de Nova York, veja a lista",
+      "sourceUrl": "https://www.omelete.com.br/filmes/tudo-pode-ser-visto-vence-premio-da-critica-de-nova-york-veja-a-lista",
+      "originalTitle": "Tudo Pode Ser Visto vence prêmio da crítica de Nova York, veja a lista",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-73f517cf888ba3c6",
+      "publishedAt": "2026-12-01T19:15:00Z",
+      "title": "Michael Caine e dublador brasileiro morreram com 2 dias de diferença",
+      "sourceUrl": "https://www.metropoles.com/celebridades/michael-caine-e-dublador-brasileiro-morreram-com-2-dias-de-diferenca",
+      "originalTitle": "Michael Caine e dublador brasileiro morreram com 2 dias de diferença",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-245b6e8ccc5efb14",
+      "publishedAt": "2026-12-01T19:00:00Z",
+      "title": "Análise Arkade – Hela: of Mice & Magic, combina ratinhos, paisagens e poções (com um pouco de tédio)",
+      "sourceUrl": "https://arkade.com.br/analise-arkade-hela-of-mice-and-magic",
+      "originalTitle": "Análise Arkade – Hela: of Mice & Magic, combina ratinhos, paisagens e poções (com um pouco de tédio)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b0bf190b1a042674",
+      "publishedAt": "2026-12-01T18:48:29Z",
+      "title": "Crítica | Predador vs. Planeta dos Macacos",
+      "sourceUrl": "https://www.planocritico.com/critica-predador-vs-planeta-dos-macacos",
+      "originalTitle": "Crítica | Predador vs. Planeta dos Macacos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-951270f18aa247de",
+      "publishedAt": "2026-12-01T18:02:00Z",
+      "title": "Batman e mais: Os melhores papéis de Michael Caine",
+      "sourceUrl": "https://www.omelete.com.br/filmes/michael-caine-melhores-papeis-lista",
+      "originalTitle": "Batman e mais: Os melhores papéis de Michael Caine",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1dece1fe64f05492",
+      "publishedAt": "2026-12-01T17:37:58Z",
+      "title": "Morre Michael Caine: relembre cena final do ator em 'Batman' que virou meme",
+      "sourceUrl": "https://g1.globo.com/pop-arte/noticia/2026/12/01/morre-michael-caine-relembre-cena-final-do-ator-em-batman-que-virou-meme.ghtml",
+      "originalTitle": "Morre Michael Caine: relembre cena final do ator em 'Batman' que virou meme",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-02482666527376a8",
+      "publishedAt": "2026-12-01T17:22:43Z",
+      "title": "Xbox Game Pass perde 13 jogos em dezembro, incluindo Final Fantasy e Mana",
+      "sourceUrl": "https://criticalhits.com.br/games/xbox-game-pass-perde-13-jogos-em-dezembro-incluindo-final-fantasy-e-mana",
+      "originalTitle": "Xbox Game Pass perde 13 jogos em dezembro, incluindo Final Fantasy e Mana",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-aac20ac9dd84b7c9",
+      "publishedAt": "2026-12-01T17:00:27Z",
+      "title": "Chegando ao XBOX Game Pass: There Are No Ghosts at the Grand, Doki Doki Literature Club Plus e mais",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/01/xbox-game-pass-dezembro-2026",
+      "originalTitle": "Chegando ao XBOX Game Pass: There Are No Ghosts at the Grand, Doki Doki Literature Club Plus e mais",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-030a9fc536ba57ca",
+      "publishedAt": "2026-12-01T17:00:20Z",
+      "title": "PS Plus de dezembro: confira jogos mensais liberados hoje (1º)",
+      "sourceUrl": "https://www.techtudo.com.br/google/amp/noticias/2026/12/ps-plus-de-dezembro-confira-jogos-mensais-liberados-hoje-edjogos.ghtml",
+      "originalTitle": "PS Plus de dezembro: confira jogos mensais liberados hoje (1º)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6c78bb724f96e48b",
+      "publishedAt": "2026-12-01T17:00:18Z",
+      "title": "Grand Theft Auto 6: meme do jogo chega aos Vikings e Jaguars na NFL",
+      "sourceUrl": "https://games.gg/pt-BR/news/grand-theft-auto-6-meme-do-jogo-chega-aos-vikings-e-jaguars-na-nfl",
+      "originalTitle": "Grand Theft Auto 6: meme do jogo chega aos Vikings e Jaguars na NFL",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d2e0d1cdbbbd8d2c",
+      "publishedAt": "2026-12-01T17:00:00Z",
+      "title": "Aeterna Lucis | Review",
+      "sourceUrl": "https://pizzafria.ig.com.br/analises/aeterna-lucis-review",
+      "originalTitle": "Aeterna Lucis | Review",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5856389184c4bf9b",
+      "publishedAt": "2026-12-01T16:00:00Z",
+      "title": "VOTAÇÃO: Qual é o seu Crush dos animes de 2026?",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/quizzes/2026/12/1/anime-crush-enquete-2026",
+      "originalTitle": "VOTAÇÃO: Qual é o seu Crush dos animes de 2026?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-84895dfce1479247",
+      "publishedAt": "2026-12-01T15:00:41Z",
+      "title": "Mangá Under Ninja só regressa a 28 de dezembro após pausa de quatro semanas",
+      "sourceUrl": "https://www.otakupt.com/manga/under-ninja-regresso-28-dezembro-pausa-quatro-semanas",
+      "originalTitle": "Mangá Under Ninja só regressa a 28 de dezembro após pausa de quatro semanas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-19118d53858b0c22",
+      "publishedAt": "2026-12-01T14:12:24Z",
+      "title": "Voltron: Trailer exclusivo e análise do diretor sobre o filme em live-action",
+      "sourceUrl": "https://br.ign.com/voltron-theater/158042/voltron-trailer-exclusivo-e-analise-do-diretor-sobre-o-filme-em-live-action",
+      "originalTitle": "Voltron: Trailer exclusivo e análise do diretor sobre o filme em live-action",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3e29395c47e4b15c",
+      "publishedAt": "2026-12-01T14:11:44Z",
+      "title": "Lufia I & II The Sinistrals Saga será lançado em abril de 2027",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/lufia-i-ii-the-sinistrals-saga-data",
+      "originalTitle": "Lufia I & II The Sinistrals Saga será lançado em abril de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8876e924c0a271df",
+      "publishedAt": "2026-12-01T13:52:00Z",
+      "title": "Make It An Eternity tem anime anunciado para 2027",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/1/make-it-an-eternity-anime-anunciado",
+      "originalTitle": "Make It An Eternity tem anime anunciado para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5427287c8c5e1e6f",
+      "publishedAt": "2026-12-01T12:58:36Z",
+      "title": "Inferno Cafe será lançado em fevereiro de 2027 para Nintendo Switch",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/inferno-cafe-sera-lancado-fevereiro-2027-nintendo-switch.html",
+      "originalTitle": "Inferno Cafe será lançado em fevereiro de 2027 para Nintendo Switch",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-47cb78b9778c54d7",
+      "publishedAt": "2026-12-01T12:50:00Z",
+      "title": "Duna: Parte 3 é elogiado como \"obra-prima\" e \"definidor do século\" em primeiras reações",
+      "sourceUrl": "https://www.omelete.com.br/filmes/duna-parte-3-primeiras-reacoes-da-critica",
+      "originalTitle": "Duna: Parte 3 é elogiado como \"obra-prima\" e \"definidor do século\" em primeiras reações",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3301553a0714a462",
+      "publishedAt": "2026-12-01T11:58:00Z",
+      "title": "Aos 88 anos de idade, Christopher Lloyd, ator de De Volta Para o Futuro, desembarca no Brasil para CCXP 2026",
+      "sourceUrl": "https://www.estrelando.com.br/nota/2026/12/01/aos-88-anos-de-idade-christopher-lloyd-ator-de-de-volta-para-o-futuro-desembarca-no-brasil-para-ccxp-2026-339143",
+      "originalTitle": "Aos 88 anos de idade, Christopher Lloyd, ator de De Volta Para o Futuro, desembarca no Brasil para CCXP 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6b48f28d6ac13ff8",
+      "publishedAt": "2026-12-01T10:42:09Z",
+      "title": "Panini inicia pré-vendas para 02/2027 em sua loja online",
+      "sourceUrl": "https://blogbbm.com/2026/12/01/panini-inicia-pre-vendas-para-02-2027-em-sua-loja-online",
+      "originalTitle": "Panini inicia pré-vendas para 02/2027 em sua loja online",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-47f5eb936e502683",
+      "publishedAt": "2026-12-01T09:14:40Z",
+      "title": "Panini publicará “Mushoku Tensei – O Mago Desiludido”",
+      "sourceUrl": "https://blogbbm.com/2026/12/01/panini-publicara-mushoku-tensei-o-mago-desiludido",
+      "originalTitle": "Panini publicará “Mushoku Tensei – O Mago Desiludido”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c3299f2a1bda8429",
+      "publishedAt": "2026-12-01T09:10:43Z",
+      "title": "Panini publicará “Smoke!”, de Oh! Great.",
+      "sourceUrl": "https://blogbbm.com/2026/12/01/panini-publicara-smoke-de-oh-great",
+      "originalTitle": "Panini publicará “Smoke!”, de Oh! Great.",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2db19507953b9975",
+      "publishedAt": "2026-12-01T08:24:34Z",
+      "title": "Anime blush: como obter a tendência viral da maquilhagem kawaii",
+      "sourceUrl": "https://www.nssgclub.com/pt/beauty/47874/a-frieza-irresistivel-do-blush-anime",
+      "originalTitle": "Anime blush: como obter a tendência viral da maquilhagem kawaii",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c4818fefe639df8f",
+      "publishedAt": "2026-12-01T07:22:37Z",
+      "title": "CCXP26 revela pôster oficial exclusivo e celebra o Universo Absolute da DC Comics",
+      "sourceUrl": "https://estacaonerd.com/ccxp26-revela-poster-oficial-exclusivo-e-celebra-o-universo-absolute-da-dc-comics",
+      "originalTitle": "CCXP26 revela pôster oficial exclusivo e celebra o Universo Absolute da DC Comics",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-a83b53c7658c68f5",
       "publishedAt": "2026-12-01T04:11:15Z",
