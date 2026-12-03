@@ -1,7 +1,559 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-02T22:02:33.779678Z",
+  "updatedAt": "2026-12-03T21:49:02.241989Z",
   "articles": [
+    {
+      "id": "radar-1e798b0b7da2c243",
+      "publishedAt": "2026-12-03T21:44:00Z",
+      "title": "Oscar | YouTube pagará US$ 415 milhões para transmitir a cerimônia até 2033",
+      "sourceUrl": "https://www.omelete.com.br/filmes/oscar-youtube-uss-415-milhoes-transmitir-cerimonia-ate-2033",
+      "originalTitle": "Oscar | YouTube pagará US$ 415 milhões para transmitir a cerimônia até 2033",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4e886539a278e822",
+      "publishedAt": "2026-12-03T21:38:52Z",
+      "title": "Thief: The Dark Project Remastered chega ao Steam com campanha inédita",
+      "sourceUrl": "https://criticalhits.com.br/games/thief-the-dark-project-remastered-chega-ao-steam-com-campanha-inedita",
+      "originalTitle": "Thief: The Dark Project Remastered chega ao Steam com campanha inédita",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-767f54505a14b581",
+      "publishedAt": "2026-12-03T21:37:22Z",
+      "title": "Thief: Reign of Ash chega ao Steam em 2027 com estratégia em cartas",
+      "sourceUrl": "https://criticalhits.com.br/games/thief-reign-of-ash-chega-ao-steam-em-2027-com-estrategia-em-cartas",
+      "originalTitle": "Thief: Reign of Ash chega ao Steam em 2027 com estratégia em cartas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-61ceef191ea626f9",
+      "publishedAt": "2026-12-03T21:37:18Z",
+      "title": "10 Jogos de Serviço Encerrados em 2026",
+      "sourceUrl": "https://criticalhits.com.br/games/10-jogos-de-servico-encerrados-em-2026",
+      "originalTitle": "10 Jogos de Serviço Encerrados em 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-20ed5b9347c67906",
+      "publishedAt": "2026-12-03T21:36:07Z",
+      "title": "God Save Birmingham chega ao acesso antecipado em março de 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/god-save-birmingham-chega-ao-acesso-antecipado-em-marco-de-2027",
+      "originalTitle": "God Save Birmingham chega ao acesso antecipado em março de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c3d49b2a892f7771",
+      "publishedAt": "2026-12-03T21:34:00Z",
+      "title": "Vingadores: Doutor Destino: Rebecca Romijn diz que filme é \"fechamento de ciclo\"",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-rebecca-romijn-ccxp",
+      "originalTitle": "Vingadores: Doutor Destino: Rebecca Romijn diz que filme é \"fechamento de ciclo\"",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ac9b54adcd2d9aaf",
+      "publishedAt": "2026-12-03T21:32:51Z",
+      "title": "DarkShaper: Caesar coloca assassino sobrenatural a serviço de Júlio César",
+      "sourceUrl": "https://criticalhits.com.br/games/darkshaper-caesar-coloca-assassino-sobrenatural-a-servico-de-julio-cesar",
+      "originalTitle": "DarkShaper: Caesar coloca assassino sobrenatural a serviço de Júlio César",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f114e5d7a70597d3",
+      "publishedAt": "2026-12-03T21:29:21Z",
+      "title": "Florence Pugh é destaque no clipe INÉDITO de ‘Duna: Parte Três’; Confira!",
+      "sourceUrl": "https://cinepop.com.br/florence-pugh-e-destaque-no-clipe-inedito-de-duna-parte-tres-confira-778354",
+      "originalTitle": "Florence Pugh é destaque no clipe INÉDITO de ‘Duna: Parte Três’; Confira!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-af691560f286aec9",
+      "publishedAt": "2026-12-03T21:28:21Z",
+      "title": "Fate/Extra Record chega ao PC com combate de cartas em 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/fate-extra-record-chega-ao-pc-com-combate-de-cartas-em-2027",
+      "originalTitle": "Fate/Extra Record chega ao PC com combate de cartas em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-60cf1b1531b728b2",
+      "publishedAt": "2026-12-03T21:27:55Z",
+      "title": "Demon Slayer: Infinity Castle lidera ranking Netflix",
+      "sourceUrl": "https://culpadolag.com.br/demon-slayer-infinity-castle-lidera-ranking-netflix",
+      "originalTitle": "Demon Slayer: Infinity Castle lidera ranking Netflix",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f8a9df6299058931",
+      "publishedAt": "2026-12-03T21:26:00Z",
+      "title": "Vingadores: Doutor Destino | Chris Pratt aparece em material promocional do filme; veja",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-chris-pratt-aparece-material-promocional-do-filme-veja",
+      "originalTitle": "Vingadores: Doutor Destino | Chris Pratt aparece em material promocional do filme; veja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dab967b66c7e7a78",
+      "publishedAt": "2026-12-03T21:16:50Z",
+      "title": "CCXP26: Saiba como dubladores da Marvel conseguiram seus papéis!",
+      "sourceUrl": "https://ofuxico.com.br/cinema-e-serie/ccxp26-saiba-como-dubladores-da-marvel-conseguiram-seus-papeis",
+      "originalTitle": "CCXP26: Saiba como dubladores da Marvel conseguiram seus papéis!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-31b4c13bd3012cec",
+      "publishedAt": "2026-12-03T21:11:52Z",
+      "title": "Perfect Hosts leva invasão alienígena à Noruega em 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/perfect-hosts-leva-invasao-alienigena-a-noruega-em-2027",
+      "originalTitle": "Perfect Hosts leva invasão alienígena à Noruega em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3ad0088823626942",
+      "publishedAt": "2026-12-03T21:10:00Z",
+      "title": "Nome de John Wayne será retirado de aeroporto nos EUA e Donald Trump reage; entenda",
+      "sourceUrl": "https://www.omelete.com.br/filmes/nome-john-wayne-sera-retirado-aeroporto-nos-eua-donald-trump-reage",
+      "originalTitle": "Nome de John Wayne será retirado de aeroporto nos EUA e Donald Trump reage; entenda",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ef3a4b01ddd3c791",
+      "publishedAt": "2026-12-03T20:59:31Z",
+      "title": "A Short Quest ganha demo na Steam e aposta em aventura curta",
+      "sourceUrl": "https://criticalhits.com.br/games/a-short-quest-ganha-demo-na-steam-e-aposta-em-aventura-curta",
+      "originalTitle": "A Short Quest ganha demo na Steam e aposta em aventura curta",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e008aacbec5757d2",
+      "publishedAt": "2026-12-03T20:57:26Z",
+      "title": "Wild Wild Eden ganha trailer com criaturas e batalhas cooperativas",
+      "sourceUrl": "https://criticalhits.com.br/games/wild-wild-eden-ganha-trailer-com-criaturas-e-batalhas-cooperativas",
+      "originalTitle": "Wild Wild Eden ganha trailer com criaturas e batalhas cooperativas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-18b997ade7f245a6",
+      "publishedAt": "2026-12-03T20:55:02Z",
+      "title": "Eternal Whispers transforma falhas em novos caminhos na história",
+      "sourceUrl": "https://criticalhits.com.br/games/eternal-whispers-transforma-falhas-em-novos-caminhos-na-historia",
+      "originalTitle": "Eternal Whispers transforma falhas em novos caminhos na história",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4c10b8e8951b4f86",
+      "publishedAt": "2026-12-03T20:46:57Z",
+      "title": "10 Mangás com Construção de Mundo Melhor que One Piece",
+      "sourceUrl": "https://criticalhits.com.br/anime/10-mangas-com-construcao-de-mundo-melhor-que-one-piece",
+      "originalTitle": "10 Mangás com Construção de Mundo Melhor que One Piece",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4131d605efd2fe9d",
+      "publishedAt": "2026-12-03T20:40:36Z",
+      "title": "Hans Zimmer não fará a trilha sonora de Bond 26",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/hans-zimmer-nao-fara-a-trilha-sonora-de-bond-26",
+      "originalTitle": "Hans Zimmer não fará a trilha sonora de Bond 26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c887502bce3343ff",
+      "publishedAt": "2026-12-03T20:39:00Z",
+      "title": "D&D: Long Rest Tavern | Jogo de gerenciamento ganha data para 2027",
+      "sourceUrl": "https://www.omelete.com.br/games/dd-long-rest-tavern-jogo-de-gerenciamento-ganha-data-para-2027",
+      "originalTitle": "D&D: Long Rest Tavern | Jogo de gerenciamento ganha data para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-efe93880f5ede895",
+      "publishedAt": "2026-12-03T20:30:33Z",
+      "title": "Harrison Ford e Andy Serkis entre os atores de Hollywood com as maiores coleções de minifiguras LEGO",
+      "sourceUrl": "https://www.magazine-hd.com/apps/wp/harrison-ford-e-andy-serkis-entre-os-atores-de-hollywood-com-as-maiores-colecoes-de-minifiguras-lego",
+      "originalTitle": "Harrison Ford e Andy Serkis entre os atores de Hollywood com as maiores coleções de minifiguras LEGO",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-33a8cbc319285e6e",
+      "publishedAt": "2026-12-03T20:12:06Z",
+      "title": "Seraph of the End terá capítulo final após 14 anos de mangá",
+      "sourceUrl": "https://criticalhits.com.br/anime/seraph-of-the-end-tera-capitulo-final-apos-14-anos-de-manga",
+      "originalTitle": "Seraph of the End terá capítulo final após 14 anos de mangá",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-acce3cdb3b48e178",
+      "publishedAt": "2026-12-03T20:01:09Z",
+      "title": "‘Dark Horse’ é classificado para maiores de 17 anos nos EUA por “linguagem imprópria e algumas cenas de violência e sangue”",
+      "sourceUrl": "https://cinepop.com.br/dark-horse-e-classificado-para-maiores-de-17-anos-nos-eua-por-linguagem-impropria-e-algumas-cenas-de-violencia-e-sangue-778274",
+      "originalTitle": "‘Dark Horse’ é classificado para maiores de 17 anos nos EUA por “linguagem imprópria e algumas cenas de violência e sangue”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1f5e8472c24a0726",
+      "publishedAt": "2026-12-03T19:47:00Z",
+      "title": "CCXP26 tem exposição imersiva em celebração ao Batman",
+      "sourceUrl": "https://www.omelete.com.br/ccxp/ccxp-26-batman",
+      "originalTitle": "CCXP26 tem exposição imersiva em celebração ao Batman",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5e9e7cea60e05396",
+      "publishedAt": "2026-12-03T18:50:28Z",
+      "title": "‘Tudo que os fãs sempre sonharam’: jogo do Homem de Ferro é revelado oficialmente pela EA",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/tudo-que-os-fas-sempre-sonharam-jogo-do-homem-de-ferro-e-revelado-oficialmente-pela-ea",
+      "originalTitle": "‘Tudo que os fãs sempre sonharam’: jogo do Homem de Ferro é revelado oficialmente pela EA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-abf92e87df56b230",
+      "publishedAt": "2026-12-03T18:38:23Z",
+      "title": "Amazon Luna recebe Space Marine 2, MOUSE e seis jogos para PC em dezembro",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/amazon-luna-jogos-dezembro-2026",
+      "originalTitle": "Amazon Luna recebe Space Marine 2, MOUSE e seis jogos para PC em dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-aaa0ae17b235ae1c",
+      "publishedAt": "2026-12-03T16:54:29Z",
+      "title": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
+      "sourceUrl": "https://www.estadao.com.br/em-alta/emais/gente/morre-dublador-padua-moreira-voz-de-darth-vader-palpatine-e-zazu-de-o-rei-leao-nprec",
+      "originalTitle": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0669b4c82d053914",
+      "publishedAt": "2026-12-03T16:22:00Z",
+      "title": "Pedro Pascal chega ao Brasil para a CCXP e é cercado por fãs em Guarulhos",
+      "sourceUrl": "https://www.metropolitana.com.br/noticias-dos-famosos/pedro-pascal-chega-ao-brasil-para-a-ccxp-e-e-cercado-por-fas-em-guarulhos",
+      "originalTitle": "Pedro Pascal chega ao Brasil para a CCXP e é cercado por fãs em Guarulhos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e3faabdad19afffe",
+      "publishedAt": "2026-12-03T15:47:58Z",
+      "title": "[Rumor] Star Wars: Zero Company pode estar a caminho do Nintendo Switch 2",
+      "sourceUrl": "https://projectn.com.br/rumor-star-wars-zero-company-pode-estar-a-caminho-do-nintendo-switch-2",
+      "originalTitle": "[Rumor] Star Wars: Zero Company pode estar a caminho do Nintendo Switch 2",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2cfa5efb8227a7ec",
+      "publishedAt": "2026-12-03T15:44:28Z",
+      "title": "Memoria Wake será lançado em 5 de fevereiro de 2027",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/memoria-wake-data-lancamento",
+      "originalTitle": "Memoria Wake será lançado em 5 de fevereiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-00de505114d17617",
+      "publishedAt": "2026-12-03T15:39:00Z",
+      "title": "Atriz da Marvel reclama de comportamento de fãs brasileiros: 'Que vergonha'",
+      "sourceUrl": "https://noticiasdatv.uol.com.br/mobile/noticia/celebridades/atriz-da-marvel-reclama-de-comportamento-de-fas-brasileiros-que-vergonha-160337.amp",
+      "originalTitle": "Atriz da Marvel reclama de comportamento de fãs brasileiros: 'Que vergonha'",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ab22aadd8b1d8716",
+      "publishedAt": "2026-12-03T15:36:12Z",
+      "title": "Star Wars Zero Company rated for Switch 2 in Taiwan",
+      "sourceUrl": "https://universonintendo.com/star-wars-zero-company-recebe-classificacao-indicativa-para-o-switch-2-em-taiwan",
+      "originalTitle": "Star Wars Zero Company rated for Switch 2 in Taiwan",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e276336865fa9c01",
+      "publishedAt": "2026-12-03T15:29:44Z",
+      "title": "Em SP para CCXP, atriz de 'Pantera Negra' diz que brasileiros são mal-educados após ser criticada",
+      "sourceUrl": "https://revistaquem.globo.com/noticias/noticia/2026/12/em-sp-para-ccxp-atriz-de-pantera-negra-diz-que-brasileiros-sao-mal-educados-apos-ser-criticada.ghtml",
+      "originalTitle": "Em SP para CCXP, atriz de 'Pantera Negra' diz que brasileiros são mal-educados após ser criticada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-92efc3e118852a60",
+      "publishedAt": "2026-12-03T15:24:17Z",
+      "title": "MY HERO ACADEMIA: All’s Justice recebe Nezu, Spinner e demo para Switch 2",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/my-hero-academia-alls-justice-dlc-nezu",
+      "originalTitle": "MY HERO ACADEMIA: All’s Justice recebe Nezu, Spinner e demo para Switch 2",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7bb4c4b6b55fbd3c",
+      "publishedAt": "2026-12-03T15:20:32Z",
+      "title": "ESPer Mami: clássico do criador de Doraemon vai regressar com novo anime",
+      "sourceUrl": "https://www.otakupt.com/anime/esper-mami-classico-criador-doraemon-regressa-novo-anime",
+      "originalTitle": "ESPer Mami: clássico do criador de Doraemon vai regressar com novo anime",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-59b195dfbc8cd624",
+      "publishedAt": "2026-12-03T15:06:16Z",
+      "title": "Dragon Quest Monsters: The Withered World é lançado para PC e consoles",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/dragon-quest-monsters-the-withered-world",
+      "originalTitle": "Dragon Quest Monsters: The Withered World é lançado para PC e consoles",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7c6e665ee4e412ad",
+      "publishedAt": "2026-12-03T14:44:00Z",
+      "title": "Atriz de 'Pantera Negra', Letitia Wright critica brasileiros na CCXP: 'super rudes'",
+      "sourceUrl": "https://www1.folha.uol.com.br/folhateen/2026/12/atriz-de-pantera-negra-letitia-wright-critica-brasileiros-na-ccxp-super-rudes.shtml",
+      "originalTitle": "Atriz de 'Pantera Negra', Letitia Wright critica brasileiros na CCXP: 'super rudes'",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4b354c17693923b8",
+      "publishedAt": "2026-12-03T14:15:00Z",
+      "title": "Vingadores | Pedro Pascal pousa no Brasil na data do Marvel Day da CCXP26",
+      "sourceUrl": "https://www.omelete.com.br/ccxp/vingadores-pedro-pascal-pousa-no-brasil-na-data-do-marvel-day-da-ccxp26",
+      "originalTitle": "Vingadores | Pedro Pascal pousa no Brasil na data do Marvel Day da CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5e6c37db211b06ea",
+      "publishedAt": "2026-12-03T14:00:00Z",
+      "title": "DLC Cronos: Lazarus já está disponível em quatro plataformas",
+      "sourceUrl": "https://criticalhits.com.br/games/dlc-cronos-lazarus-ja-esta-disponivel-em-quatro-plataformas",
+      "originalTitle": "DLC Cronos: Lazarus já está disponível em quatro plataformas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-89d79977daef36aa",
+      "publishedAt": "2026-12-03T13:33:00Z",
+      "title": "'É só segurar': dublador expõe Renato Gaúcho em Grêmio x Mirassol",
+      "sourceUrl": "https://esporte.ig.com.br/futebol/2026-12-03/dublador-expoe-renato-gaucho-em-gremio-x-mirassol.html.amp",
+      "originalTitle": "'É só segurar': dublador expõe Renato Gaúcho em Grêmio x Mirassol",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6480a59504779c71",
+      "publishedAt": "2026-12-03T13:10:41Z",
+      "title": "Letitia Wright lamenta comentários de brasileiros ao chegar para a CCXP",
+      "sourceUrl": "https://mundonegro.inf.br/letitia-wright-lamenta-comentarios-de-brasileiros-ao-chegar-para-a-ccxp",
+      "originalTitle": "Letitia Wright lamenta comentários de brasileiros ao chegar para a CCXP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ca113a8f5052aab8",
+      "publishedAt": "2026-12-03T13:01:20Z",
+      "title": "ARC Raiders chega ao Xbox Game Pass em 3 de dezembro",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/03/arc-raiders-chega-ao-xbox-game-pass-em-3-de-dezembro",
+      "originalTitle": "ARC Raiders chega ao Xbox Game Pass em 3 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2de14882b6eb6f41",
+      "publishedAt": "2026-12-03T12:42:03Z",
+      "title": "Marvel sugere retorno dos Eternos em Vingadores: Doutor Destino",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/marvel-sugere-retorno-dos-eternos-em-vingadores-doutor-destino",
+      "originalTitle": "Marvel sugere retorno dos Eternos em Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b1adfe3dc7877abf",
+      "publishedAt": "2026-12-03T12:00:00Z",
+      "title": "Morre Michael Caine | Vin Diesel presta homenagem emocionante ao ator: “Você me chamava de filho”",
+      "sourceUrl": "https://www.omelete.com.br/filmes/morre-michael-caine-homenagem-vin-diesel",
+      "originalTitle": "Morre Michael Caine | Vin Diesel presta homenagem emocionante ao ator: “Você me chamava de filho”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0996d2920cb4038f",
+      "publishedAt": "2026-12-02T22:00:00Z",
+      "title": "Morre Chi McBride, ator de Hawaii Five-0, aos 65",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/morre-chi-mcbride-ator-de-hawaii-five-0-aos-65",
+      "originalTitle": "Morre Chi McBride, ator de Hawaii Five-0, aos 65",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-31c94e91fbf7239b",
+      "publishedAt": "2026-12-02T21:52:38Z",
+      "title": "Owen Wilson confirma retorno de Mobius em Avengers: Doomsday",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/owen-wilson-confirma-retorno-de-mobius-em-avengers-doomsday",
+      "originalTitle": "Owen Wilson confirma retorno de Mobius em Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-e1b0f0a316a27e35",
       "publishedAt": "2026-12-02T21:40:20Z",
