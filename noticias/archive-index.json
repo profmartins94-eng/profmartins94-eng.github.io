@@ -1,7 +1,463 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-04T11:16:27.341691Z",
+  "updatedAt": "2026-12-04T19:53:45.853189Z",
   "articles": [
+    {
+      "id": "radar-5329b08184e14355",
+      "publishedAt": "2026-12-04T19:50:00Z",
+      "title": "Amanda Seyfried se torna 1ª atriz a ser indicada ao Critics Choice Awards pela mesma personagem em filme e série",
+      "sourceUrl": "https://www.omelete.com.br/filmes/amanda-seyfried-critics-choice-awards-tudo-pode-ser-visto-the-dropout-melhor-atriz",
+      "originalTitle": "Amanda Seyfried se torna 1ª atriz a ser indicada ao Critics Choice Awards pela mesma personagem em filme e série",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-680e8a990187955a",
+      "publishedAt": "2026-12-04T19:46:59Z",
+      "title": "EA SPORTS FC 27 recebe evento da Barclays Premier League",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/ea-sports-fc-27-barclays-premier-league",
+      "originalTitle": "EA SPORTS FC 27 recebe evento da Barclays Premier League",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-281bb3741cd47972",
+      "publishedAt": "2026-12-04T19:46:00Z",
+      "title": "300 | Netflix está desenvolvendo série prelúdio com Zack Snyder",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/300-netflix-esta-desenvolvendo-serie-preludio-zack-snyder",
+      "originalTitle": "300 | Netflix está desenvolvendo série prelúdio com Zack Snyder",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ab947f059a6b4182",
+      "publishedAt": "2026-12-04T19:44:30Z",
+      "title": "Tarsier Studios publica teaser misterioso e Reanimal pode ganhar nova DLC",
+      "sourceUrl": "https://projectn.com.br/tarsier-studios-publica-teaser-misterioso-e-reanimal-pode-ganhar-nova-dlc",
+      "originalTitle": "Tarsier Studios publica teaser misterioso e Reanimal pode ganhar nova DLC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-413ea61e2437fc49",
+      "publishedAt": "2026-12-04T19:42:33Z",
+      "title": "PSN libera avatares de Jak and Daxter pelos 25 anos da série",
+      "sourceUrl": "https://criticalhits.com.br/games/psn-libera-avatares-de-jak-and-daxter-pelos-25-anos-da-serie",
+      "originalTitle": "PSN libera avatares de Jak and Daxter pelos 25 anos da série",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0017af6bceab0599",
+      "publishedAt": "2026-12-04T19:41:57Z",
+      "title": "‘Homem-Aranha: Um Novo Dia’ ganha cenas inéditas com Doutor Destino capturando [SPOILER] e vilão dos X-Men em destaque",
+      "sourceUrl": "https://cinepop.com.br/homem-aranha-um-novo-dia-ganha-cenas-ineditas-com-doutor-destino-capturando-spoiler-e-vilao-dos-x-men-em-destaque-778507",
+      "originalTitle": "‘Homem-Aranha: Um Novo Dia’ ganha cenas inéditas com Doutor Destino capturando [SPOILER] e vilão dos X-Men em destaque",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-69f7886d5816bc29",
+      "publishedAt": "2026-12-04T19:41:05Z",
+      "title": "Cacau Show lança picolé temático de Avengers: Doomsday",
+      "sourceUrl": "https://gkpb.com.br/201946/cacau-show-avangers-doomsday",
+      "originalTitle": "Cacau Show lança picolé temático de Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c8f149aa94078b45",
+      "publishedAt": "2026-12-04T19:37:27Z",
+      "title": "Venture Pals já está disponível para PC",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/venture-pals-lancamento-pc",
+      "originalTitle": "Venture Pals já está disponível para PC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-635135896e70378a",
+      "publishedAt": "2026-12-04T19:36:14Z",
+      "title": "Conan: The Black Pyramid inicia primeiro playtest fechado no Steam",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/conan-the-black-pyramid-playtest-fechado",
+      "originalTitle": "Conan: The Black Pyramid inicia primeiro playtest fechado no Steam",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7aa6d99c05a9cc99",
+      "publishedAt": "2026-12-04T19:33:00Z",
+      "title": "Professor Layton | Desenvolvedora proíbe conteúdos que mostram a resolução de quebra-cabeças do novo jogo",
+      "sourceUrl": "https://www.omelete.com.br/games/professor-layton-desenvolvedora-proibe-conteudos-mostram-resolucao-quebra-cabecas-novo-jogo",
+      "originalTitle": "Professor Layton | Desenvolvedora proíbe conteúdos que mostram a resolução de quebra-cabeças do novo jogo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1f148d4f576f1ed2",
+      "publishedAt": "2026-12-04T19:29:35Z",
+      "title": "Yu-Gi-Oh! ganha luminária de Exodia por US$ 250 em janeiro de 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/yu-gi-oh-ganha-luminaria-de-exodia-por-us-250-em-janeiro-de-2027",
+      "originalTitle": "Yu-Gi-Oh! ganha luminária de Exodia por US$ 250 em janeiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3e1ff5cd370a0b2c",
+      "publishedAt": "2026-12-04T19:28:08Z",
+      "title": "Maomao ganha influência política na Capital Ocidental em Diários de uma Apotecária",
+      "sourceUrl": "https://criticalhits.com.br/anime/maomao-ganha-influencia-politica-na-capital-ocidental-em-diarios-de-uma-apotecaria",
+      "originalTitle": "Maomao ganha influência política na Capital Ocidental em Diários de uma Apotecária",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0a0f89d723b1ca87",
+      "publishedAt": "2026-12-04T19:24:28Z",
+      "title": "Os 6 Vilões de Dragon Ball Z Que Mereciam uma Saga Própria",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-viloes-de-dragon-ball-z-que-mereciam-uma-saga-propria",
+      "originalTitle": "Os 6 Vilões de Dragon Ball Z Que Mereciam uma Saga Própria",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-658d6104caf81c47",
+      "publishedAt": "2026-12-04T19:24:04Z",
+      "title": "Where Winds Meet anuncia três crossovers para 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/where-winds-meet-anuncia-tres-crossovers-para-2027",
+      "originalTitle": "Where Winds Meet anuncia três crossovers para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cbd458edd1fe4adb",
+      "publishedAt": "2026-12-04T19:24:00Z",
+      "title": "Chaves | Assistimos a um episódio da nova série de animação na CCXP26; confira a descrição",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/chaves-assistimos-episodios-nova-serie-animacao-ccxp26-descricao",
+      "originalTitle": "Chaves | Assistimos a um episódio da nova série de animação na CCXP26; confira a descrição",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d9f4cb66d3d25638",
+      "publishedAt": "2026-12-04T19:16:43Z",
+      "title": "ABC desenvolve série de Premonições com nova trama sobrenatural",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/abc-desenvolve-serie-de-premonicoes-com-nova-trama-sobrenatural",
+      "originalTitle": "ABC desenvolve série de Premonições com nova trama sobrenatural",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-536c03d736c5267a",
+      "publishedAt": "2026-12-04T19:09:22Z",
+      "title": "Chaves ganha novo visual em série animada prevista para 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/chaves-ganha-novo-visual-em-serie-animada-prevista-para-2027",
+      "originalTitle": "Chaves ganha novo visual em série animada prevista para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-04db970f01a0d927",
+      "publishedAt": "2026-12-04T19:08:27Z",
+      "title": "Godzilla x Kong: Supernova revela trama envolvendo cristais e os Titãs",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/godzilla-x-kong-supernova-revela-trama-envolvendo-cristais-e-os-titas",
+      "originalTitle": "Godzilla x Kong: Supernova revela trama envolvendo cristais e os Titãs",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ec09d70b6fb7d21f",
+      "publishedAt": "2026-12-04T19:04:00Z",
+      "title": "Chaves está de volta com novo visual para série de animação; veja",
+      "sourceUrl": "https://www.omelete.com.br/ccxp/chespirito-nova-serie-animacao-revelacao-visual-chaves",
+      "originalTitle": "Chaves está de volta com novo visual para série de animação; veja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-34fe02aebad3651d",
+      "publishedAt": "2026-12-04T18:42:50Z",
+      "title": "A Odisseia bate recorde de indicações no Critics’ Choice Awards",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/a-odisseia-bate-recorde-de-indicacoes-no-critics-choice-awards",
+      "originalTitle": "A Odisseia bate recorde de indicações no Critics’ Choice Awards",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ef29ebee9446b2e1",
+      "publishedAt": "2026-12-04T18:41:31Z",
+      "title": "Hagure Idol Jigokuhen: anime já tem data de estreia confirmada",
+      "sourceUrl": "https://www.otakupt.com/anime/hagure-idol-jigokuhen-anime-data-estreia-confirmada",
+      "originalTitle": "Hagure Idol Jigokuhen: anime já tem data de estreia confirmada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8cc213b4c2119d78",
+      "publishedAt": "2026-12-04T18:40:00Z",
+      "title": "Quatro séries animadas concorrem ao Critics Choice Awards 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/quatro-series-animadas-concorrem-ao-critics-choice-awards-2027",
+      "originalTitle": "Quatro séries animadas concorrem ao Critics Choice Awards 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1e0b4ff2c8bac30f",
+      "publishedAt": "2026-12-04T18:15:00Z",
+      "title": "Demo de Dungeons & Dragons: Long Rest Tavern já está disponível; jogo chega em 21 de janeiro de 2027",
+      "sourceUrl": "https://arkade.com.br/demo-de-dungeons-dragons-long-rest-tavern-ja-esta-disponivel-jogo-chega-em-21-de-janeiro-de-2027",
+      "originalTitle": "Demo de Dungeons & Dragons: Long Rest Tavern já está disponível; jogo chega em 21 de janeiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4984686ad478870c",
+      "publishedAt": "2026-12-04T17:49:00Z",
+      "title": "Morre conhecido dublador que deu voz a Darth Vader",
+      "sourceUrl": "https://www.jornaldacidadeonline.com.br/noticias/91831/morre-aos-84-anos-o-dublador-que-deu-voz-a-darth-vader-e-a-michael-caine-no-brasil",
+      "originalTitle": "Morre conhecido dublador que deu voz a Darth Vader",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9ef337d645d55142",
+      "publishedAt": "2026-12-04T17:15:00Z",
+      "title": "Resident Evil Requiem ganha prêmio e Capcom confirma que DLC do jogo segue ‘sem problemas’",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/resident-evil-requiem-ganha-premio-e-capcom-confirma-que-dlc-do-jogo-segue-sem-problemas",
+      "originalTitle": "Resident Evil Requiem ganha prêmio e Capcom confirma que DLC do jogo segue ‘sem problemas’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ea9fc2b9bf45df0",
+      "publishedAt": "2026-12-04T16:50:07.293000Z",
+      "title": "Mouse: P.I. for Hire: DLC \"The Invincible Trio\" é anunciado para Switch 2",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/mouse-pi-for-hire-the-invincible-trio-e-anunciado-para-switch-2.html",
+      "originalTitle": "Mouse: P.I. for Hire: DLC \"The Invincible Trio\" é anunciado para Switch 2",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1cc36c9ef386004f",
+      "publishedAt": "2026-12-04T16:27:00Z",
+      "title": "Letitia Wright, de 'Pantera Negra', diz que não chamou todos os brasileiros de mal-educados após críticas na CCXP",
+      "sourceUrl": "https://www.goias246.com.br/noticia/35809/artes/letitia-wright-de-pantera-negra-diz-que-nao-chamou-todos-os-brasileiros-de-mal-educados-apos-criticas-na-ccxp.html",
+      "originalTitle": "Letitia Wright, de 'Pantera Negra', diz que não chamou todos os brasileiros de mal-educados após críticas na CCXP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-db2802141c10fe24",
+      "publishedAt": "2026-12-04T16:15:00Z",
+      "title": "Capcom, Pokémon Go, Nintendo e mais: confira os estandes de games para visitar na CCXP26",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/capcom-pokemon-go-nintendo-e-mais-confira-os-estandes-de-games-para-visitar-na-ccxp26",
+      "originalTitle": "Capcom, Pokémon Go, Nintendo e mais: confira os estandes de games para visitar na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-57683a14c1555ca8",
+      "publishedAt": "2026-12-04T16:02:21Z",
+      "title": "A atualização de dezembro de Marvel’s Wolverine, disponível hoje, traz opções de combate expandidas, modo de morte permanente e mais",
+      "sourceUrl": "https://blog.br.playstation.com/2026/12/04/a-atualizacao-de-dezembro-de-marvels-wolverine-disponivel-hoje-traz-opcoes-de-combate-expandidas-modo-de-morte-permanente-e-mais",
+      "originalTitle": "A atualização de dezembro de Marvel’s Wolverine, disponível hoje, traz opções de combate expandidas, modo de morte permanente e mais",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b77142add7e7ec85",
+      "publishedAt": "2026-12-04T15:26:31Z",
+      "title": "Próxima Semana em XBOX: novos jogos de 7 a 11 de dezembro",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/04/proxima-semana-em-xbox-novos-jogos-de-7-a-11-de-dezembro",
+      "originalTitle": "Próxima Semana em XBOX: novos jogos de 7 a 11 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3efa79cbb616d8b3",
+      "publishedAt": "2026-12-04T15:15:00Z",
+      "title": "CCXP26: testamos Monster Hunter Wilds Ascendance e Mega Man Dual Override; confira o que achamos",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/ccxp26-testamos-monster-hunter-wilds-ascendance-e-mega-man-dual-override-confira-o-que-achamos",
+      "originalTitle": "CCXP26: testamos Monster Hunter Wilds Ascendance e Mega Man Dual Override; confira o que achamos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8ceae89a3041f8d1",
+      "publishedAt": "2026-12-04T14:59:08Z",
+      "title": "Panini confirma Trading Cards de The Legend of Zelda para 2027",
+      "sourceUrl": "https://projectn.com.br/panini-confirma-tcg-de-the-legend-of-zelda-para-2027",
+      "originalTitle": "Panini confirma Trading Cards de The Legend of Zelda para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d1ebdda6a174437b",
+      "publishedAt": "2026-12-04T14:56:16Z",
+      "title": "Dark Lab lança coleção de suplementos licenciada pela Marvel inspirada em Avengers: Doomsday",
+      "sourceUrl": "https://gkpb.com.br/201933/dark-lab-avangers-doomsday",
+      "originalTitle": "Dark Lab lança coleção de suplementos licenciada pela Marvel inspirada em Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-adf7bc670da0cca9",
+      "publishedAt": "2026-12-04T14:20:00Z",
+      "title": "Sony inicia pré-venda de PS5 usados com suporte oficial e preços mais baratos",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/sony-inicia-pre-venda-de-ps5-usados-com-suporte-oficial-e-precos-mais-baratos",
+      "originalTitle": "Sony inicia pré-venda de PS5 usados com suporte oficial e preços mais baratos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3f2f359ed174bdbb",
+      "publishedAt": "2026-12-04T13:34:42Z",
+      "title": "A tecnologia sem fio PlayStation Link será expandida para mais acessórios de jogos",
+      "sourceUrl": "https://blog.br.playstation.com/2026/12/04/a-tecnologia-sem-fio-playstation-link-sera-expandida-para-mais-acessorios-de-jogos",
+      "originalTitle": "A tecnologia sem fio PlayStation Link será expandida para mais acessórios de jogos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e47aed8bfe75c2ea",
+      "publishedAt": "2026-12-04T13:06:00Z",
+      "title": "Letitia Wright esclarece críticas a fãs brasileiros após polêmica na CCXP: 'Ninguém deveria ouvir que é feio'",
+      "sourceUrl": "https://www.terra.com.br/diversao/letitia-wright-esclarece-criticas-a-fas-brasileiros-apos-polemica-na-ccxp-ninguem-deveria-ouvir-que-e-feio,9019b9468d106a2a5ac7140990eae8b5devujktb.html",
+      "originalTitle": "Letitia Wright esclarece críticas a fãs brasileiros após polêmica na CCXP: 'Ninguém deveria ouvir que é feio'",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6a3f017205c2da27",
+      "publishedAt": "2026-12-04T11:39:48Z",
+      "title": "Sylvester Stallone cancela participação na CCXP e revolta fãs",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/stallone-cancela-ccxp-fas-revoltados",
+      "originalTitle": "Sylvester Stallone cancela participação na CCXP e revolta fãs",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cb75e179c0afe065",
+      "publishedAt": "2026-12-04T11:35:00Z",
+      "title": "Anime de Tsugumi Project ganha trailer, revelando equipe de produção, data de lançamento, e muito mais",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/anime-tsugumi-project-estreia-7-janeiro-2027-trailer-elenco-equipe-producao",
+      "originalTitle": "Anime de Tsugumi Project ganha trailer, revelando equipe de produção, data de lançamento, e muito mais",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-e192d7da8e19558e",
       "publishedAt": "2026-12-04T11:15:14Z",
@@ -80,6 +536,18 @@
       "title": "Videogame ou papel higiênico",
       "sourceUrl": "https://www.broadcast.com.br/videogame-ou-papel-higienico",
       "originalTitle": "Videogame ou papel higiênico",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-92fa98f04ad545f1",
+      "publishedAt": "2026-12-04T11:03:51Z",
+      "title": "Mario Kart World recebe atualização 1.9.1 com correções nos replays e nas assistências de direção",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/mario-kart-world-recebe-atualizacao-correcoes-replays-assistencias-direcao.html",
+      "originalTitle": "Mario Kart World recebe atualização 1.9.1 com correções nos replays e nas assistências de direção",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -231,6 +699,18 @@
       }
     },
     {
+      "id": "radar-bacb1bba1f41c0c1",
+      "publishedAt": "2026-12-04T10:10:22Z",
+      "title": "Monster Hunter Wilds chega ao Nintendo Switch 2; confira o trailer de lançamento",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/monster-hunter-wilds-chega-ao-nintendo-switch-2-confira-o-trailer-de-lancamento.html",
+      "originalTitle": "Monster Hunter Wilds chega ao Nintendo Switch 2; confira o trailer de lançamento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-fbc276f838b702f4",
       "publishedAt": "2026-12-04T09:30:00Z",
       "title": "10 melhores scream queens (e scream kings) do terror atual",
@@ -279,6 +759,18 @@
       }
     },
     {
+      "id": "radar-ea6d16e3e8f35efb",
+      "publishedAt": "2026-12-04T03:01:30Z",
+      "title": "Guilty Gear -Strive- terá novos controles e personagem revelado no The Game Awards",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/guilty-gear-strive-nexus-the-game-awards",
+      "originalTitle": "Guilty Gear -Strive- terá novos controles e personagem revelado no The Game Awards",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-ad274a206bc5e915",
       "publishedAt": "2026-12-04T01:36:11Z",
       "title": "JBC anuncia O Caso de Charles Dexter Ward, mangá da coleção H. P. Lovecraft",
@@ -296,6 +788,18 @@
       "title": "CCXP26: Robert Downey Jr. surge no Palco Thunder e faz história no primeiro Marvel Day da história do festival",
       "sourceUrl": "https://poltronanerd.com.br/eventos/ccxp/ccxp26-robert-downey-jr-surge-no-palco-thunder-e-faz-historia-no-primeiro-marvel-day-da-historia-do-festival-216485",
       "originalTitle": "CCXP26: Robert Downey Jr. surge no Palco Thunder e faz história no primeiro Marvel Day da história do festival",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9b4ccd96d339253c",
+      "publishedAt": "2026-12-04T00:02:08Z",
+      "title": "Briga por cartas de Pokémon termina em troca de socos dentro de mercado e vídeo viraliza nas redes",
+      "sourceUrl": "https://seletronic.com.br/briga-cartas-pokemon-troca-socos-mercado-londres-video",
+      "originalTitle": "Briga por cartas de Pokémon termina em troca de socos dentro de mercado e vídeo viraliza nas redes",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -344,6 +848,18 @@
       "title": "CCXP 2026 | Robert Downey Jr. aparece no painel de Vingadores: Doutor Destino",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/ccxp-2026-robert-downey-jr-aparece-no-painel-de-vingadores-doutor-destino.html",
       "originalTitle": "CCXP 2026 | Robert Downey Jr. aparece no painel de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-04fba758c80b4357",
+      "publishedAt": "2026-12-03T22:08:17Z",
+      "title": "CCXP26: elenco de 'Vingadores: Doutor Destino' dá spoilers do filme em evento lotado",
+      "sourceUrl": "https://revistaquem.globo.com/google/amp/entretenimento/series-e-filmes/noticia/2026/12/ccxp26-elenco-de-vingadores-doutor-destino-da-spoilers-do-filme-em-evento-lotado.ghtml",
+      "originalTitle": "CCXP26: elenco de 'Vingadores: Doutor Destino' dá spoilers do filme em evento lotado",
       "translated": false,
       "editorialReview": {
         "status": "native",
