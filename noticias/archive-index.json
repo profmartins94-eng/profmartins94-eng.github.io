@@ -1,7 +1,451 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T11:11:38.762673Z",
+  "updatedAt": "2026-12-05T19:29:55.102273Z",
   "articles": [
+    {
+      "id": "radar-e1784e0266e45c6e",
+      "publishedAt": "2026-12-05T19:26:00Z",
+      "title": "Courteney Cox irá protagonizar série sobre serial killer Dorothea Puente;",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/courteney-cox-protagonizar-serie-serial-killer-dorothea-puente",
+      "originalTitle": "Courteney Cox irá protagonizar série sobre serial killer Dorothea Puente;",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b9efe0edc8e2a769",
+      "publishedAt": "2026-12-05T19:22:39Z",
+      "title": "Gran Turismo 8 deve apostar em novo conceito, diz Yamauchi",
+      "sourceUrl": "https://criticalhits.com.br/games/gran-turismo-8-deve-apostar-em-novo-conceito-diz-yamauchi",
+      "originalTitle": "Gran Turismo 8 deve apostar em novo conceito, diz Yamauchi",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b1572aaf68303e8b",
+      "publishedAt": "2026-12-05T19:18:58Z",
+      "title": "10 Manhwas Para Conhecer, do Romance ao Terror",
+      "sourceUrl": "https://criticalhits.com.br/anime/10-manhwas-para-conhecer-do-romance-ao-terror",
+      "originalTitle": "10 Manhwas Para Conhecer, do Romance ao Terror",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1db7fa6814d77ddf",
+      "publishedAt": "2026-12-05T19:11:42Z",
+      "title": "Digimon prepara novidades para o anime de 2027 em transmissão especial",
+      "sourceUrl": "https://criticalhits.com.br/anime/digimon-prepara-novidades-para-o-anime-de-2027-em-transmissao-especial",
+      "originalTitle": "Digimon prepara novidades para o anime de 2027 em transmissão especial",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cccbc1f630a51b98",
+      "publishedAt": "2026-12-05T19:10:54Z",
+      "title": "Path of Exile 2 pede novo pré-cadastro para liberar recompensas",
+      "sourceUrl": "https://criticalhits.com.br/games/path-of-exile-2-pede-novo-pre-cadastro-para-liberar-recompensas",
+      "originalTitle": "Path of Exile 2 pede novo pré-cadastro para liberar recompensas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-569221728e73430c",
+      "publishedAt": "2026-12-05T19:09:03Z",
+      "title": "MURCIÉLAGO revela trailer e confirma estreia em janeiro",
+      "sourceUrl": "https://criticalhits.com.br/anime/murcielago-revela-trailer-e-confirma-estreia-em-janeiro",
+      "originalTitle": "MURCIÉLAGO revela trailer e confirma estreia em janeiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-65c96c791c84163f",
+      "publishedAt": "2026-12-05T19:00:00Z",
+      "title": "Monster Hunter Wilds: conheça as melhores armaduras para suas caçadas",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/monster-hunter-wilds-switch2-melhores-armaduras-builds.html",
+      "originalTitle": "Monster Hunter Wilds: conheça as melhores armaduras para suas caçadas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b597376827080228",
+      "publishedAt": "2026-12-05T18:54:32Z",
+      "title": "Viola Davis deixa Ascent antes do início das gravações",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/viola-davis-deixa-ascent-antes-do-inicio-das-gravacoes",
+      "originalTitle": "Viola Davis deixa Ascent antes do início das gravações",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1306a9bbe2b98e40",
+      "publishedAt": "2026-12-05T18:53:59Z",
+      "title": "Episódio 10 de Black Clover reúne capitães contra Lucifero",
+      "sourceUrl": "https://criticalhits.com.br/anime/episodio-10-de-black-clover-reune-capitaes-contra-lucifero",
+      "originalTitle": "Episódio 10 de Black Clover reúne capitães contra Lucifero",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-867856fdc3ec1f9a",
+      "publishedAt": "2026-12-05T18:49:12Z",
+      "title": "‘Homem-Aranha: Um Novo Dia’ deve arrecadar CINCO vezes menos que ‘Vingadores: Ultimato’ em seu relançamento",
+      "sourceUrl": "https://cinepop.com.br/homem-aranha-um-novo-dia-deve-arrecadar-cinco-vezes-menos-que-vingadores-ultimato-em-seu-relancamento-778564",
+      "originalTitle": "‘Homem-Aranha: Um Novo Dia’ deve arrecadar CINCO vezes menos que ‘Vingadores: Ultimato’ em seu relançamento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-68914703b58ac77f",
+      "publishedAt": "2026-12-05T18:48:34Z",
+      "title": "Wholesome Snack 2026: confira todos os anúncios do evento",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/wholesome-snack-2026-resumo",
+      "originalTitle": "Wholesome Snack 2026: confira todos os anúncios do evento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-37749eaa669ecfe7",
+      "publishedAt": "2026-12-05T18:45:44.421000Z",
+      "title": "Everbloom recebe novo trailer e tem lançamento previsto para o último trimestre de 2027",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/everbloom-recebe-trailer-lancamento-previsto-ultimo-trimestre-2027.html",
+      "originalTitle": "Everbloom recebe novo trailer e tem lançamento previsto para o último trimestre de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6eba02984988faff",
+      "publishedAt": "2026-12-05T18:42:32Z",
+      "title": "Fortnite reúne 16 milhões de jogadores e bate recorde histórico",
+      "sourceUrl": "https://criticalhits.com.br/games/fortnite-reune-16-milhoes-de-jogadores-e-bate-recorde-historico",
+      "originalTitle": "Fortnite reúne 16 milhões de jogadores e bate recorde histórico",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2c8c63504504814f",
+      "publishedAt": "2026-12-05T18:42:06Z",
+      "title": "‘Thor 5’ pode trazer [SPOILER] de volta e terá novo diretor, indica rumor",
+      "sourceUrl": "https://cinepop.com.br/thor-5-pode-trazer-spoiler-de-volta-e-tera-novo-diretor-indica-rumor-778562",
+      "originalTitle": "‘Thor 5’ pode trazer [SPOILER] de volta e terá novo diretor, indica rumor",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a0c9b140ec3126f8",
+      "publishedAt": "2026-12-05T18:41:49Z",
+      "title": "OverBlood e OverBlood 2 devem voltar ao PS5 e ao Switch",
+      "sourceUrl": "https://criticalhits.com.br/games/overblood-e-overblood-2-devem-voltar-ao-ps5-e-ao-switch",
+      "originalTitle": "OverBlood e OverBlood 2 devem voltar ao PS5 e ao Switch",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-812f582b12b80c0c",
+      "publishedAt": "2026-12-05T18:40:34Z",
+      "title": "Warhammer Age of Sigmar: Deathmaster ganha trailer de gameplay com combates e mecânicas de furtividade",
+      "sourceUrl": "https://www.jwave.com.br/2026/12/warhammer-age-of-sigmar-deathmaster-ganha-trailer-de-gameplay-com-combates-e-mecanicas-de-furtividade",
+      "originalTitle": "Warhammer Age of Sigmar: Deathmaster ganha trailer de gameplay com combates e mecânicas de furtividade",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6b0e7e3e9fb1dff9",
+      "publishedAt": "2026-12-05T18:36:05Z",
+      "title": "‘Vingadores: Doutor Destino’: Cena exibida mostra o primeiro encontro TENSO dos Vingadores e dos X-Men [SPOILERS]",
+      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-cena-exibida-mostra-o-primeiro-encontro-tenso-dos-vingadores-e-dos-x-men-spoilers-778560",
+      "originalTitle": "‘Vingadores: Doutor Destino’: Cena exibida mostra o primeiro encontro TENSO dos Vingadores e dos X-Men [SPOILERS]",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8abd0c110520510f",
+      "publishedAt": "2026-12-05T18:33:33Z",
+      "title": "Marvel sugere Deadpool e Wolverine no Team TVA de Doomsday",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/marvel-sugere-deadpool-wolverine-no-team-tva-de-doomsday",
+      "originalTitle": "Marvel sugere Deadpool e Wolverine no Team TVA de Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7716cfae59e3235e",
+      "publishedAt": "2026-12-05T18:23:46Z",
+      "title": "Digital Circus: SIDESHOW estreia em 11 de dezembro com sete episódios",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/digital-circus-sideshow-estreia-em-11-de-dezembro-com-sete-episodios",
+      "originalTitle": "Digital Circus: SIDESHOW estreia em 11 de dezembro com sete episódios",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-095b5fa0cd4a5892",
+      "publishedAt": "2026-12-05T18:18:49Z",
+      "title": "Os 6 Maiores Lançamentos de Anime de 2027, do 6º ao 1º Lugar",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-maiores-lancamentos-de-anime-de-2027-do-6o-ao-1o-lugar",
+      "originalTitle": "Os 6 Maiores Lançamentos de Anime de 2027, do 6º ao 1º Lugar",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2520ce0e64db108a",
+      "publishedAt": "2026-12-05T18:15:10Z",
+      "title": "Resident Evil Veronica terá novo trailer no The Game Awards 2026",
+      "sourceUrl": "https://criticalhits.com.br/games/resident-evil-veronica-tera-novo-trailer-no-the-game-awards-2026",
+      "originalTitle": "Resident Evil Veronica terá novo trailer no The Game Awards 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a11bd6515499cff7",
+      "publishedAt": "2026-12-05T18:13:26Z",
+      "title": "Cara-de-Barro deve virar maior bilheteria do DCU na China",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/cara-de-barro-deve-virar-maior-bilheteria-do-dcu-na-china",
+      "originalTitle": "Cara-de-Barro deve virar maior bilheteria do DCU na China",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3983283c8b52aa4a",
+      "publishedAt": "2026-12-05T18:11:45Z",
+      "title": "Cumber pode ganhar uma forma Ultra e virar vilão em Dragon Ball Super",
+      "sourceUrl": "https://criticalhits.com.br/anime/cumber-pode-ganhar-uma-forma-ultra-e-virar-vilao-em-dragon-ball-super",
+      "originalTitle": "Cumber pode ganhar uma forma Ultra e virar vilão em Dragon Ball Super",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-49b42bae2fc9392c",
+      "publishedAt": "2026-12-05T18:10:00Z",
+      "title": "Todd McFarlane quer um filme de Spawn sombrio e assustador",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/todd-mcfarlane-quer-um-filme-de-spawn-sombrio-e-assustador",
+      "originalTitle": "Todd McFarlane quer um filme de Spawn sombrio e assustador",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3fbac359f105756d",
+      "publishedAt": "2026-12-05T17:44:06Z",
+      "title": "‘Noite Infeliz 2’ decepciona nas bilheterias e deve estrear em 3º lugar; ‘Homem-Aranha: Um Novo Dia’ retorna ao Top 5",
+      "sourceUrl": "https://cinepop.com.br/noite-infeliz-2-decepciona-nas-bilheterias-e-deve-estrear-em-3o-lugar-homem-aranha-um-novo-dia-retorna-ao-top-5-778542",
+      "originalTitle": "‘Noite Infeliz 2’ decepciona nas bilheterias e deve estrear em 3º lugar; ‘Homem-Aranha: Um Novo Dia’ retorna ao Top 5",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-10bd04c354a533ba",
+      "publishedAt": "2026-12-05T17:37:38Z",
+      "title": "Homem-Aranha domina a CCXP26 com dubladores e Miles Morales",
+      "sourceUrl": "https://cabanadoleitor.com.br/homem-aranha-ccxp26-marvel-day",
+      "originalTitle": "Homem-Aranha domina a CCXP26 com dubladores e Miles Morales",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e87fe4813a1b4e4b",
+      "publishedAt": "2026-12-05T17:37:06Z",
+      "title": "CCXP26 | Natan Por Aí apresenta Super Charlie, animação que estreia nos cinemas em fevereiro de 2027",
+      "sourceUrl": "https://www.jwave.com.br/2026/12/ccxp26-natan-por-ai-apresenta-super-charlie-animacao-que-estreia-nos-cinemas-em-fevereiro-de-2027",
+      "originalTitle": "CCXP26 | Natan Por Aí apresenta Super Charlie, animação que estreia nos cinemas em fevereiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6976b098c8ee1ce2",
+      "publishedAt": "2026-12-05T17:25:57Z",
+      "title": "Adjoa Andoh indica estreia da 5ª temporada de Bridgerton na primavera de 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/adjoa-andoh-indica-estreia-da-5a-temporada-de-bridgerton-na-primavera-de-2027",
+      "originalTitle": "Adjoa Andoh indica estreia da 5ª temporada de Bridgerton na primavera de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bcb58627af76a8b3",
+      "publishedAt": "2026-12-05T16:40:00Z",
+      "title": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
+      "sourceUrl": "https://www.estadao.com.br/em-alta/minha-serie/radar-pop/letitia-wright-de-pantera-negra-critica-comentarios-de-brasileiros-antes-da-ccxp-supergrossos",
+      "originalTitle": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0147aca2a552a136",
+      "publishedAt": "2026-12-05T16:33:41Z",
+      "title": "Ocarina of Time volta ao topo do Metacritic, à frente de GTA 6",
+      "sourceUrl": "https://projectn.com.br/zelda-ocarina-of-time-volta-topo-metacritic-gta-6",
+      "originalTitle": "Ocarina of Time volta ao topo do Metacritic, à frente de GTA 6",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-748b33c3ff1ad105",
+      "publishedAt": "2026-12-05T15:14:00Z",
+      "title": "Sandy e Junior estendem residência de “Nada É Por Acaso” com seis datas extras;",
+      "sourceUrl": "https://www.omelete.com.br/musica/sandy-junior-estendem-residencia-turne-nada-e-por-acaso-seis-datas",
+      "originalTitle": "Sandy e Junior estendem residência de “Nada É Por Acaso” com seis datas extras;",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8b75db65db1b89a0",
+      "publishedAt": "2026-12-05T14:59:00Z",
+      "title": "John Malkovich elogia atuação de Sam Rockwell em Cavalo Selvagem Nove;",
+      "sourceUrl": "https://www.omelete.com.br/filmes/john-malkovich-cavalo-selvagem-nove-glenn-close-sam-rockwell",
+      "originalTitle": "John Malkovich elogia atuação de Sam Rockwell em Cavalo Selvagem Nove;",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a1789188b5583faf",
+      "publishedAt": "2026-12-05T14:56:00Z",
+      "title": "Ryan Gosling improvisou 'ajuste nas partes íntimas' em novo 'Star Wars', diz diretor",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/ryan-gosling-improvisou-ajuste-nas-partes-intimas-em-novo-star-wars-diz-diretor,4d6ceef29b0e613dfbf86b8ae9e7eda6jut4en1a.html",
+      "originalTitle": "Ryan Gosling improvisou 'ajuste nas partes íntimas' em novo 'Star Wars', diz diretor",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fc2eda21a81f2f6b",
+      "publishedAt": "2026-12-05T13:05:51Z",
+      "title": "Agora na Amazon: Panini inicia pré-vendas para 02/2027",
+      "sourceUrl": "https://blogbbm.com/2026/12/05/agora-na-amazon-panini-inicia-pre-vendas-para-02-2027",
+      "originalTitle": "Agora na Amazon: Panini inicia pré-vendas para 02/2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5b19cffae6bf9db7",
+      "publishedAt": "2026-12-05T12:54:04Z",
+      "title": "Xbox Game Pass recebe 7 novos jogos esta semana! Veja os lançamentos (05)",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-7-novos-jogos-esta-semana-veja-os-lancamentos-05",
+      "originalTitle": "Xbox Game Pass recebe 7 novos jogos esta semana! Veja os lançamentos (05)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f13a1d2a7e051e85",
+      "publishedAt": "2026-12-05T12:39:08Z",
+      "title": "Filme do Batman de James Gunn ganha atualização após sua saída da DC",
+      "sourceUrl": "https://mixdeseries.com.br/filme-batman-james-gunn-dc-atualizacao",
+      "originalTitle": "Filme do Batman de James Gunn ganha atualização após sua saída da DC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-173e28b4892e5ca4",
+      "publishedAt": "2026-12-05T11:37:08Z",
+      "title": "Anime da Chapeuzinho Vermelho ganha trailer e estreará dia 11 de janeiro",
+      "sourceUrl": "https://animeflix.com.br/anime-da-chapeuzinho-vermelho-ganha-trailer-e-estreara-dia-11-de-janeiro",
+      "originalTitle": "Anime da Chapeuzinho Vermelho ganha trailer e estreará dia 11 de janeiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-c4c9c9f753255c15",
       "publishedAt": "2026-12-05T11:03:06Z",
@@ -56,6 +500,18 @@
       "title": "Win Variation, cavalo que inspirou personagem de Uma Musume, morre aos 18 anos",
       "sourceUrl": "https://criticalhits.com.br/anime/win-variation-cavalo-que-inspirou-personagem-de-uma-musume-morre-aos-18-anos",
       "originalTitle": "Win Variation, cavalo que inspirou personagem de Uma Musume, morre aos 18 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-aaa0ae17b235ae1c",
+      "publishedAt": "2026-12-05T10:52:50Z",
+      "title": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
+      "sourceUrl": "https://www.estadao.com.br/em-alta/emais/gente/morre-dublador-padua-moreira-voz-de-darth-vader-palpatine-e-zazu-de-o-rei-leao-nprec",
+      "originalTitle": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -268,7 +724,7 @@
     },
     {
       "id": "radar-e7a56047f0b4dc99",
-      "publishedAt": "2026-12-05T04:56:37Z",
+      "publishedAt": "2026-12-05T04:56:38Z",
       "title": "Ativação do Batman, da DC, chega à CCXP26",
       "sourceUrl": "https://ccxp.com.br/imprensa/imprensa-127",
       "originalTitle": "Ativação do Batman, da DC, chega à CCXP26",
@@ -344,18 +800,6 @@
       "title": "Quarta temporada de Tulsa King esclarece dois mistérios e expõe traição contra Dwight",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/quarta-temporada-de-tulsa-king-esclarece-dois-misterios-e-expoe-traicao-contra-dwight",
       "originalTitle": "Quarta temporada de Tulsa King esclarece dois mistérios e expõe traição contra Dwight",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-3cb4f6d7e33531e3",
-      "publishedAt": "2026-12-05T01:03:40Z",
-      "title": "“O Brasil é o pulmão do Planeta Terra”, afirma Robert Downey Jr. em evento de ‘Vingadores: Doutor Destino’",
-      "sourceUrl": "https://cinepop.com.br/o-brasil-e-o-pulmao-do-planeta-terra-afirma-robert-downey-jr-em-evento-de-vingadores-doutor-destino-778518",
-      "originalTitle": "“O Brasil é o pulmão do Planeta Terra”, afirma Robert Downey Jr. em evento de ‘Vingadores: Doutor Destino’",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -567,6 +1011,30 @@
       }
     },
     {
+      "id": "radar-bd8775d87ce600be",
+      "publishedAt": "2026-12-04T20:25:00Z",
+      "title": "STEEL BALL RUN JoJo's Bizarre Adventure ganha trailer teaser para sua 4ª ETAPA",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/4/anime-steel-ball-run-jojo-s-bizarre-adventure-4-etapa-trailer",
+      "originalTitle": "STEEL BALL RUN JoJo's Bizarre Adventure ganha trailer teaser para sua 4ª ETAPA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3cb4f6d7e33531e3",
+      "publishedAt": "2026-12-04T19:53:54Z",
+      "title": "“O Brasil é o pulmão do Planeta Terra”, afirma Robert Downey Jr. em evento de ‘Vingadores: Doutor Destino’",
+      "sourceUrl": "https://cinepop.com.br/o-brasil-e-o-pulmao-do-planeta-terra-afirma-robert-downey-jr-em-evento-de-vingadores-doutor-destino-778518",
+      "originalTitle": "“O Brasil é o pulmão do Planeta Terra”, afirma Robert Downey Jr. em evento de ‘Vingadores: Doutor Destino’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-5329b08184e14355",
       "publishedAt": "2026-12-04T19:50:00Z",
       "title": "Amanda Seyfried se torna 1ª atriz a ser indicada ao Critics Choice Awards pela mesma personagem em filme e série",
@@ -656,6 +1124,18 @@
       "title": "Cacau Show lança picolé temático de Avengers: Doomsday",
       "sourceUrl": "https://gkpb.com.br/201946/cacau-show-avangers-doomsday",
       "originalTitle": "Cacau Show lança picolé temático de Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-00e508ff70caf412",
+      "publishedAt": "2026-12-04T19:37:55Z",
+      "title": "Doom Breaker ganhará anime previsto para 2027",
+      "sourceUrl": "https://animenew.com.br/doom-breaker-ganhara-anime-previsto-para-2027",
+      "originalTitle": "Doom Breaker ganhará anime previsto para 2027",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -2012,18 +2492,6 @@
       "title": "Vingadores: Doutor Destino | Com painel na CCXP26, filme ganha novo teaser trailer; confira",
       "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-painel-ccxp26-novo-teaser-trailer",
       "originalTitle": "Vingadores: Doutor Destino | Com painel na CCXP26, filme ganha novo teaser trailer; confira",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-aaa0ae17b235ae1c",
-      "publishedAt": "2026-12-03T16:54:29Z",
-      "title": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
-      "sourceUrl": "https://www.estadao.com.br/em-alta/emais/gente/morre-dublador-padua-moreira-voz-de-darth-vader-palpatine-e-zazu-de-o-rei-leao-nprec",
-      "originalTitle": "Morre dublador Pádua Moreira, voz de Darth Vader, Palpatine e Zazu, de ‘O Rei Leão’",
       "translated": false,
       "editorialReview": {
         "status": "native",
