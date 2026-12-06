@@ -1,7 +1,355 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-05T19:29:55.102273Z",
+  "updatedAt": "2026-12-06T01:14:53.319429Z",
   "articles": [
+    {
+      "id": "radar-b5b229ea2319979e",
+      "publishedAt": "2026-12-06T01:08:57Z",
+      "title": "Noite Infeliz no streaming ganha força enquanto sequência estreia nos cinemas",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/noite-infeliz-no-streaming-ganha-forca-enquanto-sequencia-estreia-nos-cinemas",
+      "originalTitle": "Noite Infeliz no streaming ganha força enquanto sequência estreia nos cinemas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9870675d71dc0fd0",
+      "publishedAt": "2026-12-06T01:07:58Z",
+      "title": "Fortnite cria fila de login na estreia do Capítulo 8, Temporada 1",
+      "sourceUrl": "https://criticalhits.com.br/games/fortnite-cria-fila-de-login-na-estreia-do-capitulo-8-temporada-1",
+      "originalTitle": "Fortnite cria fila de login na estreia do Capítulo 8, Temporada 1",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-43bb1a03db06cbbe",
+      "publishedAt": "2026-12-06T00:38:59Z",
+      "title": "Modders mostram neve em GTA 6 com visual impressionante",
+      "sourceUrl": "https://criticalhits.com.br/games/modders-mostram-neve-em-gta-6-com-visual-impressionante",
+      "originalTitle": "Modders mostram neve em GTA 6 com visual impressionante",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e9d4278ebc57c0f2",
+      "publishedAt": "2026-12-06T00:08:42Z",
+      "title": "PS5 terá seis lançamentos em 10 de dezembro, no dia do The Game Awards",
+      "sourceUrl": "https://criticalhits.com.br/games/ps5-tera-seis-lancamentos-em-10-de-dezembro-no-dia-do-the-game-awards",
+      "originalTitle": "PS5 terá seis lançamentos em 10 de dezembro, no dia do The Game Awards",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6c348fcf47defba3",
+      "publishedAt": "2026-12-05T23:52:52Z",
+      "title": "Frisco King ganha trailer inédito na CCXP26",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/frisco-king-ganha-trailer-inedito-na-ccxp26",
+      "originalTitle": "Frisco King ganha trailer inédito na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b9ac64666d2cbe91",
+      "publishedAt": "2026-12-05T23:52:21Z",
+      "title": "HarperCollins traz o selo Kazé ao Brasil com 25 títulos em 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/harpercollins-traz-o-selo-kaze-ao-brasil-com-25-titulos-em-2027",
+      "originalTitle": "HarperCollins traz o selo Kazé ao Brasil com 25 títulos em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-95108f9146d754e9",
+      "publishedAt": "2026-12-05T23:38:49Z",
+      "title": "Black Clover revela visual de Adramelech e confirma dublador",
+      "sourceUrl": "https://criticalhits.com.br/anime/black-clover-revela-visual-de-adramelech-e-confirma-dublador",
+      "originalTitle": "Black Clover revela visual de Adramelech e confirma dublador",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bc47432dcc785f7d",
+      "publishedAt": "2026-12-05T23:24:05Z",
+      "title": "Death Note ganha musical no Barbican em 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/death-note-ganha-musical-no-barbican-em-2027",
+      "originalTitle": "Death Note ganha musical no Barbican em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4f4755534b8eafa9",
+      "publishedAt": "2026-12-05T22:54:21Z",
+      "title": "CCXP26 exibe primeiros minutos de Matador de Aluguel 2 com Jake Gyllenhaal",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ccxp26-exibe-primeiros-minutos-de-matador-de-aluguel-2-com-jake-gyllenhaal",
+      "originalTitle": "CCXP26 exibe primeiros minutos de Matador de Aluguel 2 com Jake Gyllenhaal",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-200bbadfdb315450",
+      "publishedAt": "2026-12-05T22:53:26Z",
+      "title": "Fortnite Infinite muda o Battle Royale com mapa e sistema de sequência",
+      "sourceUrl": "https://criticalhits.com.br/games/fortnite-infinite-muda-o-battle-royale-com-mapa-e-sistema-de-sequencia",
+      "originalTitle": "Fortnite Infinite muda o Battle Royale com mapa e sistema de sequência",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-35f866fa11a5a12b",
+      "publishedAt": "2026-12-05T22:49:10Z",
+      "title": "Novas HQs de Buffy e Angel trazem Leviathan como vilão em 2027",
+      "sourceUrl": "https://criticalhits.com.br/quadrinhos/novas-hqs-de-buffy-e-angel-trazem-leviathan-como-vilao-em-2027",
+      "originalTitle": "Novas HQs de Buffy e Angel trazem Leviathan como vilão em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e92c29454b97c968",
+      "publishedAt": "2026-12-05T22:48:10Z",
+      "title": "Invocação do Mal escala novos atores para First Communion em 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/invocacao-do-mal-escala-novos-atores-para-first-communion-em-2027",
+      "originalTitle": "Invocação do Mal escala novos atores para First Communion em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b194174d54cff37e",
+      "publishedAt": "2026-12-05T22:39:04Z",
+      "title": "Streamer devolve GTA 6 após cinco horas por desconforto com o conteúdo",
+      "sourceUrl": "https://criticalhits.com.br/games/streamer-devolve-gta-6-apos-cinco-horas-por-desconforto-com-o-conteudo",
+      "originalTitle": "Streamer devolve GTA 6 após cinco horas por desconforto com o conteúdo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c9bd57ebe14a1812",
+      "publishedAt": "2026-12-05T22:33:17Z",
+      "title": "Relançamento de Homem-Aranha: Um Novo Dia revela poder de convocar aranhas",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/relancamento-de-homem-aranha-um-novo-dia-revela-poder-de-convocar-aranhas",
+      "originalTitle": "Relançamento de Homem-Aranha: Um Novo Dia revela poder de convocar aranhas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c92fe6ae00351559",
+      "publishedAt": "2026-12-05T22:30:12Z",
+      "title": "Matador de Aluguel 2 estreia no Prime Video em 31 de março",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/matador-de-aluguel-2-estreia-no-prime-video-em-31-de-marco",
+      "originalTitle": "Matador de Aluguel 2 estreia no Prime Video em 31 de março",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1521bd6afbcc16c5",
+      "publishedAt": "2026-12-05T22:28:30Z",
+      "title": "CCXP 2026 | Vought: A Origem ganha data de estreia no Prime Video",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/ccxp-2026-vought-a-origem-ganha-data-de-estreia-no-prime-video.html",
+      "originalTitle": "CCXP 2026 | Vought: A Origem ganha data de estreia no Prime Video",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-17e4c4ff30093df5",
+      "publishedAt": "2026-12-05T22:28:18Z",
+      "title": "Remake de One Piece pode chegar a Marineford em 2031",
+      "sourceUrl": "https://criticalhits.com.br/anime/remake-de-one-piece-pode-chegar-a-marineford-em-2031",
+      "originalTitle": "Remake de One Piece pode chegar a Marineford em 2031",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bae1d0699d673e7c",
+      "publishedAt": "2026-12-05T22:27:36Z",
+      "title": "Fortnite Infinite revela mapa de Barrier Bay com 14 locais inéditos",
+      "sourceUrl": "https://criticalhits.com.br/games/fortnite-infinite-revela-mapa-de-barrier-bay-com-14-locais-ineditos",
+      "originalTitle": "Fortnite Infinite revela mapa de Barrier Bay com 14 locais inéditos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f4453a6288020f8c",
+      "publishedAt": "2026-12-05T22:26:39Z",
+      "title": "GTA 6 Online pode adaptar chamadas policiais à aparência dos personagens",
+      "sourceUrl": "https://criticalhits.com.br/games/gta-6-online-pode-adaptar-chamadas-policiais-a-aparencia-dos-personagens",
+      "originalTitle": "GTA 6 Online pode adaptar chamadas policiais à aparência dos personagens",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fcd2c43cc56ad311",
+      "publishedAt": "2026-12-05T22:25:27Z",
+      "title": "Blu-ray de Demon Slayer: Castelo Infinito chega à América do Norte em 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/blu-ray-de-demon-slayer-castelo-infinito-chega-a-america-do-norte-em-2027",
+      "originalTitle": "Blu-ray de Demon Slayer: Castelo Infinito chega à América do Norte em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b497e6c02a4f828d",
+      "publishedAt": "2026-12-05T22:24:16Z",
+      "title": "The One Piece troca a voz de Luffy na dublagem em inglês",
+      "sourceUrl": "https://criticalhits.com.br/anime/the-one-piece-troca-a-voz-de-luffy-na-dublagem-em-ingles",
+      "originalTitle": "The One Piece troca a voz de Luffy na dublagem em inglês",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a8b8af773ddfd4c7",
+      "publishedAt": "2026-12-05T22:15:00Z",
+      "title": "PS Plus vale a pena? Entenda antes de assinar o serviço",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/ps-plus-em-2026-planos-beneficios-e-qual-vale-a-pena",
+      "originalTitle": "PS Plus vale a pena? Entenda antes de assinar o serviço",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b6f1148d2dd40c48",
+      "publishedAt": "2026-12-05T22:09:00Z",
+      "title": "Panini anuncia edição Grimório de Witch Hat Atelier para 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/panini-anuncia-edicao-grimorio-de-witch-hat-atelier-para-2027",
+      "originalTitle": "Panini anuncia edição Grimório de Witch Hat Atelier para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-55aeb2dfd795297f",
+      "publishedAt": "2026-12-05T22:03:02Z",
+      "title": "Internet se rende a Alanis Guillen após trailer de Paraíso Perdido na CCXP",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/alanis-guillen-paraiso-perdido-trailer",
+      "originalTitle": "Internet se rende a Alanis Guillen após trailer de Paraíso Perdido na CCXP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-502729df1c8d2eac",
+      "publishedAt": "2026-12-05T21:52:08Z",
+      "title": "Emergência 53 lança trailer e confirma dez episódios na 2ª temporada",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/emergencia-53-lanca-trailer-e-confirma-dez-episodios-na-2a-temporada",
+      "originalTitle": "Emergência 53 lança trailer e confirma dez episódios na 2ª temporada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-88888a9f35883488",
+      "publishedAt": "2026-12-05T21:43:09Z",
+      "title": "Globoplay revela trailer de Paraíso Perdido na CCXP26",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/globoplay-revela-trailer-de-paraiso-perdido-na-ccxp26",
+      "originalTitle": "Globoplay revela trailer de Paraíso Perdido na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-80a31473b910c619",
+      "publishedAt": "2026-12-05T21:42:28Z",
+      "title": "Castelo Rá-Tim-Bum ganha musical com retorno de Cássio Scapin",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/castelo-ra-tim-bum-ganha-musical-com-retorno-de-cassio-scapin",
+      "originalTitle": "Castelo Rá-Tim-Bum ganha musical com retorno de Cássio Scapin",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-81a3ca1f9d486ded",
+      "publishedAt": "2026-12-05T21:15:11Z",
+      "title": "Shrek 2: o que aconteceu com a Dragona quando o Burro tomou a poção?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/shrek-2-o-que-aconteceu-com-a-dragona-quando-o-burro-tomou-a-pocao.html",
+      "originalTitle": "Shrek 2: o que aconteceu com a Dragona quando o Burro tomou a poção?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-47aed960245cd792",
+      "publishedAt": "2026-12-05T19:38:36Z",
+      "title": "Novo filme de astro de Dark Horse amarga fracasso financeiro nos EUA",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/jim-caviezel-fracasso-ghost-soldier",
+      "originalTitle": "Novo filme de astro de Dark Horse amarga fracasso financeiro nos EUA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-e1784e0266e45c6e",
       "publishedAt": "2026-12-05T19:26:00Z",
@@ -339,6 +687,18 @@
       }
     },
     {
+      "id": "radar-6e6a7c63c9305560",
+      "publishedAt": "2026-12-05T16:43:46Z",
+      "title": "Estiloso e bom de música: este anime nem estreou e já é o melhor de 2027",
+      "sourceUrl": "https://br.ign.com/anime/158236/estiloso-e-bom-de-musica-este-anime-nem-estreou-e-ja-e-o-melhor-de-2027",
+      "originalTitle": "Estiloso e bom de música: este anime nem estreou e já é o melhor de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-bcb58627af76a8b3",
       "publishedAt": "2026-12-05T16:40:00Z",
       "title": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
@@ -356,6 +716,18 @@
       "title": "Ocarina of Time volta ao topo do Metacritic, à frente de GTA 6",
       "sourceUrl": "https://projectn.com.br/zelda-ocarina-of-time-volta-topo-metacritic-gta-6",
       "originalTitle": "Ocarina of Time volta ao topo do Metacritic, à frente de GTA 6",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4ba62c7f012be48e",
+      "publishedAt": "2026-12-05T15:45:35Z",
+      "title": "Marvel's Wolverine chega ao menor preço da web no Mercado Livre e sai por menos de R$ 250",
+      "sourceUrl": "https://br.ign.com/descontos/158241/marvels-wolverine-chega-ao-menor-preco-da-web-no-mercado-livre-e-sai-por-menos-de-r-250",
+      "originalTitle": "Marvel's Wolverine chega ao menor preço da web no Mercado Livre e sai por menos de R$ 250",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -399,6 +771,42 @@
       }
     },
     {
+      "id": "radar-0dc4228321d85957",
+      "publishedAt": "2026-12-05T14:13:00Z",
+      "title": "JBC anuncia Kindergarten Wars, Cavaleiros do Zodíaco: Rerise of Poseidon e NANA 7.8",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/5/jbc-kindergarten-wars-cavaleiros-do-zodiaco-rerise-of-poseidon-nana-7-8-anuncios-ccxp-2026",
+      "originalTitle": "JBC anuncia Kindergarten Wars, Cavaleiros do Zodíaco: Rerise of Poseidon e NANA 7.8",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-70f5edb3814ef5b5",
+      "publishedAt": "2026-12-05T13:52:18Z",
+      "title": "Por que ninguém usa computador em Duna?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-ninguem-usa-computador-em-duna.html",
+      "originalTitle": "Por que ninguém usa computador em Duna?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bfa73c0512c3ba4b",
+      "publishedAt": "2026-12-05T13:44:42Z",
+      "title": "‘Dunesday’: Denis Villeneuve tentou tirar ‘Duna 3’ da batalha contra ‘Vingadores: Doutor Destino’",
+      "sourceUrl": "https://cinepop.com.br/dunesday-denis-villeneuve-tentou-tirar-duna-3-da-batalha-contra-vingadores-doutor-destino-778535",
+      "originalTitle": "‘Dunesday’: Denis Villeneuve tentou tirar ‘Duna 3’ da batalha contra ‘Vingadores: Doutor Destino’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-fc2eda21a81f2f6b",
       "publishedAt": "2026-12-05T13:05:51Z",
       "title": "Agora na Amazon: Panini inicia pré-vendas para 02/2027",
@@ -416,6 +824,18 @@
       "title": "Xbox Game Pass recebe 7 novos jogos esta semana! Veja os lançamentos (05)",
       "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/xbox-game-pass-recebe-7-novos-jogos-esta-semana-veja-os-lancamentos-05",
       "originalTitle": "Xbox Game Pass recebe 7 novos jogos esta semana! Veja os lançamentos (05)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7359a3a51c4f5eb9",
+      "publishedAt": "2026-12-05T12:45:16Z",
+      "title": "Prévia de 15 minutos de Vingadores: Doomsday revela trama do Professor Xavier",
+      "sourceUrl": "https://mixdeseries.com.br/previa-vingadores-doomsday-professor-xavier",
+      "originalTitle": "Prévia de 15 minutos de Vingadores: Doomsday revela trama do Professor Xavier",
       "translated": false,
       "editorialReview": {
         "status": "native",
