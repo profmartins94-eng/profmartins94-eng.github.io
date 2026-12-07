@@ -1,7 +1,595 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-07T08:57:13.673422Z",
+  "updatedAt": "2026-12-07T23:17:08.024116Z",
   "articles": [
+    {
+      "id": "radar-2a8eedd083c7d1b7",
+      "publishedAt": "2026-12-07T23:10:08Z",
+      "title": "Marvel destaca Coal Tiger, sucessor do Pantera Negra, em nova HQ",
+      "sourceUrl": "https://criticalhits.com.br/quadrinhos/marvel-destaca-coal-tiger-sucessor-do-pantera-negra-em-nova-hq",
+      "originalTitle": "Marvel destaca Coal Tiger, sucessor do Pantera Negra, em nova HQ",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4525497734993eeb",
+      "publishedAt": "2026-12-07T22:56:22Z",
+      "title": "As 7 Armas Mais Poderosas de Heróis de Anime",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-7-armas-mais-poderosas-de-herois-de-anime",
+      "originalTitle": "As 7 Armas Mais Poderosas de Heróis de Anime",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-426e47dca096f794",
+      "publishedAt": "2026-12-07T22:52:51Z",
+      "title": "Take-Two remove quase 14 mil repositórios de ports de GTA 6 para PC",
+      "sourceUrl": "https://criticalhits.com.br/games/take-two-remove-quase-14-mil-repositorios-de-ports-de-gta-6-para-pc",
+      "originalTitle": "Take-Two remove quase 14 mil repositórios de ports de GTA 6 para PC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-834f53f30b85f962",
+      "publishedAt": "2026-12-07T22:52:00Z",
+      "title": "GTA 6 | Inde Navarrette ficou jogando para se distrair das indicações do Globo de Ouro 2027",
+      "sourceUrl": "https://www.omelete.com.br/gta-6/gta-6-inde-navarrette-ficou-jogando-para-distrair-indicacoes-globo-de-ouro-2027",
+      "originalTitle": "GTA 6 | Inde Navarrette ficou jogando para se distrair das indicações do Globo de Ouro 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c09a456160027beb",
+      "publishedAt": "2026-12-07T22:45:00Z",
+      "title": "Harry Potter | Arabella Stanton, a nova Hermione, fala sobre animação para filmar O Prisioneiro de Azkaban",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/harry-potter-arabella-stanton-nova-hermione-animacao-o-prisioneiro-de-azkaban",
+      "originalTitle": "Harry Potter | Arabella Stanton, a nova Hermione, fala sobre animação para filmar O Prisioneiro de Azkaban",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0bc6c9e8b2dd7768",
+      "publishedAt": "2026-12-07T22:40:25Z",
+      "title": "The New York Times compra Letterboxd por US$ 330 milhões",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-new-york-times-compra-letterboxd-por-us-330-milhoes",
+      "originalTitle": "The New York Times compra Letterboxd por US$ 330 milhões",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d197bcff4dc14ab6",
+      "publishedAt": "2026-12-07T22:38:48Z",
+      "title": "Godzilla: por que o monstro não foi filmado como King Kong?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/godzilla-por-que-o-monstro-nao-foi-filmado-como-king-kong.html",
+      "originalTitle": "Godzilla: por que o monstro não foi filmado como King Kong?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f091576f28d53bbe",
+      "publishedAt": "2026-12-07T22:38:28Z",
+      "title": "Riot leva League of Legends e TFT ao Roblox em 9 de dezembro",
+      "sourceUrl": "https://criticalhits.com.br/games/riot-leva-league-of-legends-e-tft-ao-roblox-em-9-de-dezembro",
+      "originalTitle": "Riot leva League of Legends e TFT ao Roblox em 9 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cf2a51c2a79d5786",
+      "publishedAt": "2026-12-07T22:37:48Z",
+      "title": "Valve desativa matchmaking de Portal 2 no Steam após alerta de segurança",
+      "sourceUrl": "https://criticalhits.com.br/games/valve-desativa-matchmaking-de-portal-2-no-steam-apos-alerta-de-seguranca",
+      "originalTitle": "Valve desativa matchmaking de Portal 2 no Steam após alerta de segurança",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f832c123cb02bca2",
+      "publishedAt": "2026-12-07T22:37:36Z",
+      "title": "As 6 Habilidades Mais Fortes de Yuji Itadori Adulto em Jujutsu Kaisen",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-6-habilidades-mais-fortes-de-yuji-itadori-adulto-em-jujutsu-kaisen",
+      "originalTitle": "As 6 Habilidades Mais Fortes de Yuji Itadori Adulto em Jujutsu Kaisen",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-61f4fcf46239a63e",
+      "publishedAt": "2026-12-07T22:35:40Z",
+      "title": "7 Animes Clássicos do Cartoon Network Que São Melhores do Que Você Lembra",
+      "sourceUrl": "https://criticalhits.com.br/anime/7-animes-classicos-do-cartoon-network-que-sao-melhores-do-que-voce-lembra",
+      "originalTitle": "7 Animes Clássicos do Cartoon Network Que São Melhores do Que Você Lembra",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-838260e05ac759c9",
+      "publishedAt": "2026-12-07T22:28:16Z",
+      "title": "Produtora mantém Toy Story 6 como possibilidade, mas sem planos definidos",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/produtora-mantem-toy-story-6-como-possibilidade-mas-sem-planos-definidos",
+      "originalTitle": "Produtora mantém Toy Story 6 como possibilidade, mas sem planos definidos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6e837ce9168e7b66",
+      "publishedAt": "2026-12-07T22:26:40Z",
+      "title": "Asha Sharma confirma redução de até 50% no tempo necessário para criar uma conta no Xbox",
+      "sourceUrl": "https://centralxbox.com.br/2026/12/07/asha-sharma-confirma-reducao-de-ate-50-no-tempo-necessario-para-criar-uma-conta-no-xbox",
+      "originalTitle": "Asha Sharma confirma redução de até 50% no tempo necessário para criar uma conta no Xbox",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d6ef0cdf50523ceb",
+      "publishedAt": "2026-12-07T22:25:00Z",
+      "title": "NY Times confirma compra do Letterboxd, promete manter a plataforma gratuita",
+      "sourceUrl": "https://www.omelete.com.br/filmes/ny-times-confirma-compra-letterboxd-plataforma-gratuita",
+      "originalTitle": "NY Times confirma compra do Letterboxd, promete manter a plataforma gratuita",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-243f9659532b4036",
+      "publishedAt": "2026-12-07T22:24:31Z",
+      "title": "Mapollo 3 lança mangá de comédia romântica em 14 de dezembro",
+      "sourceUrl": "https://criticalhits.com.br/anime/mapollo-3-lanca-manga-de-comedia-romantica-em-14-de-dezembro",
+      "originalTitle": "Mapollo 3 lança mangá de comédia romântica em 14 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9de387079413a66f",
+      "publishedAt": "2026-12-07T22:23:55Z",
+      "title": "War Thunder encerra fóruns oficiais em fevereiro de 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/war-thunder-encerra-foruns-oficiais-em-fevereiro-de-2027",
+      "originalTitle": "War Thunder encerra fóruns oficiais em fevereiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ae6c770927bd0037",
+      "publishedAt": "2026-12-07T22:06:00Z",
+      "title": "Marvel exibe último dia de Patrick Stewart em Vingadores: Doutor Destino",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/marvel-exibe-ultimo-dia-de-patrick-stewart-em-vingadores-doutor-destino",
+      "originalTitle": "Marvel exibe último dia de Patrick Stewart em Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5d26950248d272e5",
+      "publishedAt": "2026-12-07T22:03:36Z",
+      "title": "Rewinding Cadence abre pré-registro global e beta fechado para RPG de ação anime com viagem no tempo",
+      "sourceUrl": "https://jogosmobilebr.com.br/rewinding-cadence-abre-pre-registro-global-e-beta-fechado-para-rpg-de-acao-anime-com-viagem-no-tempo",
+      "originalTitle": "Rewinding Cadence abre pré-registro global e beta fechado para RPG de ação anime com viagem no tempo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-49e28c1e32e5ad8c",
+      "publishedAt": "2026-12-07T21:56:16Z",
+      "title": "5 Animes Chineses Para Quem Gosta de Jujutsu Kaisen",
+      "sourceUrl": "https://criticalhits.com.br/anime/5-animes-chineses-para-quem-gosta-de-jujutsu-kaisen",
+      "originalTitle": "5 Animes Chineses Para Quem Gosta de Jujutsu Kaisen",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-979e70d8950ba67f",
+      "publishedAt": "2026-12-07T21:46:00Z",
+      "title": "Lollapalooza 2027 anuncia side shows com Geese, Lola Young e mais",
+      "sourceUrl": "https://www.omelete.com.br/musica/lollapalooza-2027-anuncia-side-shows-geese-lola-young-e-mais",
+      "originalTitle": "Lollapalooza 2027 anuncia side shows com Geese, Lola Young e mais",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8cf17f51c8d443e6",
+      "publishedAt": "2026-12-07T21:40:22Z",
+      "title": "Netflix confirma janela de 45 dias nos cinemas para dois filmes de fantasia em 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-confirma-janela-de-45-dias-nos-cinemas-para-dois-filmes-de-fantasia-em-2027",
+      "originalTitle": "Netflix confirma janela de 45 dias nos cinemas para dois filmes de fantasia em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7266d95f55970d43",
+      "publishedAt": "2026-12-07T21:37:36Z",
+      "title": "6 Animes Isekai em Que o Protagonista Comanda um Exército",
+      "sourceUrl": "https://criticalhits.com.br/anime/6-animes-isekai-em-que-o-protagonista-comanda-um-exercito",
+      "originalTitle": "6 Animes Isekai em Que o Protagonista Comanda um Exército",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a0f113877d22c98a",
+      "publishedAt": "2026-12-07T21:35:32Z",
+      "title": "As 5 Melhores Lutas de Vegeta em Dragon Ball",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-5-melhores-lutas-de-vegeta-em-dragon-ball",
+      "originalTitle": "As 5 Melhores Lutas de Vegeta em Dragon Ball",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-df854b5c56f79beb",
+      "publishedAt": "2026-12-07T21:26:09Z",
+      "title": "Ray Gunn estreia com 90% no Rotten Tomatoes após mais de 35 anos de espera",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ray-gunn-estreia-com-90-no-rotten-tomatoes-apos-mais-de-35-anos-de-espera",
+      "originalTitle": "Ray Gunn estreia com 90% no Rotten Tomatoes após mais de 35 anos de espera",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9d2b649ec7a797b7",
+      "publishedAt": "2026-12-07T21:15:00Z",
+      "title": "Duna: Parte 3 | Filme não foi enviado para votantes do Globo de Ouro; entenda",
+      "sourceUrl": "https://www.omelete.com.br/filmes/duna-parte-3-filme-nao-foi-enviado-votantes-globo-de-ouro",
+      "originalTitle": "Duna: Parte 3 | Filme não foi enviado para votantes do Globo de Ouro; entenda",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cbe3e56b2b120979",
+      "publishedAt": "2026-12-07T20:55:50Z",
+      "title": "Como a teia do Homem-Aranha virou “espaguete” nas HQs?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/como-a-teia-do-homem-aranha-virou-espaguete-nas-hqs.html",
+      "originalTitle": "Como a teia do Homem-Aranha virou “espaguete” nas HQs?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e4b68dae0e01c987",
+      "publishedAt": "2026-12-07T20:02:22Z",
+      "title": "Os estudantes japoneses querem trabalhar na indústria de anime, mas há algo que os preocupa: os salários",
+      "sourceUrl": "https://www.xataka.com.br/carreira/os-estudantes-japoneses-querem-trabalhar-na-industria-anime-ha-algo-que-os-preocupa-os-salarios",
+      "originalTitle": "Os estudantes japoneses querem trabalhar na indústria de anime, mas há algo que os preocupa: os salários",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-87cde7312dba703f",
+      "publishedAt": "2026-12-07T19:55:14Z",
+      "title": "Mangá Kingdom no Brasil sai pela Panini em junho de 2027 por R$ 99,90",
+      "sourceUrl": "https://alternativanerd.com.br/animes-mangas/manga-kingdom-no-brasil",
+      "originalTitle": "Mangá Kingdom no Brasil sai pela Panini em junho de 2027 por R$ 99,90",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-72d6da6ca559b197",
+      "publishedAt": "2026-12-07T19:39:01Z",
+      "title": "‘Hotel Transilvânia’: Série animada da Netflix ganha nova imagem e data de estreia",
+      "sourceUrl": "https://cinepop.com.br/hotel-transilvania-serie-animada-da-netflix-ganha-nova-imagem-e-data-de-estreia-778736",
+      "originalTitle": "‘Hotel Transilvânia’: Série animada da Netflix ganha nova imagem e data de estreia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-57040e44d97a6b2a",
+      "publishedAt": "2026-12-07T19:32:00Z",
+      "title": "Batman: Arkham deve ter novo título em 2028 e Superman deve ganhar um jogo, diz vazamento",
+      "sourceUrl": "https://www.omelete.com.br/games/batman-arkham-novo-jogo-em-2028-super",
+      "originalTitle": "Batman: Arkham deve ter novo título em 2028 e Superman deve ganhar um jogo, diz vazamento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-094cebf3376e17de",
+      "publishedAt": "2026-12-07T19:00:31Z",
+      "title": "Análise Arkade: Pikmin 4 — Nintendo Switch 2 Edition tem melhorias visuais, comandos de voz e conteúdo extra",
+      "sourceUrl": "https://arkade.com.br/analise-arkade-pikmin-4-nintendo-switch-2-edition",
+      "originalTitle": "Análise Arkade: Pikmin 4 — Nintendo Switch 2 Edition tem melhorias visuais, comandos de voz e conteúdo extra",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2d513a009544c2d6",
+      "publishedAt": "2026-12-07T19:00:00Z",
+      "title": "Análise: The Wolf Among Us Remastered mostra um lado dos contos de fadas que você nunca viu",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/analise-the-wolf-among-us-remastered-review.html",
+      "originalTitle": "Análise: The Wolf Among Us Remastered mostra um lado dos contos de fadas que você nunca viu",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-960d140194c83d98",
+      "publishedAt": "2026-12-07T18:14:28Z",
+      "title": "Monster Hunter Wilds – Review (Nintendo Switch 2)",
+      "sourceUrl": "https://www.portaldonerd.com.br/monster-hunter-wilds-review-nintendo-switch-2",
+      "originalTitle": "Monster Hunter Wilds – Review (Nintendo Switch 2)",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-934ec77bbaae78a2",
+      "publishedAt": "2026-12-07T18:00:00Z",
+      "title": "Tech demo de Resident Evil no Super Nintendo viraliza e mostra o que a mansão Spencer poderia ter sido em 16 bits",
+      "sourceUrl": "https://arkade.com.br/tech-demo-de-resident-evil-no-super-nintendo-viraliza-e-mostra-o-que-a-mansao-spencer-poderia-ter-sido-em-16-bits",
+      "originalTitle": "Tech demo de Resident Evil no Super Nintendo viraliza e mostra o que a mansão Spencer poderia ter sido em 16 bits",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-06e64446347d792a",
+      "publishedAt": "2026-12-07T17:51:00Z",
+      "title": "Os Simpsons contra o Futuro - O Filme | Novo filme dos Simpsons ganha trailer zoando os Vingadores; veja",
+      "sourceUrl": "https://www.omelete.com.br/filmes/os-simpsons-contra-o-futuro-o-filme-ganha-trailer-zoando-os-vingadores",
+      "originalTitle": "Os Simpsons contra o Futuro - O Filme | Novo filme dos Simpsons ganha trailer zoando os Vingadores; veja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-525c3bd2158b5e36",
+      "publishedAt": "2026-12-07T17:41:39Z",
+      "title": "‘Os Simpsons’: Teaser do novo filme traz paródia HILÁRIA de ‘Os Vingadores’; Confira!",
+      "sourceUrl": "https://cinepop.com.br/os-simpsons-teaser-do-novo-filme-traz-parodia-hilaria-de-os-vingadores-confira-778726",
+      "originalTitle": "‘Os Simpsons’: Teaser do novo filme traz paródia HILÁRIA de ‘Os Vingadores’; Confira!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2e2507d483cd7eae",
+      "publishedAt": "2026-12-07T17:30:00Z",
+      "title": "Batman Arkham 4 da Rocksteady Studios pode chegar em 2028, segundo rumor de quem acertou o novo LEGO Batman",
+      "sourceUrl": "https://arkade.com.br/batman-arkham-4-da-rocksteady-studios-pode-chegar-em-2028-segundo-rumor-de-quem-acertou-o-novo-lego-batman",
+      "originalTitle": "Batman Arkham 4 da Rocksteady Studios pode chegar em 2028, segundo rumor de quem acertou o novo LEGO Batman",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d2990ee36beac8dc",
+      "publishedAt": "2026-12-07T16:28:10Z",
+      "title": "HBO Portugal não recebeu o novo filme do Batman",
+      "sourceUrl": "https://www.eurogamer.pt/batman-knightfall-part-1-no-hbo-max",
+      "originalTitle": "HBO Portugal não recebeu o novo filme do Batman",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6ef4c76818e58646",
+      "publishedAt": "2026-12-07T15:10:27Z",
+      "title": "Batman: qual filme Bruce Wayne viu na noite em que perdeu os pais?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/batman-qual-filme-bruce-wayne-viu-na-noite-em-que-perdeu-os-pais.html",
+      "originalTitle": "Batman: qual filme Bruce Wayne viu na noite em que perdeu os pais?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6267bd4dfc96d000",
+      "publishedAt": "2026-12-07T15:02:00Z",
+      "title": "Aos 85 anos, dublador de Anthony Hopkins chega ao Retiro dos Artistas",
+      "sourceUrl": "https://viva.com.br/cultura-e-lazer/aos-85-anos-dublador-de-anthony-hopkins-chega-ao-retiro-dos-artistas.html",
+      "originalTitle": "Aos 85 anos, dublador de Anthony Hopkins chega ao Retiro dos Artistas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-de8daa9518b998d4",
+      "publishedAt": "2026-12-07T14:43:59Z",
+      "title": "Oficina gratuita de Pokémon terá leitura de mangá e criação de personagens em massinha",
+      "sourceUrl": "https://vipzinho.com.br/oficina-gratuita-de-pokemon-tera-leitura-de-manga-e-criacao-de-personagens-em-massinha",
+      "originalTitle": "Oficina gratuita de Pokémon terá leitura de mangá e criação de personagens em massinha",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-782950931734ca1c",
+      "publishedAt": "2026-12-07T14:30:47Z",
+      "title": "Um erro de desenho deu vida ao traje do Spawn",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/um-erro-de-desenho-deu-vida-ao-traje-do-spawn.html",
+      "originalTitle": "Um erro de desenho deu vida ao traje do Spawn",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9e09606a1251e87e",
+      "publishedAt": "2026-12-07T13:32:23.432000Z",
+      "title": "The Legend of Zelda: Ocarina of Time supera GTA VI e retoma a liderança no Metacritic",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/the-legend-of-zelda-ocarina-of-time-supera-gta-retoma-lideranca-metacritic.html",
+      "originalTitle": "The Legend of Zelda: Ocarina of Time supera GTA VI e retoma a liderança no Metacritic",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0beeaccca307fa4e",
+      "publishedAt": "2026-12-07T13:20:00Z",
+      "title": "Anime The Guy She Was Interested In Wasn't a Guy at All revela trailer principal",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/7/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-trailer-principal",
+      "originalTitle": "Anime The Guy She Was Interested In Wasn't a Guy at All revela trailer principal",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-155bb8afb4f1f08b",
+      "publishedAt": "2026-12-07T12:17:44Z",
+      "title": "Kevin Feige destaca principal objetivo da Marvel Studios em seu novo plano de 10 anos",
+      "sourceUrl": "https://ovicio.com.br/kevin-feige-destaca-principal-objetivo-da-marvel-studios-em-seu-novo-plano-de-10-anos",
+      "originalTitle": "Kevin Feige destaca principal objetivo da Marvel Studios em seu novo plano de 10 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a99219e4efef78e3",
+      "publishedAt": "2026-12-07T12:10:22Z",
+      "title": "Kevin Feige mantém estreia de Vingadores: Guerras Secretas para 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/kevin-feige-mantem-estreia-de-vingadores-guerras-secretas-para-2027",
+      "originalTitle": "Kevin Feige mantém estreia de Vingadores: Guerras Secretas para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-855e4fb2e7343413",
+      "publishedAt": "2026-12-07T12:01:32Z",
+      "title": "“Sou o último a ficar sabendo”: David Corenswet quebra silêncio sobre seu futuro como Superman na DC",
+      "sourceUrl": "https://br.ign.com/man-of-tomorrow/158246/sou-o-ultimo-a-ficar-sabendo-david-corenswet-quebra-silencio-sobre-seu-futuro-como-superman-na-dc",
+      "originalTitle": "“Sou o último a ficar sabendo”: David Corenswet quebra silêncio sobre seu futuro como Superman na DC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bd7f7607099e7042",
+      "publishedAt": "2026-12-07T11:36:00Z",
+      "title": "Homem-Aranha: Além do Aranhaverso | Miles Morales enfrenta a si mesmo no primeiro trailer — assista",
+      "sourceUrl": "https://cinemacomrapadura.com.br/noticias/631361/homem-aranha-alem-do-aranhaverso-miles-morales-trailer",
+      "originalTitle": "Homem-Aranha: Além do Aranhaverso | Miles Morales enfrenta a si mesmo no primeiro trailer — assista",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d0fb11d6e16fa6cb",
+      "publishedAt": "2026-12-07T10:46:00Z",
+      "title": "Nintendo Switch Online recebe ícones temáticos de fim de ano",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/nintendo-switch-online-recebe-icones-tematicos-de-fim-de-ano.html",
+      "originalTitle": "Nintendo Switch Online recebe ícones temáticos de fim de ano",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-29e34de8b7b4ad28",
       "publishedAt": "2026-12-07T08:35:17Z",
@@ -267,6 +855,66 @@
       }
     },
     {
+      "id": "radar-55f7240573676cdd",
+      "publishedAt": "2026-12-07T03:16:51Z",
+      "title": "Mangá Kingdom é anunciado pela Panini na CCXP26",
+      "sourceUrl": "https://www.otakupt.com/manga/manga-kingdom-e-anunciado-pela-panini-na-ccxp26",
+      "originalTitle": "Mangá Kingdom é anunciado pela Panini na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a9fc6faa89c032c1",
+      "publishedAt": "2026-12-07T03:16:42Z",
+      "title": "SPY x FAMILY: Quarta temporada ganha teaser e é confirmada na Crunchyroll para 2027",
+      "sourceUrl": "https://geekdama.com.br/news/spy-x-family-quarta-temporada-ganha-teaser-e-e-confirmada-na-crunchyroll-para-2027",
+      "originalTitle": "SPY x FAMILY: Quarta temporada ganha teaser e é confirmada na Crunchyroll para 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bcb58627af76a8b3",
+      "publishedAt": "2026-12-07T02:48:52Z",
+      "title": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
+      "sourceUrl": "https://www.estadao.com.br/em-alta/minha-serie/radar-pop/letitia-wright-de-pantera-negra-critica-comentarios-de-brasileiros-antes-da-ccxp-supergrossos",
+      "originalTitle": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-65a393e949ae0c6f",
+      "publishedAt": "2026-12-07T01:10:47Z",
+      "title": "Witch Hat Atelier tem edição grimório anunciada pela Panini na CCXP26",
+      "sourceUrl": "https://www.otakupt.com/manga/witch-hat-atelier-tem-edicao-grimorio-anunciada-pela-panini-na-ccxp26",
+      "originalTitle": "Witch Hat Atelier tem edição grimório anunciada pela Panini na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-aa94bb7ec6717801",
+      "publishedAt": "2026-12-07T00:49:03Z",
+      "title": "Resident Evil: Veronica ganha convite de Geoff Keighley para o The Game Awards 2026, em 10 de dezembro",
+      "sourceUrl": "https://arkade.com.br/resident-evil-veronica-ganha-teaser-de-geoff-keighley-para-o-the-game-awards-2026-em-10-de-dezembro",
+      "originalTitle": "Resident Evil: Veronica ganha convite de Geoff Keighley para o The Game Awards 2026, em 10 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-37fd8a8224d53e72",
       "publishedAt": "2026-12-07T00:37:00Z",
       "title": "8 RPGs de Turno com os Melhores Sistemas de Personalização de Grupo",
@@ -387,6 +1035,18 @@
       }
     },
     {
+      "id": "radar-1df9a8a9fcd4c00e",
+      "publishedAt": "2026-12-06T23:50:14Z",
+      "title": "Dubladores de Miraculous celebram o sucesso da animação com fãs na CCXP26",
+      "sourceUrl": "https://ccxp.com.br/imprensa/imprensa-181",
+      "originalTitle": "Dubladores de Miraculous celebram o sucesso da animação com fãs na CCXP26",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-edd2ac520cdc58ca",
       "publishedAt": "2026-12-06T23:49:00Z",
       "title": "CCXP chega ao fim com trailer de 'Harry Potter' e memes de 'Avenida Brasil'",
@@ -411,6 +1071,18 @@
       }
     },
     {
+      "id": "radar-63f2a8441d319f6b",
+      "publishedAt": "2026-12-06T23:45:52Z",
+      "title": "'Imprevisível e surpreendente': elenco define 'Avenida Brasil 2' na CCXP",
+      "sourceUrl": "https://www.uol.com.br/splash/noticias/2026/12/06/avenida-brasil-2-ccxp.ghtm",
+      "originalTitle": "'Imprevisível e surpreendente': elenco define 'Avenida Brasil 2' na CCXP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-c46a08617ae24866",
       "publishedAt": "2026-12-06T23:38:51Z",
       "title": "Marvel’s Wolverine adiciona Sasquatch como chefe secreto",
@@ -428,6 +1100,18 @@
       "title": "Shawn Levy comenta recorde do trailer de Starfighter após 126 milhões de views",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/shawn-levy-comenta-recorde-do-trailer-de-starfighter-apos-126-milhoes-de-views",
       "originalTitle": "Shawn Levy comenta recorde do trailer de Starfighter após 126 milhões de views",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f35977f1690986da",
+      "publishedAt": "2026-12-06T23:35:00Z",
+      "title": "David Corenswet desabafa sobre o futuro de seu Superman após saída do James Gunn: “Sou o último a ficar sabendo”",
+      "sourceUrl": "https://cinepop.com.br/david-corenswet-desabafa-sobre-o-futuro-de-seu-superman-apos-saida-do-james-gunn-sou-o-ultimo-a-ficar-sabendo-778698",
+      "originalTitle": "David Corenswet desabafa sobre o futuro de seu Superman após saída do James Gunn: “Sou o último a ficar sabendo”",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -2444,18 +3128,6 @@
       "title": "Estiloso e bom de música: este anime nem estreou e já é o melhor de 2027",
       "sourceUrl": "https://br.ign.com/anime/158236/estiloso-e-bom-de-musica-este-anime-nem-estreou-e-ja-e-o-melhor-de-2027",
       "originalTitle": "Estiloso e bom de música: este anime nem estreou e já é o melhor de 2027",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bcb58627af76a8b3",
-      "publishedAt": "2026-12-05T16:40:00Z",
-      "title": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
-      "sourceUrl": "https://www.estadao.com.br/em-alta/minha-serie/radar-pop/letitia-wright-de-pantera-negra-critica-comentarios-de-brasileiros-antes-da-ccxp-supergrossos",
-      "originalTitle": "Letitia Wright, de ‘Pantera Negra’, critica comentários de brasileiros antes da CCXP: ‘Supergrossos’",
       "translated": false,
       "editorialReview": {
         "status": "native",
