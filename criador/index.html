@@ -1,0 +1,573 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Criador de conteúdo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<!--
+  Página das artes do Instagram feitas pelo robô (instagram-artes/gerar_artes.py).
+  Lê o artes.json do branch artes-dados; as artes prontas ficam na release "artes".
+  O editor do banner desenha a arte igual ao robô (função arte() do gerador): mudou lá, mude aqui.
+-->
+<style>
+:root{
+  --bg:#f4f5f7; --card:#ffffff; --ink:#0f1419; --muted:#5b6670; --line:#e3e6ea;
+  --accent:#0a6fd6; --accent-ink:#ffffff; --soft:#eef4fc; --ok:#1d7a46; --ok-soft:#e7f5ec;
+  --new:#c2410c; --new-soft:#fff1e8; --new-ink:#ffffff; --mourn:#3f3f46; --shadow:0 1px 2px rgba(15,20,25,.06),0 4px 16px rgba(15,20,25,.06);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1116; --card:#171b22; --ink:#e8ebef; --muted:#9aa4ae; --line:#2a313b;
+    --accent:#4ea1ff; --accent-ink:#06121f; --soft:#14233a; --ok:#5fd394; --ok-soft:#12291d;
+    --new:#ff9b5e; --new-soft:#2e1a0e; --new-ink:#1a0d04; --mourn:#c9c9d1; --shadow:0 1px 2px rgba(0,0,0,.3);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1116; --card:#171b22; --ink:#e8ebef; --muted:#9aa4ae; --line:#2a313b;
+  --accent:#4ea1ff; --accent-ink:#06121f; --soft:#14233a; --ok:#5fd394; --ok-soft:#12291d;
+  --new:#ff9b5e; --new-soft:#2e1a0e; --new-ink:#1a0d04; --mourn:#c9c9d1; --shadow:0 1px 2px rgba(0,0,0,.3);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.45 Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  -webkit-font-smoothing:antialiased;padding-bottom:env(safe-area-inset-bottom)}
+a{color:var(--accent)}
+button{font:inherit;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 16px}
+header.top{padding:20px 0 8px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:48px;height:48px;border-radius:50%;background:#fff;object-fit:cover;flex:none;border:1px solid var(--line)}
+.brand h1{font-size:20px;line-height:1.2;margin:0;font-weight:700}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.status{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.status strong{color:var(--new)}
+nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:12px}
+.tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.tabs .wrap::-webkit-scrollbar{display:none}
+.tab{appearance:none;border:0;background:none;padding:12px 12px 10px;font-weight:600;font-size:14px;color:var(--muted);
+  border-bottom:3px solid transparent;white-space:nowrap;cursor:pointer;min-height:44px}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.tab .n{display:inline-block;min-width:20px;padding:0 6px;margin-left:6px;border-radius:10px;background:var(--line);
+  color:var(--ink);font-size:12px;line-height:20px;text-align:center}
+.tab .n.tem-nova{background:var(--new);color:var(--new-ink)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:16px 0 4px;flex-wrap:wrap}
+.bar label{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer;min-height:44px}
+.bar input{width:18px;height:18px;accent-color:var(--accent)}
+h2.dia{font-size:15px;margin:24px 0 10px;font-weight:700}
+h2.dia span{color:var(--muted);font-weight:400}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;min-width:0}
+.card.postado{opacity:.55}
+.thumb{position:relative;display:block;background:var(--line);aspect-ratio:4/5}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.flag{position:absolute;top:10px;right:10px;background:var(--new);color:var(--new-ink);font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px}
+.flag.ok{background:var(--ok);color:var(--new-ink)}
+.body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent)}
+.chip.luto{background:var(--line);color:var(--mourn)}
+.chip.ia{background:var(--ok-soft);color:var(--ok)}
+.card h3{font-size:15px;line-height:1.3;margin:0;font-weight:700;overflow-wrap:anywhere}
+.meta{font-size:13px;color:var(--muted);margin:0;overflow-wrap:anywhere}
+.acoes{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto;padding-top:4px}
+.btn{appearance:none;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:10px 12px;font-weight:600;
+  font-size:14px;cursor:pointer;text-align:center;text-decoration:none;color:var(--ink);min-height:44px;display:inline-flex;
+  align-items:center;justify-content:center;gap:6px}
+.btn:hover{border-color:var(--accent)}
+.btn.prim{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn.full{grid-column:1/-1}
+.btn:focus-visible,.tab:focus-visible,summary:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+details.leg summary{cursor:pointer;font-size:14px;color:var(--muted);min-height:32px;display:flex;align-items:center}
+details.leg pre{white-space:pre-wrap;font:inherit;font-size:14px;margin:6px 0 0;background:var(--bg);border-radius:10px;padding:10px;overflow-wrap:anywhere}
+.check{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--muted);cursor:pointer;min-height:36px}
+.check input{width:18px;height:18px;accent-color:var(--ok)}
+.vazio{padding:40px 16px;text-align:center;color:var(--muted)}
+.perfil{max-width:620px}
+.perfil .card{padding:18px}
+.perfil .quem{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.perfil .quem img{width:72px;height:72px;border-radius:50%;object-fit:cover;background:#fff;border:1px solid var(--line)}
+.perfil ol{padding-left:20px;margin:8px 0 14px}
+.perfil li{margin:4px 0}
+.perfil .linha{display:flex;gap:8px;flex-wrap:wrap}
+dialog{border:0;padding:0;border-radius:16px;background:var(--card);color:var(--ink);width:min(980px,100vw - 16px);
+  max-height:calc(100dvh - 16px);box-shadow:0 10px 40px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(10,12,16,.6)}
+.ed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;padding:18px;overflow:auto;max-height:calc(100dvh - 16px)}
+.ed canvas{width:100%;height:auto;border-radius:10px;background:var(--line);display:block;aspect-ratio:4/5}
+.ed h2{margin:0 0 4px;font-size:18px}
+.ed p.dica{margin:0 0 12px;color:var(--muted);font-size:14px}
+.ed textarea{width:100%;min-height:110px;resize:vertical;border:1px solid var(--line);border-radius:10px;padding:10px;
+  font:600 16px/1.35 Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink)}
+.sug{display:flex;flex-direction:column;gap:8px;margin:12px 0}
+.sug h3{font-size:13px;color:var(--muted);margin:4px 0 0;font-weight:600}
+.sug button{appearance:none;text-align:left;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;
+  font-size:14px;cursor:pointer;min-height:44px}
+.sug button:hover{border-color:var(--accent)}
+.ed .linha{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+.aviso{font-size:14px;color:var(--new);margin:8px 0 0}
+.toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom));transform:translateX(-50%);background:var(--ink);color:var(--bg);
+  padding:10px 16px;border-radius:999px;font-size:14px;font-weight:600;opacity:0;transition:opacity .2s;pointer-events:none;z-index:20;max-width:calc(100vw - 32px)}
+.toast.on{opacity:1}
+footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
+@media (max-width:720px){
+  .ed{grid-template-columns:1fr;padding:14px}
+  .ed canvas{width:min(100%, calc(52dvh * 0.8));margin:0 auto}
+}
+@media (prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <img id="logo" src="../instagram-artes/logo.webp" alt="">
+      <div>
+        <h1>Criador de conteúdo</h1>
+        <p id="quem">Geek em Órbita · @geekemorbita</p>
+      </div>
+    </div>
+    <p class="status" id="status" aria-live="polite">Carregando as artes…</p>
+  </div>
+</header>
+<nav class="tabs" aria-label="Abas">
+  <div class="wrap" role="tablist">
+    <button class="tab" role="tab" id="tab-especial" data-aba="especial" aria-selected="true">Marvel · DC · HP<span class="n">0</span></button>
+    <button class="tab" role="tab" id="tab-outras" data-aba="outras" aria-selected="false">Mais notícias<span class="n">0</span></button>
+    <button class="tab" role="tab" id="tab-perfil" data-aba="perfil" aria-selected="false">Perfil</button>
+  </div>
+</nav>
+<main class="wrap" id="conteudo" role="tabpanel"></main>
+<footer class="wrap" id="rodape"></footer>
+
+<dialog id="editor" aria-labelledby="ed-titulo">
+  <div class="ed">
+    <div><canvas id="tela" width="1080" height="1350" role="img" aria-label="Prévia da arte"></canvas></div>
+    <div>
+      <h2 id="ed-titulo">Editar banner</h2>
+      <p class="dica">Mude o texto da faixa branca. A arte é refeita na hora; depois é só baixar ou compartilhar.</p>
+      <label for="ed-texto" class="dica" style="display:block;margin:0 0 6px">Texto do banner</label>
+      <textarea id="ed-texto" maxlength="160" spellcheck="true"></textarea>
+      <p class="aviso" id="ed-aviso" hidden></p>
+      <div class="sug" id="ed-sug"></div>
+      <div class="linha">
+        <button class="btn prim" id="ed-baixar" type="button">Baixar arte</button>
+        <button class="btn" id="ed-share" type="button" hidden>Compartilhar</button>
+        <button class="btn" id="ed-copiar" type="button">Copiar legenda</button>
+        <button class="btn" id="ed-original" type="button">Voltar ao original</button>
+        <button class="btn full" id="ed-fechar" type="button">Fechar</button>
+      </div>
+    </div>
+  </div>
+</dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+  "use strict";
+  // ------------------------------------------------------------ endereço do repositório
+  function descobrirRepo() {
+    const q = new URLSearchParams(location.search).get("repo");
+    if (q && /^[\w.-]+\/[\w.-]+$/.test(q)) return q;
+    const host = location.hostname.toLowerCase();
+    if (host.endsWith(".github.io")) {
+      const dono = host.slice(0, -".github.io".length);
+      const partes = location.pathname.split("/").filter(Boolean);
+      // site do usuário (dono.github.io/criador/) ou de projeto (dono.github.io/repo/criador/)
+      return partes.length > 1 && partes[1] === "criador" ? `${dono}/${partes[0]}` : `${dono}/${host}`;
+    }
+    return "profmartins94-eng/profmartins94-eng.github.io";
+  }
+  const REPO = descobrirRepo();
+  const RAW = `https://raw.githubusercontent.com/${REPO}/artes-dados/`;
+  const RELEASE = `https://github.com/${REPO}/releases/download/artes/`;
+  const $ = (id) => document.getElementById(id);
+
+  // ------------------------------------------------------------ preferências deste aparelho
+  const guardado = {
+    ler(chave, padrao) { try { const v = localStorage.getItem("criador." + chave); return v === null ? padrao : JSON.parse(v); } catch { return padrao; } },
+    gravar(chave, valor) { try { localStorage.setItem("criador." + chave, JSON.stringify(valor)); } catch { /* sem armazenamento: segue sem lembrar */ } },
+  };
+  let postados = new Set(guardado.ler("postados", []));
+  const ultimaVisita = guardado.ler("ultimaVisita", "");
+  let mostrarPostados = guardado.ler("mostrarPostados", true);
+  let abaAtual = guardado.ler("aba", "especial");
+  let dados = null;
+  let novas = new Set();
+
+  function toast(msg) {
+    const t = $("toast"); t.textContent = msg; t.classList.add("on");
+    clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove("on"), 2200);
+  }
+
+  async function copiar(texto) {
+    try { await navigator.clipboard.writeText(texto); toast("Legenda copiada"); return; } catch { /* cai no plano B */ }
+    const area = document.createElement("textarea");
+    area.value = texto; area.setAttribute("readonly", ""); area.style.position = "fixed"; area.style.opacity = "0";
+    document.body.appendChild(area); area.select();
+    try { document.execCommand("copy"); toast("Legenda copiada"); } catch { toast("Não deu para copiar: segure no texto da legenda"); }
+    area.remove();
+  }
+
+  const seguro = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : "");
+  const nomeArquivo = (s) => String(s || "").replace(/[^\w.-]/g, "");
+
+  // ------------------------------------------------------------ datas
+  const fmtDia = new Intl.DateTimeFormat("pt-BR", { weekday: "short", day: "numeric", month: "short", timeZone: "America/Sao_Paulo" });
+  const fmtHora = new Intl.DateTimeFormat("pt-BR", { hour: "2-digit", minute: "2-digit", timeZone: "America/Sao_Paulo" });
+  const chaveDia = (d) => new Intl.DateTimeFormat("en-CA", { timeZone: "America/Sao_Paulo" }).format(d);
+  function rotuloDia(d) {
+    const hoje = chaveDia(new Date()), ontem = chaveDia(new Date(Date.now() - 864e5)), k = chaveDia(d);
+    return k === hoje ? "Hoje" : k === ontem ? "Ontem" : fmtDia.format(d);
+  }
+  function haQuanto(d) {
+    const min = Math.max(0, Math.round((Date.now() - d) / 6e4));
+    if (min < 60) return min <= 1 ? "agora" : `há ${min} min`;
+    const h = Math.round(min / 60);
+    return h < 24 ? `há ${h} h` : fmtDia.format(d);
+  }
+
+  // ------------------------------------------------------------ carregar
+  async function carregar() {
+    try {
+      const r = await fetch(RAW + "artes.json?t=" + Date.now(), { cache: "no-store" });
+      if (!r.ok) throw new Error(r.status === 404 ? "ainda-nao" : "HTTP " + r.status);
+      dados = await r.json();
+    } catch (e) {
+      $("status").textContent = String(e.message) === "ainda-nao"
+        ? "As artes ainda não foram geradas. Elas aparecem aqui depois da próxima rodada do robô."
+        : "Não deu para carregar as artes agora. Puxe a página para baixo para tentar de novo.";
+      render();
+      return;
+    }
+    const itens = Array.isArray(dados.itens) ? dados.itens : [];
+    dados.itens = itens.filter((i) => i && typeof i.id === "string" && typeof i.arquivo === "string");
+    novas = new Set(ultimaVisita ? dados.itens.filter((i) => String(i.criadoEm) > ultimaVisita).map((i) => i.id) : []);
+    const perfil = dados.perfil || {};
+    if (perfil.nome || perfil.arroba) $("quem").textContent = [perfil.nome, perfil.arroba].filter(Boolean).join(" · ");
+    $("logo").src = RAW + "logo.png";
+    $("logo").onerror = () => { $("logo").onerror = null; $("logo").src = "../instagram-artes/logo.webp"; };
+    const quando = dados.atualizado ? new Date(dados.atualizado) : null;
+    const partes = [];
+    if (quando && !isNaN(quando)) partes.push(`Atualizado ${rotuloDia(quando).toLowerCase()} às ${fmtHora.format(quando)}`);
+    partes.push(`${dados.itens.length} artes dos últimos ${dados.dias || 7} dias`);
+    $("status").textContent = partes.join(" · ") + (novas.size ? " · " : "");
+    if (novas.size) {
+      const s = document.createElement("strong");
+      s.textContent = `${novas.size} nova${novas.size > 1 ? "s" : ""} desde a sua última visita`;
+      $("status").appendChild(s);
+    }
+    render();
+  }
+
+  // Lembra a visita quando a pessoa sai da página (as "novas" continuam marcadas enquanto ela está aqui).
+  function lembrarVisita() { if (dados && dados.atualizado) guardado.gravar("ultimaVisita", dados.atualizado); }
+  addEventListener("pagehide", lembrarVisita);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "hidden") lembrarVisita(); });
+
+  // ------------------------------------------------------------ desenhar a página
+  function el(tag, props = {}, ...filhos) {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(props)) {
+      if (k === "class") n.className = v;
+      else if (k === "text") n.textContent = v;
+      else if (k.startsWith("on")) n.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) n.setAttribute(k, v === true ? "" : v);
+    }
+    for (const f of filhos) if (f) n.append(f);
+    return n;
+  }
+
+  function contar() {
+    for (const aba of ["especial", "outras"]) {
+      const lista = dados ? dados.itens.filter((i) => i.aba === aba) : [];
+      const n = document.querySelector(`#tab-${aba} .n`);
+      const novasAba = lista.filter((i) => novas.has(i.id)).length;
+      n.textContent = novasAba ? `+${novasAba}` : String(lista.length);
+      n.title = novasAba ? `${novasAba} nova${novasAba > 1 ? "s" : ""} desde a sua última visita` : `${lista.length} artes`;
+      n.classList.toggle("tem-nova", novasAba > 0);
+    }
+  }
+
+  function render() {
+    document.querySelectorAll(".tab").forEach((t) => t.setAttribute("aria-selected", String(t.dataset.aba === abaAtual)));
+    $("conteudo").setAttribute("aria-labelledby", "tab-" + abaAtual);
+    const main = $("conteudo");
+    main.replaceChildren();
+    if (dados) contar();
+    if (abaAtual === "perfil") { main.append(painelPerfil()); return; }
+    if (!dados) return;
+    const lista = dados.itens.filter((i) => i.aba === abaAtual && (mostrarPostados || !postados.has(i.id)));
+    const total = dados.itens.filter((i) => i.aba === abaAtual).length;
+    const feitos = dados.itens.filter((i) => i.aba === abaAtual && postados.has(i.id)).length;
+    const barra = el("div", { class: "bar" },
+      el("span", { class: "meta", text: `${total} artes · ${feitos} postada${feitos === 1 ? "" : "s"}` }),
+      el("label", {}, el("input", { type: "checkbox", checked: mostrarPostados, onchange: (e) => {
+        mostrarPostados = e.target.checked; guardado.gravar("mostrarPostados", mostrarPostados); render();
+      } }), "Mostrar as já postadas"));
+    main.append(barra);
+    if (!lista.length) {
+      main.append(el("p", { class: "vazio", text: total ? "Você já postou todas desta aba." : "Nenhuma arte nesta aba por enquanto." }));
+      return;
+    }
+    let dia = "", grade = null;
+    for (const item of lista) {
+      const d = new Date(item.criadoEm);
+      const k = isNaN(d) ? "" : chaveDia(d);
+      if (k !== dia) {
+        dia = k;
+        const qtd = lista.filter((i) => { const x = new Date(i.criadoEm); return !isNaN(x) && chaveDia(x) === k; }).length;
+        main.append(el("h2", { class: "dia" }, isNaN(d) ? "Sem data" : rotuloDia(d), el("span", { text: ` · ${qtd}` })));
+        grade = el("div", { class: "grade" });
+        main.append(grade);
+      }
+      grade.append(cartao(item));
+    }
+  }
+
+  function cartao(item) {
+    const url = RELEASE + encodeURIComponent(item.arquivo);
+    const banner = guardado.ler("banner." + item.id, "") || item.banner || item.titulo;
+    const editado = !!guardado.ler("banner." + item.id, "");
+    const card = el("article", { class: "card" + (postados.has(item.id) ? " postado" : "") });
+    const thumb = el("a", { class: "thumb", href: url, "aria-label": "Baixar a arte" },
+      el("img", { src: url, alt: banner, loading: "lazy", width: "1080", height: "1350", decoding: "async" }));
+    if (postados.has(item.id)) thumb.append(el("span", { class: "flag ok", text: "Postado" }));
+    else if (novas.has(item.id)) thumb.append(el("span", { class: "flag", text: "Nova" }));
+    const chips = el("div", { class: "chips" });
+    for (const s of Array.isArray(item.selos) ? item.selos : []) chips.append(el("span", { class: "chip" + (s === "Luto" ? " luto" : ""), text: s }));
+    if (item.ia) chips.append(el("span", { class: "chip ia", text: "Legenda da IA" }));
+    const quando = new Date(item.criadoEm);
+    const meta = el("p", { class: "meta" }, `${item.fonte || "Fonte"} · ${isNaN(quando) ? "" : haQuanto(quando)}`);
+    const fonte = seguro(item.url);
+    if (fonte) meta.append(" · ", el("a", { href: fonte, target: "_blank", rel: "noopener noreferrer", text: "matéria" }));
+    const leg = el("details", { class: "leg" }, el("summary", { text: "Ver legenda" }), el("pre", { text: item.legenda || "" }));
+    const check = el("label", { class: "check" },
+      el("input", { type: "checkbox", checked: postados.has(item.id), onchange: (e) => {
+        if (e.target.checked) postados.add(item.id); else postados.delete(item.id);
+        guardado.gravar("postados", [...postados].slice(-2000));
+        render();
+      } }), "Já postei");
+    const acoes = el("div", { class: "acoes" },
+      el("a", { class: "btn prim", href: url, text: editado ? "Baixar original" : "Baixar arte" }),
+      el("button", { class: "btn", type: "button", text: "Copiar legenda", onclick: () => copiar(item.legenda || "") }),
+      el("button", { class: "btn full", type: "button", text: editado ? "Editar banner (editado)" : "Editar banner", onclick: () => abrirEditor(item) }));
+    card.append(thumb, el("div", { class: "body" }, chips, el("h3", { text: banner }), meta, leg, check, acoes));
+    return card;
+  }
+
+  function painelPerfil() {
+    const p = (dados && dados.perfil) || {};
+    const img = el("img", { src: RAW + "logo.png", alt: "Logo atual" });
+    img.onerror = () => { img.onerror = null; img.src = "../instagram-artes/logo.webp"; };
+    const comIa = dados ? dados.itens.filter((i) => i.ia).length : 0;
+    return el("section", { class: "perfil" },
+      el("h2", { class: "dia", text: "Perfil das artes" }),
+      el("div", { class: "card" },
+        el("div", { class: "quem" }, img, el("div", {},
+          el("strong", { text: p.nome || "Geek em Órbita" }), el("div", { class: "meta", text: p.arroba || "@geekemorbita" }))),
+        el("p", { text: "O nome, o @ e o logo da faixa branca das artes vêm da release “perfil” do repositório. Para trocar:" }),
+        el("ol", {},
+          el("li", { text: "Toque em “Trocar logo e @” (abre o GitHub; entre na sua conta)." }),
+          el("li", { text: "Mude as linhas “nome:” e “arroba:”." }),
+          el("li", { text: "Para trocar o logo, arraste a imagem nova para “Attach binaries” (de preferência quadrada)." }),
+          el("li", { text: "Toque em “Update release”. Em alguns minutos as artes novas já saem com o perfil novo." })),
+        el("div", { class: "linha" },
+          el("a", { class: "btn prim", href: `https://github.com/${REPO}/releases/edit/perfil`, target: "_blank", rel: "noopener", text: "Trocar logo e @" }),
+          el("a", { class: "btn", href: `https://github.com/${REPO}/actions/workflows/artes-instagram.yml`, target: "_blank", rel: "noopener", text: "Gerar artes agora" }))),
+      el("h2", { class: "dia", text: "Legendas" }),
+      el("div", { class: "card" },
+        el("p", { text: comIa
+          ? `${comIa === 1 ? "1 arte daqui tem" : comIa + " artes daqui têm"} legenda escrita pela IA (marcadas com “Legenda da IA”).`
+          : "As legendas estão saindo do modelo pronto (título, resumo, pergunta, créditos e 5 hashtags). Para o robô escrever legendas completas e sugerir títulos de banner, falta ligar a IA: veja o passo a passo no README do robô." }),
+        el("a", { class: "btn", href: `https://github.com/${REPO}/tree/main/instagram-artes#legenda-com-ia`, target: "_blank", rel: "noopener", text: "Como ligar a IA" })));
+  }
+
+  document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
+    abaAtual = t.dataset.aba; guardado.gravar("aba", abaAtual); render(); scrollTo({ top: 0 });
+  }));
+  document.querySelector('[role="tablist"]').addEventListener("keydown", (e) => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const tabs = [...document.querySelectorAll(".tab")];
+    const i = tabs.findIndex((t) => t.dataset.aba === abaAtual);
+    const prox = tabs[(i + (e.key === "ArrowRight" ? 1 : tabs.length - 1)) % tabs.length];
+    prox.click(); prox.focus();
+  });
+
+  // ------------------------------------------------------------ editor do banner (desenha igual ao robô)
+  const W = 1080, H = 1350, PAD = 48, AV = 116;
+  const CURTAS = new Set("O A OS AS E É DE DO DA DOS DAS EM NO NA NOS NAS UM UMA À AO COM POR PARA SE QUE".split(" "));
+  const ctx = $("tela").getContext("2d");
+  const imagens = new Map();
+  let edItem = null, edFoto = null, edLogo = null, edBlob = null, edTimer = 0, edVez = 0;
+
+  async function imagem(url) {
+    if (!imagens.has(url)) {
+      imagens.set(url, fetch(url, { mode: "cors" }).then((r) => { if (!r.ok) throw new Error("HTTP " + r.status); return r.blob(); })
+        .then((b) => createImageBitmap(b)).catch((e) => { imagens.delete(url); throw e; }));
+    }
+    return imagens.get(url);
+  }
+
+  function quebrar(texto, largura, medir) {
+    const linhas = []; let atual = "";
+    for (const p of texto.split(/\s+/).filter(Boolean)) {
+      const teste = (atual + " " + p).trim();
+      if (!atual || medir(teste) <= largura) atual = teste; else { linhas.push(atual); atual = p; }
+    }
+    if (atual) linhas.push(atual);
+    return linhas;
+  }
+  function penalidade(linhas) {
+    let p = linhas.length > 1 && linhas[linhas.length - 1].split(" ").length === 1 ? 3 : 0;
+    for (const l of linhas.slice(0, -1)) if (CURTAS.has(l.split(" ").pop().toUpperCase())) p += 2;
+    return p;
+  }
+  function quebrarBonito(texto, largura, medir) {
+    const base = quebrar(texto, largura, medir);
+    let melhor = base, pior = penalidade(base);
+    for (let f = 0.97; pior && f >= 0.66; f -= 0.03) {
+      const t = quebrar(texto, largura * f, medir);
+      if (t.length === base.length) { const p = penalidade(t); if (p < pior) { melhor = t; pior = p; } }
+    }
+    return melhor;
+  }
+  function layoutTitulo(titulo) {
+    const topo = PAD + AV + 24, largura = W - PAD * 2, texto = titulo.toUpperCase().trim();
+    for (let tam = 56; tam > 26; tam -= 2) {
+      ctx.font = `700 ${tam}px Inter`;
+      const linhas = texto ? quebrarBonito(texto, largura, (s) => ctx.measureText(s).width) : [];
+      const entre = Math.round(tam * 1.22);
+      const alt = linhas.length ? (linhas.length - 1) * entre + tam * 1.14 : 0;
+      const faixa = linhas.length ? Math.round(topo + alt + 36) : PAD * 2 + AV;
+      if (faixa <= H * 0.40 || tam <= 28) return { tam, linhas, entre, faixa, topo };
+    }
+  }
+  function logoRedondo(x, y, d, alfa) {
+    ctx.save(); ctx.globalAlpha = alfa; ctx.beginPath(); ctx.arc(x + d / 2, y + d / 2, d / 2, 0, Math.PI * 2); ctx.clip();
+    if (edLogo) {
+      const lado = Math.min(edLogo.width, edLogo.height);
+      ctx.drawImage(edLogo, (edLogo.width - lado) / 2, (edLogo.height - lado) / 2, lado, lado, x, y, d, d);
+    } else { ctx.fillStyle = "#dfe3e8"; ctx.fillRect(x, y, d, d); }
+    ctx.restore();
+  }
+  function selo(x, y, t) {
+    const c = t / 2, r = t / 2 * 0.9;
+    ctx.save(); ctx.beginPath();
+    for (let i = 0; i <= 160; i++) {
+      const a = i / 160 * Math.PI * 2, rr = r * (1 + 0.09 * Math.cos(8 * a)) / 1.09;
+      const px = x + c + rr * Math.cos(a), py = y + c + rr * Math.sin(a);
+      if (i) ctx.lineTo(px, py); else ctx.moveTo(px, py);
+    }
+    ctx.closePath(); ctx.fillStyle = "rgb(0,149,246)"; ctx.fill();
+    const k = r / 1.09;
+    ctx.beginPath(); ctx.moveTo(x + c - k * .42, y + c + k * .02); ctx.lineTo(x + c - k * .12, y + c + k * .32); ctx.lineTo(x + c + k * .44, y + c - k * .3);
+    ctx.strokeStyle = "#fff"; ctx.lineWidth = k * .2; ctx.lineJoin = "round"; ctx.lineCap = "round"; ctx.stroke();
+    ctx.restore();
+  }
+  function desenhar(titulo) {
+    const perfil = (dados && dados.perfil) || {};
+    const nome = perfil.nome || "Geek em Órbita", arroba = perfil.arroba || "@geekemorbita";
+    const L = layoutTitulo(titulo);
+    ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
+    ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
+    logoRedondo(PAD, PAD, AV, 1);
+    const nomeX = PAD + AV + 28;
+    let tamNome = 44;
+    for (; tamNome > 27; tamNome -= 2) { ctx.font = `700 ${tamNome}px Inter`; if (nomeX + ctx.measureText(nome).width + 14 + 38 <= W - PAD) break; }
+    ctx.font = `700 ${tamNome}px Inter`; ctx.fillStyle = "#0f1419"; ctx.fillText(nome, nomeX, PAD + 50);
+    selo(nomeX + ctx.measureText(nome).width + 14, PAD + 50 - tamNome * .36 - 19, 38);
+    ctx.font = "400 35px Inter"; ctx.fillStyle = "rgb(83,100,113)"; ctx.fillText(arroba, nomeX, PAD + 97);
+    ctx.font = `700 ${L.tam}px Inter`; ctx.fillStyle = "#0f1419";
+    L.linhas.forEach((linha, i) => ctx.fillText(linha, PAD, L.topo + L.tam * .9 + i * L.entre));
+    const areaY = L.faixa, areaH = H - L.faixa;
+    if (edFoto) {
+      const esc = Math.max(W / edFoto.width, areaH / edFoto.height);
+      const nw = edFoto.width * esc, nh = edFoto.height * esc;
+      const x0 = (nw - W) * 0.5, y0 = (nh - areaH) * 0.3;
+      ctx.save(); ctx.beginPath(); ctx.rect(0, areaY, W, areaH); ctx.clip();
+      ctx.drawImage(edFoto, -x0, areaY - y0, nw, nh);
+      ctx.restore();
+    } else { ctx.fillStyle = "#dfe3e8"; ctx.fillRect(0, areaY, W, areaH); }
+    logoRedondo(W - 24 - 100, H - 24 - 100, 100, 0.35);
+  }
+
+  function aviso(msg) { const a = $("ed-aviso"); a.textContent = msg || ""; a.hidden = !msg; }
+
+  function redesenhar() {
+    const titulo = $("ed-texto").value.replace(/\s+/g, " ").trim();
+    desenhar(titulo);
+    edBlob = null;
+    const vez = ++edVez;
+    $("tela").toBlob((b) => { if (vez === edVez) edBlob = b; }, "image/jpeg", 0.92);
+  }
+
+  async function abrirEditor(item) {
+    edItem = item; edFoto = null; edBlob = null;
+    const original = item.banner || item.titulo || "";
+    $("ed-texto").value = guardado.ler("banner." + item.id, "") || original;
+    const sug = $("ed-sug"); sug.replaceChildren();
+    const opcoes = [...new Set([original, ...(Array.isArray(item.sugestoes) ? item.sugestoes : []), item.titulo].filter(Boolean))];
+    sug.append(el("h3", { text: item.ia ? "Sugestões (da IA e da notícia)" : "Sugestões" }));
+    for (const o of opcoes) sug.append(el("button", { type: "button", text: o, onclick: () => { $("ed-texto").value = o; salvarTexto(); redesenhar(); } }));
+    if (!item.ia) sug.append(el("p", { class: "meta", text: "Com a IA ligada, o robô também sugere títulos novos aqui." }));
+    $("ed-share").hidden = !(navigator.canShare && navigator.canShare({ files: [new File([""], "a.jpg", { type: "image/jpeg" })] }));
+    $("editor").showModal();
+    aviso("Carregando a foto…");
+    try { await document.fonts.load("700 56px Inter"); await document.fonts.load("400 35px Inter"); } catch { /* usa a fonte do sistema */ }
+    try { edLogo = await imagem(RAW + "logo.png"); } catch { edLogo = null; }
+    if (!item.foto) { aviso("Esta arte é de antes do editor e não tem a foto guardada. Use o Estúdio para refazer."); redesenhar(); return; }
+    try { edFoto = await imagem(RAW + item.foto.split("/").map(encodeURIComponent).join("/")); aviso(""); }
+    catch { aviso("Não deu para carregar a foto desta arte. Tente de novo em instantes."); }
+    if (edItem === item) redesenhar();
+  }
+
+  function salvarTexto() {
+    if (!edItem) return;
+    const v = $("ed-texto").value.replace(/\s+/g, " ").trim();
+    const original = (edItem.banner || edItem.titulo || "").trim();
+    guardado.gravar("banner." + edItem.id, v && v !== original ? v : "");
+  }
+
+  $("ed-texto").addEventListener("input", () => { clearTimeout(edTimer); edTimer = setTimeout(() => { salvarTexto(); redesenhar(); }, 120); });
+  $("ed-original").addEventListener("click", () => { if (!edItem) return; $("ed-texto").value = edItem.banner || edItem.titulo || ""; salvarTexto(); redesenhar(); });
+  $("ed-copiar").addEventListener("click", () => edItem && copiar(edItem.legenda || ""));
+  $("ed-fechar").addEventListener("click", () => $("editor").close());
+  $("editor").addEventListener("close", () => { edItem = null; render(); });
+  function nomeEditado() { return nomeArquivo(edItem.arquivo).replace(/\.jpg$/i, "") + "-editada.jpg"; }
+  function comBlob(fn) {
+    if (!edFoto) { toast("Espere a foto carregar"); return; }
+    if (edBlob) return fn(edBlob);
+    $("tela").toBlob((b) => b ? fn(b) : toast("Não deu para gerar a imagem"), "image/jpeg", 0.92);
+  }
+  $("ed-baixar").addEventListener("click", () => comBlob((b) => {
+    const a = el("a", { href: URL.createObjectURL(b), download: nomeEditado() });
+    document.body.append(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+    toast("Arte baixada");
+  }));
+  $("ed-share").addEventListener("click", () => comBlob(async (b) => {
+    try {
+      await navigator.share({ files: [new File([b], nomeEditado(), { type: "image/jpeg" })] });
+    } catch (e) { if (e && e.name !== "AbortError") toast("Não deu para compartilhar; use Baixar arte"); }
+  }));
+
+  $("rodape").append(
+    "Artes geradas pelo robô a partir do ",
+    el("a", { href: "../noticias/", text: "Radar Geek" }),
+    ". Confira antes de postar. As artes ficam aqui por 7 dias. ",
+    el("a", { href: `https://github.com/${REPO}/releases/tag/artes`, text: "Ver no GitHub" }), ".");
+
+  render();
+  carregar();
+})();
+</script>
+</body>
+</html>

@@ -1,36 +1,94 @@
 # Artes para o Instagram
 
 Robô que transforma as notícias do radar em artes prontas para o Instagram do
-@geekemorbita, no mesmo padrão do Estúdio: faixa branca com o logo, o nome, o selo de
-verificado, o @ e o título em caixa alta; a foto da notícia embaixo; nosso logo no canto.
+@geekemorbita: faixa branca com o logo, o nome, o selo de verificado, o @ e o título; a foto
+da notícia embaixo; o logo no canto.
 
 ## Onde ficam as artes
 
-Depois de cada rodada do Radar Geek, o workflow **Artes para o Instagram** gera as artes das
-12 notícias mais recentes e publica tudo na release **artes** do repositório
-(aba *Releases* > *Artes para o Instagram*):
+Na página **https://profmartins94-eng.github.io/criador/**, com três abas:
 
-- cada arte é um `.jpg` na lista **Assets**, no fim da página;
-- a legenda de cada arte aparece na própria página, num bloco com botão de copiar;
-- o arquivo `legendas.txt` traz todas as legendas juntas.
+- **Marvel · DC · HP**: Marvel, DC, Harry Potter, Doomsday, Batman, Liga da Justiça e tudo
+  ligado a eles;
+- **Mais notícias**: luto, escalações, trailers e estreias de filmes, séries, animes e games;
+- **Perfil**: o logo e o @ que vão na arte, com o botão para trocar.
 
-As legendas são rascunhos: o robô usa só o título, o resumo, a fonte e a categoria da notícia,
-sem inventar fatos. Para deixar a legenda no padrão completo (curiosidade e a voz da página),
-use o botão **Escrever com IA** do Estúdio.
+Cada arte tem os botões **Baixar arte**, **Copiar legenda** e **Editar banner** (troca o texto
+da faixa branca e refaz a arte na hora), e a caixa **Já postei**. A página marca as artes
+**novas** desde a sua última visita.
+
+As artes **se acumulam**: cada rodada só acrescenta as notícias novas, e nada sai antes de
+7 dias. Se você ficar horas sem abrir, as artes continuam lá, separadas por dia.
+
+## O que o robô escolhe
+
+Depois de cada rodada do Radar Geek, o workflow **Artes para o Instagram** lê
+`noticias/news.json` e dá pontos para o que é a cara da página: luto, escalação, Marvel, DC e
+Harry Potter, trailer, pôster, estreia, temporada nova, e notícia dos sites de referência
+(Omelete, Collider, Jovem Nerd, IGN Brasil…). Fica de fora o que não combina: novela, cantor,
+jogo de celular, TV, promoção e memes (memes têm outro formato de post).
+
+As palavras de Marvel e DC são as mesmas do radar (`CATEGORIAS` em `radar-geek/radar_geek.py`);
+as que faltam e as de Harry Potter estão em `FRANQUIAS_EXTRAS`, no gerador.
+
+## Legendas
+
+Sempre em estrofes, com fonte, crédito da imagem e **exatamente 5 hashtags** (a última é a da
+página).
+
+- **Sem IA** (padrão): manchete, o resumo da matéria, uma pergunta que combina com a notícia
+  (crítica, trailer, rumor, luto…), créditos e hashtags.
+- **Com IA**: gancho, o que aconteceu, algo a mais, a opinião da página e uma pergunta concreta,
+  escritos a partir do texto da matéria. A IA também sugere títulos para o banner, que aparecem
+  no editor da página.
+
+### Legenda com IA
+
+1. Crie uma chave em https://console.anthropic.com (menu *API Keys*). O uso é cobrado na conta
+   da Anthropic.
+2. No GitHub, abra o repositório > *Settings* > *Secrets and variables* > *Actions* >
+   *New repository secret*. Nome: `ANTHROPIC_API_KEY`. Valor: a chave.
+3. Pronto: a próxima rodada já escreve com IA. Cada notícia ganha legenda da IA uma vez só, com
+   até 10 por rodada (`MAX_LEGENDAS_IA`).
+
+O modelo padrão é o `claude-opus-5-5`. Para trocar (por exemplo, por um mais barato), crie a
+variável `MODELO_LEGENDA` em *Settings* > *Secrets and variables* > *Actions* > *Variables*.
+
+A IA só usa fatos da manchete e do texto da matéria; a opinião da página é opinião, não fato
+novo. Sem a chave, ou se a IA falhar, a legenda sai do modelo pronto: o robô nunca para por
+causa dela.
+
+## Trocar o logo e o @
+
+Abra a release **perfil** do repositório (ou o botão *Trocar logo e @* na aba Perfil da página),
+toque no lápis, mude as linhas `nome:` e `arroba:` e, para trocar o logo, arraste a imagem nova
+para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já saem com o perfil novo.
+
+## Onde cada coisa fica
+
+| O quê | Onde |
+| --- | --- |
+| Artes prontas (`.jpg`) e `legendas.txt` | release `artes` (acumula 7 dias) |
+| Lista das artes, legendas e sugestões de banner (`artes.json`), foto base de cada arte e o logo | branch `artes-dados` (só a última versão) |
+| Nome, @ e logo | release `perfil` |
+| Página das abas e do editor | `criador/index.html` (GitHub Pages) |
 
 ## Regras
 
-- O gerador **não mexe no radar** nem nos arquivos de `noticias/`; só lê `noticias/news.json`.
-- Ele usa Pillow e a fonte Inter, instalados só no workflow dele. O radar continua só com a
-  biblioteca padrão do Python.
-- Nada é commitado: as artes vão para a release, que não entra no histórico do git.
-- Notícia cuja foto não baixa é pulada.
+- O gerador **não mexe no radar** nem nos arquivos de `noticias/`; só lê `noticias/news.json` e
+  usa as listas de palavras do radar.
+- Ele usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. O radar
+  continua só com a biblioteca padrão do Python.
+- Nada vai para o `main`: as artes ficam na release e os dados no branch `artes-dados`.
+- Notícia cuja foto não baixa é tentada de novo nas próximas rodadas (até 3 vezes).
+- O editor da página (`criador/index.html`) desenha a arte igual à função `arte()` do gerador:
+  mudou uma, mude a outra.
 
 ## Rodar no computador
 
 ```bash
-pip install Pillow
-python3 instagram-artes/gerar_artes.py --news noticias/news.json --saida artes --quantidade 12
+pip install Pillow anthropic
+python3 instagram-artes/gerar_artes.py --news noticias/news.json --saida saida --sem-ia
 python3 -m unittest discover -s instagram-artes -p 'test_*.py'
 ```
 

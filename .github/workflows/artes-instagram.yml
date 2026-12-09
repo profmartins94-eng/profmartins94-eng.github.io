@@ -1,10 +1,18 @@
-# Artes para o Instagram: depois de cada rodada do Radar Geek, monta as artes das notícias
-# mais recentes no padrão do @geekemorbita e publica na release "artes" do repositório
-# (https://github.com/<dono>/<repo>/releases/tag/artes), com um rascunho de legenda para cada uma.
+# Artes para o Instagram: depois de cada rodada do Radar Geek, monta as artes das notícias novas
+# com a cara do @geekemorbita e acrescenta à página https://<dono>.github.io/criador/ (abas
+# Marvel, DC e Harry Potter / Mais notícias, legenda para copiar e editor do banner).
 #
-# Não mexe no radar, não grava nada na pasta noticias/ e não faz commit: se este robô falhar,
-# as notícias dos dois sites continuam normais. Para rodar na hora: aba Ações > Artes para o
-# Instagram > Run workflow.
+# Onde cada coisa fica (nada disso vai para o main):
+# - release "artes": as artes prontas (.jpg) e legendas.txt. As artes se acumulam por 7 dias.
+# - branch "artes-dados": artes.json (lista das artes, legendas e sugestões de título) e a foto
+#   base de cada arte, que a página do criador usa para refazer o banner.
+# - release "perfil": o nome, o @ e o logo das artes. Editar essa release roda o robô de novo.
+#
+# Não mexe no radar nem na pasta noticias/: se este robô falhar, as notícias dos dois sites
+# continuam normais. Para rodar na hora: aba Ações > Artes para o Instagram > Run workflow.
+#
+# Legenda com IA (opcional): crie o segredo ANTHROPIC_API_KEY no repositório. Sem ele, a legenda
+# sai de um modelo pronto. A variável MODELO_LEGENDA troca o modelo da IA.
 name: Artes para o Instagram
 
 on:
@@ -13,70 +21,113 @@ on:
     workflows: ["Radar Geek"]
     types: [completed]
     branches: [main]
+  release:
+    types: [edited]
 
 permissions:
   contents: write
 
 concurrency:
   group: artes-instagram
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   artes:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
+      || (github.event_name == 'release' && github.event.release.tag_name == 'perfil')
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          # Na edição da release "perfil" o GitHub aponta para o commit da tag; as notícias novas estão no main.
+          ref: ${{ github.event_name == 'release' && github.event.repository.default_branch || '' }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Instalar a fonte Inter e o Pillow (só para este robô; o radar continua sem dependências)
+      - name: Instalar a fonte Inter, o Pillow e o SDK da IA (só para este robô; o radar continua sem dependências)
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y -qq fonts-inter
-          python -m pip install --quiet "Pillow==11.3.0"
+          python -m pip install --quiet "Pillow==11.3.0" "anthropic==2.18.0"
 
       - name: Conferir o gerador de artes
         run: python -m unittest discover -s instagram-artes -p 'test_*.py'
 
-      - name: Ver se as notícias mudaram desde as últimas artes
-        id: versao
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Buscar o histórico das artes (branch artes-dados)
         run: |
-          agora=$(python -c "import json; print(json.load(open('noticias/news.json', encoding='utf-8'))['updatedAt'])")
-          antes=$(gh release view artes --json body -q .body 2>/dev/null | grep -o 'versao: [^ ]*' | head -1 | cut -d' ' -f2 || true)
-          echo "Notícias de $agora; últimas artes de ${antes:-nunca}."
-          if [ "$agora" = "$antes" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
-            echo "gerar=nao" >> "$GITHUB_OUTPUT"
+          if git fetch --depth=1 origin "+refs/heads/artes-dados:refs/remotes/origin/artes-dados" 2>/dev/null; then
+            git worktree add --detach dados origin/artes-dados
           else
-            echo "gerar=sim" >> "$GITHUB_OUTPUT"
+            echo "Primeira rodada: o branch artes-dados ainda não existe."
+            git worktree add --detach dados HEAD
+            git -C dados checkout -q --orphan artes-dados
+            git -C dados rm -rfq .
           fi
-          echo "agora=$agora" >> "$GITHUB_OUTPUT"
+          ls dados
 
-      - name: Gerar as artes
-        if: steps.versao.outputs.gerar == 'sim'
-        run: python instagram-artes/gerar_artes.py --news noticias/news.json --saida artes --quantidade 12
-
-      - name: Publicar na release "artes"
-        if: steps.versao.outputs.gerar == 'sim'
-        env:
-          GH_TOKEN: ${{ github.token }}
-          VERSAO: ${{ steps.versao.outputs.agora }}
+      - name: Buscar o perfil (nome, @ e logo da release "perfil")
         run: |
-          printf '\n<sub>versao: %s </sub>\n' "$VERSAO" >> artes/LEIA.md
-          if ! gh release view artes >/dev/null 2>&1; then
-            gh release create artes --title "Artes para o Instagram" --notes-file artes/LEIA.md --latest=false
+          mkdir -p perfil
+          if gh api "repos/$REPO/releases/tags/perfil" > perfil/release.json 2>/dev/null; then
+            jq -r '.body // ""' perfil/release.json > perfil/perfil.md
+            asset=$(jq -c '[.assets[] | select(.name | test("\\.(png|jpe?g|webp)$"; "i"))] | sort_by(.updated_at) | last // empty' perfil/release.json)
+            if [ -n "$asset" ]; then
+              gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$(jq -r .id <<<"$asset")" > perfil/logo
+              jq -r .browser_download_url <<<"$asset" > perfil/logo-url.txt
+            fi
+          else
+            echo "Criando a release perfil com o logo e o @ atuais."
+            cp instagram-artes/logo.webp perfil/logo-geekemorbita.webp
+            gh release create perfil perfil/logo-geekemorbita.webp --title "Perfil das artes (logo e @)" \
+              --notes-file instagram-artes/perfil-modelo.md --latest=false
+            cp instagram-artes/perfil-modelo.md perfil/perfil.md
           fi
-          # Troca as artes antigas pelas novas (os arquivos da release não entram no histórico do git).
-          gh release view artes --json assets -q '.assets[].name' | while read -r nome; do
-            [ -n "$nome" ] && gh release delete-asset artes "$nome" -y
-          done
-          gh release upload artes artes/*.jpg artes/legendas.txt --clobber
-          gh release edit artes --notes-file artes/LEIA.md --latest=false
-          echo "Pronto: https://github.com/${{ github.repository }}/releases/tag/artes"
+          grep -iE '^(nome|arroba):' perfil/perfil.md || true
+
+      - name: Gerar as artes novas
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODELO_LEGENDA: ${{ vars.MODELO_LEGENDA }}
+        run: |
+          [ -n "$ANTHROPIC_API_KEY" ] && echo "Legendas com IA." || echo "Sem o segredo ANTHROPIC_API_KEY: legendas do modelo pronto."
+          python instagram-artes/gerar_artes.py --news noticias/news.json --historico dados/artes.json \
+            --perfil perfil --saida saida
+
+      - name: Publicar
+        run: |
+          if ! gh release view artes >/dev/null 2>&1; then
+            gh release create artes --title "Artes para o Instagram" --notes-file saida/LEIA.md --latest=false
+          fi
+          # 1) Sobe as artes novas. As das rodadas anteriores continuam na release.
+          shopt -s nullglob
+          novas=(saida/novas/*.jpg)
+          if [ ${#novas[@]} -gt 0 ]; then
+            gh release upload artes "${novas[@]}" --clobber
+          fi
+          gh release upload artes saida/legendas.txt --clobber
+          # 2) Grava o histórico no branch artes-dados (a página do criador lê de lá).
+          #    O branch guarda só a última versão, para não crescer: as artes já estão na release.
+          git -C dados add -A
+          if ! git -C dados diff --cached --quiet 2>/dev/null || ! git -C dados rev-parse -q --verify HEAD >/dev/null; then
+            export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+            export GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+            commit=$(git -C dados commit-tree "$(git -C dados write-tree)" -m "Artes do Instagram: $(date -u +%Y-%m-%dT%H:%MZ)")
+            git -C dados push -q --force origin "$commit:refs/heads/artes-dados"
+          fi
+          # 3) Apaga da release só as artes que saíram do histórico (mais de 7 dias).
+          gh release view artes --json assets -q '.assets[].name' > saida/na-release.txt
+          while read -r nome; do
+            if [ -n "$nome" ] && ! grep -qxF "$nome" saida/manter.txt; then
+              gh release delete-asset artes "$nome" -y
+            fi
+          done < saida/na-release.txt
+          gh release edit artes --notes-file saida/LEIA.md --latest=false
+          echo "Pronto: https://github.com/$REPO/releases/tag/artes"
