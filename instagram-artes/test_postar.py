@@ -153,6 +153,22 @@ class Publicacao(unittest.TestCase):
             feitos = pi.publicar(pi.Meta("T", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida", "d/r", CONFIG, AGORA)
             self.assertEqual([f["id"] for f in feitos], ["radar-2"])
 
+    def test_espaca_os_posts_da_rodada(self):
+        esperas = []
+        meta = MetaFalsa()
+        with tempfile.TemporaryDirectory() as tmp:
+            historico = self.fila(tmp, 3)
+            feitos = pi.publicar(pi.Meta("T", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida", "d/r",
+                                 dict(CONFIG, intervalo_minutos=3), AGORA, dormir=esperas.append)
+            self.assertEqual(len(feitos), 3)
+            self.assertEqual(esperas, [180, 180])                     # entre os posts, não antes do primeiro
+
+    def test_limites_no_maximo_da_meta(self):
+        config = pi.ler_config()
+        self.assertLessEqual(config["por_dia"], 100)                 # a Meta aceita até 100 por 24 h nesta conta
+        self.assertGreater(config["intervalo_minutos"], 0)
+        self.assertLessEqual(config["por_rodada"] * config["intervalo_minutos"], 45)   # cabe no tempo do workflow
+
     def test_registro_guarda_so_duas_semanas(self):
         meta = MetaFalsa()
         with tempfile.TemporaryDirectory() as tmp:

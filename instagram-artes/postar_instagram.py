@@ -11,8 +11,9 @@ A Meta baixa a imagem de um endereço público, então a postagem tem etapas:
             branch artes-dados, e a imagem fica em raw.githubusercontent.com)
   publicar  cria o post de cada arte preparada e anota em <dados>/postados.json
 
-Limites em instagram-artes/postagem.json: quantas por rodada, quantas por dia e até quantas
-horas depois de feita a arte ainda vale postar (notícia velha não entra).
+Limites em instagram-artes/postagem.json: quantas por rodada, quantas por dia (a Meta aceita
+até 100 a cada 24 horas nesta conta), até quantas horas depois de feita a arte ainda vale postar
+(notícia velha não entra) e quantos minutos esperar entre um post e outro da mesma rodada.
 """
 from __future__ import annotations
 
@@ -106,7 +107,8 @@ class Meta:
 
 
 def ler_config(caminho: Path = CONFIG) -> dict:
-    padrao = {"ligado": True, "pagina": "", "instagram": "", "por_rodada": 3, "por_dia": 25, "horas_max": 8}
+    padrao = {"ligado": True, "pagina": "", "instagram": "", "por_rodada": 3, "por_dia": 25, "horas_max": 8,
+              "intervalo_minutos": 0}
     try:
         padrao.update(json.loads(Path(caminho).read_text(encoding="utf-8")))
     except (OSError, ValueError):
@@ -183,7 +185,7 @@ def preparar(historico: Path, saida: Path, perfil_auto_dir: Path | None = None, 
 
 
 def publicar(meta: Meta, historico: Path, saida: Path, repo: str, config: dict | None = None,
-             agora: dt.datetime | None = None) -> list[dict]:
+             agora: dt.datetime | None = None, dormir=time.sleep) -> list[dict]:
     """Posta as artes preparadas e anota cada uma em <dados>/postados.json."""
     config = config or ler_config()
     agora = agora or dt.datetime.now(dt.timezone.utc)
@@ -194,7 +196,10 @@ def publicar(meta: Meta, historico: Path, saida: Path, repo: str, config: dict |
                 if (_data(p.get("quando")) or agora) > agora - dt.timedelta(days=DIAS_NO_REGISTRO)]
     feitos = []
     base = f"https://raw.githubusercontent.com/{repo}/artes-dados/postar/"
-    for item in fila:
+    intervalo = max(0.0, float(config.get("intervalo_minutos") or 0)) * 60
+    for n, item in enumerate(fila):
+        if n and feitos and intervalo:   # espaça os posts da rodada: rajada parece spam
+            dormir(intervalo)
         try:
             r = meta.publicar_imagem(str(config["instagram"]), base + urllib.parse.quote(item["arquivo"]), item["legenda"])
         except MetaErro as erro:
