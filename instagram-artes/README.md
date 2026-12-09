@@ -59,7 +59,7 @@ conversa: ela fica guardada nos segredos do repositório.
    outro para caber no limite por minuto.
 
 Se o Gemini estiver lotado ("high demand"), o robô espera e tenta de novo; se continuar, usa
-outro modelo do Gemini (`gemini-2.5-flash`, depois `gemini-flash-lite-latest`). As artes das
+outro modelo do Gemini (`gemini-flash-lite-latest`). As artes das
 últimas 48 horas que ficaram com a legenda do modelo pronto ganham a da IA nas rodadas
 seguintes; o banner delas não muda, e os títulos da IA aparecem como sugestões no editor.
 

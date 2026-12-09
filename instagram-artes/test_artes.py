@@ -67,6 +67,7 @@ class CaraDaPagina(unittest.TestCase):
         for titulo, cat in [("Jão: Memórias Póstumas escancara custo emocional de transformar dor em espetáculo", "geek"),
                             ("Jogos de Celular da Semana trazem Five Nights at Freddy's, INSIDE e mais três jogos legais", "geek"),
                             ("Jogue Grand Theft Auto VI na sua Smart TV Samsung sem a necessidade de console", "games"),
+                            ("GTA 6 roda via nuvem sem necessidade de consoles nas Smart TVs da Samsung", "games"),
                             ("Gothic 2 chega ao iPhone e iPad com expansão incluída", "geek"),
                             ("Marina Ruy Barbosa rebate críticas de Walcyr Carrasco sobre Amor à Vida", "geek")]:
             self.assertFalse(g.avaliar(manchete(titulo, category=cat))["entra"], titulo)

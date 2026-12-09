@@ -80,7 +80,7 @@ MODELO_GEMINI = "gemini-flash-latest"   # apelido que o Google aponta para o Fla
 URL_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
 PAUSA_GEMINI = 7.0                      # segundos entre pedidos: o plano gratuito aceita poucos por minuto
 # Quando o modelo principal está lotado ("high demand") ou sem cota, tenta estes, nesta ordem.
-MODELOS_GEMINI_RESERVA = ["gemini-2.5-flash", "gemini-flash-lite-latest"]
+MODELOS_GEMINI_RESERVA = ["gemini-flash-lite-latest"]   # o gemini-2.5-flash já não aceita contas novas (404)
 ESPERAS_GEMINI = [10.0, 25.0]           # segundos antes de tentar de novo o mesmo modelo lotado
 TEMPO_PEDIDO_GEMINI = 60                # segundos por pedido
 PRAZO_IA = 10 * 60                      # tempo máximo de IA por rodada (o workflow tem 30 minutos)
@@ -116,7 +116,7 @@ NOMES_TAG = {"luto": "Luto", "escalacao": "Escalação", "analise": "Análise", 
 # Fora da cara da página (veio de notícias reais que o robô pegava: cantor, novela, jogo de
 # celular, TV, promoção). Luto sempre entra.
 FORA_DA_CARA = _lista("""
-    jogos de celular, celular, smartphone, iphone, ipad, android, smart tv, aplicativo,
+    jogos de celular, celular, smartphone, iphone, ipad, android, smart tv, smart tvs, aplicativo,
     promocao, promocoes, desconto, descontos, cupom, cupons, oferta, ofertas, black friday,
     novela, novelas, reality, bbb, big brother, cantor, cantora, album, turne, futebol,
     horoscopo, signo, loteria
