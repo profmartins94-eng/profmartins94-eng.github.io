@@ -13,6 +13,10 @@ Na página **https://profmartins94-eng.github.io/criador/**, com três abas:
 - **Mais notícias**: luto, escalações, trailers e estreias de filmes, séries, animes e games;
 - **Perfil**: o logo e o @ que vão na arte, com o botão para trocar.
 
+No topo, **Arte para: Geek em Órbita | Órbita News** escolhe o perfil: cada arte sai nas duas
+versões, e a escolha troca a arte, o logo, o @ e a hashtag da página no fim da legenda. A
+versão Órbita News é a da conta das postagens automáticas (@orbitanewsbr).
+
 Cada arte tem os botões **Baixar arte**, **Copiar legenda** e **Editar banner** (troca o texto
 da faixa branca e refaz a arte na hora), e a caixa **Já postei**. A página marca as artes
 **novas** desde a sua última visita.
@@ -74,7 +78,8 @@ causa dela.
 
 ## Trocar o logo e o @
 
-Abra a release **perfil** do repositório (ou o botão *Trocar logo e @* na aba Perfil da página),
+Cada perfil tem a sua release: **perfil** (Geek em Órbita) e **perfil-automatico** (Órbita News).
+Abra a release do perfil (ou o botão *Trocar logo e @* na aba Perfil da página),
 toque no lápis, mude as linhas `nome:` e `arroba:` e, para trocar o logo, arraste a imagem nova
 para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já saem com o perfil novo.
 
@@ -84,7 +89,8 @@ para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já sae
 | --- | --- |
 | Artes prontas (`.jpg`) e `legendas.txt` | release `artes` (acumula 7 dias) |
 | Lista das artes, legendas e sugestões de banner (`artes.json`), foto base de cada arte e o logo | branch `artes-dados` (só a última versão) |
-| Nome, @ e logo | release `perfil` |
+| A mesma arte com o perfil da conta automática (`-auto.jpg`) | release `artes-auto` |
+| Nome, @ e logo | releases `perfil` e `perfil-automatico` (padrão: `logo-orbita-news.png`) |
 | Página das abas e do editor | `criador/index.html` (GitHub Pages) |
 
 ## Regras

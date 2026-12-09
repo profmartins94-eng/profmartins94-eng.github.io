@@ -55,6 +55,10 @@ except ImportError:
 
 W, H = 1080, 1350
 PERFIL_PADRAO = {"nome": "Geek em Órbita", "arroba": "@geekemorbita", "logo": str(AQUI / "logo.webp"), "logoUrl": ""}
+# Conta que recebe as postagens automáticas. Cada arte também sai numa versão com este perfil
+# (release "artes-auto"), e a página do criador deixa escolher para qual perfil é a arte.
+PERFIL_AUTOMATICO_PADRAO = {"nome": "Órbita News", "arroba": "@orbitanewsbr",
+                            "logo": str(AQUI / "logo-orbita-news.png"), "logoUrl": ""}
 TOTAL_HASHTAGS = 5
 DIAS_GUARDADOS = 7
 MAX_NOVAS_POR_RODADA = 30
@@ -355,6 +359,15 @@ def limitar_emojis(texto: str, maximo: int = 1) -> str:
         vistos[0] += 1
         return m.group(0) if vistos[0] <= maximo else ""
     return re.sub(r" {2,}", " ", RE_EMOJI.sub(troca, texto))
+
+
+def legenda_para(legenda: str, de: dict | None, para: dict | None) -> str:
+    """A mesma legenda para outro perfil: troca a hashtag da página (a última da legenda)."""
+    velha, nova = tag_da_pagina(de), tag_da_pagina(para)
+    if velha == nova or velha not in legenda:
+        return legenda
+    inicio = legenda.rfind(velha)
+    return legenda[:inicio] + nova + legenda[inicio + len(velha):]
 
 
 def legenda_modelo(artigo: dict, contexto: dict | None = None, perfil: dict | None = None) -> str:
@@ -749,14 +762,15 @@ class RedatorGemini(Redator):
 
 # ---------------------------------------------------------------- perfil (logo, nome e @)
 
-def ler_perfil(pasta: Path | None) -> dict:
-    """Nome, @ e logo da página. Vêm da release "perfil" (o workflow baixa para a pasta).
+def ler_perfil(pasta: Path | None, padrao: dict | None = None) -> dict:
+    """Nome, @ e logo da página. Vêm da release "perfil" (ou "perfil-automatico", da conta das
+    postagens automáticas); o workflow baixa a release para a pasta.
 
     perfil.md: o texto da release, com as linhas "nome: ..." e "arroba: ...".
     logo: a imagem mais nova da release. logo-url.txt: o endereço dela, para a página do criador.
-    O que faltar ou vier inválido fica como o padrão do @geekemorbita.
+    O que faltar ou vier inválido fica como o `padrao` (o do @geekemorbita, se não vier outro).
     """
-    perfil = dict(PERFIL_PADRAO)
+    perfil = dict(padrao or PERFIL_PADRAO)
     if not pasta:
         return perfil
     pasta = Path(pasta)
@@ -1064,12 +1078,29 @@ def nome_do_arquivo(artigo: dict, agora: dt.datetime) -> str:
     return f"{agora.astimezone(FUSO_BR):%Y%m%d}-{slug(str(artigo.get('title') or ''), 5)}-{sufixo}.jpg"
 
 
+def nome_auto(arquivo: str) -> str:
+    """Arquivo da versão da arte com o perfil das postagens automáticas (release "artes-auto")."""
+    return re.sub(r"\.jpg$", "", arquivo) + "-auto.jpg"
+
+
+def _salvar_logo(perfil: dict, padrao: dict, destino: Path) -> None:
+    """O logo do perfil em PNG quadrado, para a página do criador desenhar o banner."""
+    from PIL import Image
+    with Image.open(perfil.get("logo") or padrao["logo"]) as original:
+        logo = original.convert("RGBA")
+    lado = min(logo.size)
+    x, y = (logo.width - lado) // 2, (logo.height - lado) // 2
+    logo.crop((x, y, x + lado, y + lado)).resize((256, 256), Image.LANCZOS).save(destino)
+
+
 def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Path | None = None, repo: str = "",
           baixar=baixar_foto, ler=ler_materia, redator: Redator | None = None, agora: dt.datetime | None = None,
-          max_novas: int = MAX_NOVAS_POR_RODADA, dias: int = DIAS_GUARDADOS) -> dict:
+          max_novas: int = MAX_NOVAS_POR_RODADA, dias: int = DIAS_GUARDADOS, perfil_auto_dir: Path | None = None) -> dict:
     """Acrescenta ao histórico as artes das notícias novas e escreve os arquivos de publicação.
 
     saida/novas/*.jpg: artes novas (vão para a release "artes").
+    saida/novas-auto/*.jpg: as mesmas artes com o perfil das postagens automáticas (release
+    "artes-auto"), mais as que faltavam dessa versão nas artes do histórico.
     historico (ou saida/artes.json): todas as artes dos últimos `dias`, que a página do criador lê.
     pasta do histórico/fotos/: a foto base de cada arte, para o editor do banner.
     saida/manter.txt: os arquivos que continuam na release (o resto pode ser apagado).
@@ -1079,6 +1110,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     dados = json.loads(Path(news).read_text(encoding="utf-8"))
     artigos = [a for a in dados.get("articles") or [] if isinstance(a, dict)]
     perfil = ler_perfil(perfil_dir)
+    perfil_auto = ler_perfil(perfil_auto_dir, PERFIL_AUTOMATICO_PADRAO)
     historico = Path(historico) if historico else Path(saida) / "artes.json"
     pasta_dados = historico.parent
     hist = ler_historico(historico)
@@ -1091,6 +1123,8 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
 
     novas = Path(saida) / "novas"
     novas.mkdir(parents=True, exist_ok=True)
+    novas_auto = Path(saida) / "novas-auto"
+    novas_auto.mkdir(parents=True, exist_ok=True)
     (pasta_dados / "fotos").mkdir(parents=True, exist_ok=True)
     fila = [(a, av) for a, av in selecionar(artigos)
             if a.get("id") not in ja_feitos and falhas.get(a.get("id"), 0) < TENTATIVAS_FOTO][:max(0, max_novas)]
@@ -1109,12 +1143,14 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
         sugestoes = [t for t in [titulo_do_banner(titulo)] + list((ia or {}).get("alternativas") or []) if t != banner]
         arquivo = nome_do_arquivo(artigo, agora)
         arte(banner, foto, perfil).save(novas / arquivo, quality=92, optimize=True)
+        arte(banner, foto, perfil_auto).save(novas_auto / nome_auto(arquivo), quality=92, optimize=True)
         foto_rel = f"fotos/{arquivo}"
         foto_base(foto).save(pasta_dados / foto_rel, quality=82, optimize=True, progressive=True)
         falhas.pop(artigo["id"], None)
         criados.append({
             "id": artigo["id"], "aba": av["aba"], "selos": av["selos"], "pontos": av["pontos"],
-            "arquivo": arquivo, "foto": foto_rel, "titulo": titulo, "banner": banner, "sugestoes": sugestoes[:3],
+            "arquivo": arquivo, "arquivoAuto": nome_auto(arquivo), "foto": foto_rel, "titulo": titulo,
+            "banner": banner, "sugestoes": sugestoes[:3],
             "fonte": str(artigo.get("sourceName") or "Fonte"), "url": str(artigo.get("sourceUrl") or ""),
             "categoria": str(artigo.get("category") or ""), "publicadoEm": str(artigo.get("publishedAt") or ""),
             "criadoEm": _iso(agora), "legenda": (ia or {}).get("legenda") or legenda_modelo(artigo, contexto, perfil),
@@ -1141,6 +1177,16 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
                                  if t and t != item.get("banner")][:4]
             print(f"legenda refeita com IA: {item['arquivo']}")
 
+    # Artes de antes do segundo perfil: desenha a versão dele a partir da foto base guardada.
+    from PIL import Image
+    for item in itens:
+        if item.get("arquivoAuto") or not item.get("foto") or not (pasta_dados / item["foto"]).exists():
+            continue
+        with Image.open(pasta_dados / item["foto"]) as base:
+            arte(item.get("banner") or item.get("titulo") or "", base, perfil_auto).save(
+                novas_auto / nome_auto(item["arquivo"]), quality=92, optimize=True)
+        item["arquivoAuto"] = nome_auto(item["arquivo"])
+
     todos = criados + itens
     todos.sort(key=lambda i: (str(i.get("criadoEm") or ""), i.get("pontos") or 0), reverse=True)
     arquivos = {i["arquivo"] for i in todos}
@@ -1149,21 +1195,25 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
         if f"fotos/{velha.name}" not in fotos_usadas:
             velha.unlink()
 
-    # O mesmo logo, em PNG quadrado, para a página do criador desenhar o banner editado.
-    from PIL import Image
-    with Image.open(perfil.get("logo") or PERFIL_PADRAO["logo"]) as original:
-        logo = original.convert("RGBA")
-    lado = min(logo.size)
-    x, y = (logo.width - lado) // 2, (logo.height - lado) // 2
-    logo.crop((x, y, x + lado, y + lado)).resize((256, 256), Image.LANCZOS).save(pasta_dados / "logo.png")
+    # Os logos, em PNG quadrado, para a página do criador desenhar o banner editado.
+    _salvar_logo(perfil, PERFIL_PADRAO, pasta_dados / "logo.png")
+    _salvar_logo(perfil_auto, PERFIL_AUTOMATICO_PADRAO, pasta_dados / "logo-auto.png")
 
     noticias = str(dados.get("updatedAt") or "")
     historico.write_text(json.dumps({
         "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": ABAS,
         "perfil": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logoUrl": perfil.get("logoUrl") or ""},
+        "perfis": {
+            "principal": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logo": "logo.png",
+                          "hashtag": tag_da_pagina(perfil), "release": "artes", "campo": "arquivo"},
+            "auto": {"nome": perfil_auto["nome"], "arroba": perfil_auto["arroba"], "logo": "logo-auto.png",
+                     "hashtag": tag_da_pagina(perfil_auto), "release": "artes-auto", "campo": "arquivoAuto"},
+        },
         "itens": todos, "falhas": falhas,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (Path(saida) / "manter.txt").write_text("\n".join(sorted(arquivos | {"legendas.txt"})) + "\n", encoding="utf-8")
+    (Path(saida) / "manter-auto.txt").write_text(
+        "\n".join(sorted({i["arquivoAuto"] for i in todos if i.get("arquivoAuto")})) + "\n", encoding="utf-8")
     blocos = []
     for aba, nome_aba in ABAS.items():
         for i in (x for x in todos if x.get("aba") == aba):
@@ -1172,7 +1222,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     (Path(saida) / "LEIA.md").write_text(notas_da_release(todos, _iso(agora), repo), encoding="utf-8")
     if redator:
         print(f"legendas da IA ({redator.nome}) nesta rodada: {redator.feitas}")
-    return {"novos": criados, "itens": todos, "perfil": perfil}
+    return {"novos": criados, "itens": todos, "perfil": perfil, "perfil_auto": perfil_auto}
 
 
 def main(argv=None) -> int:
@@ -1181,6 +1231,8 @@ def main(argv=None) -> int:
     ap.add_argument("--saida", default="saida", type=Path)
     ap.add_argument("--historico", default=None, type=Path, help="artes.json do branch artes-dados")
     ap.add_argument("--perfil", default=None, type=Path, help="pasta com perfil.md e logo (da release perfil)")
+    ap.add_argument("--perfil-auto", default=None, type=Path,
+                    help="pasta com perfil.md e logo da conta das postagens automáticas (release perfil-automatico)")
     ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""),
                     help="dono/repositorio, para as prévias e o link da página das abas")
     ap.add_argument("--max-novas", default=MAX_NOVAS_POR_RODADA, type=int)
@@ -1189,9 +1241,10 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     redator = None if args.sem_ia else Redator.do_ambiente()
     feito = gerar(args.news, args.saida, args.historico, args.perfil, args.repo, redator=redator,
-                  max_novas=args.max_novas, dias=max(1, args.dias))
+                  max_novas=args.max_novas, dias=max(1, args.dias), perfil_auto_dir=args.perfil_auto)
     print(f"{len(feito['novos'])} artes novas; {len(feito['itens'])} no histórico "
-          f"(perfil: {feito['perfil']['nome']} {feito['perfil']['arroba']})")
+          f"(perfis: {feito['perfil']['nome']} {feito['perfil']['arroba']} e "
+          f"{feito['perfil_auto']['nome']} {feito['perfil_auto']['arroba']})")
     return 0
 
 

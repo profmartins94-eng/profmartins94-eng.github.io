@@ -91,7 +91,9 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - Só **lê** `noticias/news.json` e importa as listas de palavras do radar. Não altera o radar,
   não grava em `noticias/` e nunca grava no `main`: as artes vão para a release `artes`, os
   dados (`artes.json`, fotos base, logo) para o branch `artes-dados` (só a última versão, com
-  push forçado de propósito) e o perfil (nome, @, logo) fica na release `perfil`. Se ele falhar,
+  push forçado de propósito) e o perfil (nome, @, logo) fica na release `perfil`. Cada arte também
+  sai com o perfil da conta das postagens automáticas (Órbita News, release `perfil-automatico`),
+  na release `artes-auto`; a página do criador escolhe o perfil no topo. Se ele falhar,
   as notícias dos dois sites seguem normais. Mantenha assim.
 - As artes se acumulam por 7 dias: uma rodada não pode apagar as artes das anteriores.
 - Usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. Não leve

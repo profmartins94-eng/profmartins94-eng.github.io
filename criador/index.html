@@ -47,6 +47,12 @@ header.top{padding:20px 0 8px}
 .brand h1{font-size:20px;line-height:1.2;margin:0;font-weight:700}
 .brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
 .status{margin:12px 0 0;font-size:14px;color:var(--muted)}
+.para{display:flex;align-items:center;gap:8px;margin:14px 0 0;flex-wrap:wrap}
+.para > span{font-size:14px;color:var(--muted);font-weight:600}
+.seg{display:inline-flex;background:var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg button{appearance:none;border:0;background:none;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer;min-height:40px}
+.seg button[aria-checked="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
+.seg button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 .status strong{color:var(--new)}
 nav.tabs{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);margin-top:12px}
 .tabs .wrap{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
@@ -134,6 +140,13 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
         <p id="quem">Geek em Órbita · @geekemorbita</p>
       </div>
     </div>
+    <div class="para">
+      <span id="para-rotulo">Arte para:</span>
+      <div class="seg" role="radiogroup" aria-labelledby="para-rotulo" id="perfis">
+        <button type="button" role="radio" data-perfil="principal" aria-checked="true">Geek em Órbita</button>
+        <button type="button" role="radio" data-perfil="auto" aria-checked="false">Órbita News</button>
+      </div>
+    </div>
     <p class="status" id="status" aria-live="polite">Carregando as artes…</p>
   </div>
 </header>
@@ -187,7 +200,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   }
   const REPO = descobrirRepo();
   const RAW = `https://raw.githubusercontent.com/${REPO}/artes-dados/`;
-  const RELEASE = `https://github.com/${REPO}/releases/download/artes/`;
+  const RELEASES = `https://github.com/${REPO}/releases/download/`;
   const $ = (id) => document.getElementById(id);
 
   // ------------------------------------------------------------ preferências deste aparelho
@@ -199,6 +212,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   const ultimaVisita = guardado.ler("ultimaVisita", "");
   let mostrarPostados = guardado.ler("mostrarPostados", true);
   let abaAtual = guardado.ler("aba", "especial");
+  let perfilAtual = guardado.ler("perfil", "principal") === "auto" ? "auto" : "principal";
   let dados = null;
   let novas = new Set();
 
@@ -217,7 +231,44 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   }
 
   const seguro = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : "");
+
+  // ------------------------------------------------------------ perfis (Geek em Órbita e a conta automática)
+  // Cada arte sai em duas versões: a do perfil principal (release "artes") e a da conta das
+  // postagens automáticas (release "artes-auto"). A escolha no topo troca arte, logo, @ e hashtag.
+  const PADRAO = {
+    principal: { nome: "Geek em Órbita", arroba: "@geekemorbita", logo: "logo.png", hashtag: "#geekemorbita", release: "artes", campo: "arquivo" },
+    auto: { nome: "Órbita News", arroba: "@orbitanewsbr", logo: "logo-auto.png", hashtag: "#orbitanewsbr", release: "artes-auto", campo: "arquivoAuto" },
+  };
+  function perfilDe(id) {
+    const vindo = (dados && dados.perfis && dados.perfis[id]) || {};
+    const base = { ...PADRAO[id] };
+    if (id === "principal" && dados && dados.perfil) Object.assign(base, { nome: dados.perfil.nome || base.nome, arroba: dados.perfil.arroba || base.arroba });
+    for (const k of Object.keys(base)) if (typeof vindo[k] === "string" && vindo[k]) base[k] = vindo[k];
+    return base;
+  }
   const nomeArquivo = (s) => String(s || "").replace(/[^\w.-]/g, "");
+  function arteUrl(item) {
+    const p = perfilDe(perfilAtual);
+    const arquivo = item[p.campo] || "";
+    if (arquivo) return RELEASES + encodeURIComponent(p.release) + "/" + encodeURIComponent(nomeArquivo(arquivo));
+    return RELEASES + "artes/" + encodeURIComponent(nomeArquivo(item.arquivo));   // versão do outro perfil ainda não saiu
+  }
+  function legendaDe(item) {
+    const texto = String(item.legenda || "");
+    const de = perfilDe("principal").hashtag, para = perfilDe(perfilAtual).hashtag;
+    const i = texto.lastIndexOf(de);
+    return de === para || i < 0 ? texto : texto.slice(0, i) + para + texto.slice(i + de.length);
+  }
+  function mostrarPerfil() {
+    const p = perfilDe(perfilAtual);
+    $("quem").textContent = `${p.nome} · ${p.arroba}`;
+    $("logo").onerror = () => { $("logo").onerror = null; $("logo").src = perfilAtual === "principal" ? "../instagram-artes/logo.webp" : "../instagram-artes/logo-orbita-news.png"; };
+    $("logo").src = RAW + p.logo;
+    document.querySelectorAll("#perfis button").forEach((b) => {
+      b.setAttribute("aria-checked", String(b.dataset.perfil === perfilAtual));
+      b.textContent = perfilDe(b.dataset.perfil).nome;
+    });
+  }
 
   // ------------------------------------------------------------ datas
   const fmtDia = new Intl.DateTimeFormat("pt-BR", { weekday: "short", day: "numeric", month: "short", timeZone: "America/Sao_Paulo" });
@@ -250,10 +301,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     const itens = Array.isArray(dados.itens) ? dados.itens : [];
     dados.itens = itens.filter((i) => i && typeof i.id === "string" && typeof i.arquivo === "string");
     novas = new Set(ultimaVisita ? dados.itens.filter((i) => String(i.criadoEm) > ultimaVisita).map((i) => i.id) : []);
-    const perfil = dados.perfil || {};
-    if (perfil.nome || perfil.arroba) $("quem").textContent = [perfil.nome, perfil.arroba].filter(Boolean).join(" · ");
-    $("logo").src = RAW + "logo.png";
-    $("logo").onerror = () => { $("logo").onerror = null; $("logo").src = "../instagram-artes/logo.webp"; };
+    mostrarPerfil();
     const quando = dados.atualizado ? new Date(dados.atualizado) : null;
     const partes = [];
     if (quando && !isNaN(quando)) partes.push(`Atualizado ${rotuloDia(quando).toLowerCase()} às ${fmtHora.format(quando)}`);
@@ -333,7 +381,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   }
 
   function cartao(item) {
-    const url = RELEASE + encodeURIComponent(item.arquivo);
+    const url = arteUrl(item);
     const banner = guardado.ler("banner." + item.id, "") || item.banner || item.titulo;
     const editado = !!guardado.ler("banner." + item.id, "");
     const card = el("article", { class: "card" + (postados.has(item.id) ? " postado" : "") });
@@ -348,7 +396,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     const meta = el("p", { class: "meta" }, `${item.fonte || "Fonte"} · ${isNaN(quando) ? "" : haQuanto(quando)}`);
     const fonte = seguro(item.url);
     if (fonte) meta.append(" · ", el("a", { href: fonte, target: "_blank", rel: "noopener noreferrer", text: "matéria" }));
-    const leg = el("details", { class: "leg" }, el("summary", { text: "Ver legenda" }), el("pre", { text: item.legenda || "" }));
+    const leg = el("details", { class: "leg" }, el("summary", { text: "Ver legenda" }), el("pre", { text: legendaDe(item) }));
     const check = el("label", { class: "check" },
       el("input", { type: "checkbox", checked: postados.has(item.id), onchange: (e) => {
         if (e.target.checked) postados.add(item.id); else postados.delete(item.id);
@@ -357,30 +405,40 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
       } }), "Já postei");
     const acoes = el("div", { class: "acoes" },
       el("a", { class: "btn prim", href: url, text: editado ? "Baixar original" : "Baixar arte" }),
-      el("button", { class: "btn", type: "button", text: "Copiar legenda", onclick: () => copiar(item.legenda || "") }),
+      el("button", { class: "btn", type: "button", text: "Copiar legenda", onclick: () => copiar(legendaDe(item)) }),
       el("button", { class: "btn full", type: "button", text: editado ? "Editar banner (editado)" : "Editar banner", onclick: () => abrirEditor(item) }));
     card.append(thumb, el("div", { class: "body" }, chips, el("h3", { text: banner }), meta, leg, check, acoes));
     return card;
   }
 
+  function cartaoPerfil(id, titulo, release, explica) {
+    const p = perfilDe(id);
+    const img = el("img", { src: RAW + p.logo, alt: "Logo de " + p.nome });
+    img.onerror = () => { img.onerror = null; img.src = id === "principal" ? "../instagram-artes/logo.webp" : "../instagram-artes/logo-orbita-news.png"; };
+    return [
+      el("h2", { class: "dia", text: titulo }),
+      el("div", { class: "card" },
+        el("div", { class: "quem" }, img, el("div", {}, el("strong", { text: p.nome }), el("div", { class: "meta", text: p.arroba }))),
+        el("p", { text: explica }),
+        el("div", { class: "linha" },
+          el("a", { class: "btn prim", href: `https://github.com/${REPO}/releases/edit/${release}`, target: "_blank", rel: "noopener", text: "Trocar logo e @" })))];
+  }
+
   function painelPerfil() {
-    const p = (dados && dados.perfil) || {};
-    const img = el("img", { src: RAW + "logo.png", alt: "Logo atual" });
-    img.onerror = () => { img.onerror = null; img.src = "../instagram-artes/logo.webp"; };
     const comIa = dados ? dados.itens.filter((i) => i.ia).length : 0;
     return el("section", { class: "perfil" },
-      el("h2", { class: "dia", text: "Perfil das artes" }),
+      ...cartaoPerfil("principal", "Perfil principal", "perfil",
+        "As artes que você escolhe e posta à mão. O nome, o @ e o logo vêm da release “perfil” do repositório."),
+      ...cartaoPerfil("auto", "Conta das postagens automáticas", "perfil-automatico",
+        "Cada arte também sai numa versão com este perfil (escolha “Arte para” no topo). Os dados vêm da release “perfil-automatico”."),
+      el("h2", { class: "dia", text: "Como trocar o logo ou o @" }),
       el("div", { class: "card" },
-        el("div", { class: "quem" }, img, el("div", {},
-          el("strong", { text: p.nome || "Geek em Órbita" }), el("div", { class: "meta", text: p.arroba || "@geekemorbita" }))),
-        el("p", { text: "O nome, o @ e o logo da faixa branca das artes vêm da release “perfil” do repositório. Para trocar:" }),
         el("ol", {},
-          el("li", { text: "Toque em “Trocar logo e @” (abre o GitHub; entre na sua conta)." }),
+          el("li", { text: "Toque em “Trocar logo e @” do perfil (abre o GitHub; entre na sua conta)." }),
           el("li", { text: "Mude as linhas “nome:” e “arroba:”." }),
           el("li", { text: "Para trocar o logo, arraste a imagem nova para “Attach binaries” (de preferência quadrada)." }),
           el("li", { text: "Toque em “Update release”. Em alguns minutos as artes novas já saem com o perfil novo." })),
         el("div", { class: "linha" },
-          el("a", { class: "btn prim", href: `https://github.com/${REPO}/releases/edit/perfil`, target: "_blank", rel: "noopener", text: "Trocar logo e @" }),
           el("a", { class: "btn", href: `https://github.com/${REPO}/actions/workflows/artes-instagram.yml`, target: "_blank", rel: "noopener", text: "Gerar artes agora" }))),
       el("h2", { class: "dia", text: "Legendas" }),
       el("div", { class: "card" },
@@ -389,6 +447,11 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
           : "As legendas estão saindo do modelo pronto (título, resumo, pergunta, créditos e 5 hashtags). Para o robô escrever legendas completas e sugerir títulos de banner, falta ligar a IA com uma chave do Gemini ou da Anthropic: veja o passo a passo." }),
         el("a", { class: "btn", href: `https://github.com/${REPO}/tree/main/instagram-artes#legenda-com-ia`, target: "_blank", rel: "noopener", text: "Como ligar a IA" })));
   }
+
+  document.querySelectorAll("#perfis button").forEach((b) => b.addEventListener("click", () => {
+    perfilAtual = b.dataset.perfil; guardado.gravar("perfil", perfilAtual); mostrarPerfil(); render();
+  }));
+  mostrarPerfil();
 
   document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
     abaAtual = t.dataset.aba; guardado.gravar("aba", abaAtual); render(); scrollTo({ top: 0 });
@@ -473,8 +536,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     ctx.restore();
   }
   function desenhar(titulo) {
-    const perfil = (dados && dados.perfil) || {};
-    const nome = perfil.nome || "Geek em Órbita", arroba = perfil.arroba || "@geekemorbita";
+    const { nome, arroba } = perfilDe(perfilAtual);
     const L = layoutTitulo(titulo);
     ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
     ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
@@ -522,7 +584,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     $("editor").showModal();
     aviso("Carregando a foto…");
     try { await document.fonts.load("700 56px Inter"); await document.fonts.load("400 35px Inter"); } catch { /* usa a fonte do sistema */ }
-    try { edLogo = await imagem(RAW + "logo.png"); } catch { edLogo = null; }
+    try { edLogo = await imagem(RAW + perfilDe(perfilAtual).logo); } catch { edLogo = null; }
     if (!item.foto) { aviso("Esta arte é de antes do editor e não tem a foto guardada. Use o Estúdio para refazer."); redesenhar(); return; }
     try { edFoto = await imagem(RAW + item.foto.split("/").map(encodeURIComponent).join("/")); aviso(""); }
     catch { aviso("Não deu para carregar a foto desta arte. Tente de novo em instantes."); }
@@ -538,10 +600,10 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
 
   $("ed-texto").addEventListener("input", () => { clearTimeout(edTimer); edTimer = setTimeout(() => { salvarTexto(); redesenhar(); }, 120); });
   $("ed-original").addEventListener("click", () => { if (!edItem) return; $("ed-texto").value = edItem.banner || edItem.titulo || ""; salvarTexto(); redesenhar(); });
-  $("ed-copiar").addEventListener("click", () => edItem && copiar(edItem.legenda || ""));
+  $("ed-copiar").addEventListener("click", () => edItem && copiar(legendaDe(edItem)));
   $("ed-fechar").addEventListener("click", () => $("editor").close());
   $("editor").addEventListener("close", () => { edItem = null; render(); });
-  function nomeEditado() { return nomeArquivo(edItem.arquivo).replace(/\.jpg$/i, "") + "-editada.jpg"; }
+  function nomeEditado() { return nomeArquivo(edItem.arquivo).replace(/\.jpg$/i, "") + (perfilAtual === "auto" ? "-auto" : "") + "-editada.jpg"; }
   function comBlob(fn) {
     if (!edFoto) { toast("Espere a foto carregar"); return; }
     if (edBlob) return fn(edBlob);
