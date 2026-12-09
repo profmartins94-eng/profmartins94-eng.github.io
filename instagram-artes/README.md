@@ -58,6 +58,11 @@ conversa: ela fica guardada nos segredos do repositório.
    até 10 por rodada (`MAX_LEGENDAS_IA`). No Gemini, o robô espera uns segundos entre um pedido e
    outro para caber no limite por minuto.
 
+Se o Gemini estiver lotado ("high demand"), o robô espera e tenta de novo; se continuar, usa
+outro modelo do Gemini (`gemini-2.5-flash`, depois `gemini-flash-lite-latest`). As artes das
+últimas 48 horas que ficaram com a legenda do modelo pronto ganham a da IA nas rodadas
+seguintes; o banner delas não muda, e os títulos da IA aparecem como sugestões no editor.
+
 Com as duas chaves, vale a da Anthropic. Os modelos padrão são `gemini-flash-latest` (o Flash
 mais novo do Google) e `claude-opus-5-5`. Para trocar, crie a variável `MODELO_LEGENDA` em
 *Settings* > *Secrets and variables* > *Actions* > *Variables* (por exemplo, `gemini-2.5-pro`); um

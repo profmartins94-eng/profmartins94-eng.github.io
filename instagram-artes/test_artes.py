@@ -252,13 +252,18 @@ class Gemini(unittest.TestCase):
             if isinstance(r, Exception):
                 raise r
             return RespostaFalsa(r)
-        return g.RedatorGemini("CHAVE-SECRETA", abrir=abrir, dormir=lambda s: None, **extra), pedidos
+        extra.setdefault("dormir", lambda s: None)
+        return g.RedatorGemini("CHAVE-SECRETA", abrir=abrir, **extra), pedidos
 
-    def erro_http(self, codigo):
+    def erro_http(self, codigo, mensagem="This model is currently experiencing high demand."):
         import io
         import urllib.error
-        corpo = io.BytesIO(json.dumps({"error": {"message": "cota esgotada"}}).encode())
+        corpo = io.BytesIO(json.dumps({"error": {"message": mensagem}}).encode())
         return urllib.error.HTTPError("https://exemplo", codigo, "erro", {}, corpo)
+
+    @staticmethod
+    def modelo_de(req):
+        return req.full_url.split("/models/")[1].split(":")[0]
 
     def test_legenda_do_gemini_com_creditos_e_cinco_hashtags(self):
         redator, pedidos = self.redator([self.resposta])
@@ -279,17 +284,53 @@ class Gemini(unittest.TestCase):
         self.assertEqual(esquema["properties"]["hashtags"]["items"]["type"], "STRING")
         self.assertNotIn("additionalProperties", json.dumps(esquema))
 
-    def test_cota_ou_chave_invalida_desliga_a_ia_na_rodada(self):
-        for codigo in (429, 403, 400):
-            redator, pedidos = self.redator([self.erro_http(codigo), self.resposta])
+    def test_chave_recusada_desliga_a_ia_na_rodada(self):
+        for erro in (self.erro_http(403, "Permission denied"), self.erro_http(400, "API key not valid. Please pass a valid API key.")):
+            redator, pedidos = self.redator([erro, self.resposta])
             self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil))
             self.assertIsNone(redator.escrever(artigo(2), {}, self.perfil))
-            self.assertEqual(len(pedidos), 1, codigo)                # não insiste depois do erro
+            self.assertEqual(len(pedidos), 1)                        # não insiste com chave recusada
+            self.assertFalse(redator.ativo)
 
-    def test_instabilidade_pula_so_aquela_noticia(self):
-        redator, pedidos = self.redator([self.erro_http(503), self.resposta])
+    def test_modelo_lotado_espera_e_tenta_de_novo(self):
+        esperas = []
+        redator, pedidos = self.redator([self.erro_http(503), self.resposta], dormir=esperas.append)
+        self.assertIsNotNone(redator.escrever(artigo(1), {}, self.perfil))   # o 503 de "high demand" não perde a legenda
+        self.assertEqual([self.modelo_de(r) for r in pedidos], [g.MODELO_GEMINI] * 2)
+        self.assertIn(g.ESPERAS_GEMINI[0], esperas)
+
+    def test_modelo_sem_cota_ou_inexistente_passa_para_o_reserva(self):
+        for codigo in (429, 404):
+            redator, pedidos = self.redator([self.erro_http(codigo), self.resposta, self.resposta])
+            self.assertIsNotNone(redator.escrever(artigo(1), {}, self.perfil))
+            self.assertIsNotNone(redator.escrever(artigo(2), {}, self.perfil))
+            self.assertEqual([self.modelo_de(r) for r in pedidos],
+                             [g.MODELO_GEMINI, g.MODELOS_GEMINI_RESERVA[0], g.MODELOS_GEMINI_RESERVA[0]], codigo)
+
+    def test_tudo_lotado_pula_so_aquela_noticia(self):
+        tentativas = (1 + len(g.ESPERAS_GEMINI)) * (1 + len(g.MODELOS_GEMINI_RESERVA))
+        redator, pedidos = self.redator([self.erro_http(503)] * tentativas + [self.resposta])
         self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil))
+        self.assertEqual(len(pedidos), tentativas)
+        self.assertTrue(redator.ativo)                               # a próxima notícia tenta de novo
         self.assertIsNotNone(redator.escrever(artigo(2), {}, self.perfil))
+
+    def test_sem_cota_em_nenhum_modelo_desliga_a_ia(self):
+        n = 1 + len(g.MODELOS_GEMINI_RESERVA)
+        redator, pedidos = self.redator([self.erro_http(429, "quota")] * n + [self.resposta])
+        self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil))
+        self.assertIsNone(redator.escrever(artigo(2), {}, self.perfil))
+        self.assertEqual(len(pedidos), n)
+        self.assertFalse(redator.ativo)
+
+    def test_prazo_de_ia_por_rodada(self):
+        agora = [0.0]
+        redator, pedidos = self.redator([self.resposta, self.resposta], relogio=lambda: agora[0], prazo=60)
+        self.assertIsNotNone(redator.escrever(artigo(1), {}, self.perfil))
+        agora[0] = 61
+        self.assertIsNone(redator.escrever(artigo(2), {}, self.perfil))
+        self.assertEqual(len(pedidos), 1)
+        self.assertFalse(redator.ativo)
 
     def test_resposta_bloqueada_ou_cortada_cai_no_modelo_pronto(self):
         for resposta in ({"promptFeedback": {"blockReason": "SAFETY"}},
@@ -500,6 +541,24 @@ class Desenho(unittest.TestCase):
             self.assertEqual(item["banner"], "Frank Miller, criador de Sin City, morre aos 69 anos")
             self.assertEqual(item["sugestoes"][0], "Morre Frank Miller aos 69 anos")   # a manchete fica como opção
             self.assertIn("Adeus, Frank Miller", item["sugestoes"])
+
+    def test_sobra_de_ia_refaz_legendas_recentes_sem_mudar_o_banner(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.rodar(tmp, [artigo(1, title="Morre Frank Miller aos 69 anos", tags=["luto"])], t0 - dt.timedelta(hours=60))
+            self.rodar(tmp, [artigo(2, title="Batman ganha trailer")], t0 - dt.timedelta(hours=2))
+            antes = {i["id"]: i for i in json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))["itens"]}
+            fake = FakeIA()
+            r = self.rodar(tmp, [], t0, redator=g.Redator(fake))
+            depois = {i["id"]: i for i in r["itens"]}
+            recente, velha = depois[artigo(2)["id"]], depois[artigo(1)["id"]]
+            self.assertTrue(recente["ia"])
+            self.assertNotEqual(recente["legenda"], antes[artigo(2)["id"]]["legenda"])
+            self.assertEqual(recente["banner"], antes[artigo(2)["id"]]["banner"])       # a arte já desenhada não muda
+            self.assertEqual(recente["sugestoes"][0], "Frank Miller, criador de Sin City, morre aos 69 anos")
+            self.assertFalse(velha["ia"])                                               # mais de 48 h: fica como está
+            self.assertEqual(len(fake.pedidos), 1)
+            self.assertIn("Batman ganha trailer", fake.pedidos[0]["messages"][0]["content"])
 
     def test_sem_ia_o_banner_e_a_manchete_limpa(self):
         t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)

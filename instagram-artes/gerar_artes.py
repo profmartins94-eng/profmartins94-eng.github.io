@@ -73,11 +73,17 @@ ABAS = {"especial": "Marvel, DC e Harry Potter", "outras": "Mais notícias"}
 MODELO_PADRAO = "claude-opus-5-5"
 ESFORCO_PADRAO = "low"
 MAX_LEGENDAS_IA = 10        # por rodada: cada notícia só ganha legenda da IA uma vez
+HORAS_PARA_MELHORAR = 48    # artes mais novas que isso, sem legenda da IA, ganham uma quando sobra IA
 BETA_FALLBACK = "server-side-fallback-2026-07-01"
 # Gemini (Google), se o repositório tiver a chave GEMINI_API_KEY em vez da ANTHROPIC_API_KEY.
 MODELO_GEMINI = "gemini-flash-latest"   # apelido que o Google aponta para o Flash mais novo
 URL_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
 PAUSA_GEMINI = 7.0                      # segundos entre pedidos: o plano gratuito aceita poucos por minuto
+# Quando o modelo principal está lotado ("high demand") ou sem cota, tenta estes, nesta ordem.
+MODELOS_GEMINI_RESERVA = ["gemini-2.5-flash", "gemini-flash-lite-latest"]
+ESPERAS_GEMINI = [10.0, 25.0]           # segundos antes de tentar de novo o mesmo modelo lotado
+TEMPO_PEDIDO_GEMINI = 60                # segundos por pedido
+PRAZO_IA = 10 * 60                      # tempo máximo de IA por rodada (o workflow tem 30 minutos)
 
 # ---------------------------------------------------------------- o que é a cara da página
 
@@ -645,15 +651,59 @@ def esquema_gemini(esquema: dict) -> dict:
 class RedatorGemini(Redator):
     """O mesmo redator, falando com o Gemini (Google) pela API REST. Usa só a biblioteca padrão.
 
-    A chave vai no cabeçalho, nunca no endereço, para não aparecer em log.
+    A chave vai no cabeçalho, nunca no endereço, para não aparecer em log. Modelo lotado ou fora do
+    ar: espera e tenta de novo, depois passa para um modelo reserva. Chave recusada: desliga a IA
+    na rodada. Tudo dentro de um prazo, para a IA nunca segurar o robô.
     """
     nome = "Gemini"
 
     def __init__(self, chave: str, modelo: str = MODELO_GEMINI, limite: int = MAX_LEGENDAS_IA,
-                 abrir=urllib.request.urlopen, pausa: float = PAUSA_GEMINI, dormir=time.sleep):
+                 abrir=urllib.request.urlopen, pausa: float = PAUSA_GEMINI, dormir=time.sleep,
+                 relogio=time.monotonic, reservas=None, esperas=None, prazo: float = PRAZO_IA):
         super().__init__(None, modelo=modelo, limite=limite)
-        self._chave, self._abrir, self._pausa, self._dormir = chave, abrir, pausa, dormir
+        self._chave, self._abrir, self._pausa, self._dormir, self._relogio = chave, abrir, pausa, dormir, relogio
+        reservas = MODELOS_GEMINI_RESERVA if reservas is None else reservas
+        self._modelos = [modelo] + [m for m in reservas if m != modelo]
+        self._esperas = list(ESPERAS_GEMINI if esperas is None else esperas)
+        self._fim = relogio() + prazo
         self._ultimo = None
+
+    def _sem_tempo(self) -> bool:
+        if self._relogio() < self._fim:
+            return False
+        if self.ativo:
+            print("legenda sem IA (Gemini): acabou o tempo de IA desta rodada", file=sys.stderr)
+        self.ativo = False
+        return True
+
+    def _chamar(self, modelo: str, corpo: dict):
+        """Um pedido. Devolve (situação, dados ou mensagem): ok, lotado, modelo, chave ou erro."""
+        if self._ultimo is not None:   # espaça os pedidos para não estourar o limite por minuto
+            espera = self._pausa - (self._relogio() - self._ultimo)
+            if espera > 0:
+                self._dormir(espera)
+        url = URL_GEMINI.format(modelo=urllib.parse.quote(modelo, safe="-._"))
+        req = urllib.request.Request(url, data=json.dumps(corpo).encode("utf-8"), method="POST",
+                                     headers={"Content-Type": "application/json", "x-goog-api-key": self._chave})
+        try:
+            with self._abrir(req, timeout=TEMPO_PEDIDO_GEMINI) as resp:
+                return "ok", json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as erro:
+            try:
+                mensagem = str(json.loads(erro.read().decode("utf-8")).get("error", {}).get("message", ""))
+            except Exception:
+                mensagem = ""
+            print(f"legenda sem IA (Gemini {modelo}): HTTP {erro.code} {mensagem[:160]}", file=sys.stderr)
+            if erro.code in (401, 403) or (erro.code == 400 and "api key" in mensagem.lower()):
+                return "chave", mensagem
+            if erro.code in (400, 404, 429):
+                return "modelo", mensagem     # modelo que não existe, não aceita o pedido ou sem cota
+            return "lotado", mensagem          # 500, 503 ("high demand"), 504
+        except Exception as erro:              # tempo esgotado ou conexão caída: tenta de novo
+            print(f"legenda sem IA (Gemini {modelo}): {type(erro).__name__}: {str(erro)[:160]}", file=sys.stderr)
+            return "lotado", str(erro)
+        finally:
+            self._ultimo = self._relogio()
 
     def _gerar(self, sistema: str, usuario: str) -> str | None:
         corpo = {
@@ -661,30 +711,29 @@ class RedatorGemini(Redator):
             "contents": [{"role": "user", "parts": [{"text": usuario}]}],
             "generationConfig": {"responseMimeType": "application/json", "responseSchema": esquema_gemini(ESQUEMA_IA)},
         }
-        if self._ultimo is not None:   # espaça os pedidos para não estourar o limite por minuto
-            espera = self._pausa - (time.monotonic() - self._ultimo)
-            if espera > 0:
-                self._dormir(espera)
-        url = URL_GEMINI.format(modelo=urllib.parse.quote(self.modelo, safe="-._"))
-        req = urllib.request.Request(url, data=json.dumps(corpo).encode("utf-8"), method="POST",
-                                     headers={"Content-Type": "application/json", "x-goog-api-key": self._chave})
-        try:
-            with self._abrir(req, timeout=120) as resp:
-                dados = json.loads(resp.read().decode("utf-8"))
-        except urllib.error.HTTPError as erro:
-            if erro.code in (400, 401, 403, 404, 429):
-                self.ativo = False   # chave, modelo ou cota do dia: as próximas também falhariam nesta rodada
-            try:
-                mensagem = json.loads(erro.read().decode("utf-8")).get("error", {}).get("message", "")
-            except Exception:
-                mensagem = ""
-            print(f"legenda sem IA (Gemini): HTTP {erro.code} {mensagem[:200]}", file=sys.stderr)
-            return None
-        except Exception as erro:
-            print(f"legenda sem IA (Gemini): {type(erro).__name__}: {str(erro)[:200]}", file=sys.stderr)
-            return None
-        finally:
-            self._ultimo = time.monotonic()
+        for modelo in list(self._modelos):
+            for espera in [0.0] + self._esperas:
+                if self._sem_tempo():
+                    return None
+                if espera:
+                    self._dormir(espera)
+                situacao, dados = self._chamar(modelo, corpo)
+                if situacao == "ok":
+                    return self._texto(dados)
+                if situacao == "chave":
+                    self.ativo = False    # chave recusada: as próximas também falhariam nesta rodada
+                    return None
+                if situacao == "modelo":
+                    self._modelos.remove(modelo)   # não tenta mais este modelo nesta rodada
+                    break
+            # lotado em todas as tentativas: passa para o próximo modelo (este continua valendo)
+        if not self._modelos:
+            self.ativo = False
+            print("legenda sem IA (Gemini): nenhum modelo aceitou nesta rodada", file=sys.stderr)
+        return None
+
+    @staticmethod
+    def _texto(dados: dict) -> str | None:
         candidatos = dados.get("candidates") or []
         if not candidatos:
             motivo = (dados.get("promptFeedback") or {}).get("blockReason") or "sem resposta"
@@ -1003,6 +1052,13 @@ def notas_da_release(itens: list[dict], atualizado: str, repo: str = "", limite:
     return "\n".join(linhas) + "\n"
 
 
+def artigo_do_item(item: dict) -> dict:
+    """Notícia remontada a partir de uma arte do histórico (para refazer a legenda)."""
+    tags = [t for t, nome in NOMES_TAG.items() if nome in (item.get("selos") or [])]
+    return {"id": item.get("id"), "title": item.get("titulo") or "", "excerpt": "", "sourceName": item.get("fonte") or "",
+            "sourceUrl": item.get("url") or "", "category": item.get("categoria") or "", "tags": tags}
+
+
 def nome_do_arquivo(artigo: dict, agora: dt.datetime) -> str:
     sufixo = re.sub(r"[^0-9a-f]", "", str(artigo.get("id") or ""))[-6:] or "000000"
     return f"{agora.astimezone(FUSO_BR):%Y%m%d}-{slug(str(artigo.get('title') or ''), 5)}-{sufixo}.jpg"
@@ -1065,6 +1121,25 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
             "ia": bool(ia),
         })
         print(f"ok: {arquivo}{' (legenda da IA)' if ia else ''}")
+
+    # Sobrou IA nesta rodada? Refaz com ela a legenda das artes recentes que ficaram com o modelo
+    # pronto (por exemplo, quando o Gemini estava lotado). O banner já desenhado não muda: os
+    # títulos da IA viram sugestões no editor da página.
+    if redator:
+        recentes = agora - dt.timedelta(hours=HORAS_PARA_MELHORAR)
+        for item in sorted((i for i in itens if not i.get("ia") and (_data(i.get("criadoEm")) or agora) >= recentes),
+                           key=lambda i: i.get("pontos") or 0, reverse=True):
+            if not redator.ativo or redator.restantes <= 0:
+                break
+            artigo = artigo_do_item(item)
+            contexto = ler(str(item.get("url") or "")) if ler else {}
+            ia = redator.escrever(artigo, contexto, perfil, item.get("selos") or [])
+            if not ia:
+                continue
+            item["legenda"], item["ia"] = ia["legenda"], True
+            item["sugestoes"] = [t for t in dict.fromkeys([ia["titulo"], *ia["alternativas"], *(item.get("sugestoes") or [])])
+                                 if t and t != item.get("banner")][:4]
+            print(f"legenda refeita com IA: {item['arquivo']}")
 
     todos = criados + itens
     todos.sort(key=lambda i: (str(i.get("criadoEm") or ""), i.get("pontos") or 0), reverse=True)
