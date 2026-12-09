@@ -81,8 +81,9 @@ causa dela.
 Depois de cada rodada, o robô posta sozinho na **@orbitanewsbr** as artes novas, na versão
 Órbita News, com a legenda terminando em `#orbitanewsbr`. Não passa por conferência.
 
-- Limites em `postagem.json`: até 3 por rodada (`por_rodada`), 25 a cada 24 horas
-  (`por_dia`) e só artes feitas nas últimas 8 horas (`horas_max`). Primeiro vão as da rodada
+- Limites em `postagem.json`: até 9 por rodada (`por_rodada`), 100 a cada 24 horas
+  (`por_dia`, o máximo que a Meta aceita nesta conta), 3 minutos entre um post e outro da mesma
+  rodada (`intervalo_minutos`) e só artes feitas nas últimas 8 horas (`horas_max`). Primeiro vão as da rodada
   mais nova, com legenda da IA e mais pontos. Para pausar, troque `"ligado": true` por `false`.
 - Usa o token do usuário do sistema "robo-orbita" (Meta), guardado no segredo
   `INSTAGRAM_TOKEN`. Ele não vence. Sem o segredo, nada é postado.
