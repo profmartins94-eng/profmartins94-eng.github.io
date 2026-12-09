@@ -90,8 +90,8 @@ jobs:
               fi
             else
               echo "Criando a release $1 com o logo e o @ padrão."
-              cp "$3" "$2/logo-$(basename "$3")"
-              gh release create "$1" "$2/logo-$(basename "$3")" --title "$5" --notes-file "$4" --latest=false
+              cp "$3" "$2/$(basename "$3")"
+              gh release create "$1" "$2/$(basename "$3")" --title "$5" --notes-file "$4" --latest=false
               cp "$4" "$2/perfil.md"
             fi
             echo "$1:"; grep -iE '^(nome|arroba):' "$2/perfil.md" || true
