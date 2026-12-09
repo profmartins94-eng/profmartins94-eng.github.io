@@ -74,6 +74,12 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - O cron roda **toda hora** e o job `verificar` só deixa atualizar quando a última
   atualização tem mais de 110 minutos. Isso compensa as rodadas que o GitHub pula.
   Não volte para um cron de 3 em 3 horas.
+- Mesmo assim, o GitHub pula a maior parte das rodadas agendadas: de 22/nov a 9/dez/2026 o cron
+  de hora em hora só disparou a cada 6 a 12 horas. Por isso existe o **Relógio do Radar**
+  (`.github/workflows/relogio-radar.yml`): ele confere a idade de `noticias/news.json` a cada
+  10 minutos e, passando de 115 minutos, chama o Radar Geek (o mesmo que o botão Run workflow).
+  Antes da vaga de 6 horas acabar, chama a si mesmo de novo. Não remova o relógio nem o cron
+  do radar (um é a reserva do outro).
 - Push feito por robô não dispara o GitHub Pages sozinho; por isso o workflow pede o
   build pela API. Conflito entre duas rodadas se resolve com `git pull --rebase -X theirs`
   (fica a página mais nova). Não remova esses passos.
