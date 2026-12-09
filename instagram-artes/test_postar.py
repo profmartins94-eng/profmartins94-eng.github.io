@@ -1,0 +1,195 @@
+"""Testes da postagem automática na conta Órbita News (sem falar com a Meta de verdade).
+
+Rode da raiz do repositório:  python3 -m unittest discover -s instagram-artes -p 'test_*.py'
+"""
+import datetime as dt
+import io
+import json
+import sys
+import tempfile
+import unittest
+import urllib.error
+import urllib.parse
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import postar_instagram as pi  # noqa: E402
+
+try:
+    from PIL import Image
+    pi.ga._fonte_arquivo("Bold")
+    TEM_PILLOW = True
+except Exception:
+    TEM_PILLOW = False
+
+AGORA = dt.datetime(2026, 12, 9, 15, tzinfo=dt.timezone.utc)
+CONFIG = {"ligado": True, "pagina": "111", "instagram": "999", "por_rodada": 3, "por_dia": 25, "horas_max": 8}
+
+
+def item(n, horas_atras=1, **extra):
+    base = {"id": f"radar-{n:016x}", "arquivo": f"a{n}.jpg", "arquivoAuto": f"a{n}-auto.jpg", "foto": f"fotos/a{n}.jpg",
+            "titulo": f"Notícia {n}", "banner": f"Banner {n}", "pontos": n, "ia": False,
+            "criadoEm": (AGORA - dt.timedelta(hours=horas_atras)).isoformat().replace("+00:00", "Z"),
+            "legenda": f"Legenda {n}\n\n#marvel #mcu #cinema #filmes #geekemorbita"}
+    base.update(extra)
+    return base
+
+
+class Resposta:
+    def __init__(self, dados):
+        self.dados = json.dumps(dados).encode()
+
+    def read(self):
+        return self.dados
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        return False
+
+
+class MetaFalsa:
+    """Responde como a Graph API e guarda cada pedido."""
+
+    def __init__(self, erros=None, estados=("FINISHED",)):
+        self.pedidos, self.erros, self.estados = [], dict(erros or {}), list(estados)
+        self.n = 0
+
+    def __call__(self, req, timeout=None):
+        url = urllib.parse.urlsplit(req.full_url)
+        corpo = dict(urllib.parse.parse_qsl(req.data.decode())) if req.data else dict(urllib.parse.parse_qsl(url.query))
+        self.pedidos.append((req.get_method(), url.path, corpo, req.get_header("Authorization"), req.full_url))
+        for trecho, (codigo, erro) in list(self.erros.items()):
+            if trecho in url.path:
+                raise urllib.error.HTTPError(req.full_url, codigo, "erro", {}, io.BytesIO(json.dumps({"error": erro}).encode()))
+        if "content_publishing_limit" in url.path:
+            return Resposta({"data": [{"quota_usage": 2, "config": {"quota_total": 50}}]})
+        if url.path.endswith("/media"):
+            self.n += 1
+            return Resposta({"id": f"cont{self.n}"})
+        if url.path.endswith("/media_publish"):
+            return Resposta({"id": "m" + corpo["creation_id"]})
+        if "/cont" in url.path:
+            return Resposta({"status_code": self.estados.pop(0) if len(self.estados) > 1 else self.estados[0]})
+        if "/mcont" in url.path:
+            return Resposta({"permalink": "https://www.instagram.com/p/xyz/"})
+        if url.path.endswith("/me"):
+            return Resposta({"id": "1", "name": "robo-orbita"})
+        if url.path.endswith("/111"):
+            return Resposta({"name": "Órbita News", "instagram_business_account": {"id": "999", "username": "orbitanewsbr"}})
+        return Resposta({})
+
+
+class Escolha(unittest.TestCase):
+    def test_novas_e_nao_postadas_com_ia_e_pontos_na_frente(self):
+        itens = [item(1), item(2, ia=True), item(3), item(4, horas_atras=20), item(5)]
+        postados = [{"id": item(5)["id"], "quando": "2026-12-09T10:00:00Z"}]
+        escolhidas = pi.escolher(itens, postados, AGORA, CONFIG)
+        self.assertEqual([i["arquivo"] for i in escolhidas], ["a2.jpg", "a3.jpg", "a1.jpg"])   # a4 é velha, a5 já foi
+
+    def test_respeita_limite_por_rodada_e_por_dia(self):
+        itens = [item(n) for n in range(1, 10)]
+        self.assertEqual(len(pi.escolher(itens, [], AGORA, CONFIG)), 3)
+        quase = [{"id": f"x{n}", "quando": "2026-12-09T12:00:00Z"} for n in range(24)]
+        self.assertEqual(len(pi.escolher(itens, quase, AGORA, CONFIG)), 1)
+        cheio = quase + [{"id": "y", "quando": "2026-12-09T12:00:00Z"}]
+        self.assertEqual(pi.escolher(itens, cheio, AGORA, CONFIG), [])
+        ontem = [{"id": f"z{n}", "quando": "2026-12-08T10:00:00Z"} for n in range(30)]
+        self.assertEqual(len(pi.escolher(itens, ontem, AGORA, CONFIG)), 3)         # o que passou de 24 h não conta
+
+    def test_sem_versao_da_conta_automatica_nao_entra(self):
+        self.assertEqual(pi.escolher([item(1, arquivoAuto=""), item(2, foto="")], [], AGORA, CONFIG), [])
+
+    def test_desligado_nao_prepara_nada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "artes.json").write_text(json.dumps({"itens": [item(1)]}), encoding="utf-8")
+            fila = pi.preparar(Path(tmp) / "artes.json", Path(tmp) / "saida", config=dict(CONFIG, ligado=False), agora=AGORA)
+            self.assertEqual(fila, [])
+
+
+class Publicacao(unittest.TestCase):
+    def fila(self, tmp, n=2):
+        pasta = Path(tmp) / "dados"
+        (pasta / "postar").mkdir(parents=True)
+        fila = []
+        for i in range(1, n + 1):
+            (pasta / "postar" / f"a{i}-auto.jpg").write_bytes(b"jpg")
+            fila.append({"id": f"radar-{i}", "arquivo": f"a{i}-auto.jpg", "titulo": f"Notícia {i}", "legenda": f"Legenda {i} #orbitanewsbr"})
+        (Path(tmp) / "saida").mkdir()
+        (Path(tmp) / "saida" / "postar.json").write_text(json.dumps(fila), encoding="utf-8")
+        return pasta / "artes.json"
+
+    def test_cria_espera_publica_e_anota(self):
+        meta = MetaFalsa(estados=["IN_PROGRESS", "FINISHED"])
+        with tempfile.TemporaryDirectory() as tmp:
+            historico = self.fila(tmp)
+            feitos = pi.publicar(pi.Meta("TOKEN-SECRETO", abrir=meta, dormir=lambda s: None), historico,
+                                 Path(tmp) / "saida", "dono/repo", CONFIG, AGORA)
+            self.assertEqual([f["media"] for f in feitos], ["mcont1", "mcont2"])
+            self.assertEqual(feitos[0]["link"], "https://www.instagram.com/p/xyz/")
+            criar = [p for p in meta.pedidos if p[1].endswith("/999/media")][0]
+            self.assertEqual(criar[2]["image_url"], "https://raw.githubusercontent.com/dono/repo/artes-dados/postar/a1-auto.jpg")
+            self.assertEqual(criar[2]["caption"], "Legenda 1 #orbitanewsbr")
+            for metodo, _, _, cabecalho, url in meta.pedidos:
+                self.assertEqual(cabecalho, "Bearer TOKEN-SECRETO")       # o token vai só no cabeçalho
+                self.assertNotIn("TOKEN-SECRETO", url)
+            registro = json.loads((historico.parent / "postados.json").read_text(encoding="utf-8"))
+            self.assertEqual([r["id"] for r in registro], ["radar-1", "radar-2"])
+            self.assertEqual(list((historico.parent / "postar").glob("*.jpg")), [])   # imagens já postadas saem
+
+    def test_token_invalido_para_a_rodada(self):
+        meta = MetaFalsa(erros={"/media": (400, {"message": "Invalid OAuth access token", "code": 190})})
+        with tempfile.TemporaryDirectory() as tmp:
+            historico = self.fila(tmp, 3)
+            feitos = pi.publicar(pi.Meta("T", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida", "d/r", CONFIG, AGORA)
+            self.assertEqual(feitos, [])
+            self.assertEqual(len(meta.pedidos), 1)                         # não tenta as outras
+
+    def test_erro_de_uma_imagem_nao_para_as_outras(self):
+        meta = MetaFalsa(estados=["ERROR", "FINISHED"])
+        with tempfile.TemporaryDirectory() as tmp:
+            historico = self.fila(tmp, 2)
+            feitos = pi.publicar(pi.Meta("T", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida", "d/r", CONFIG, AGORA)
+            self.assertEqual([f["id"] for f in feitos], ["radar-2"])
+
+    def test_registro_guarda_so_duas_semanas(self):
+        meta = MetaFalsa()
+        with tempfile.TemporaryDirectory() as tmp:
+            historico = self.fila(tmp, 1)
+            (historico.parent / "postados.json").write_text(json.dumps([
+                {"id": "velho", "quando": "2026-11-01T10:00:00Z"}, {"id": "recente", "quando": "2026-12-08T10:00:00Z"}]))
+            pi.publicar(pi.Meta("T", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida", "d/r", CONFIG, AGORA)
+            ids = [r["id"] for r in json.loads((historico.parent / "postados.json").read_text())]
+            self.assertEqual(ids, ["recente", "radar-1"])
+
+    def test_conferir_mostra_a_conta_e_o_limite(self):
+        r = pi.conferir(pi.Meta("T", abrir=MetaFalsa()), CONFIG)
+        self.assertEqual((r["instagram"], r["instagram_id"], r["limite_24h"]), ("orbitanewsbr", "999", 50))
+
+    def test_sem_token_nao_posta(self):
+        import os
+        from unittest import mock
+        with mock.patch.dict(os.environ, {"INSTAGRAM_TOKEN": ""}):
+            self.assertEqual(pi.main(["publicar"]), 0)
+
+
+@unittest.skipUnless(TEM_PILLOW, "precisa do Pillow e da fonte Inter")
+class Preparo(unittest.TestCase):
+    def test_desenha_a_arte_da_conta_automatica_e_troca_a_hashtag(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            pasta = Path(tmp) / "dados"
+            (pasta / "fotos").mkdir(parents=True)
+            Image.new("RGB", (1600, 900), (20, 60, 120)).save(pasta / "fotos" / "a1.jpg")
+            (pasta / "artes.json").write_text(json.dumps({
+                "perfis": {"principal": {"arroba": "@geekemorbita"}}, "itens": [item(1)]}), encoding="utf-8")
+            fila = pi.preparar(pasta / "artes.json", Path(tmp) / "saida", None, CONFIG, AGORA)
+            self.assertEqual(len(fila), 1)
+            self.assertTrue(fila[0]["legenda"].endswith("#filmes #orbitanewsbr"))
+            im = Image.open(pasta / "postar" / "a1-auto.jpg")
+            self.assertEqual(im.size, (1080, 1350))
+            self.assertEqual(json.loads((Path(tmp) / "saida" / "postar.json").read_text())[0]["arquivo"], "a1-auto.jpg")
+
+
+if __name__ == "__main__":
+    unittest.main()

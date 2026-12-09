@@ -20,6 +20,12 @@ name: Artes para o Instagram
 
 on:
   workflow_dispatch:
+    inputs:
+      postagem:
+        description: "Conta automática: postar, só conferir o token ou não postar nesta rodada"
+        type: choice
+        options: [postar, conferir, nao]
+        default: postar
   workflow_run:
     workflows: ["Radar Geek"]
     types: [completed]
@@ -157,3 +163,36 @@ jobs:
           done < saida/na-release-auto.txt
           gh release edit artes --notes-file saida/LEIA.md --latest=false
           echo "Pronto: https://github.com/$REPO/releases/tag/artes"
+
+      # Conta das postagens automáticas (Órbita News): posta sozinha as artes novas desta
+      # rodada, nos limites de instagram-artes/postagem.json. Sem o segredo INSTAGRAM_TOKEN, não
+      # posta nada. Se a Meta recusar, o resto do robô (artes e página) segue normal.
+      - name: Postar na conta automática
+        continue-on-error: true
+        env:
+          INSTAGRAM_TOKEN: ${{ secrets.INSTAGRAM_TOKEN }}
+          MODO: ${{ github.event.inputs.postagem || 'postar' }}
+        run: |
+          if [ -z "$INSTAGRAM_TOKEN" ]; then echo "Sem o segredo INSTAGRAM_TOKEN: nada é postado."; exit 0; fi
+          case "$MODO" in
+            nao) echo "Postagem desligada nesta rodada."; exit 0;;
+            conferir) python instagram-artes/postar_instagram.py conferir; exit $?;;
+          esac
+          if [ "${{ github.ref }}" != "refs/heads/main" ] && [ "${{ github.event_name }}" != "workflow_dispatch" ]; then
+            echo "Só o main posta sozinho."; exit 0
+          fi
+          enviar_dados() {
+            git -C dados add -A
+            if ! git -C dados diff --cached --quiet 2>/dev/null; then
+              export GIT_AUTHOR_NAME="github-actions[bot]" GIT_COMMITTER_NAME="github-actions[bot]"
+              export GIT_AUTHOR_EMAIL="41898282+github-actions[bot]@users.noreply.github.com" GIT_COMMITTER_EMAIL="$GIT_AUTHOR_EMAIL"
+              commit=$(git -C dados commit-tree "$(git -C dados write-tree)" -m "Postagem automática: $(date -u +%Y-%m-%dT%H:%MZ)")
+              git -C dados push -q --force origin "$commit:refs/heads/artes-dados"
+            fi
+          }
+          python instagram-artes/postar_instagram.py preparar --historico dados/artes.json --perfil-auto perfil-auto --saida saida
+          if [ "$(python -c "import json; print(len(json.load(open('saida/postar.json'))))")" = "0" ]; then exit 0; fi
+          enviar_dados          # a imagem precisa estar num endereço público antes de a Meta buscar
+          sleep 5
+          python instagram-artes/postar_instagram.py publicar --historico dados/artes.json --saida saida --repo "$REPO"
+          enviar_dados          # grava postados.json e tira as imagens já postadas
