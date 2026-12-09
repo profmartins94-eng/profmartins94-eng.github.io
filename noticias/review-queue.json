@@ -1,7 +1,636 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T18:50:03.430431Z",
+  "updatedAt": "2026-12-09T20:45:26.611069Z",
   "articles": [
+    {
+      "id": "radar-e685a497353d78ca",
+      "title": "Crítica do filme: Jogos Vorazes: Nascer do Sol na Colheita",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Comics Bulletin. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:41:16Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Comics Bulletin",
+      "sourceUrl": "https://comicsbulletin.com/movie-review-the-hunger-games-sunrise-on-the-reaping",
+      "image": "",
+      "alt": "Imagem publicada por Comics Bulletin",
+      "imageCredit": "Imagem: Comics Bulletin",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Movie Review: The Hunger Games: Sunrise on the Reaping",
+      "tags": [
+        "analise",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-4f4dca5de3bcebb6",
+      "title": "Galeria de Cosplay NYCC 2026 | Parte 1",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Temple of Geek. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:39:54Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Temple of Geek",
+      "sourceUrl": "https://templeofgeek.com/nycc-2026-cosplay-gallery-part-1",
+      "image": "",
+      "alt": "Imagem publicada por Temple of Geek",
+      "imageCredit": "Imagem: Temple of Geek",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "NYCC 2026 Cosplay Gallery | Part 1",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f361a5dca7d7f8a4",
+      "title": "Manga 'Yancha Gal no Anjou-san' Gets Anime Adaptation",
+      "excerpt": "O X oficial de Mangaka Yuuichi Katou anunciou na quinta-feira que uma adaptação em anime do mangá Yancha Gal no Anjou-san (Anjo the Mischievous Gal) está em produção.",
+      "body": [
+        "Confira a cobertura completa em MyAnimeList. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:38:43Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "MyAnimeList",
+      "sourceUrl": "https://myanimelist.net/news/75038780?_location=rss",
+      "image": "",
+      "alt": "Imagem publicada por MyAnimeList",
+      "imageCredit": "Imagem: MyAnimeList",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Manga 'Yancha Gal no Anjou-san' Gets Anime Adaptation",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "international-or-unverified-source"
+    },
+    {
+      "id": "radar-b0479a2fb542476c",
+      "title": "5 anos após o fracasso do filme, a última promoção de Vingadores: Doomsday dá aos fãs dos Eternos esperança de seu retorno",
+      "excerpt": "Uma capa musical anunciada para Avengers: Doomsday fez os fãs pensarem que a Marvel Studios lembrou que Eternals existia.",
+      "body": [
+        "Confira a cobertura completa em The Direct. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:32:58Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "The Direct",
+      "sourceUrl": "https://thedirect.com/article/avengers-doomsday-eternals-hope-return",
+      "image": "https://images.thedirect.com/media/article_full/eternals_avengers_doomsday.jpg",
+      "alt": "Imagem publicada por The Direct",
+      "imageCredit": "Imagem: The Direct",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "5 Years After Their Movie Failed, Avengers: Doomsday’s Latest Promo Gives Eternals Fans Hope For Their Return",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-4a7b8caafcad6fd7",
+      "title": "Marvel revela a primeira olhada em ‘Angela’ # 1 e a próxima aparição do Homem-Aranha",
+      "excerpt": "Wes Craig e Pere Pérez desencadeiam uma invasão demoníaca na cidade de Nova York em fevereiro.",
+      "body": [
+        "Confira a cobertura completa em AIPT. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:32:18Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "AIPT",
+      "sourceUrl": "https://aiptcomics.com/2026/12/09/marvel-reveals-first-look-angela-1",
+      "image": "https://aiptcomics.com/wp-content/uploads/2026/12/ANGELA2027002_Cover-1.jpg",
+      "alt": "Imagem publicada por AIPT",
+      "imageCredit": "Imagem: AIPT",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Marvel reveals first look at ‘Angela’ #1 and Spider-Man’s upcoming guest appearance",
+      "tags": [
+        "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-7b1e6e7e7793c447",
+      "title": "Harry Potter Star explica por que o personagem mais odiado da franquia é realmente hilário",
+      "excerpt": "O próximo programa de TV de Harry Potter aproximará os fãs dos personagens que tiveram tempo de tela limitado nos filmes originais.",
+      "body": [
+        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:31:11Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "SuperHeroHype",
+      "sourceUrl": "https://www.superherohype.com/tv/714153-daniel-rigby-vernon-dursley-harry-potter-series",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/9_d7eef2.jpg?w=1024",
+      "alt": "Imagem publicada por SuperHeroHype",
+      "imageCredit": "Imagem: SuperHeroHype",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Harry Potter Star Explains Why Franchise’s Most Hated Character Is Actually Hilarious",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-fec43af9a7ae4337",
+      "title": "Parece que Spryo está indo para o The Game Awards",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em GamingTrend. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T20:31:06Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GamingTrend",
+      "sourceUrl": "https://gamingtrend.com/news/sure-looks-like-spryo-is-heading-to-the-game-awards",
+      "image": "",
+      "alt": "Imagem publicada por GamingTrend",
+      "imageCredit": "Imagem: GamingTrend",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Sure looks like Spryo is heading to The Game Awards",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-b10497f6b258db3c",
+      "title": "Amado desenvolvedor indie faz acordo com o diabo do videogame para manter as luzes acesas",
+      "excerpt": "Há coisas piores do que trazer seus personagens para Fortnite como forma de permanecer vivo",
+      "body": [
+        "Confira a cobertura completa em Kotaku. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T20:30:56Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Kotaku",
+      "sourceUrl": "https://kotaku.com/beloved-indie-dev-makes-deal-with-the-video-game-devil-to-keep-the-lights-on-2001006693",
+      "image": "https://kotaku.com/app/uploads/2026/12/pinkyfortnite.jpg",
+      "alt": "Imagem publicada por Kotaku",
+      "imageCredit": "Imagem: Kotaku",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Beloved Indie Dev Makes Deal With The Video Game Devil To Keep The Lights On",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-cc0af7905b73ddb1",
+      "title": "John Wick encontra os meninos em lançamento inspirado na década de 1990, disponível hoje",
+      "excerpt": "Uma nova homenagem à ação dos anos 90 traz de volta um icônico personagem anti-herói que já fazia as acrobacias de John Wick muito antes de Keanu Reeves.",
+      "body": [
+        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:30:19Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Screen Rant",
+      "sourceUrl": "https://screenrant.com/hitman-john-wick-meets-the-boys-release-dc",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/keanu-reeves-john-wick-looks-shocked-indoors.jpg",
+      "alt": "Imagem publicada por Screen Rant",
+      "imageCredit": "Imagem: Screen Rant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "John Wick Meets The Boys In Action-Heavy 1990s-Inspired Release Available Today",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f9fa734601ded0eb",
+      "title": "Joe Russo fala sobre os detalhes por trás da dedicação de AVENGERS: DOOMSDAY to the Late, Great Patrick Stewart",
+      "excerpt": "Espera-se que Vingadores: Dia do Juízo Final seja um filme épico que reunirá super-heróis do passado e do presente para um confronto diferente de todos que já vimos antes.",
+      "body": [
+        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:29:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GeekTyrant",
+      "sourceUrl": "https://geektyrant.com/news/joe-russo-talks-about-the-details-behind-dedicating-avengers-doomsday-to-the-late-great-patrick-stewart",
+      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/a03d7811-500b-41df-a6a5-e3a0eacd0ab6/Screenshot+%281638%29.png?format=1000w",
+      "alt": "Imagem publicada por GeekTyrant",
+      "imageCredit": "Imagem: GeekTyrant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Joe Russo Talks About the Details Behind Dedicating AVENGERS: DOOMSDAY to the Late, Great Patrick Stewart",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f444fc8193292cf1",
+      "title": "Vingadores: Dia do Juízo Final pode fazer os fãs da Marvel repensarem Thunderbolts, assim como outra sequência do MCU",
+      "excerpt": "Quando Thunderbolts* foi anunciado, alguns fãs se perguntaram por que o MCU estava dedicando seus recursos a um grupo de personagens secundários.",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:29:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/movies/feature/avengers-doomsday-could-make-marvel-fans-rethink-thunderbolts-just-like-another-mcu-sequel",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2025/09/Ava-Starr-Robert-Reynolds-Yelena-Belova-and-John-Walker-in-Thunderbolts.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday Could Make Marvel Fans Rethink Thunderbolts, Just Like Another MCU Sequel",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-877736cec8369957",
+      "title": "Por que o remake de KOTOR pode ser a maior revelação no The Game Awards",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Only Comic Universe. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T20:23:04Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Only Comic Universe",
+      "sourceUrl": "https://www.onlycomicuniverse.com/why-i-hope-kotor-remake-appears-at-the-game-awards-2026",
+      "image": "",
+      "alt": "Imagem publicada por Only Comic Universe",
+      "imageCredit": "Imagem: Only Comic Universe",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Why the KOTOR Remake Could Be the Biggest Reveal at The Game Awards",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-71d333d23d17c753",
+      "title": "‘Duna: Parte Três’ é estrelado por Robert Pattinson, Zendaya e Timothée Chalamet apimentando a estreia em Londres",
+      "excerpt": "Denis Villeneuve, Jason Momoa, Florence Pugh, Rebecca Ferguson, Charlotte Rampling, Anya Taylor-Joy e Javier Bardem também estiveram presentes para a conclusão épica da trilogia ‘Duna’.",
+      "body": [
+        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:22:27Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "The Hollywood Reporter",
+      "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/dune-3-robert-pattinson-zendaya-timothee-chalamet-in-london-1236772800",
+      "image": "",
+      "alt": "Imagem publicada por The Hollywood Reporter",
+      "imageCredit": "Imagem: The Hollywood Reporter",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Dune: Part Three’ Stars Robert Pattinson, Zendaya, Timothée Chalamet Spice Up London Premiere",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-78ac05c2dfd8b322",
+      "title": "Kevin Feige credita oficialmente o criador de ‘VisionQuest’ pelo retorno surpresa de Scarlet Witch",
+      "excerpt": "Kevin Feige revela como Vingadores: Doomsday influenciou o retorno surpresa do VisionQuest de Scarlet Witch e o criador dos créditos, Terry Matalas.",
+      "body": [
+        "Confira a cobertura completa em Collider. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:20:35Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Collider",
+      "sourceUrl": "https://collider.com/avengers-doomsday-scarlet-witch-visionquest-return-kevin-feige",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/scarlet-witch.jpg",
+      "alt": "Imagem publicada por Collider",
+      "imageCredit": "Imagem: Collider",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Kevin Feige Officially Credits ‘VisionQuest’ Creator for Scarlet Witch’s Surprise Comeback",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-019a087e031332be",
+      "title": "The Walking Dead: Aftermath oficialmente traz de volta Morgan Jones",
+      "excerpt": "Morgan Jones está de volta em The Walking Dead: Aftermath graças a um novo anúncio de atualização.",
+      "body": [
+        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:00:19Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Screen Rant",
+      "sourceUrl": "https://screenrant.com/walking-dead-aftermath-morgan-jones-return",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/walking-dead-morgan-jones-closeup.jpg",
+      "alt": "Imagem publicada por Screen Rant",
+      "imageCredit": "Imagem: Screen Rant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Walking Dead: Aftermath Officially Brings Back Morgan Jones",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-4111a90356545401",
+      "title": "A Marvel pede que você não estrague Vingadores: Dia do Juízo Final",
+      "excerpt": "Outro vilão dos quadrinhos “exige” seu silêncio",
+      "body": [
+        "Confira a cobertura completa em Kotaku. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:00:04Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Kotaku",
+      "sourceUrl": "https://kotaku.com/avengers-doomsday-spoilers-leaks-marvel-statement-2001006706",
+      "image": "https://kotaku.com/app/uploads/2026/08/doomsday-1280x720.jpg",
+      "alt": "Imagem publicada por Kotaku",
+      "imageCredit": "Imagem: Kotaku",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Marvel Asks You To Pretty Please Not Spoil Avengers: Doomsday",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-5a27eacbc3d47560",
+      "title": "Echoes of Aincrad obtém Mito do Sword Art Online Progressive",
+      "excerpt": "O personagem dos filmes progressivos de Sword Art Online, Mito, será adicionado como DLC em Echoes of Aincrad no final deste mês.",
+      "body": [
+        "Confira a cobertura completa em Siliconera. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:00:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Siliconera",
+      "sourceUrl": "https://www.siliconera.com/echoes-of-aincrad-gets-mito-from-sword-art-online-progressive",
+      "image": "",
+      "alt": "Imagem publicada por Siliconera",
+      "imageCredit": "Imagem: Siliconera",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Echoes of Aincrad Gets Mito From Sword Art Online Progressive",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-6765cc5adc756592",
+      "title": "J-Novel Club para trazer um último chefe selvagem apareceu! Mangá e mais para impressão em julho de 2027",
+      "excerpt": "Um romance leve e três mangás darão o salto do digital",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:00:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Crunchyroll News",
+      "sourceUrl": "https://crunchyroll.com/news/latest/2026/12/9/j-novel-club-print-titles-july-2027",
+      "image": "https://a.storyblok.com/f/178900/960x540/942bcbae6b/a-wild-last-boss-appeared.jpg",
+      "alt": "Imagem publicada por Crunchyroll News",
+      "imageCredit": "Imagem: Crunchyroll News",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "J-Novel Club to Bring A Wild Last Boss Appeared! Manga and More to Print in July 2027",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-3f55b82759d6de9e",
+      "title": "Diretora de Supergirl encontra novo projeto A24 para dirigir após filme DCU bombardeado nos cinemas",
+      "excerpt": "Craig Gillespie planejou seu próximo projeto de direção depois de Supergirl.",
+      "body": [
+        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T19:38:26Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "SuperHeroHype",
+      "sourceUrl": "https://www.superherohype.com/news/714118-supergirl-director-a24-project-direct-dcu-movie-bombed",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Supergirl-Director-Finds-New-A24-Project-to-Direct-After-DCU-Movie-Bombed-in-Theaters.jpg?w=1024",
+      "alt": "Imagem publicada por SuperHeroHype",
+      "imageCredit": "Imagem: SuperHeroHype",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Supergirl Director Finds New A24 Project to Direct After DCU Movie Bombed in Theaters",
+      "tags": [
+        "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-58036a94d761403e",
+      "title": "Star Wars: Starfighter listado no gráfico de previsões de bilheteria para 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Fantha Tracks. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:38:20Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Fantha Tracks",
+      "sourceUrl": "https://www.fanthatracks.com/news/film-music-tv/star-wars-starfighter-listed-on-2027-box-office-predictions-chart",
+      "image": "",
+      "alt": "Imagem publicada por Fantha Tracks",
+      "imageCredit": "Imagem: Fantha Tracks",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Star Wars: Starfighter listed on 2027 box office predictions chart",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-40954b0340db1bc5",
+      "title": "Frivolous No More: Criadores de quadrinhos recuperam a profundidade do meio antes da Hyderabad Comic Con",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Deccan Chronicle. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:31:17Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Deccan Chronicle",
+      "sourceUrl": "https://www.deccanchronicle.com/southern-states/telangana/frivolous-no-more-comic-creators-reclaim-the-mediums-depth-ahead-of-hyderabad-comic-con-2012478",
+      "image": "",
+      "alt": "Imagem publicada por Deccan Chronicle",
+      "imageCredit": "Imagem: Deccan Chronicle",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Frivolous No More: Comic Creators Reclaim The Medium’s Depth Ahead Of Hyderabad Comic Con",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-a9469a92561e8c54",
+      "title": "Timothée Chalamet assume um novo épico de ficção científica no trailer antes de 'Dune 3'",
+      "excerpt": "Após sua atuação final como Paul Atreides, o indicado ao Oscar embarcará em uma aventura de ficção científica muito diferente em 2027.",
+      "body": [
+        "Confira a cobertura completa em MovieWeb. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T19:25:35Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "MovieWeb",
+      "sourceUrl": "https://movieweb.com/not-alone-timothee-chalamet-full-trailer",
+      "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/12/timothee-chalamet-dune-3.jpg",
+      "alt": "Imagem publicada por MovieWeb",
+      "imageCredit": "Imagem: MovieWeb",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Timothée Chalamet Takes on a New Sci-Fi Epic in Trailer Ahead of 'Dune 3'",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-0e2a0913b24d06cc",
+      "title": "Robert Pattinson sobre Bond: 'Estou filmando o Batman, então ainda não parece real'",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em BBC. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T19:21:53Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "BBC",
+      "sourceUrl": "https://www.bbc.co.uk/news/videos/c98r78z3dx3po",
+      "image": "",
+      "alt": "Imagem publicada por BBC",
+      "imageCredit": "Imagem: BBC",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Robert Pattinson on Bond: 'I've been shooting Batman, so it doesn't feel real yet'",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-a4a0e8913a2b1ce6",
+      "title": "Sony adiciona Mass Effect Legendary Edition ao PlayStation Plus após encerramento da BioWare da EA",
+      "excerpt": "nulo",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T19:18:04Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/games/mass-effect/the-mass-effect-games-are-more-accessible-than-ever-as-sony-adds-the-rpg-trilogy-to-playstation-plus-after-eas-bioware-shutdown",
+      "image": "https://cdn.mos.cms.futurecdn.net/yGRE4BFeAMnmhfXJNKNrjb-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Sony adds Mass Effect Legendary Edition to PlayStation Plus after EA's BioWare shutdown",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d347e29a8fed6717",
+      "title": "O trailer de ‘Spaceballs: The New One’ reúne o elenco original Rick Moranis e Mel Brooks enquanto eles espetam a ficção científica moderna",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Yahoo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T19:12:48Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/entertainment/movies/article/spaceballs-the-new-one-trailer-reunites-original-cast-rick-moranis-and-mel-brooks-as-they-skewer-modern-sci-fi-191248026.html",
+      "image": "",
+      "alt": "Imagem publicada por Yahoo",
+      "imageCredit": "Imagem: Yahoo",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Spaceballs: The New One’ trailer reunites original cast Rick Moranis and Mel Brooks as they skewer modern sci-fi",
+      "tags": [
+        "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-183eaaa0cf73e5e4",
+      "title": "Todos os anúncios de jogos confirmados chegando ao The Game Awards 2026",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Beebom. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T18:54:45Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Beebom",
+      "sourceUrl": "https://beebom.com/the-game-awards-2026-confirmed-game-announcements",
+      "image": "",
+      "alt": "Imagem publicada por Beebom",
+      "imageCredit": "Imagem: Beebom",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "All Confirmed Game Announcements Coming to The Game Awards 2026",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
     {
       "id": "radar-582e4dcd9e3cca4f",
       "title": "Nickelodeon lança novo jogo Life-Sim ‘aconchegante’ com Bob Esponja, Garfield, Katara e muito mais (Gaming News Roundup)",
@@ -119,6 +748,31 @@
       "translated": true,
       "originalTitle": "James Gunn \"Somewhat Relieved\" to Be Ex-DC Studios Head: Corenswet",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-0a32cc90341eadb9",
+      "title": "SPACEBALLS: THE NEW ONE Trailer Parodia STAR WARS, DUNE e AVATAR",
+      "excerpt": "O incrível novo trailer de Spaceballs: The New One traz Rick Moranis de volta e parodia as sequências de Star Wars, Duna, Avatar, Stargate e Aliens.",
+      "body": [
+        "Confira a cobertura completa em Nerdist. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T18:40:39Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Nerdist",
+      "sourceUrl": "https://nerdist.com/article/spaceballs-the-new-one-trailer-rick-moranis-mel-brooks",
+      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/12/09073755/Spaceballs-The-New-One.jpg",
+      "alt": "Imagem publicada por Nerdist",
+      "imageCredit": "Imagem: Nerdist",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "SPACEBALLS: THE NEW ONE Trailer Parodies STAR WARS, DUNE, and AVATAR",
+      "tags": [
+        "furo"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -290,7 +944,7 @@
     {
       "id": "radar-6c03b80403ffb926",
       "title": "Wakanda encontra o Brooklyn com a nova figura do Homem-Aranha Marvel Legends",
-      "excerpt": "Hasbro traz o traje Vibranium inspirado em Wakandan, de Miles Morales, para Marvel Legends, adicionando ao seu crescente guarda-roupa do Homem-Aranha",
+      "excerpt": "Hasbro traz o traje Vibranium inspirado em Wakanda, de Miles Morales, para Marvel Legends, adicionando ao seu crescente guarda-roupa do Homem-Aranha",
       "body": [
         "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
       ],
@@ -483,6 +1137,29 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-dbfe24952086f3e7",
+      "title": "Estamos recebendo um jogo de terror Twin Peaks com gráficos PS1 inspirados em Resident Evil e Dino Crisis",
+      "excerpt": "nulo",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T17:58:01Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/games/horror/were-getting-a-twin-peaks-horror-game-with-ps1-graphics-inspired-by-resident-evil-and-dino-crisis-and-it-has-co-creator-mark-frosts-seal-of-approval",
+      "image": "https://cdn.mos.cms.futurecdn.net/FG62Tvjbzs5HZWEiDBDfpL-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "We're getting a Twin Peaks horror game with PS1 graphics inspired by Resident Evil and Dino Crisis",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-210e732f5666409f",
       "title": "Novo vídeo de Vingadores: Doomsday oferece a melhor visão do personagem mais subestimado do Quarteto Fantástico",
       "excerpt": "Novas imagens de Vingadores: Apocalypse oferecem uma visão detalhada de um querido membro do Quarteto Fantástico.",
@@ -503,6 +1180,31 @@
       "translated": true,
       "originalTitle": "New Avengers: Doomsday Video Offers Best Look Yet at Fantastic 4’s Most Underrated Character",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-e0da24afa39d81fa",
+      "title": "40 anos depois, 'Spaceballs 2' mira em 'Star Wars' e 'Dune' no primeiro trailer oficial",
+      "excerpt": "Rick Moranis está de volta como Dark Helmet após 30 anos no trailer de ‘Spaceballs: The New One’.",
+      "body": [
+        "Confira a cobertura completa em MovieWeb. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T17:54:11Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "MovieWeb",
+      "sourceUrl": "https://movieweb.com/spaceballs-the-new-one-trailer",
+      "image": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2025/09/rick-moranis-in-spaceballs.jpg",
+      "alt": "Imagem publicada por MovieWeb",
+      "imageCredit": "Imagem: MovieWeb",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "40 Years Later, 'Spaceballs 2' Takes Aim at 'Star Wars' & 'Dune' in First Official Trailer",
+      "tags": [
+        "furo"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -770,7 +1472,7 @@
     {
       "id": "radar-a57a1f553925d248",
       "title": "The Walking Dead: Teaser da última temporada de Daryl Dixon: The Road Not Taken",
-      "excerpt": "Marcado para 21 de fevereiro, aqui está um novo teaser da temporada final da AMC de The Walking Dead, estrelado por Norman Reedus e Melissa McBride: Daryl Dixon.",
+      "excerpt": "Marcado para 21 de fevereiro, aqui está um novo teaser da última temporada da AMC de The Walking Dead, estrelada por Norman Reedus e Melissa McBride: Daryl Dixon.",
       "body": [
         "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
       ],
@@ -780,7 +1482,7 @@
       "displayDate": "9 dez. 2026",
       "sourceName": "Bleeding Cool",
       "sourceUrl": "https://bleedingcool.com/tv/the-walking-dead-daryl-dixon-final-season-teaser-the-road-not-taken",
-      "image": "",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/The-Walking-Dead-Daryl-Dixon-Final-Seasons-Release-Date-Set-Show-Is-Ending-Soon.jpg?w=1024",
       "alt": "Imagem publicada por Bleeding Cool",
       "imageCredit": "Imagem: Bleeding Cool",
       "syndicated": true,
@@ -1220,6 +1922,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-fe14280ba1f99e62",
+      "title": "O Gliding Man é um dos maiores mistérios do GTA 6 e ninguém o resolveu ainda",
+      "excerpt": "O estado de Leonida em Grand Theft Auto 6 pode muito bem ser uma grande caixa de quebra-cabeças.",
+      "body": [
+        "Confira a cobertura completa em GameSpot. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T16:08:02Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GameSpot",
+      "sourceUrl": "https://www.gamespot.com/articles/gta-6-gliding-man-firewatch-towers-lummox-county",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-gliding-man-firewatch-towers-lummox-county-.jpg?w=300",
+      "alt": "Imagem publicada por GameSpot",
+      "imageCredit": "Imagem: GameSpot",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Gliding Man Is One Of GTA 6’s Biggest Mysteries, And No One’s Solved It Yet",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-27cf3966c82e218e",
       "title": "Carta de lançamento dos diretores de Vingadores: Doomsday para fãs de MCU com um grande pedido, leia aqui",
       "excerpt": "Os diretores de Vingadores: Doomsday têm um pedido especial para os fãs da Marvel em todo o mundo.",
@@ -1239,6 +1966,29 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Avengers: Doomsday Directors Release Letter to MCU Fans With One Big Request, Read It Here",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-60b765de0c0f4c0f",
+      "title": "David Corenswet do Superman revela por que James Gunn se sentiu ‘aliviado’ por deixar a posição DCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em ComingSoon.net. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T16:07:30Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "ComingSoon.net",
+      "sourceUrl": "https://www.comingsoon.net/movies/news/2241540-superman-david-corenswet-james-gunn-relieved-dcu-position",
+      "image": "",
+      "alt": "Imagem publicada por ComingSoon.net",
+      "imageCredit": "Imagem: ComingSoon.net",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Superman’s David Corenswet Reveals Why James Gunn Felt ‘Relieved’ to Leave DCU Position",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -1329,6 +2079,32 @@
       "image": "https://deadline.com/wp-content/uploads/2026/12/MBDWASI_FE005.jpg",
       "alt": "Imagem publicada por Deadline",
       "imageCredit": "Imagem: Deadline",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Hal Barwood Dies: ‘The Sugarland Express’ Writer, Lucasfilm Games Creator Was 86",
+      "tags": [
+        "luto",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-0c9cca03519c9276",
+      "title": "Hal Barwood morre: escritor de ‘The Sugarland Express’ e criador da Lucasfilm Games tinha 86 anos",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Yahoo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T16:03:22Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/hal-barwood-dies-sugarland-express-160322787.html",
+      "image": "",
+      "alt": "Imagem publicada por Yahoo",
+      "imageCredit": "Imagem: Yahoo",
       "syndicated": true,
       "meme": false,
       "translated": true,
@@ -2936,6 +3712,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-42265c04076132f6",
+      "title": "Spaceballs: The New One Trailer assa o despertar da força, duna e muito mais – ASSISTA AGORA",
+      "excerpt": "Atualização nº 3: Amazon MGM cedeu e lançou o trailer completo de Spaceballs: The New One, assista abaixo!",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T13:11:07Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/movies/news/spaceballs-the-new-one-trailer-roasts-the-force-awakens-dune-and-more",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/spaceballs-the-new-one.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Spaceballs: The New One Trailer Roasts The Force Awakens, Dune, And More – WATCH NOW",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-2013dfbe3af591d1",
       "title": "10 principais programas de TV que retornam oficialmente com novas temporadas em 2027",
       "excerpt": "2027 será um grande ano para a TV, com títulos como Wednesday retornando com novos episódios e finais de Strange New Worlds e TLoU.",
@@ -3514,6 +4315,31 @@
       "tags": [
         "evento",
         "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-323bedf7fe17c20b",
+      "title": "Revisão de 'Grand Theft Auto VI': 3 semanas depois, este é o melhor jogo de todos os tempos",
+      "excerpt": "Grand Theft Auto 6 parece revolucionário em muitos aspectos e faz jus ao hype por ser um dos videogames mais impressionantes de todos os tempos.",
+      "body": [
+        "Confira a cobertura completa em Collider. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T11:45:36Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Collider",
+      "sourceUrl": "https://collider.com/grand-theft-auto-6-review",
+      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/gta-6-poster-crop.jpg",
+      "alt": "Imagem publicada por Collider",
+      "imageCredit": "Imagem: Collider",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "'Grand Theft Auto VI' Review: 3 Weeks Later, This Is the Greatest Game of All Time",
+      "tags": [
+        "analise"
       ],
       "reviewReason": "automatic-translation"
     },
@@ -4243,6 +5069,29 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-778230302c7cec83",
+      "title": "‘Doom Demands Your Silence’: Irmãos Russo pedem aos fãs que não estraguem Vingadores: Dia do Juízo Final",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Cosmic Book News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T08:17:56Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Cosmic Book News",
+      "sourceUrl": "https://cosmicbook.news/doom-demands-your-silence",
+      "image": "",
+      "alt": "Imagem publicada por Cosmic Book News",
+      "imageCredit": "Imagem: Cosmic Book News",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Doom Demands Your Silence’: Russo Brothers Ask Fans Not To Spoil Avengers: Doomsday",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-b082e836ebc5ef1e",
       "title": "Injustice 3 pode ter surgido antes do Game Awards",
       "excerpt": "",
@@ -4687,7 +5536,9 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Avengers: Doomsday’s Robert Downey Jr. Reveals if Any AI Was Used to Make Doctor Doom’s Costume",
-      "tags": [],
+      "tags": [
+        "escalacao"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -5007,7 +5858,7 @@
     },
     {
       "id": "radar-7a3872ee4e1a80ec",
-      "title": "Primeiras reações do Juízo Final dos Vingadores: os fãs chamam 16 minutos de filmagem de ‘insanos’",
+      "title": "Primeiras reações do Juízo Final dos Vingadores: os fãs chamam 16 minutos de filmagem de 'insanos'",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em Brandsynario. A matéria original reúne os detalhes desta atualização."
@@ -5103,7 +5954,7 @@
     },
     {
       "id": "radar-8e0cbec61c6a6edd",
-      "title": "NOVO TRAILER TOMB RAIDER LEGACY OF ATLANTIS SERÁ ESTREADO NO GAME AWARDS 2026",
+      "title": "NOVO TRAILER TOMB RAIDER LEGACY OF ATLANTIS ESTÁ NO GAME AWARDS 2026",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em TombRaiderChronicles. A matéria original reúne os detalhes desta atualização."
@@ -5200,6 +6051,32 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-c852d8f3e180e1b7",
+      "title": "Dia dos Desenvolvedores: The Game Awards 2026 Showcase – Tudo Revelado",
+      "excerpt": "Antes do The Game Awards, o Day of the Devs realizou outro showcase para destacar alguns dos jogos indie mais bonitos que chegarão ao PC e consoles.",
+      "body": [
+        "Confira a cobertura completa em GameSpot. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T03:23:41Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "GameSpot",
+      "sourceUrl": "https://www.gamespot.com/articles/day-of-the-devs-the-game-awards-2026-showcase-everything-revealed",
+      "image": "https://www.gamespot.com/wp-content/uploads/2026/12/DOTD26_TGAs_Key-Art.png?w=300",
+      "alt": "Imagem publicada por GameSpot",
+      "imageCredit": "Imagem: GameSpot",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Day of the Devs: The Game Awards 2026 Showcase – Everything Revealed",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-b5961a09259e3b37",
       "title": "Hunter Schafer se apresentará no The Game Awards 2026, com transmissão no Disney+",
       "excerpt": "",
@@ -5273,6 +6150,31 @@
       "originalTitle": "Report: James Gunn Blocked Matt Reeves From Using Certain DC Characters — and Wanted Robert Pattinson for Superman Projects",
       "tags": [],
       "reviewReason": "international-or-unverified-source"
+    },
+    {
+      "id": "radar-6fbb18cc495d76d4",
+      "title": "Previsões do Game Awards 2026: GTA 6 no PC, Divinity e um novo trailer de Warlock estão na minha lista dos 10 melhores",
+      "excerpt": "Jasmine é redatora sênior da GamesRadar +.",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T02:45:44Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions",
+      "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
     },
     {
       "id": "radar-5051bceaadb79730",
@@ -5681,7 +6583,7 @@
     },
     {
       "id": "radar-05f4e79e0f1c00b4",
-      "title": "As tensões de James Gunn com Matt Reeves sobre os personagens do Batman de Robert Pattinson e os personagens de Gotham da DC sugeridos pelo novo relatório",
+      "title": "As tensões de James Gunn com Matt Reeves sobre o Batman de Robert Pattinson e os personagens de Gotham da DC sugeridos por novo relatório",
       "excerpt": "Pode ter havido uma razão mais pessoal pela qual a saga Batman de Matt Reeves foi mantida fora do DCU.",
       "body": [
         "Confira a cobertura completa em The Direct. A matéria original reúne os detalhes desta atualização."
@@ -5870,6 +6772,29 @@
       "tags": [
         "escalacao"
       ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f411d1c23025d569",
+      "title": "James Gunn supostamente queria que o Batman de Robert Pattinson aparecesse em “certos projetos do Superman”",
+      "excerpt": "nulo",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-08T23:43:54Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/entertainment/dc-movies/james-gunn-reportedly-wanted-robert-pattinsons-batman-to-appear-in-certain-superman-projects-before-he-left-dc-studios",
+      "image": "https://cdn.mos.cms.futurecdn.net/Ay9LcTEJFUXjAh5MJhixpQ-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "James Gunn reportedly wanted Robert Pattinson's Batman to appear in \"certain Superman projects\"",
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -6147,6 +7072,54 @@
       "reviewReason": "international-or-unverified-source"
     },
     {
+      "id": "radar-5ad48e99ed99be53",
+      "title": "Ghost of Tsushima: Legends Anime revela teaser trailer, novo membro do elenco",
+      "excerpt": "Kappei Yamaguchi se junta ao elenco do anime de 2028",
+      "body": [
+        "Confira a cobertura completa em Anime News Network. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-08T21:00:00Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "Anime News Network",
+      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-08/ghost-of-tsushima-legends-anime-reveals-teaser-trailer-new-cast-member/.244584",
+      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/12/08111751/Ghost-of-Tsushima-Legends-.jpg",
+      "alt": "Imagem publicada por Anime News Network",
+      "imageCredit": "Imagem: Anime News Network",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-37dadaa24217b4c5",
+      "title": "As cinco melhores histórias de quadrinhos de Frank Miller de todos os tempos, classificadas",
+      "excerpt": "Não se pode exagerar a influência do falecido Frank Miller no cenário dos quadrinhos.",
+      "body": [
+        "Confira a cobertura completa em SlashFilm. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-08T20:58:03Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "SlashFilm",
+      "sourceUrl": "https://www.slashfilm.com/2340157/frank-miller-best-comic-book-stories-ranked",
+      "image": "https://www.slashfilm.com/img/gallery/5-best-frank-miller-comic-book-stories-of-all-time-ranked/l-intro-1796763318.jpg",
+      "alt": "Imagem publicada por SlashFilm",
+      "imageCredit": "Imagem: SlashFilm",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "5 Best Frank Miller Comic Book Stories Of All Time, Ranked",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-08a33527facaa339",
       "title": "Trailer do Homem-Aranha além do Aranhaverso bate recorde de visão global",
       "excerpt": "Homem-Aranha: Além do Verso-Aranha já teve um grande começo, pois quebrou um recorde histórico da Marvel antes de seu lançamento em 2027.",
@@ -6166,6 +7139,31 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Spider-Man Beyond The Spider-Verse Trailer Sets Global View Record",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-251caf98fc623b90",
+      "title": "‘Star Wars’ anuncia primeira parceria com ‘Magic: The Gathering’ em 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Star Wars News Net. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-08T20:45:58Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "Star Wars News Net",
+      "sourceUrl": "https://www.starwarsnewsnet.com/2026/12/star-wars-announces-first-partnership-with-magic-the-gathering-coming-in-2027.html",
+      "image": "",
+      "alt": "Imagem publicada por Star Wars News Net",
+      "imageCredit": "Imagem: Star Wars News Net",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Star Wars’ Announces First Partnership With ‘Magic: The Gathering’ Coming In 2027",
       "tags": [
         "furo"
       ],
@@ -6882,31 +7880,6 @@
       "tags": [
         "evento",
         "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-6fbb18cc495d76d4",
-      "title": "Previsões do Game Awards 2026: GTA 6 no PC, Divinity e um novo trailer de Warlock estão na minha lista dos 10 melhores",
-      "excerpt": "Jasmine é redatora sênior da GamesRadar +.",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-08T19:00:00Z",
-      "displayDate": "8 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/games/events-conferences/game-awards-2026-predictions",
-      "image": "https://cdn.mos.cms.futurecdn.net/LYy5s8t5ZGbsasdySVPchD-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Game Awards 2026 predictions: GTA 6 on PC, Divinity, and a new Warlock trailer make my top 10 shortlist",
-      "tags": [
-        "escalacao"
       ],
       "reviewReason": "automatic-translation"
     },
@@ -11154,983 +12127,6 @@
       "tags": [
         "evento",
         "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-37e0e173a3aa6b79",
-      "title": "Resident Evil Veronica confirma presença no The Game Awards 2026",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Foro3D. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T21:05:43Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Foro3D",
-      "sourceUrl": "https://foro3d.com/en/2026/diciembre/resident-evil-veronica-confirma-su-presencia-en-the-game-awards-2026.html",
-      "image": "",
-      "alt": "Imagem publicada por Foro3D",
-      "imageCredit": "Imagem: Foro3D",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Resident Evil Veronica confirms its presence at The Game Awards 2026",
-      "tags": [
-        "evento"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-c4fa6ee3aa6eaeeb",
-      "title": "O retorno de SpaceGodzilla no novo filme de King Kong é a maior provocação antes do trailer",
-      "excerpt": "O próximo filme de King Kong finalmente pôs fim à espera de 30 anos dos fãs pelo retorno de SpaceGodzilla.",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T21:03:55Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/movies/712994-godzilla-x-kong-supernova-spacegodzilla-speculation-teaser-trailer",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Deepesh-personal-1200-_-675-2026-12-08T021436.577.png?w=1024",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "SpaceGodzilla’s Return in New King Kong Movie Gets It’s Biggest Tease Yet Ahead of Trailer",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-cec3aa793f37968f",
-      "title": "Novo filme da Shonen Jump dá vida a três histórias surpresa em 2027 – Assistir ao trailer",
-      "excerpt": "2027 parece ser um grande ano para filmes de anime, e Shonen Jump acaba de tornar sua programação ainda mais emocionante com uma confirmação intrigante sobre seu próximo filme.",
-      "body": [
-        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T21:03:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "ComicBook.com",
-      "sourceUrl": "https://comicbook.com/anime/news/new-shonen-jump-movie-brings-3-surprise-stories-to-life-in-2027-watch-trailer",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/New-Shonen-Jump-Movie-Brings-3-Surprise-Stories.jpg?w=1056",
-      "alt": "Imagem publicada por ComicBook.com",
-      "imageCredit": "Imagem: ComicBook.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "New Shonen Jump Movie Brings 3 Surprise Stories to Life in 2027 – Watch Trailer",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-badb6fce2c0bb936",
-      "title": "GODZILLA X KONG: SUPERNOVA Trailer Teaser revela o primeiro olhar e provoca a chegada do SpaceGodzilla",
-      "excerpt": "A Terra está prestes a receber um visitante Kaiju do espaço sideral!",
-      "body": [
-        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T20:56:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "GeekTyrant",
-      "sourceUrl": "https://geektyrant.com/news/godzilla-x-kong-supernova-trailer-teaser-unleashes-first-look-and-teases-the-arrival-of-spacegodzilla",
-      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/3b2ab2d3-c50e-4114-8809-15c4f10a1f0f/Screenshot+2026-12-07+at+12.41.43%E2%80%AFPM.jpg?format=1000w",
-      "alt": "Imagem publicada por GeekTyrant",
-      "imageCredit": "Imagem: GeekTyrant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "GODZILLA X KONG: SUPERNOVA Trailer Teaser Unleashes First Look and Teases the Arrival of SpaceGodzilla",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-f9a4361ae985f8af",
-      "title": "The Eternals- Marvel/ MCU (fan-casting/ plot ideas) Stage 4",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T20:42:08Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "IMDb",
-      "sourceUrl": "https://www.imdb.com/it/list/ls044403143/mediaviewer/rm3045405696",
-      "image": "",
-      "alt": "Imagem publicada por IMDb",
-      "imageCredit": "Imagem: IMDb",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Eternals- Marvel/ MCU (fan-casting/ plot ideas) Stage 4",
-      "tags": [
-        "escalacao",
-        "furo"
-      ],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-1cff524ef8013882",
-      "title": "Prevendo cada vencedor do 2026 Game Awards",
-      "excerpt": "2026 foi um ano repleto de jogos, e o Game Awards deste ano reflete isso à medida que escolhemos os vencedores em cada categoria.",
-      "body": [
-        "Confira a cobertura completa em CBR. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T20:16:18Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "CBR",
-      "sourceUrl": "https://www.cbr.com/2026-game-award-winner-predictions",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/untitled-design-4.jpg",
-      "alt": "Imagem publicada por CBR",
-      "imageCredit": "Imagem: CBR",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Predicting Every Winner for the 2026 Game Awards",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-c82b7fda7cc41619",
-      "title": "Previsões do vencedor do The Game Awards 2026: Quem vai ganhar o GOTY?",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Beebom. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T20:16:18Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Beebom",
-      "sourceUrl": "https://beebom.com/the-game-awards-2026-winner-predictions",
-      "image": "",
-      "alt": "Imagem publicada por Beebom",
-      "imageCredit": "Imagem: Beebom",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Game Awards 2026 Winner Predictions: Who’s Going to Win GOTY?",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-3997de68f76d820c",
-      "title": "A estrela da obsessão, Inde Navarrette, revela que jogou GTA 6 para ‘se acalmar’ antes da indicação ao Globo de Ouro",
-      "excerpt": "Inde Navarrette revelou que jogou GTA 6 para se ajudar a “se acalmar” antes da revelação dos indicados ao Globo de Ouro.",
-      "body": [
-        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T20:14:30Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "IGN",
-      "sourceUrl": "https://www.ign.com/articles/obsession-star-inde-navarrette-reveals-she-played-gta-6-to-calm-down-before-golden-globes-nomination",
-      "image": "https://assets-prd.ignimgs.com/2026/12/07/inde-navarrette-gta-6-1796673359047.jpg",
-      "alt": "Imagem publicada por IGN",
-      "imageCredit": "Imagem: IGN",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Obsession Star Inde Navarrette Reveals She Played GTA 6 to 'Calm Down' Before Golden Globes Nomination",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-ae153fa8b7b10e8c",
-      "title": "David Corenswet também não tem ideia se ainda é o Superman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Pajiba. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T20:00:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Pajiba",
-      "sourceUrl": "https://www.pajiba.com/news/david-corenswet-has-no-idea-if-hes-still-superman-either.php",
-      "image": "",
-      "alt": "Imagem publicada por Pajiba",
-      "imageCredit": "Imagem: Pajiba",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "David Corenswet Has No Idea if He's Still Superman Either",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-6f7e2b3bf546fa38",
-      "title": "‘F-ing Chaotic’: David Corenswet diz que o homem do amanhã é ‘maior e mais barulhento’ que o super-homem",
-      "excerpt": "David Corenswet provocou como o Homem do Amanhã será maior em escala do que seu antecessor, Superman.",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T19:56:40Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/movies/712920-david-corenswet-man-of-tomorrow-bigger-louder-superman",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/‘F-ing-Chaotic-David-Corenswet-Says-Man-of-Tomorrow-Is-‘Bigger-Louder-Than-Superman.jpg?w=1024",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘F—ing Chaotic’: David Corenswet Says Man of Tomorrow Is ‘Bigger & Louder’ Than Superman",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-172b2d5e39632a9c",
-      "title": "Chris Hemsworth provoca discurso “fundamental” em ‘Vingadores: Dia do Juízo Final’ que foi “escrito no dia anterior” e foi filmado",
-      "excerpt": "Chris Hemsworth está provocando um discurso “fundamental” que seu personagem, Thor, faz em Vingadores: Dia do Juízo Final.",
-      "body": [
-        "Confira a cobertura completa em Deadline. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T19:43:42Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Deadline",
-      "sourceUrl": "https://deadline.com/2026/12/chris-hemsworth-pivotal-speech-avengers-doomsday-1237243797",
-      "image": "https://deadline.com/wp-content/uploads/2026/12/chris-hemsworth-thor-avengers-doomsday.jpg",
-      "alt": "Imagem publicada por Deadline",
-      "imageCredit": "Imagem: Deadline",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Chris Hemsworth Teases “Pivotal” Speech In ‘Avengers: Doomsday’ Was “Written The Day Before” It Was Filmed",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-70ca20872a2578c6",
-      "title": "Trailer de Homem-Aranha: Além do Aranhaverso LANÇADO! Miles Morales assume seu desafio mais sombrio para salvar seu pai",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IIFA. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T19:30:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "IIFA",
-      "sourceUrl": "https://www.iifa.com/news/hollywood/spider-man-beyond-the-spider-verse-trailer-out-miles-morales-takes-on-his-darkest-challenge-yet-to-save-his-father",
-      "image": "",
-      "alt": "Imagem publicada por IIFA",
-      "imageCredit": "Imagem: IIFA",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Spider-Man: Beyond the Spider-Verse Trailer OUT! Miles Morales Takes on His Darkest Challenge Yet to Save His Father",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-ffa2ee2b71530e6b",
-      "title": "Mogul Moves e Gigguk de Ludwig Ahgren anunciam coleção exclusiva de mercadorias da Vinland Saga",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em The Detroit News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T18:58:31Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "The Detroit News",
-      "sourceUrl": "https://www.detroitnews.com/press-release/story/208464/ludwig-ahgrens-mogul-moves-and-gigguk-announce-exclusive-vinland-saga-merchandise-collection",
-      "image": "",
-      "alt": "Imagem publicada por The Detroit News",
-      "imageCredit": "Imagem: The Detroit News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Ludwig Ahgren’s Mogul Moves and Gigguk Announce Exclusive Vinland Saga Merchandise Collection",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e5ceb614be5f430a",
-      "title": "The Game Awards 2026 acontecerá ao vivo em 10 de dezembro",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Gamers Heroes. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T18:53:41Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Gamers Heroes",
-      "sourceUrl": "https://www.gamersheroes.com/gaming-news/the-game-awards-2026-happening-live-december-10",
-      "image": "",
-      "alt": "Imagem publicada por Gamers Heroes",
-      "imageCredit": "Imagem: Gamers Heroes",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Game Awards 2026 Happening Live December 10",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-c8c4888ffbc4a4df",
-      "title": "Primeiro Godzilla X Kong: Supernova Teaser confirma oficialmente SpaceGodzilla",
-      "excerpt": "Um kaiju cósmico está chegando ao MonsterVerse, já que o primeiro teaser de Godzilla x Kong: Supernova confirma que o filme contará com SpaceGodzilla.",
-      "body": [
-        "Confira a cobertura completa em SlashFilm. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T18:45:57Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "SlashFilm",
-      "sourceUrl": "https://www.slashfilm.com/2338397/godzilla-x-kong-supernova-teaser-spacegodzilla-confirmation",
-      "image": "https://www.slashfilm.com/img/gallery/first-godzilla-x-kong-supernova-teaser-officially-confirms-spacegodzilla/l-intro-1796670282.jpg",
-      "alt": "Imagem publicada por SlashFilm",
-      "imageCredit": "Imagem: SlashFilm",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "First Godzilla X Kong: Supernova Teaser Officially Confirms SpaceGodzilla",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-6c850895d2d97de3",
-      "title": "O anime Pokémon cancelado teria estreado o pai de Ash na prequela surpresa: relatório",
-      "excerpt": "Cortesia da The Pokémon Company Um lote de documentos recentemente divulgado alega que a franquia de anime Pokémon quase teve uma sequência surpresa que teria apresentado o pai de Ash antes de ser descartada.",
-      "body": [
-        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T18:43:49Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "ComicBook.com",
-      "sourceUrl": "https://comicbook.com/anime/news/cancelled-pokemon-anime-wouldve-debuted-ashs-father-in-surprise-prequel-report",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/06/Pokemon-Ash-Shocked-Anime.jpg?w=1056",
-      "alt": "Imagem publicada por ComicBook.com",
-      "imageCredit": "Imagem: ComicBook.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Cancelled Pokemon Anime Would’ve Debuted Ash’s Father in Surprise Prequel: Report",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-88136b7e19b9ddf6",
-      "title": "O que acontece com a terceira temporada de ‘Peacemaker’ agora que James Gunn deixou os estúdios da DC",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em FanBolt. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T18:33:16Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "FanBolt",
-      "sourceUrl": "https://www.fanbolt.com/192034/what-happens-to-peacemaker-season-3-now-that-james-gunn-has-left-dc-studios",
-      "image": "",
-      "alt": "Imagem publicada por FanBolt",
-      "imageCredit": "Imagem: FanBolt",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "What Happens to ‘Peacemaker’ Season 3 Now That James Gunn Has Left DC Studios",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-bf694e8231c880e5",
-      "title": "Duna: parte três, fãs repentinamente aterrorizados com as críticas do filme e a pontuação RT, aqui está o porquê",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T18:06:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/movies/712882-dune-part-three-fans-terrified-movie-critic-reviews-rt-score",
-      "image": "",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Dune: Part Three Fans Suddenly Terrified About Movie’s Critic Reviews & RT Score, Here’s Why",
-      "tags": [
-        "analise",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-6ffa949a68fe805a",
-      "title": "Diretor do programa de TV ‘Harry Potter’ revela como J.K. Rowling está em uma nova adaptação",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em People.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-07T18:02:27Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "People.com",
-      "sourceUrl": "https://people.com/harry-potter-tv-show-director-reveals-how-involved-jk-rowling-has-been-12351939",
-      "image": "",
-      "alt": "Imagem publicada por People.com",
-      "imageCredit": "Imagem: People.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Harry Potter’ TV Show Director Reveals How Involved J.K. Rowling Has Been on New Adaptation",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-46e42ed0c798c03d",
-      "title": "EA retira trailer do Homem de Ferro do The Game Awards 2026 após vazamento",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Foro3D. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T17:59:23Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Foro3D",
-      "sourceUrl": "https://foro3d.com/en/2026/diciembre/ea-retira-el-trailer-de-iron-man-de-the-game-awards-2026-tras-la-filtr.html",
-      "image": "",
-      "alt": "Imagem publicada por Foro3D",
-      "imageCredit": "Imagem: Foro3D",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "EA pulls Iron Man trailer from The Game Awards 2026 after leak",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-d2d71b8b84ca34cf",
-      "title": "EA remove a confusa divulgação da geração AI Steam do Homem de Ferro da Marvel, tornando-a ainda mais confusa",
-      "excerpt": "nulo",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T17:43:11Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/games/action/marvels-iron-man-steam-ai-disclosure-suggests-ea-doesnt-know-if-or-where-it-used-ai-generative-ai-may-have-been-used",
-      "image": "https://cdn.mos.cms.futurecdn.net/gAif4SBQJ5Fc9xiTxeNHbC-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "EA removes Marvel's Iron Man's confusing gen AI Steam disclosure, making it even more confusing",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-09dfca01be5cacd4",
-      "title": "Revisão anual do Nintendo Music 2026 já disponível",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em NintendoSoup. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T17:38:52Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "NintendoSoup",
-      "sourceUrl": "https://nintendosoup.com/nintendo-music-2026-year-in-review-now-available/amp",
-      "image": "",
-      "alt": "Imagem publicada por NintendoSoup",
-      "imageCredit": "Imagem: NintendoSoup",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Nintendo Music 2026 Year In Review Now Available",
-      "tags": [
-        "analise",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-bf1a0f0e73ebb6ca",
-      "title": "Anunciados os últimos 5 jogadores nomeados para o The Game Awards",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Insider Gaming. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T17:30:27Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Insider Gaming",
-      "sourceUrl": "https://insider-gaming.com/final-5-players-voice-nominees-for-the-game-awards-announced",
-      "image": "",
-      "alt": "Imagem publicada por Insider Gaming",
-      "imageCredit": "Imagem: Insider Gaming",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Final 5 Players' Voice Nominees for The Game Awards Announced",
-      "tags": [
-        "evento"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-c026c7310df80e57",
-      "title": "Os finalistas do The Game Awards Players Voice incluem um jogo de 2024",
-      "excerpt": "O Game Awards revelou oficialmente os finalistas do Players' Voice, e a lista inclui um jogo interessante lançado em 2024.",
-      "body": [
-        "Confira a cobertura completa em Game Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T17:30:27Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Game Rant",
-      "sourceUrl": "https://gamerant.com/tga-players-voice-finalists-revealed",
-      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/2026/12/tga-players-voice-award-finalists-revealed-gamerant-1.jpg",
-      "alt": "Imagem publicada por Game Rant",
-      "imageCredit": "Imagem: Game Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Game Awards Players Voice Finalists Includes One Game from 2024",
-      "tags": [
-        "evento"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-7647a00b7f855907",
-      "title": "OS SIMPSONS VS. O FUTURO: O FILME Trailer Paródias VINGADORES: DOOMSDAY",
-      "excerpt": "A Disney anunciou o título da sequência do filme Os Simpsons com uma paródia de Simpsons Avengers: Doomsday.",
-      "body": [
-        "Confira a cobertura completa em Nerdist. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T17:23:42Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Nerdist",
-      "sourceUrl": "https://nerdist.com/article/the-simpsons-vs-the-future-the-movie-title-trailer-synopsis-release-date",
-      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/12/07094836/The-Simpsons-Doomsday-Parody.jpg",
-      "alt": "Imagem publicada por Nerdist",
-      "imageCredit": "Imagem: Nerdist",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "THE SIMPSONS VS. THE FUTURE: THE MOVIE Trailer Parodies AVENGERS: DOOMSDAY",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-2111155b541dfe23",
-      "title": "[Exclusivo] Produtores da 2ª temporada de AOASHI falam sobre como superar desafios e entregar um dos melhores anime de 2026",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Animehunch. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T17:18:37Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Animehunch",
-      "sourceUrl": "https://animehunch.com/aoashi-season-2-producers-interview",
-      "image": "",
-      "alt": "Imagem publicada por Animehunch",
-      "imageCredit": "Imagem: Animehunch",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "[Exclusive] AOASHI Season 2 Producers Talk About Overcoming Challenges & Delivering One of 2026's Best Anime",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-7aac65480d7d1660",
-      "title": "A sequência de ‘Superman’ de James Gunn já tem uma grande vantagem sobre o original",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Collider. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T17:17:17Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Collider",
-      "sourceUrl": "https://collider.com/superman-man-of-tomorrow-script-update-david-corenswet",
-      "image": "",
-      "alt": "Imagem publicada por Collider",
-      "imageCredit": "Imagem: Collider",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "James Gunn’s ‘Superman’ Sequel Already Has One Major Advantage Over the Original",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-af42e659b5351d80",
-      "title": "Os Simpsons juntam-se aos Vingadores no primeiro trailer do novo filme dos Simpsons – assista agora",
-      "excerpt": "Imagem cortesia de 20th Century Studios A família Simpsons se juntou aos Vingadores no primeiro teaser trailer da grande sequência do filme Os Simpsons depois de 20 anos, e com isso também confirmou o título do novo empreendimento.",
-      "body": [
-        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T17:16:32Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "ComicBook.com",
-      "sourceUrl": "https://comicbook.com/movies/news/the-simpsons-join-the-avengers-in-first-trailer-for-new-simpsons-movie-watch-now",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/The-Simpsons-vs-The-Future-The-Movie-Avengers-Trailer.png?w=1056",
-      "alt": "Imagem publicada por ComicBook.com",
-      "imageCredit": "Imagem: ComicBook.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Simpsons Join The Avengers in First Trailer for New Simpsons Movie – Watch Now",
-      "tags": [
-        "escalacao",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-b5ea42ad999e0c53",
-      "title": "Netflix Kids revela filme de animação ‘Eddie and the Beanstalk’, spinoffs de ‘Steps’ e ‘Sing’, ‘Motel Transylvania’ e muito mais",
-      "excerpt": "Oferecendo às crianças e às famílias muitas opções de entretenimento para o feriado, a Netflix anunciou hoje novos filmes, séries e jogos, incluindo Eddie e o pé de feijão, um curta de férias de Sing e mais programas, filmes, jogos e muito mais para 2027.",
-      "body": [
-        "Confira a cobertura completa em Animation Magazine. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T17:00:50Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Animation Magazine",
-      "sourceUrl": "https://www.animationmagazine.net/2026/12/netflix-kids-unveils-eddie-and-the-beanstalk-animated-movie-steps-sing-spinoffs-motel-transylvania-and-more",
-      "image": "",
-      "alt": "Imagem publicada por Animation Magazine",
-      "imageCredit": "Imagem: Animation Magazine",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Netflix Kids Unveils ‘Eddie and the Beanstalk’ Animated Movie, ‘Steps’ & ‘Sing’ Spinoffs, ‘Motel Transylvania’ and More",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e2aff60152ad011f",
-      "title": "Crossfire terá um novo showcase no The Game Awards 2026",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Instant Gaming News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T16:48:15Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Instant Gaming News",
-      "sourceUrl": "https://news.instant-gaming.com/en/articles/23397-crossfire-will-get-a-new-showcase-at-the-game-awards-2026",
-      "image": "",
-      "alt": "Imagem publicada por Instant Gaming News",
-      "imageCredit": "Imagem: Instant Gaming News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Crossfire will get a new showcase at The Game Awards 2026",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-9a82f71cb8a8fba0",
-      "title": "Criador de One Piece quebra o silêncio sobre novos filmes com design inicial",
-      "excerpt": "Imagem cortesia da Toei Animation O criador de One Piece lançou uma grande provocação para os dois novos filmes do anime agora em andamento, com a primeira olhada em como Gol D.",
-      "body": [
-        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T16:35:19Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "ComicBook.com",
-      "sourceUrl": "https://comicbook.com/anime/news/one-piece-creator-breaks-silence-on-new-movies-with-first-look-design",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/One-Piece-Film-God-Valley-2027-Movie-Logo.png?w=1056",
-      "alt": "Imagem publicada por ComicBook.com",
-      "imageCredit": "Imagem: ComicBook.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "One Piece Creator Breaks Silence on New Movies With First Look Design",
-      "tags": [
-        "escalacao",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-b20b644086f539f7",
-      "title": "The Game Awards 2026: todos os anúncios de jogos confirmados no show deste ano",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Polygon.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T16:28:45Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Polygon.com",
-      "sourceUrl": "https://www.polygon.com/game-awards-2026-confirmed-announcements-reveals-witcher-4",
-      "image": "",
-      "alt": "Imagem publicada por Polygon.com",
-      "imageCredit": "Imagem: Polygon.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Game Awards 2026: All the Confirmed Game Announcements at This Year’s Show",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-371e2ae34365a761",
-      "title": "John Lithgow: Dominic McLaughlin de Harry Potter é o ‘melhor ator infantil’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Border Counties Advertizer. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-07T16:02:00Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Border Counties Advertizer",
-      "sourceUrl": "https://www.bordercountiesadvertizer.co.uk/leisure/national/26796163.john-lithgow-harry-potters-dominic-mclaughlin-finest-child-actor",
-      "image": "",
-      "alt": "Imagem publicada por Border Counties Advertizer",
-      "imageCredit": "Imagem: Border Counties Advertizer",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "John Lithgow: Harry Potter’s Dominic McLaughlin is ‘finest child actor’",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-dd46153fb40cf64d",
-      "title": "O Homem-Aranha: Além do Verso-Aranha está estimulando a aparição de Miles Morales em Vingadores: Guerras Secretas?",
-      "excerpt": "Depois do que parece ser uma espera insuportável, o primeiro trailer de Homem-Aranha: Além do Verso-Aranha finalmente foi lançado e mais do que entrega.",
-      "body": [
-        "Confira a cobertura completa em Den of Geek. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T16:01:49Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Den of Geek",
-      "sourceUrl": "https://www.denofgeek.com/movies/spider-man-beyond-the-spider-verse-miles-morales-avengers-secret-wars",
-      "image": "https://www.denofgeek.com/wp-content/uploads/2026/12/Spider-Man-Beyond-the-Spider-Verse-Miles-Morales.jpg",
-      "alt": "Imagem publicada por Den of Geek",
-      "imageCredit": "Imagem: Den of Geek",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Is Spider-Man: Beyond the Spider-Verse Teeing Up Miles Morales’ Appearance in Avengers: Secret Wars?",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-902637899190c44d",
-      "title": "Possível retorno de James Gunn ao MCU endossado por Chris Pratt em meio à partida de DC",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T15:46:33Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "IMDb",
-      "sourceUrl": "https://www.imdb.com/news/ni66111734",
-      "image": "",
-      "alt": "Imagem publicada por IMDb",
-      "imageCredit": "Imagem: IMDb",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "James Gunn’s Possible MCU Comeback Endorsed By Chris Pratt Amid DC Departure",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-0ca6ad6aa5c5464a",
-      "title": "Robert Pattinson troca Batman por Bond? O que isso significa para os fãs de quadrinhos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em inkl. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-07T15:41:04Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "inkl",
-      "sourceUrl": "https://www.inkl.com/news/robert-pattinson-exchanges-batman-for-bond-what-that-means-for-comic-fans",
-      "image": "",
-      "alt": "Imagem publicada por inkl",
-      "imageCredit": "Imagem: inkl",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Robert Pattinson Exchanges Batman for Bond? What That Means for Comic Fans",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e24a2f524f276d6e",
-      "title": "Crítica de ‘Red Snow’: Vampire Santa está vindo para a cidade",
-      "excerpt": "SantApp é uma ideia fantástica.",
-      "body": [
-        "Confira a cobertura completa em AIPT. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-07T15:21:21Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "AIPT",
-      "sourceUrl": "https://aiptcomics.com/2026/12/07/red-snow-review-vampire-santa-shudder",
-      "image": "https://aiptcomics.com/wp-content/uploads/2026/12/Red-Snow.jpg",
-      "alt": "Imagem publicada por AIPT",
-      "imageCredit": "Imagem: AIPT",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Red Snow’ review: Vampire Santa is coming to town",
-      "tags": [
-        "analise",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-207f9eba54e95f68",
-      "title": "‘Iron Boy’ ganha prêmio de animação da L.A. Film Critics em uma temporada de premiações amplas",
-      "excerpt": "O destaque de Annecy é o terceiro filme em menos de uma semana a ganhar um importante prêmio de animação dos EUA, com um recorde de 38 filmes elegíveis para o Oscar.",
-      "body": [
-        "Confira a cobertura completa em Cartoon Brew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-07T15:11:43Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Cartoon Brew",
-      "sourceUrl": "https://www.cartoonbrew.com/awards/iron-boy-la-film-critics-animation-award-270206.html",
-      "image": "",
-      "alt": "Imagem publicada por Cartoon Brew",
-      "imageCredit": "Imagem: Cartoon Brew",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Iron Boy’ Wins L.A. Film Critics’ Animation Award In A Wide Open Awards Season",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-a6e22ddb5e4ae40b",
-      "title": "The Batman Parte II filma cena ‘mistério’ de hospital em Canary Wharf",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em London Evening Standard. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-07T15:08:44Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "London Evening Standard",
-      "sourceUrl": "https://www.standard.co.uk/news/london/the-batman-part-ii-gotham-general-hospital-canary-wharf-b1307993.html",
-      "image": "",
-      "alt": "Imagem publicada por London Evening Standard",
-      "imageCredit": "Imagem: London Evening Standard",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Batman Part II films ‘mystery’ hospital scene in Canary Wharf",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-a47c149395222b7d",
-      "title": "O 30º aniversário do Persona recebe apoio orquestral no The Game Awards",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Digg. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-07T15:00:02Z",
-      "displayDate": "7 dez. 2026",
-      "sourceName": "Digg",
-      "sourceUrl": "https://digg.com/gaming/0m1i76px",
-      "image": "",
-      "alt": "Imagem publicada por Digg",
-      "imageCredit": "Imagem: Digg",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Persona’s 30th birthday gets orchestral backup at The Game Awards",
-      "tags": [
-        "evento"
       ],
       "reviewReason": "automatic-translation"
     }

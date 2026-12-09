@@ -1,27 +1,183 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-09T18:50:03.430431Z",
+  "updatedAt": "2026-12-09T20:45:26.611069Z",
   "articles": [
     {
-      "id": "radar-e23efa96935c8b7a",
-      "title": "Netflix encomenda Cover, série de espionagem estrelada por Kristen Wiig",
-      "excerpt": "A Netflix encomendou diretamente a série Cover, comédia de espionagem protagonizada por Kristen Wiig, segundo a Variety.",
+      "id": "radar-353850f5bea59e56",
+      "title": "Vingadores | Kevin Feige fala sobre o longa entrar no Registro Nacional de Filmes",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:31:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-kevin-feige-filme-entrar-no-registro-nacional-de-filmes",
+      "image": "https://cdn.ome.lt/guGa5IEmPMiqoQV9B1-uaLTx0lU=/1200x630/smart/filters:format(webp)/extras/conteudos/latest4.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores | Kevin Feige fala sobre o longa entrar no Registro Nacional de Filmes",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8ef78e941c967e8f",
+      "title": "Spaceballs 2 ganha pôster nacional com novo título no Brasil e data de estreia no país, confira",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T20:24:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/spaceballs-2-ganha-poster-nacional-com-novo-titulo-no-brasil-e-data-de-estreia-no-pais-confira",
+      "image": "https://cdn.ome.lt/Ka10BkcB3qspSHlYNiCy9IAj4SQ=/1200x630/smart/filters:format(webp)/extras/conteudos/attachment-spaceballs-2-1.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Spaceballs 2 ganha pôster nacional com novo título no Brasil e data de estreia no país, confira",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b445f3869f25fc1b",
+      "title": "Mangá de Paranormasight chega em inglês ao Manga Up",
+      "excerpt": "A adaptação em mangá derivada de Paranormasight: The Seven Mysteries of Honjo já está disponível em inglês no serviço Manga Up.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:23:41Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/manga-de-paranormasight-chega-em-ingles-ao-manga-up",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-paranormasight-chega-em-ingles-ao-manga-up-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mangá de Paranormasight chega em inglês ao Manga Up",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-42442e5c9031b7e8",
+      "title": "Golden Kamuy: Arco do Trem Desgovernado | Filme que encerra o anime ganha trailer; confira",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:21:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/mangas-animes/golden-kamuy-filme-anime-trailer",
+      "image": "https://cdn.ome.lt/bZCm0bazFcfKo2SxtmZjauX4zuE=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-09_171631.png",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Golden Kamuy: Arco do Trem Desgovernado | Filme que encerra o anime ganha trailer; confira",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f9e9011b8dc065fc",
+      "title": "Twin Peaks | Pela 1ª vez, série de David Lynch vai ganhar adaptação em game",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:17:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/games/twin-peaks-pela-1a-vez-serie-de-david-lynch-vai-ganhar-adaptacao-em-game",
+      "image": "https://cdn.ome.lt/o0jUH30JqiJ-nWKrMcpyFBL4cUA=/1200x630/smart/filters:format(webp)/extras/conteudos/Twin_Peaks__The_Game_-_Announcement_Trailer_Nintendo_Switch_2_-_0-0-45.png",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Twin Peaks | Pela 1ª vez, série de David Lynch vai ganhar adaptação em game",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-72a25173799ae6d3",
+      "title": "Gundam ZERO ganha figure articulada em maio de 2027",
+      "excerpt": "Gundam ZERO ganhará uma figure articulada da linha METAL ROBOT SPIRITS em maio de 2027, antes da estreia do anime Mobile Suit Gundam RG XARX-ZERO.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T20:16:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/gundam-zero-ganha-figure-articulada-em-maio-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gundam-zero-ganha-figure-articulada-em-maio-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Gundam ZERO ganha figure articulada em maio de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1696f336c8c4b63b",
+      "title": "CHUMS chega ao PC no início de 2027 com kaiju marítimos",
+      "excerpt": "CHUMS chega ao PC no início de 2027, levando grupos de jogadores a uma fortaleza marítima tomada por monstros aquáticos mutantes.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T18:42:44Z",
+      "publishedAt": "2026-12-09T20:13:27Z",
       "displayDate": "9 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-encomenda-cover-serie-de-espionagem-estrelada-por-kristen-wiig",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-encomenda-cover-serie-de-espionagem-estrelada-por-kristen-wiig-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/games/chums-chega-ao-pc-no-inicio-de-2027-com-kaiju-maritimos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/chums-chega-ao-pc-no-inicio-de-2027-com-kaiju-maritimos-featured-scaled.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Netflix encomenda Cover, série de espionagem estrelada por Kristen Wiig",
+      "originalTitle": "CHUMS chega ao PC no início de 2027 com kaiju marítimos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,25 +185,51 @@
       }
     },
     {
-      "id": "radar-7b112ae8f587a96b",
-      "title": "A Wild Last Boss Appeared! lidera entre isekais de MMORPG no IMDb",
-      "excerpt": "A Wild Last Boss Appeared!",
+      "id": "radar-0f984484bb9b5e3b",
+      "title": "Slayground | Filme do diretor de Rebel Ridge para a A24 ganha novo trailer; veja",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T20:03:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/slayground-filme-do-diretor-de-rebel-ridge-para-a-a24-ganha-novo-trailer-veja",
+      "image": "https://cdn.ome.lt/-W_0p1R3A4SwyXfmzR-x95jtOHY=/1200x630/smart/filters:format(webp)/extras/conteudos/slayground.jpg",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Slayground | Filme do diretor de Rebel Ridge para a A24 ganha novo trailer; veja",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-44f97ad23b5c4424",
+      "title": "Os 7 Animes de Fantasia de Poder em Que o Herói Se Arrepende de Ficar Mais Forte",
+      "excerpt": "Em diferentes animes de fantasia de poder, protagonistas descobrem que ficar mais forte pode trazer solidão, medo e a perda de uma vida comum.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-09T18:41:41Z",
+      "publishedAt": "2026-12-09T20:00:22Z",
       "displayDate": "9 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/a-wild-last-boss-appeared-lidera-entre-isekais-de-mmorpg-no-imdb",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/a-wild-last-boss-appeared-lidera-entre-isekais-de-mmorpg-no-imdb-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-7-animes-de-fantasia-de-poder-em-que-o-heroi-se-arrepende-de-ficar-mais-forte",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-7-animes-de-fantasia-de-poder-em-que-o-heroi-se-arrepende-de-ficar-mais-forte-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "A Wild Last Boss Appeared! lidera entre isekais de MMORPG no IMDb",
+      "originalTitle": "Os 7 Animes de Fantasia de Poder em Que o Herói Se Arrepende de Ficar Mais Forte",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,25 +237,183 @@
       }
     },
     {
-      "id": "radar-8727756ce191ed45",
-      "title": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
-      "excerpt": "",
+      "id": "radar-c44cb331e3e1fe0d",
+      "title": "Se Eu Fosse Você 3 chega ao Disney+ em 23 de dezembro",
+      "excerpt": "A comédia brasileira Se Eu Fosse Você 3 chega ao Disney+ em 23 de dezembro.",
       "body": [
-        "Confira a cobertura completa em JBox. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T18:37:56Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:59:00Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "JBox",
-      "sourceUrl": "https://www.jbox.com.br/2026/12/09/como-frank-miller-ajudou-a-abrir-portas-para-o-manga-nas-americas",
-      "image": "https://www.jbox.com.br/wp/wp-content/uploads/2026/12/frankmiller_destaque.jpg",
-      "alt": "Imagem publicada por JBox",
-      "imageCredit": "Imagem: JBox",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/se-eu-fosse-voce-3-chega-ao-disney-em-23-de-dezembro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/se-eu-fosse-voce-3-chega-ao-disney-em-23-de-dezembro-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Como Frank Miller ajudou a abrir portas para o mangá nas Américas",
+      "originalTitle": "Se Eu Fosse Você 3 chega ao Disney+ em 23 de dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4d330a1cac35748c",
+      "title": "Star Wars Battlefront II recebe patch contra trapaças e remove Denuvo",
+      "excerpt": "Star Wars Battlefront II recebeu um patch contra trapaças que corrige falhas em servidores e impede o uso de alguns cheats.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:50:36Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/star-wars-battlefront-ii-recebe-patch-contra-trapacas-e-remove-denuvo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/star-wars-battlefront-ii-recebe-patch-contra-trapacas-e-remove-denuvo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Star Wars Battlefront II recebe patch contra trapaças e remove Denuvo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6f230c244087327f",
+      "title": "The X-Files terá novos agentes no lugar de Mulder e Scully",
+      "excerpt": "Danielle Deadwyler e Himesh Patel vão interpretar os novos agentes do FBI no reboot de The X-Files, assumindo a divisão que investigava fenômenos inexplicáveis sob o comando de Mulder e Scully.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:46:57Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-x-files-tera-novos-agentes-no-lugar-de-mulder-e-scully",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-x-files-tera-novos-agentes-no-lugar-de-mulder-e-scully-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The X-Files terá novos agentes no lugar de Mulder e Scully",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-02d91d1773f5e081",
+      "title": "Robert Downey Jr. gravou cenas com traje de Doutor Destino",
+      "excerpt": "Robert Downey Jr.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T19:43:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-downey-jr-gravou-cenas-com-traje-de-doutor-destino",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-downey-jr-gravou-cenas-com-traje-de-doutor-destino-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. gravou cenas com traje de Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0d773dece4ecdc5a",
+      "title": "Ultimate Exorcist Kiyoshi pode ganhar anime após pista da TOHO",
+      "excerpt": "Ultimate Exorcist Kiyoshi pode ganhar um anime após uma pista ligada à TOHO Animation, embora a adaptação ainda não tenha sido confirmada oficialmente.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T19:41:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/ultimate-exorcist-kiyoshi-pode-ganhar-anime-apos-pista-da-toho",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ultimate-exorcist-kiyoshi-pode-ganhar-anime-apos-pista-da-toho-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ultimate Exorcist Kiyoshi pode ganhar anime após pista da TOHO",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-55e1ac2fa9d9b5d3",
+      "title": "Aclamado pela crítica, Astro Bot chega ao Catálogo de Jogos do PlayStation Plus neste fim de ano",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Estação Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T19:36:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Estação Nerd",
+      "sourceUrl": "https://estacaonerd.com/aclamado-pela-critica-astro-bot-chega-ao-catalogo-de-jogos-do-playstation-plus-neste-fim-de-ano",
+      "image": "https://cloud.estacaonerd.com/wp-content/uploads/2026/12/09163101/Screenshot_20261209_163000_Yahoo-Mail.webp",
+      "alt": "Imagem publicada por Estação Nerd",
+      "imageCredit": "Imagem: Estação Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Aclamado pela crítica, Astro Bot chega ao Catálogo de Jogos do PlayStation Plus neste fim de ano",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8e0888a71e6f44cb",
+      "title": "Llamalandia | Jogo de construção de cidades com lhamas na Bolívia é revelado; confira",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T19:22:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/games/llamalandia-jogo-de-construcao-cidades-com-lhamas-na-bolivia-revelado",
+      "image": "https://cdn.ome.lt/cJO7WGVnSNecNxMnRvtzBEDlIw8=/1200x630/smart/filters:format(webp)/extras/conteudos/Llamandia_keyart_16x9.jpg",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Llamalandia | Jogo de construção de cidades com lhamas na Bolívia é revelado; confira",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,58 +447,6 @@
       }
     },
     {
-      "id": "radar-51b5089feaac19d7",
-      "title": "Dragon Ball Super: Beerus reacende debate sobre reboot de Dragon Ball Z",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T18:23:42Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/dragon-ball-super-beerus-reacende-debate-sobre-reboot-de-dragon-ball-z",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-super-beerus-reacende-debate-sobre-reboot-de-dragon-ball-z-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dragon Ball Super: Beerus reacende debate sobre reboot de Dragon Ball Z",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ea82a8fb1295c260",
-      "title": "Anime de Kagurabachi estreia em 3 de abril de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T18:08:54Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/anime-de-kagurabachi-estreia-em-3-de-abril-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-de-kagurabachi-estreia-em-3-de-abril-de-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Anime de Kagurabachi estreia em 3 de abril de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-90842e6a7b3dd07d",
       "title": "Frank Miller aponta Lobo Solitário como influência para seu Batman",
       "excerpt": "",
@@ -178,58 +466,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Frank Miller aponta Lobo Solitário como influência para seu Batman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-81e3634a8dc2f29a",
-      "title": "Vingadores: Doutor Destino | Visual da guarda de Victor Von Doom é revelado, veja foto",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:54:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-visual-da-guarda-de-victor-von-doom-e-revelado-veja-foto",
-      "image": "https://cdn.ome.lt/OSN-_TScvb0K5Q02A2Tvs5z2zDM=/1200x630/smart/filters:format(webp)/extras/conteudos/vingadores-doomsday-doom_lh5CPBZ.jpeg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Visual da guarda de Victor Von Doom é revelado, veja foto",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-3a8915ef324f84d7",
-      "title": "Festival de Sundance 2027 anuncia seleção, com musical de Lin-Manuel Miranda e mais",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T17:45:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/festival-de-sundance-2027-selecao-filmes",
-      "image": "https://cdn.ome.lt/Oz63-K-J2iWEDKPo9766WpattI8=/1200x630/smart/filters:format(webp)/extras/conteudos/sundance.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Festival de Sundance 2027 anuncia seleção, com musical de Lin-Manuel Miranda e mais",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -263,25 +499,25 @@
       }
     },
     {
-      "id": "radar-2eb5f01784098398",
-      "title": "Avaliar \"Nosso Lar 3: Vida Eterna\"",
+      "id": "radar-f5f8c699461f4584",
+      "title": "Asha Sharma afirma que Xbox lançou mais de 50 melhorias nos consoles em 2026",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Central Xbox. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T17:19:06Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T17:32:33Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/ficha/nosso-lar-3-vida-eterna",
-      "image": "https://cdn.ome.lt/images/movie/1508855/poster/pt.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Central Xbox",
+      "sourceUrl": "https://centralxbox.com.br/2026/12/09/asha-sharma-afirma-que-xbox-lancou-mais-de-50-melhorias-nos-consoles-em-2026",
+      "image": "https://centralxbox.com.br/wp-content/uploads/2026/05/WhatsApp-Image-2026-05-20-at-14.30.04.jpeg",
+      "alt": "Imagem publicada por Central Xbox",
+      "imageCredit": "Imagem: Central Xbox",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Avaliar \"Nosso Lar 3: Vida Eterna\"",
+      "originalTitle": "Asha Sharma afirma que Xbox lançou mais de 50 melhorias nos consoles em 2026",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -289,130 +525,28 @@
       }
     },
     {
-      "id": "radar-66936fad278809f2",
-      "title": "Messi encontra com Harry Potter para divulgar nova série",
-      "excerpt": "Divulgação da HBO Max com Lionel Messi e Harry Potter, com a mensagem “MESSI RUMO A HOGWARTS”, anunciando a nova série no Natal.",
-      "body": [
-        "Confira a cobertura completa em Geek Publicitário. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:16:18Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Geek Publicitário",
-      "sourceUrl": "https://gkpb.com.br/202106/messi-harry-potter",
-      "image": "https://gkpb.com.br/wp-content/uploads/2026/12/lionel-messi-harry-potter-1024x576.jpg",
-      "alt": "Imagem publicada por Geek Publicitário",
-      "imageCredit": "Imagem: Geek Publicitário",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Messi encontra com Harry Potter para divulgar nova série",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8024923fe8714ff8",
-      "title": "Globo de Ouro 2027 | Melissa McCarthy será homenageada com prêmio honorário",
+      "id": "radar-cc1f2d611cee81ba",
+      "title": "Nintendo Switch 2 vale a pena? O que muda para quem tem o OLED",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Site GLP4. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T17:16:00Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T17:10:00Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/globo-de-ouro-2027-melissa-mccarthy-premio-honorario",
-      "image": "https://cdn.ome.lt/V41cmL2jQENF8qTvxPTFlR-TMJY=/1200x630/smart/filters:format(webp)/extras/conteudos/a-chefa-supera-batman-vs-superman-nas-bilheterias-americanas.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Site GLP4",
+      "sourceUrl": "https://glp4.com/noticia/nintendo-switch-2-vale-a-pena-o-que-muda-para-quem-tem-o-oled",
+      "image": "https://glp4.com/imagem-social/posts/2026/12/ag_4_geek-switch-jpg.jpg.jpg?v=og4-1796834991-l0",
+      "alt": "Imagem publicada por Site GLP4",
+      "imageCredit": "Imagem: Site GLP4",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Globo de Ouro 2027 | Melissa McCarthy será homenageada com prêmio honorário",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-96a750080cc0db53",
-      "title": "Janet McTeer vai prestar homenagem a Maggie Smith na série de Harry Potter",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN Portugal. A matéria original reúne os detalhes desta atualização."
+      "originalTitle": "Nintendo Switch 2 vale a pena? O que muda para quem tem o OLED",
+      "tags": [
+        "analise"
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:15:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "IGN Portugal",
-      "sourceUrl": "https://pt.ign.com/harry-potter-the-series/165178/janet-mcteer-vai-prestar-homenagem-a-maggie-smith-na-serie-de-harry-potter",
-      "image": "https://sm.ign.com/t/ign_pt/news/h/harry-pott/harry-potters-new-professor-mcgonagall-has-a-secret-tribute_xq4n.1200.jpg",
-      "alt": "Imagem publicada por IGN Portugal",
-      "imageCredit": "Imagem: IGN Portugal",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Janet McTeer vai prestar homenagem a Maggie Smith na série de Harry Potter",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bbfa91b2e955c4fe",
-      "title": "Despedida marcante: Marvel emociona fãs com vídeo do último dia de Patrick Stewart em Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Seletronic. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:13:47Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Seletronic",
-      "sourceUrl": "https://seletronic.com.br/marvel-video-ultimo-dia-patrick-stewart-vingadores-doutor-destino",
-      "image": "https://seletronic.com.br/wp-content/uploads/2026/12/ready_1400x788_marvel-video-ultimo-dia-patrick-stewart-vingadores-doutor-destino.jpg",
-      "alt": "Imagem publicada por Seletronic",
-      "imageCredit": "Imagem: Seletronic",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Despedida marcante: Marvel emociona fãs com vídeo do último dia de Patrick Stewart em Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1cd6609f68f10d64",
-      "title": "A Estranha na Cama | Filme que adapta livro de Raphael Montes ganha data de estreia na Netflix",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:06:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/a-estranha-na-cama-netflix-adaptacao-filme-raphael-montes-data",
-      "image": "https://cdn.ome.lt/WT61Vp-uvuF549h_8ZWFaeAE__c=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-09T141406.319.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "A Estranha na Cama | Filme que adapta livro de Raphael Montes ganha data de estreia na Netflix",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -438,6 +572,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Criminal | Charlie Hunnam estrela série inspirada em HQs do Prime Video; veja trailer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f868b9aee79871f6",
+      "title": "PS Plus Extra e Deluxe de dezembro de 2026: jogos são revelados oficialmente",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em MeuPlayStation. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T16:38:42Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "MeuPlayStation",
+      "sourceUrl": "https://meups.com.br/ps-plus/ps-plus-extra-e-deluxe-de-dezembro-de-2026-jogos-revelados",
+      "image": "https://meups.com.br/wp-content/uploads/2026/12/PS-Plus-Extra.jpg",
+      "alt": "Imagem publicada por MeuPlayStation",
+      "imageCredit": "Imagem: MeuPlayStation",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "PS Plus Extra e Deluxe de dezembro de 2026: jogos são revelados oficialmente",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -490,6 +650,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "‘Astro Bot’, Jogo do Ano de 2024, chega ao PlayStation Plus Extra e Deluxe em dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9fe4fcfc2beeb1f1",
+      "title": "Minecraft ganha modo mouse no Nintendo Switch 2",
+      "excerpt": "Minecraft passou a aceitar os controles de mouse dos Joy-Con 2 no Nintendo Switch 2.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T16:35:30Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/minecraft-ganha-modo-mouse-no-nintendo-switch-2",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/minecraft-ganha-modo-mouse-no-nintendo-switch-2-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Minecraft ganha modo mouse no Nintendo Switch 2",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -601,6 +787,58 @@
       }
     },
     {
+      "id": "radar-bdcb0a0d3c2a4c7c",
+      "title": "Vídeo: Patrick Stewart é celebrado em último dia no set de \"Vingadores\"",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T14:16:55Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "CNN Brasil",
+      "sourceUrl": "https://www.cnnbrasil.com.br/pop/video-patrick-stewart-e-celebrado-em-ultimo-dia-no-set-de-vingadores",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/VIDEO-PATRICK-STEWART-1.png?w=1200&h=630&crop=1",
+      "alt": "Imagem publicada por CNN Brasil",
+      "imageCredit": "Imagem: CNN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vídeo: Patrick Stewart é celebrado em último dia no set de \"Vingadores\"",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a9c821301c8b0ff8",
+      "title": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
+      "excerpt": "A lista de indicados ao BAFTA Game Awards 2027 foi revelada nesta semana e trouxe um grande destaque já esperado: GTA 6 .",
+      "body": [
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T14:15:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/gta-6-lidera-indicacoes-no-bafta-game-awards-2027-veja-a-lista-completa",
+      "image": "https://www.estadao.com.br/resizer/v2/KIWHT2SZEZGG7CL2EMCR36PHVQ.jpg?quality=80&auth=4535fc58245dd0fbdbbe3b58bb593f4ef5d66bc7bd24a82091d8f981caa8bc76&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-9815c537ca512c3d",
       "title": "Gunn e Safran estavam bloqueando projetos de Matt Reeves na DC, diz site",
       "excerpt": "",
@@ -646,6 +884,58 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Xerxes em 300, Rodrigo Santoro homenageia Frank Miller: “Mudou as HQs e o cinema”",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-efb7614154f7299a",
+      "title": "Quem era Frank Miller, lenda das HQs que revitalizou o Batman, morto aos 69",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em viva.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T13:30:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "viva.com.br",
+      "sourceUrl": "https://viva.com.br/cultura-e-lazer/quem-era-frank-miller-lenda-das-hqs-que-revitalizou-o-batman-morto-aos-69.html",
+      "image": "https://viva.com.br/media/_versions/2026/12/frank-miller-reproducao-instagram-frankmillerofficial_widelg.jpg",
+      "alt": "Imagem publicada por viva.com.br",
+      "imageCredit": "Imagem: viva.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quem era Frank Miller, lenda das HQs que revitalizou o Batman, morto aos 69",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b41e3d563a4eba7e",
+      "title": "Vingadores: Doutor Destino | Irmãos Russo escrevem carta pedindo para fãs guardarem spoilers",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T13:21:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-carta-irmaos-russo-apelo-guardar-spoilers",
+      "image": "https://cdn.ome.lt/gbP4QiuNBWwL9Nc0CSMZPllj2QE=/1200x630/smart/filters:format(webp)/extras/conteudos/os-14-detalhes-do-trailer-final-de-avengers-doomsday-que-podem-ter-passado-featured.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Irmãos Russo escrevem carta pedindo para fãs guardarem spoilers",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -731,6 +1021,32 @@
       }
     },
     {
+      "id": "radar-eebf7447e94ff74e",
+      "title": "Clayface chega ao digital após bilheteria de US$ 135 milhões",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T11:31:23Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/clayface-chega-ao-digital-apos-bilheteria-de-us-135-milhoes",
+      "image": "https://www.maquinanerd.com.br/media/9da0fe4a-04b9-4548-a01c-80cb251f9f33/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Clayface chega ao digital após bilheteria de US$ 135 milhões",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-548eea5a7a6b46cc",
       "title": "A 7 dias da estreia, Marvel faz alerta aos fãs de Vingadores",
       "excerpt": "",
@@ -751,34 +1067,6 @@
       "translated": false,
       "originalTitle": "A 7 dias da estreia, Marvel faz alerta aos fãs de Vingadores",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2de36057aa2cfb52",
-      "title": "Análise: One Piece: Aventura em Dobro | Diversão em dose dupla",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ANMTV – Anime, Mangá e TV. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T11:00:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "ANMTV – Anime, Mangá e TV",
-      "sourceUrl": "https://anmtv.com.br/analise-one-piece-aventura-em-dobro-diversao-em-dose-dupla",
-      "image": "https://i0.wp.com/anmtv.com.br/wp-content/uploads/2026/12/Copia-de-especiais-anmtv-1.jpg?fit=600%2C300&ssl=1",
-      "alt": "Imagem publicada por ANMTV – Anime, Mangá e TV",
-      "imageCredit": "Imagem: ANMTV – Anime, Mangá e TV",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise: One Piece: Aventura em Dobro | Diversão em dose dupla",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -856,6 +1144,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "GTA 6 roda via nuvem sem necessidade de consoles nas Smart TVs da Samsung; veja como funciona",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1b16fa288c0cebf3",
+      "title": "Robert Downey Jr ignora colega da Marvel e gera rumores de treta; entenda",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Notícias ao Minuto Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T07:38:03Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Notícias ao Minuto Brasil",
+      "sourceUrl": "https://www.noticiasaominuto.com.br/fama/2435296/robert-downey-jr-ignora-colega-da-marvel-e-gera-rumores-de-treta-entenda",
+      "image": "https://media-manager.noticiasaominuto.com.br/1280/naom_6b1907180620c.webp",
+      "alt": "Imagem publicada por Notícias ao Minuto Brasil",
+      "imageCredit": "Imagem: Notícias ao Minuto Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr ignora colega da Marvel e gera rumores de treta; entenda",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -943,6 +1257,32 @@
       }
     },
     {
+      "id": "radar-dde8f0c0d535241b",
+      "title": "Toy Story 6? Pixar comenta possibilidade de continuar franquia após sucesso do quinto filme",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em BNews Alagoas. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-08T23:51:35Z",
+      "displayDate": "8 dez. 2026",
+      "sourceName": "BNews Alagoas",
+      "sourceUrl": "https://www.bnewsalagoas.com.br/noticias/entretenimento/toy-story-6-pixar-comenta-possibilidade-de-continuar-franquia-apos-sucesso-do-quinto-filme.html",
+      "image": "https://www.bnewsalagoas.com.br/media/_versions/2026/12/toy-story-5-1_widelg.png",
+      "alt": "Imagem publicada por BNews Alagoas",
+      "imageCredit": "Imagem: BNews Alagoas",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Toy Story 6? Pixar comenta possibilidade de continuar franquia após sucesso do quinto filme",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-7fb7e3c5bbc48887",
       "title": "Panini divulga a capa da nova edição brasileira de “Homunculus”",
       "excerpt": "",
@@ -963,35 +1303,6 @@
       "translated": false,
       "originalTitle": "Panini divulga a capa da nova edição brasileira de “Homunculus”",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2a735a60c0865a8a",
-      "title": "Atriz de \"Pantera Negra\" critica comportamento de brasileiros nas redes sociais antes da CCXP: \"Supergrossos\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em GZH. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-08T22:14:46Z",
-      "displayDate": "8 dez. 2026",
-      "sourceName": "GZH",
-      "sourceUrl": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/atriz-de-pantera-negra-critica-comportamento-de-brasileiros-nas-redes-sociais-antes-da-ccxp-supergrossos-cmx7xe64s01hb01648biz6057.html",
-      "image": "https://www.rbsdirect.com.br/filestore/0/5/9/0/0/5/1_d41a1ba4f6ec227/1500950_da2b36bea8e3ba4.jpg?w=1200&h=675",
-      "alt": "Imagem publicada por GZH",
-      "imageCredit": "Imagem: GZH",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Atriz de \"Pantera Negra\" critica comportamento de brasileiros nas redes sociais antes da CCXP: \"Supergrossos\"",
-      "tags": [
-        "analise",
-        "evento"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -1024,52 +1335,28 @@
       }
     },
     {
-      "id": "radar-ade8f457d3bf154e",
-      "title": "\"Kingdom\" chega ao Brasil pela Panini em formato inédito no mundo",
+      "id": "radar-63ec794ab6090008",
+      "title": "Frank Miller, quadrinista que revolucionou Batman e Demolidor, morre aos 69 anos",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Fora do Plástico. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-08T20:37:28Z",
+      "publishedAt": "2026-12-08T20:52:49Z",
       "displayDate": "8 dez. 2026",
-      "sourceName": "Fora do Plástico",
-      "sourceUrl": "https://foradoplastico.com.br/kingdom-chega-ao-brasil-pela-panini-em-formato-inedito-no-mundo",
-      "image": "https://foradoplastico.com.br/wp-content/uploads/2026/12/Kingdomnobrasilccxp26.webp",
-      "alt": "Imagem publicada por Fora do Plástico",
-      "imageCredit": "Imagem: Fora do Plástico",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/frank-miller-morte",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/Frank-Miller-800x530.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "\"Kingdom\" chega ao Brasil pela Panini em formato inédito no mundo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a9c821301c8b0ff8",
-      "title": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
-      "excerpt": "A lista de indicados ao BAFTA Game Awards 2027 foi revelada nesta semana e trouxe um grande destaque já esperado: GTA 6 .",
-      "body": [
-        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      "originalTitle": "Frank Miller, quadrinista que revolucionou Batman e Demolidor, morre aos 69 anos",
+      "tags": [
+        "luto"
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-08T20:16:00Z",
-      "displayDate": "8 dez. 2026",
-      "sourceName": "TecMundo",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/gta-6-lidera-indicacoes-no-bafta-game-awards-2027-veja-a-lista-completa",
-      "image": "https://www.estadao.com.br/resizer/v2/KIWHT2SZEZGG7CL2EMCR36PHVQ.jpg?quality=80&auth=4535fc58245dd0fbdbbe3b58bb593f4ef5d66bc7bd24a82091d8f981caa8bc76&width=710",
-      "alt": "Imagem publicada por TecMundo",
-      "imageCredit": "Imagem: TecMundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
