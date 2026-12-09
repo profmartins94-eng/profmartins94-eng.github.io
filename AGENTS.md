@@ -90,8 +90,9 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - As artes se acumulam por 7 dias: uma rodada não pode apagar as artes das anteriores.
 - Usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. Não leve
   nenhum deles para o radar.
-- Legenda sempre com exatamente 5 hashtags. Com o segredo `ANTHROPIC_API_KEY`, a IA escreve a
-  legenda e sugere títulos de banner usando só fatos da matéria; sem ele, sai do modelo pronto.
+- Legenda sempre com exatamente 5 hashtags. Com o segredo `GEMINI_API_KEY` ou `ANTHROPIC_API_KEY`,
+  a IA escreve a legenda e sugere títulos de banner usando só fatos da matéria; sem eles, sai do
+  modelo pronto. A chave vai só no cabeçalho do pedido (nunca no endereço nem no log).
   Não faça o robô inventar curiosidade ou fato, e não deixe a IA travar o robô.
 - O editor de banner de `criador/index.html` desenha igual à função `arte()` do gerador.
 

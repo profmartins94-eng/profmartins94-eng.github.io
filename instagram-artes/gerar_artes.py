@@ -33,7 +33,10 @@ import math
 import os
 import re
 import sys
+import time
 import unicodedata
+import urllib.error
+import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 from pathlib import Path
@@ -71,6 +74,10 @@ MODELO_PADRAO = "claude-opus-5-5"
 ESFORCO_PADRAO = "low"
 MAX_LEGENDAS_IA = 10        # por rodada: cada notícia só ganha legenda da IA uma vez
 BETA_FALLBACK = "server-side-fallback-2026-07-01"
+# Gemini (Google), se o repositório tiver a chave GEMINI_API_KEY em vez da ANTHROPIC_API_KEY.
+MODELO_GEMINI = "gemini-flash-latest"   # apelido que o Google aponta para o Flash mais novo
+URL_GEMINI = "https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent"
+PAUSA_GEMINI = 7.0                      # segundos entre pedidos: o plano gratuito aceita poucos por minuto
 
 # ---------------------------------------------------------------- o que é a cara da página
 
@@ -513,12 +520,27 @@ def pedido_ia(artigo: dict, contexto: dict | None, selos=()) -> str:
     return "\n".join(partes)
 
 
-class Redator:
-    """Escreve o título do banner e a legenda com a IA da Anthropic.
+def _limite_ia() -> int:
+    try:
+        return max(0, int(os.environ.get("MAX_LEGENDAS_IA") or MAX_LEGENDAS_IA))
+    except ValueError:
+        return MAX_LEGENDAS_IA
 
-    Só funciona com a chave ANTHROPIC_API_KEY (segredo do repositório). Qualquer erro devolve
-    None e a notícia fica com a legenda do modelo pronto: o robô nunca para por causa da IA.
+
+def _modelo_do_ambiente(prefixo: str, padrao: str) -> str:
+    """MODELO_LEGENDA só vale se for do mesmo fornecedor da chave (claude-... ou gemini-...)."""
+    modelo = (os.environ.get("MODELO_LEGENDA") or "").strip()
+    return modelo if modelo.startswith(prefixo) and re.fullmatch(r"[\w.\-]+", modelo) else padrao
+
+
+class Redator:
+    """Escreve o título do banner e a legenda com IA (Anthropic; o Gemini fica em RedatorGemini).
+
+    Só funciona com uma chave nos segredos do repositório: ANTHROPIC_API_KEY ou GEMINI_API_KEY.
+    Qualquer erro devolve None e a notícia fica com a legenda do modelo pronto: o robô nunca
+    para por causa da IA.
     """
+    nome = "Anthropic"
 
     def __init__(self, cliente, modelo: str = MODELO_PADRAO, esforco: str = ESFORCO_PADRAO, limite: int = MAX_LEGENDAS_IA):
         self.cliente, self.modelo, self.esforco = cliente, modelo, esforco
@@ -529,17 +551,17 @@ class Redator:
 
     @classmethod
     def do_ambiente(cls) -> "Redator | None":
-        if not os.environ.get("ANTHROPIC_API_KEY"):
-            return None
-        if _sdk is None:
-            print("aviso: a chave da IA existe, mas o pacote anthropic não está instalado", file=sys.stderr)
-            return None
-        try:
-            limite = int(os.environ.get("MAX_LEGENDAS_IA") or MAX_LEGENDAS_IA)
-        except ValueError:
-            limite = MAX_LEGENDAS_IA
-        return cls(_sdk.Anthropic(timeout=180.0), modelo=os.environ.get("MODELO_LEGENDA") or MODELO_PADRAO,
-                   esforco=os.environ.get("ESFORCO_LEGENDA") or ESFORCO_PADRAO, limite=limite)
+        """A IA que o repositório tiver: Anthropic primeiro, depois Gemini. Sem chave, nenhuma."""
+        if os.environ.get("ANTHROPIC_API_KEY"):
+            if _sdk is None:
+                print("aviso: a chave da Anthropic existe, mas o pacote anthropic não está instalado", file=sys.stderr)
+            else:
+                return cls(_sdk.Anthropic(timeout=180.0), modelo=_modelo_do_ambiente("claude-", MODELO_PADRAO),
+                           esforco=os.environ.get("ESFORCO_LEGENDA") or ESFORCO_PADRAO, limite=_limite_ia())
+        chave = (os.environ.get("GEMINI_API_KEY") or "").strip()
+        if chave:
+            return RedatorGemini(chave, modelo=_modelo_do_ambiente("gemini-", MODELO_GEMINI), limite=_limite_ia())
+        return None
 
     def _pedir(self, pedido: dict):
         if self.com_fallback:
@@ -547,15 +569,13 @@ class Redator:
             return self.cliente.beta.messages.create(betas=[BETA_FALLBACK], fallbacks="default", **pedido)
         return self.cliente.messages.create(**pedido)
 
-    def escrever(self, artigo: dict, contexto: dict | None, perfil: dict, selos=()) -> dict | None:
-        if not self.ativo or self.restantes <= 0:
-            return None
-        self.restantes -= 1
+    def _gerar(self, sistema: str, usuario: str) -> str | None:
+        """Pede à IA e devolve o texto JSON da resposta (ou None)."""
         pedido = {
             "model": self.modelo,
             "max_tokens": 16000,
-            "system": regras_ia(perfil),
-            "messages": [{"role": "user", "content": pedido_ia(artigo, contexto, selos)}],
+            "system": sistema,
+            "messages": [{"role": "user", "content": usuario}],
             "output_config": {"effort": self.esforco, "format": {"type": "json_schema", "schema": ESQUEMA_IA}},
         }
         try:
@@ -572,10 +592,20 @@ class Redator:
         if getattr(resp, "stop_reason", None) not in ("end_turn", "stop_sequence"):
             print(f"legenda sem IA: a resposta parou em {getattr(resp, 'stop_reason', None)}", file=sys.stderr)
             return None
+        return next((b.text for b in resp.content if getattr(b, "type", "") == "text"), None)
+
+    def escrever(self, artigo: dict, contexto: dict | None, perfil: dict, selos=()) -> dict | None:
+        if not self.ativo or self.restantes <= 0:
+            return None
+        self.restantes -= 1
+        texto = self._gerar(regras_ia(perfil), pedido_ia(artigo, contexto, selos))
+        if not texto:
+            return None
         try:
-            texto = next(b.text for b in resp.content if getattr(b, "type", "") == "text")
             dados = json.loads(texto)
-        except (StopIteration, ValueError, TypeError) as erro:
+            if not isinstance(dados, dict):
+                raise TypeError("não veio um objeto JSON")
+        except (ValueError, TypeError) as erro:
             print(f"legenda sem IA: resposta fora do formato ({erro})", file=sys.stderr)
             return None
         corpo = limpar_texto_ia(dados.get("legenda"))
@@ -593,6 +623,79 @@ class Redator:
             self.ativo = False   # chave, crédito, modelo ou limite: as próximas também falhariam nesta rodada
         print(f"legenda sem IA: {type(erro).__name__}: {str(erro)[:200]}", file=sys.stderr)
         return None
+
+
+def esquema_gemini(esquema: dict) -> dict:
+    """O mesmo formato de resposta no jeito que o Gemini lê (tipos em maiúsculas, sem additionalProperties)."""
+    saida = {}
+    for chave, valor in esquema.items():
+        if chave == "additionalProperties":
+            continue
+        if chave == "type":
+            saida[chave] = str(valor).upper()
+        elif chave == "properties":
+            saida[chave] = {k: esquema_gemini(v) for k, v in valor.items()}
+        elif chave == "items":
+            saida[chave] = esquema_gemini(valor)
+        else:
+            saida[chave] = valor
+    return saida
+
+
+class RedatorGemini(Redator):
+    """O mesmo redator, falando com o Gemini (Google) pela API REST. Usa só a biblioteca padrão.
+
+    A chave vai no cabeçalho, nunca no endereço, para não aparecer em log.
+    """
+    nome = "Gemini"
+
+    def __init__(self, chave: str, modelo: str = MODELO_GEMINI, limite: int = MAX_LEGENDAS_IA,
+                 abrir=urllib.request.urlopen, pausa: float = PAUSA_GEMINI, dormir=time.sleep):
+        super().__init__(None, modelo=modelo, limite=limite)
+        self._chave, self._abrir, self._pausa, self._dormir = chave, abrir, pausa, dormir
+        self._ultimo = None
+
+    def _gerar(self, sistema: str, usuario: str) -> str | None:
+        corpo = {
+            "systemInstruction": {"parts": [{"text": sistema}]},
+            "contents": [{"role": "user", "parts": [{"text": usuario}]}],
+            "generationConfig": {"responseMimeType": "application/json", "responseSchema": esquema_gemini(ESQUEMA_IA)},
+        }
+        if self._ultimo is not None:   # espaça os pedidos para não estourar o limite por minuto
+            espera = self._pausa - (time.monotonic() - self._ultimo)
+            if espera > 0:
+                self._dormir(espera)
+        url = URL_GEMINI.format(modelo=urllib.parse.quote(self.modelo, safe="-._"))
+        req = urllib.request.Request(url, data=json.dumps(corpo).encode("utf-8"), method="POST",
+                                     headers={"Content-Type": "application/json", "x-goog-api-key": self._chave})
+        try:
+            with self._abrir(req, timeout=120) as resp:
+                dados = json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as erro:
+            if erro.code in (400, 401, 403, 404, 429):
+                self.ativo = False   # chave, modelo ou cota do dia: as próximas também falhariam nesta rodada
+            try:
+                mensagem = json.loads(erro.read().decode("utf-8")).get("error", {}).get("message", "")
+            except Exception:
+                mensagem = ""
+            print(f"legenda sem IA (Gemini): HTTP {erro.code} {mensagem[:200]}", file=sys.stderr)
+            return None
+        except Exception as erro:
+            print(f"legenda sem IA (Gemini): {type(erro).__name__}: {str(erro)[:200]}", file=sys.stderr)
+            return None
+        finally:
+            self._ultimo = time.monotonic()
+        candidatos = dados.get("candidates") or []
+        if not candidatos:
+            motivo = (dados.get("promptFeedback") or {}).get("blockReason") or "sem resposta"
+            print(f"legenda sem IA (Gemini): {motivo}", file=sys.stderr)
+            return None
+        candidato = candidatos[0]
+        if candidato.get("finishReason") not in (None, "STOP"):
+            print(f"legenda sem IA (Gemini): a resposta parou em {candidato.get('finishReason')}", file=sys.stderr)
+            return None
+        partes = (candidato.get("content") or {}).get("parts") or []
+        return "".join(str(p.get("text") or "") for p in partes if not p.get("thought")) or None
 
 
 # ---------------------------------------------------------------- perfil (logo, nome e @)
@@ -993,7 +1096,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     (Path(saida) / "legendas.txt").write_text("\n\n----------\n\n".join(blocos) + "\n", encoding="utf-8")
     (Path(saida) / "LEIA.md").write_text(notas_da_release(todos, _iso(agora), repo), encoding="utf-8")
     if redator:
-        print(f"legendas da IA nesta rodada: {redator.feitas}")
+        print(f"legendas da IA ({redator.nome}) nesta rodada: {redator.feitas}")
     return {"novos": criados, "itens": todos, "perfil": perfil}
 
 

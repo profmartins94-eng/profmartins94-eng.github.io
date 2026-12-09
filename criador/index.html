@@ -386,7 +386,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
       el("div", { class: "card" },
         el("p", { text: comIa
           ? `${comIa === 1 ? "1 arte daqui tem" : comIa + " artes daqui têm"} legenda escrita pela IA (marcadas com “Legenda da IA”).`
-          : "As legendas estão saindo do modelo pronto (título, resumo, pergunta, créditos e 5 hashtags). Para o robô escrever legendas completas e sugerir títulos de banner, falta ligar a IA: veja o passo a passo no README do robô." }),
+          : "As legendas estão saindo do modelo pronto (título, resumo, pergunta, créditos e 5 hashtags). Para o robô escrever legendas completas e sugerir títulos de banner, falta ligar a IA com uma chave do Gemini ou da Anthropic: veja o passo a passo." }),
         el("a", { class: "btn", href: `https://github.com/${REPO}/tree/main/instagram-artes#legenda-com-ia`, target: "_blank", rel: "noopener", text: "Como ligar a IA" })));
   }
 

@@ -44,15 +44,24 @@ página).
 
 ### Legenda com IA
 
-1. Crie uma chave em https://console.anthropic.com (menu *API Keys*). O uso é cobrado na conta
-   da Anthropic.
-2. No GitHub, abra o repositório > *Settings* > *Secrets and variables* > *Actions* >
-   *New repository secret*. Nome: `ANTHROPIC_API_KEY`. Valor: a chave.
-3. Pronto: a próxima rodada já escreve com IA. Cada notícia ganha legenda da IA uma vez só, com
-   até 10 por rodada (`MAX_LEGENDAS_IA`).
+Serve chave do **Gemini** (Google) ou da **Anthropic**. A chave nunca vai no código nem em
+conversa: ela fica guardada nos segredos do repositório.
 
-O modelo padrão é o `claude-opus-5-5`. Para trocar (por exemplo, por um mais barato), crie a
-variável `MODELO_LEGENDA` em *Settings* > *Secrets and variables* > *Actions* > *Variables*.
+1. Pegue a chave:
+   - Gemini: https://aistudio.google.com/apikey (*Create API key*). Tem plano gratuito, com limite
+     de pedidos por dia; no gratuito, o Google pode usar o que é enviado para melhorar os produtos
+     dele (o robô só manda notícias públicas).
+   - Anthropic: https://console.anthropic.com (menu *API Keys*). Cobrado na conta da Anthropic.
+2. No GitHub, abra o repositório > *Settings* > *Secrets and variables* > *Actions* >
+   *New repository secret*. Nome: `GEMINI_API_KEY` (ou `ANTHROPIC_API_KEY`). Valor: a chave.
+3. Pronto: a próxima rodada já escreve com IA. Cada notícia ganha legenda da IA uma vez só, com
+   até 10 por rodada (`MAX_LEGENDAS_IA`). No Gemini, o robô espera uns segundos entre um pedido e
+   outro para caber no limite por minuto.
+
+Com as duas chaves, vale a da Anthropic. Os modelos padrão são `gemini-flash-latest` (o Flash
+mais novo do Google) e `claude-opus-5-5`. Para trocar, crie a variável `MODELO_LEGENDA` em
+*Settings* > *Secrets and variables* > *Actions* > *Variables* (por exemplo, `gemini-2.5-pro`); um
+modelo de outro fornecedor que não o da chave é ignorado.
 
 A IA só usa fatos da manchete e do texto da matéria; a opinião da página é opinião, não fato
 novo. Sem a chave, ou se a IA falhar, a legenda sai do modelo pronto: o robô nunca para por
@@ -77,7 +86,8 @@ para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já sae
 
 - O gerador **não mexe no radar** nem nos arquivos de `noticias/`; só lê `noticias/news.json` e
   usa as listas de palavras do radar.
-- Ele usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. O radar
+- Ele usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele (o Gemini
+  vai pela biblioteca padrão). O radar
   continua só com a biblioteca padrão do Python.
 - Nada vai para o `main`: as artes ficam na release e os dados no branch `artes-dados`.
 - Notícia cuja foto não baixa é tentada de novo nas próximas rodadas (até 3 vezes).

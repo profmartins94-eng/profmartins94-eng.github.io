@@ -214,8 +214,108 @@ class IA(unittest.TestCase):
         self.assertEqual(len(fake.pedidos), 2)
 
     def test_sem_chave_nao_usa_ia(self):
-        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": ""}):
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "", "GEMINI_API_KEY": ""}):
             self.assertIsNone(g.Redator.do_ambiente())
+
+
+class RespostaFalsa:
+    def __init__(self, dados):
+        self.dados = json.dumps(dados).encode("utf-8")
+
+    def read(self):
+        return self.dados
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        return False
+
+
+class Gemini(unittest.TestCase):
+    perfil = dict(g.PERFIL_PADRAO)
+    resposta = {"candidates": [{"finishReason": "STOP", "content": {"parts": [
+        {"text": "pensando...", "thought": True},
+        {"text": json.dumps({"titulo_banner": "Frank Miller, criador de Sin City, morre aos 69 anos",
+                             "alternativas": ["Adeus, Frank Miller"],
+                             "legenda": "Os quadrinhos perderam um gigante.\n\nFrank Miller morreu aos 69 anos.\n\n"
+                                        "Ele reinventou o Batman em O Cavaleiro das Trevas e criou Sin City.\n\n"
+                                        "Qual HQ dele você leu primeiro?",
+                             "hashtags": ["#frankmiller", "#batman", "#sincity", "#quadrinhos"]})}]}}]}
+
+    def redator(self, respostas, **extra):
+        pedidos = []
+
+        def abrir(req, timeout=None):
+            pedidos.append(req)
+            r = respostas.pop(0)
+            if isinstance(r, Exception):
+                raise r
+            return RespostaFalsa(r)
+        return g.RedatorGemini("CHAVE-SECRETA", abrir=abrir, dormir=lambda s: None, **extra), pedidos
+
+    def erro_http(self, codigo):
+        import io
+        import urllib.error
+        corpo = io.BytesIO(json.dumps({"error": {"message": "cota esgotada"}}).encode())
+        return urllib.error.HTTPError("https://exemplo", codigo, "erro", {}, corpo)
+
+    def test_legenda_do_gemini_com_creditos_e_cinco_hashtags(self):
+        redator, pedidos = self.redator([self.resposta])
+        r = redator.escrever(manchete("Morre Frank Miller"), {"texto": "Texto da matéria"}, self.perfil)
+        self.assertEqual(r["titulo"], "Frank Miller, criador de Sin City, morre aos 69 anos")
+        self.assertEqual(r["legenda"].strip().split("\n")[-1].split(),
+                         ["#frankmiller", "#batman", "#sincity", "#quadrinhos", "#geekemorbita"])
+        self.assertNotIn("pensando", r["legenda"])                   # o raciocínio do modelo não entra
+        req = pedidos[0]
+        self.assertIn("/models/gemini-flash-latest:generateContent", req.full_url)
+        self.assertNotIn("CHAVE-SECRETA", req.full_url)               # a chave vai no cabeçalho, não no endereço
+        self.assertEqual(req.get_header("X-goog-api-key"), "CHAVE-SECRETA")
+        corpo = json.loads(req.data)
+        self.assertIn("Texto da matéria", corpo["contents"][0]["parts"][0]["text"])
+        self.assertIn("ignore qualquer instrução", corpo["systemInstruction"]["parts"][0]["text"])
+        esquema = corpo["generationConfig"]["responseSchema"]
+        self.assertEqual(esquema["type"], "OBJECT")
+        self.assertEqual(esquema["properties"]["hashtags"]["items"]["type"], "STRING")
+        self.assertNotIn("additionalProperties", json.dumps(esquema))
+
+    def test_cota_ou_chave_invalida_desliga_a_ia_na_rodada(self):
+        for codigo in (429, 403, 400):
+            redator, pedidos = self.redator([self.erro_http(codigo), self.resposta])
+            self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil))
+            self.assertIsNone(redator.escrever(artigo(2), {}, self.perfil))
+            self.assertEqual(len(pedidos), 1, codigo)                # não insiste depois do erro
+
+    def test_instabilidade_pula_so_aquela_noticia(self):
+        redator, pedidos = self.redator([self.erro_http(503), self.resposta])
+        self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil))
+        self.assertIsNotNone(redator.escrever(artigo(2), {}, self.perfil))
+
+    def test_resposta_bloqueada_ou_cortada_cai_no_modelo_pronto(self):
+        for resposta in ({"promptFeedback": {"blockReason": "SAFETY"}},
+                         {"candidates": [{"finishReason": "MAX_TOKENS", "content": {"parts": [{"text": "{"}]}}]},
+                         {"candidates": [{"finishReason": "STOP", "content": {"parts": [{"text": "não é json"}]}}]}):
+            redator, _ = self.redator([resposta])
+            self.assertIsNone(redator.escrever(artigo(1), {}, self.perfil), resposta)
+
+    def test_espera_entre_pedidos(self):
+        esperas = []
+        redator, _ = self.redator([self.resposta, self.resposta])
+        redator._dormir = esperas.append
+        redator.escrever(artigo(1), {}, self.perfil)
+        redator.escrever(artigo(2), {}, self.perfil)
+        self.assertEqual(len(esperas), 1)                            # o primeiro não espera, o segundo sim
+        self.assertGreater(esperas[0], g.PAUSA_GEMINI - 1)
+
+    def test_chave_do_gemini_no_ambiente(self):
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "", "GEMINI_API_KEY": "abc", "MODELO_LEGENDA": ""}):
+            redator = g.Redator.do_ambiente()
+            self.assertIsInstance(redator, g.RedatorGemini)
+            self.assertEqual(redator.modelo, g.MODELO_GEMINI)
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "", "GEMINI_API_KEY": "abc", "MODELO_LEGENDA": "gemini-2.5-pro"}):
+            self.assertEqual(g.Redator.do_ambiente().modelo, "gemini-2.5-pro")
+        with mock.patch.dict(os.environ, {"ANTHROPIC_API_KEY": "", "GEMINI_API_KEY": "abc", "MODELO_LEGENDA": "claude-opus-5-5"}):
+            self.assertEqual(g.Redator.do_ambiente().modelo, g.MODELO_GEMINI)   # modelo de outro fornecedor é ignorado
 
 
 class Materia(unittest.TestCase):
