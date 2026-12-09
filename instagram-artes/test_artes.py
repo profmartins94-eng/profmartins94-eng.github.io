@@ -404,6 +404,23 @@ class Perfil(unittest.TestCase):
     def test_sem_pasta_usa_o_padrao(self):
         self.assertEqual(g.ler_perfil(None)["arroba"], "@geekemorbita")
 
+    def test_perfil_da_conta_automatica(self):
+        p = g.ler_perfil(None, g.PERFIL_AUTOMATICO_PADRAO)
+        self.assertEqual((p["nome"], p["arroba"]), ("Órbita News", "@orbitanewsbr"))
+        self.assertTrue(Path(p["logo"]).exists())
+        with tempfile.TemporaryDirectory() as tmp:
+            (Path(tmp) / "perfil.md").write_text((Path(g.AQUI) / "perfil-automatico-modelo.md").read_text(encoding="utf-8"), encoding="utf-8")
+            p = g.ler_perfil(Path(tmp), g.PERFIL_AUTOMATICO_PADRAO)
+            self.assertEqual((p["nome"], p["arroba"]), ("Órbita News", "@orbitanewsbr"))
+
+    def test_legenda_para_outro_perfil_troca_a_hashtag_da_pagina(self):
+        auto = g.PERFIL_AUTOMATICO_PADRAO
+        legenda = "Texto sobre #geekemorbita no meio.\n\n#marvel #mcu #cinema #filmes #geekemorbita"
+        nova = g.legenda_para(legenda, g.PERFIL_PADRAO, auto)
+        self.assertTrue(nova.endswith("#filmes #orbitanewsbr"))
+        self.assertIn("Texto sobre #geekemorbita no meio.", nova)          # só a última é trocada
+        self.assertEqual(g.legenda_para(legenda, g.PERFIL_PADRAO, g.PERFIL_PADRAO), legenda)
+
 
 class Release(unittest.TestCase):
     itens = [{"id": "radar-1", "aba": "especial", "arquivo": "20261209-x.jpg", "titulo": 'Filme "novo" & mais',
@@ -560,6 +577,41 @@ class Desenho(unittest.TestCase):
             self.assertFalse(velha["ia"])                                               # mais de 48 h: fica como está
             self.assertEqual(len(fake.pedidos), 1)
             self.assertIn("Batman ganha trailer", fake.pedidos[0]["messages"][0]["content"])
+
+    def test_cada_arte_sai_tambem_com_o_perfil_da_conta_automatica(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            r = self.rodar(tmp, [artigo(1), artigo(2)], t0)
+            saida = Path(tmp) / f"saida-{t0:%d%H}"
+            for item in r["itens"]:
+                self.assertEqual(item["arquivoAuto"], item["arquivo"][:-4] + "-auto.jpg")
+                principal = Image.open(saida / "novas" / item["arquivo"])
+                auto = Image.open(saida / "novas-auto" / item["arquivoAuto"])
+                self.assertEqual(auto.size, (1080, 1350))
+                self.assertNotEqual(principal.crop((48, 48, 164, 164)).tobytes(), auto.crop((48, 48, 164, 164)).tobytes())  # outro logo
+            manter_auto = (saida / "manter-auto.txt").read_text().split()
+            self.assertEqual(sorted(manter_auto), sorted(i["arquivoAuto"] for i in r["itens"]))
+            dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
+            self.assertEqual(dados["perfis"]["auto"]["arroba"], "@orbitanewsbr")
+            self.assertEqual(dados["perfis"]["auto"]["hashtag"], "#orbitanewsbr")
+            self.assertEqual(dados["perfis"]["principal"]["hashtag"], "#geekemorbita")
+            self.assertTrue((Path(tmp) / "dados" / "logo-auto.png").exists())
+
+    def test_artes_antigas_ganham_a_versao_da_conta_automatica(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.rodar(tmp, [artigo(1)], t0)
+            caminho = Path(tmp) / "dados" / "artes.json"
+            dados = json.loads(caminho.read_text(encoding="utf-8"))
+            for item in dados["itens"]:
+                item.pop("arquivoAuto")                                  # como as artes de antes desta mudança
+            caminho.write_text(json.dumps(dados), encoding="utf-8")
+            t1 = t0 + dt.timedelta(hours=2)
+            r = self.rodar(tmp, [artigo(1)], t1)
+            self.assertEqual(r["novos"], [])
+            item = r["itens"][0]
+            self.assertEqual(item["arquivoAuto"], item["arquivo"][:-4] + "-auto.jpg")
+            self.assertTrue((Path(tmp) / f"saida-{t1:%d%H}" / "novas-auto" / item["arquivoAuto"]).exists())
 
     def test_sem_ia_o_banner_e_a_manchete_limpa(self):
         t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)

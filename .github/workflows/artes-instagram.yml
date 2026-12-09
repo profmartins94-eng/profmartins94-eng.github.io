@@ -7,6 +7,8 @@
 # - branch "artes-dados": artes.json (lista das artes, legendas e sugestões de título) e a foto
 #   base de cada arte, que a página do criador usa para refazer o banner.
 # - release "perfil": o nome, o @ e o logo das artes. Editar essa release roda o robô de novo.
+# - release "perfil-automatico": o mesmo, para a conta das postagens automáticas (Órbita News).
+#   Cada arte também sai numa versão com esse perfil, na release "artes-auto".
 #
 # Não mexe no radar nem na pasta noticias/: se este robô falhar, as notícias dos dois sites
 # continuam normais. Para rodar na hora: aba Ações > Artes para o Instagram > Run workflow.
@@ -37,7 +39,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch'
       || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
-      || (github.event_name == 'release' && github.event.release.tag_name == 'perfil')
+      || (github.event_name == 'release' && (github.event.release.tag_name == 'perfil' || github.event.release.tag_name == 'perfil-automatico'))
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -74,24 +76,29 @@ jobs:
           fi
           ls dados
 
-      - name: Buscar o perfil (nome, @ e logo da release "perfil")
+      - name: Buscar os perfis (nome, @ e logo das releases "perfil" e "perfil-automatico")
         run: |
-          mkdir -p perfil
-          if gh api "repos/$REPO/releases/tags/perfil" > perfil/release.json 2>/dev/null; then
-            jq -r '.body // ""' perfil/release.json > perfil/perfil.md
-            asset=$(jq -c '[.assets[] | select(.name | test("\\.(png|jpe?g|webp)$"; "i"))] | sort_by(.updated_at) | last // empty' perfil/release.json)
-            if [ -n "$asset" ]; then
-              gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$(jq -r .id <<<"$asset")" > perfil/logo
-              jq -r .browser_download_url <<<"$asset" > perfil/logo-url.txt
+          # buscar <release> <pasta> <logo padrão> <texto padrão> <título>
+          buscar() {
+            mkdir -p "$2"
+            if gh api "repos/$REPO/releases/tags/$1" > "$2/release.json" 2>/dev/null; then
+              jq -r '.body // ""' "$2/release.json" > "$2/perfil.md"
+              asset=$(jq -c '[.assets[] | select(.name | test("\\.(png|jpe?g|webp)$"; "i"))] | sort_by(.updated_at) | last // empty' "$2/release.json")
+              if [ -n "$asset" ]; then
+                gh api -H "Accept: application/octet-stream" "repos/$REPO/releases/assets/$(jq -r .id <<<"$asset")" > "$2/logo"
+                jq -r .browser_download_url <<<"$asset" > "$2/logo-url.txt"
+              fi
+            else
+              echo "Criando a release $1 com o logo e o @ padrão."
+              cp "$3" "$2/$(basename "$3")"
+              gh release create "$1" "$2/$(basename "$3")" --title "$5" --notes-file "$4" --latest=false
+              cp "$4" "$2/perfil.md"
             fi
-          else
-            echo "Criando a release perfil com o logo e o @ atuais."
-            cp instagram-artes/logo.webp perfil/logo-geekemorbita.webp
-            gh release create perfil perfil/logo-geekemorbita.webp --title "Perfil das artes (logo e @)" \
-              --notes-file instagram-artes/perfil-modelo.md --latest=false
-            cp instagram-artes/perfil-modelo.md perfil/perfil.md
-          fi
-          grep -iE '^(nome|arroba):' perfil/perfil.md || true
+            echo "$1:"; grep -iE '^(nome|arroba):' "$2/perfil.md" || true
+          }
+          buscar perfil perfil instagram-artes/logo.webp instagram-artes/perfil-modelo.md "Perfil das artes (logo e @)"
+          buscar perfil-automatico perfil-auto instagram-artes/logo-orbita-news.png instagram-artes/perfil-automatico-modelo.md \
+            "Perfil da conta automática (logo e @)"
 
       - name: Gerar as artes novas
         env:
@@ -103,7 +110,7 @@ jobs:
           elif [ -n "$GEMINI_API_KEY" ]; then echo "Legendas com IA (Gemini).";
           else echo "Sem os segredos GEMINI_API_KEY ou ANTHROPIC_API_KEY: legendas do modelo pronto."; fi
           python instagram-artes/gerar_artes.py --news noticias/news.json --historico dados/artes.json \
-            --perfil perfil --saida saida
+            --perfil perfil --perfil-auto perfil-auto --saida saida
 
       - name: Publicar
         run: |
@@ -117,6 +124,15 @@ jobs:
             gh release upload artes "${novas[@]}" --clobber
           fi
           gh release upload artes saida/legendas.txt --clobber
+          # A versão de cada arte com o perfil da conta automática fica numa release separada.
+          if ! gh release view artes-auto >/dev/null 2>&1; then
+            printf 'Versão de cada arte com o perfil da conta das postagens automáticas.\nVeja e baixe pela página do criador (escolha o perfil no topo).\n' > saida/LEIA-auto.md
+            gh release create artes-auto --title "Artes da conta automática" --notes-file saida/LEIA-auto.md --latest=false
+          fi
+          novas_auto=(saida/novas-auto/*.jpg)
+          if [ ${#novas_auto[@]} -gt 0 ]; then
+            gh release upload artes-auto "${novas_auto[@]}" --clobber
+          fi
           # 2) Grava o histórico no branch artes-dados (a página do criador lê de lá).
           #    O branch guarda só a última versão, para não crescer: as artes já estão na release.
           git -C dados add -A
@@ -133,5 +149,11 @@ jobs:
               gh release delete-asset artes "$nome" -y
             fi
           done < saida/na-release.txt
+          gh release view artes-auto --json assets -q '.assets[].name' > saida/na-release-auto.txt
+          while read -r nome; do
+            if [ -n "$nome" ] && ! grep -qxF "$nome" saida/manter-auto.txt; then
+              gh release delete-asset artes-auto "$nome" -y
+            fi
+          done < saida/na-release-auto.txt
           gh release edit artes --notes-file saida/LEIA.md --latest=false
           echo "Pronto: https://github.com/$REPO/releases/tag/artes"
