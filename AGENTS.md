@@ -15,6 +15,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   Todos os testes precisam passar, e o workflow roda os mesmos testes antes do radar.
   - `test_news_export.py`: contrato do JSON que o Geek em Órbita consome.
   - `test_secoes.py`: seções do radar e casos reais que já deram problema.
+- Mexeu em `instagram-artes/`? Rode também `python3 -m unittest discover -s instagram-artes -p 'test_*.py'`
+  (precisa de Pillow e da fonte Inter: `pip install Pillow` e `apt-get install fonts-inter`).
 - Acrescente um teste para cada mudança de comportamento. Não apague nem afrouxe teste
   existente para fazer uma mudança passar.
 - O radar usa só a biblioteca padrão do Python 3.8+. Não adicione dependências.
@@ -75,6 +77,15 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - Push feito por robô não dispara o GitHub Pages sozinho; por isso o workflow pede o
   build pela API. Conflito entre duas rodadas se resolve com `git pull --rebase -X theirs`
   (fica a página mais nova). Não remova esses passos.
+
+### Artes para o Instagram (`instagram-artes/` e `.github/workflows/artes-instagram.yml`)
+- Robô separado do radar: depois de cada rodada do Radar Geek, monta as artes das notícias
+  mais recentes no padrão do @geekemorbita e publica na release `artes`, com rascunho de legenda.
+- Só **lê** `noticias/news.json`. Não altera o radar, não grava em `noticias/` e não faz commit:
+  se ele falhar, as notícias dos dois sites seguem normais. Mantenha assim.
+- Usa Pillow e a fonte Inter, instalados só no workflow dele. Não leve Pillow para o radar.
+- As legendas são rascunhos com o que está na notícia (título, resumo, fonte, categoria).
+  Não faça o robô inventar curiosidade ou fato.
 
 ## Privacidade e histórico (muito importante)
 - O histórico do `main` foi limpo: saíram dados pessoais e projetos de trabalho, que
