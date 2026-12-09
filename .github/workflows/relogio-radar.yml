@@ -1,0 +1,73 @@
+# Relógio do Radar: garante que as notícias atualizem a cada ~2 horas.
+#
+# Por que existe: o cron de hora em hora do Radar Geek quase não dispara. O GitHub pula a
+# maior parte das rodadas agendadas (de 22/nov a 9/dez/2026 o radar rodou só a cada 6 a 12
+# horas). Este relógio não depende do cron: fica de olho nas notícias e, quando a última
+# atualização passa de 2 horas, chama o radar. Uma vaga do GitHub dura no máximo 6 horas;
+# antes de acabar, o relógio chama a si mesmo e passa o turno, então não para.
+#
+# Não mexe no radar nem nas notícias: só pede uma rodada do workflow "Radar Geek", igual ao
+# botão "Run workflow". O cron do radar continua lá, de reserva. Se o relógio parar, o
+# agendamento daqui embaixo (ou o botão Run workflow) liga de novo.
+name: Relógio do Radar
+
+on:
+  workflow_dispatch:
+    inputs:
+      minutos:
+        description: "Quantos minutos esta rodada fica de olho antes de passar o turno"
+        default: "330"
+      limite:
+        description: "Idade das notícias (em minutos) a partir da qual chama o radar"
+        default: "115"
+  schedule:
+    # Religa o relógio se ele tiver parado. Se já houver um rodando, este espera na fila e some.
+    - cron: "29 */4 * * *"
+
+permissions:
+  actions: write
+  contents: read
+
+concurrency:
+  group: relogio-radar
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      GH_TOKEN: ${{ github.token }}
+      REPO: ${{ github.repository }}
+      MINUTOS: ${{ github.event.inputs.minutos || '330' }}
+      LIMITE: ${{ github.event.inputs.limite || '115' }}
+    steps:
+      - name: Vigiar as notícias e chamar o radar na hora certa
+        run: |
+          case "$MINUTOS$LIMITE" in *[!0-9]*|"") echo "Use só números em minutos e limite." >&2; exit 1;; esac
+          fim=$(( $(date +%s) + MINUTOS * 60 ))
+          proxima=0   # depois de chamar o radar, espera ele terminar antes de pensar em chamar de novo
+          while :; do
+            agora=$(date +%s)
+            idade=$(gh api -H "Accept: application/vnd.github.raw+json" "repos/$REPO/contents/noticias/news.json?ref=main" \
+              | python3 -c "import json,sys,datetime as dt; t=dt.datetime.fromisoformat(json.load(sys.stdin)['updatedAt'].replace('Z','+00:00')); print(int((dt.datetime.now(dt.timezone.utc)-t).total_seconds()//60))" \
+              || echo "")
+            rodando=$(gh api "repos/$REPO/actions/workflows/radar-geek.yml/runs?per_page=10" \
+              --jq '[.workflow_runs[] | select(.status != "completed")] | length' || echo "?")
+            echo "$(date -u +%H:%MZ) notícias de ${idade:-?} min atrás; rodadas do radar em andamento: $rodando"
+            if [ -n "$idade" ] && [ "$idade" -ge "$LIMITE" ] && [ "$rodando" = "0" ] && [ "$agora" -ge "$proxima" ]; then
+              echo "Passou de $LIMITE minutos: chamando o Radar Geek."
+              gh api -X POST "repos/$REPO/actions/workflows/radar-geek.yml/dispatches" -f ref=main \
+                && proxima=$(( agora + 50 * 60 )) \
+                || echo "::warning::Não consegui chamar o radar; tento de novo em 10 minutos."
+            fi
+            [ $(( $(date +%s) + 600 )) -lt "$fim" ] || break
+            sleep 600
+          done
+
+      # Só no main: passa o turno para a próxima vaga (o turno de teste num branch acaba aqui).
+      - name: Passar o turno para o próximo relógio
+        if: (success() || failure()) && github.ref == 'refs/heads/main'
+        run: |
+          gh api -X POST "repos/$REPO/actions/workflows/relogio-radar.yml/dispatches" -f ref=main \
+            || echo "::warning::Não consegui passar o turno. O agendamento do relógio religa sozinho."
