@@ -80,6 +80,9 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   10 minutos e, passando de 115 minutos, chama o Radar Geek (o mesmo que o botão Run workflow).
   Antes da vaga de 6 horas acabar, chama a si mesmo de novo. Não remova o relógio nem o cron
   do radar (um é a reserva do outro).
+- Rodada do radar pedida pelo relógio (token do próprio GitHub) não dispara o "Artes para o
+  Instagram" por `workflow_run`: o GitHub não deixa um robô acionar outro assim. Por isso o
+  relógio espera o radar que ele chamou terminar e chama o robô das artes. Não tire esse passo.
 - Push feito por robô não dispara o GitHub Pages sozinho; por isso o workflow pede o
   build pela API. Conflito entre duas rodadas se resolve com `git pull --rebase -X theirs`
   (fica a página mais nova). Não remova esses passos.
