@@ -76,6 +76,21 @@ A IA só usa fatos da manchete e do texto da matéria; a opinião da página é 
 novo. Sem a chave, ou se a IA falhar, a legenda sai do modelo pronto: o robô nunca para por
 causa dela.
 
+## Postagem automática (Órbita News)
+
+Depois de cada rodada, o robô posta sozinho na **@orbitanewsbr** as artes novas, na versão
+Órbita News, com a legenda terminando em `#orbitanewsbr`. Não passa por conferência.
+
+- Limites em `postagem.json`: até 3 por rodada (`por_rodada`), 25 a cada 24 horas
+  (`por_dia`) e só artes feitas nas últimas 8 horas (`horas_max`). Primeiro vão as da rodada
+  mais nova, com legenda da IA e mais pontos. Para pausar, troque `"ligado": true` por `false`.
+- Usa o token do usuário do sistema "robo-orbita" (Meta), guardado no segredo
+  `INSTAGRAM_TOKEN`. Ele não vence. Sem o segredo, nada é postado.
+- A Meta busca a imagem num endereço público: o robô a coloca em `postar/` no branch
+  `artes-dados`, posta e depois apaga. O que foi postado fica anotado em `postados.json` (14 dias).
+- Para testar o token sem postar: aba Ações > Artes para o Instagram > Run workflow >
+  postagem: `conferir`. Para uma rodada sem postar: `nao`.
+
 ## Trocar o logo e o @
 
 Cada perfil tem a sua release: **perfil** (Geek em Órbita) e **perfil-automatico** (Órbita News).

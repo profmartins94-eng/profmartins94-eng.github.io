@@ -103,6 +103,11 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   modelo pronto. A chave vai só no cabeçalho do pedido (nunca no endereço nem no log).
   Não faça o robô inventar curiosidade ou fato, e não deixe a IA travar o robô.
 - O editor de banner de `criador/index.html` desenha igual à função `arte()` do gerador.
+- Postagem automática (`instagram-artes/postar_instagram.py`): posta sozinha na @orbitanewsbr, sem
+  conferência, nos limites de `instagram-artes/postagem.json`. O token (segredo `INSTAGRAM_TOKEN`)
+  vai só no cabeçalho do pedido, nunca em log, endereço ou código. Só o perfil automático é postado;
+  o Geek em Órbita continua manual. Não aumente os limites sem o dono pedir: conta que posta
+  demais é bloqueada como spam.
 
 ## Privacidade e histórico (muito importante)
 - O histórico do `main` foi limpo: saíram dados pessoais e projetos de trabalho, que
