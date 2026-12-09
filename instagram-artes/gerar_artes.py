@@ -14,9 +14,11 @@ Uso:
 from __future__ import annotations
 
 import argparse
+import html
 import io
 import json
 import math
+import os
 import re
 import sys
 import unicodedata
@@ -293,21 +295,27 @@ def baixar_foto(url: str, timeout: int = 20):
     return foto
 
 
-def notas_da_release(itens: list[dict], atualizado: str) -> str:
-    """Texto da página da release: cada notícia com a fonte e a legenda num bloco fácil de copiar."""
+def notas_da_release(itens: list[dict], atualizado: str, repo: str = "") -> str:
+    """Texto da página da release: cada notícia com a prévia da arte, a fonte e a legenda para copiar.
+
+    Com `repo` ("dono/repositorio"), cada arte aparece em miniatura; tocar nela baixa a arte.
+    """
+    base = f"https://github.com/{repo}/releases/download/artes/" if repo else ""
     linhas = [
         "# Artes para o Instagram",
         "",
         f"Notícias do radar de {atualizado}. Artes e legendas geradas automaticamente: confira antes de postar.",
         "",
-        "Para baixar uma arte, toque no nome do arquivo na lista **Assets**, no fim da página. "
-        "A legenda de cada uma está no bloco abaixo, com o botão de copiar.",
+        ("Toque na arte para baixar. " if base else "Para baixar uma arte, toque no nome do arquivo na lista **Assets**, no fim da página. ")
+        + "A legenda de cada uma está no bloco embaixo dela, com o botão de copiar.",
     ]
     for item in itens:
+        linhas += ["", f"## {item['numero']:02d}. {item['titulo']}", ""]
+        if base:
+            url = base + item["arquivo"]
+            alt = html.escape(item["titulo"], quote=True)
+            linhas += [f'<a href="{url}"><img src="{url}" width="360" alt="{alt}"></a>', ""]
         linhas += [
-            "",
-            f"## {item['numero']:02d}. {item['titulo']}",
-            "",
             f"Arte: `{item['arquivo']}` · Fonte: [{item['fonte']}]({item['url']})",
             "",
             "```text",
@@ -317,7 +325,7 @@ def notas_da_release(itens: list[dict], atualizado: str) -> str:
     return "\n".join(linhas) + "\n"
 
 
-def gerar(news: Path, saida: Path, quantidade: int, baixar=baixar_foto) -> list[dict]:
+def gerar(news: Path, saida: Path, quantidade: int, baixar=baixar_foto, repo: str = "") -> list[dict]:
     dados = json.loads(news.read_text(encoding="utf-8"))
     artigos = dados.get("articles") or []
     saida.mkdir(parents=True, exist_ok=True)
@@ -343,7 +351,7 @@ def gerar(news: Path, saida: Path, quantidade: int, baixar=baixar_foto) -> list[
     atualizado = str(dados.get("updatedAt") or "")
     (saida / "legendas.txt").write_text(
         "\n\n----------\n\n".join(f"{i['arquivo']}\n\n{i['legenda']}" for i in feitos) + "\n", encoding="utf-8")
-    (saida / "LEIA.md").write_text(notas_da_release(feitos, atualizado), encoding="utf-8")
+    (saida / "LEIA.md").write_text(notas_da_release(feitos, atualizado, repo), encoding="utf-8")
     (saida / "versao.txt").write_text(atualizado + "\n", encoding="utf-8")
     return feitos
 
@@ -353,8 +361,10 @@ def main(argv=None) -> int:
     ap.add_argument("--news", default="noticias/news.json", type=Path)
     ap.add_argument("--saida", default="artes", type=Path)
     ap.add_argument("--quantidade", default=12, type=int)
+    ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""),
+                    help="dono/repositorio, para mostrar a prévia de cada arte na release")
     args = ap.parse_args(argv)
-    feitos = gerar(args.news, args.saida, max(1, args.quantidade))
+    feitos = gerar(args.news, args.saida, max(1, args.quantidade), repo=args.repo)
     print(f"{len(feitos)} artes em {args.saida}/")
     return 0 if feitos else 1
 

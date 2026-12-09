@@ -94,6 +94,23 @@ class Titulo(unittest.TestCase):
         self.assertEqual(g.slug("Vingadores: Doutor Destino é o maior!"), "vingadores-doutor-destino-e-o-maior")
 
 
+class Release(unittest.TestCase):
+    itens = [{"numero": 1, "arquivo": "01-x.jpg", "titulo": 'Filme "novo" & mais', "fonte": "Omelete",
+              "url": "https://exemplo.com/1", "legenda": "Legenda\n\n#geekemorbita"}]
+
+    def test_previa_de_cada_arte_quando_sabe_o_repositorio(self):
+        notas = g.notas_da_release(self.itens, "2026-12-09T10:00:00Z", "dono/repo")
+        url = "https://github.com/dono/repo/releases/download/artes/01-x.jpg"
+        self.assertIn(f'<a href="{url}"><img src="{url}"', notas)
+        self.assertIn('alt="Filme &quot;novo&quot; &amp; mais"', notas)
+        self.assertIn("```text", notas)
+
+    def test_sem_repositorio_nao_quebra(self):
+        notas = g.notas_da_release(self.itens, "2026-12-09T10:00:00Z")
+        self.assertNotIn("<img", notas)
+        self.assertIn("Assets", notas)
+
+
 @unittest.skipUnless(TEM_PILLOW, "precisa do Pillow e da fonte Inter")
 class Desenho(unittest.TestCase):
     def foto(self, w=1600, h=900):
