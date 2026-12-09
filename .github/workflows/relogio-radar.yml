@@ -7,7 +7,11 @@
 # antes de acabar, o relógio chama a si mesmo e passa o turno, então não para.
 #
 # Não mexe no radar nem nas notícias: só pede uma rodada do workflow "Radar Geek", igual ao
-# botão "Run workflow". O cron do radar continua lá, de reserva. Se o relógio parar, o
+# botão "Run workflow". O cron do radar continua lá, de reserva.
+#
+# Rodada do radar pedida por robô não dispara sozinha o "Artes para o Instagram" (o GitHub não
+# deixa um robô acionar outro por workflow_run). Por isso, quando o radar que o relógio chamou
+# termina bem, o próprio relógio chama o robô das artes. Se o relógio parar, o
 # agendamento daqui embaixo (ou o botão Run workflow) liga de novo.
 name: Relógio do Radar
 
@@ -29,7 +33,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: relogio-radar
+  group: relogio-radar-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -47,6 +51,26 @@ jobs:
           case "$MINUTOS$LIMITE" in *[!0-9]*|"") echo "Use só números em minutos e limite." >&2; exit 1;; esac
           fim=$(( $(date +%s) + MINUTOS * 60 ))
           proxima=0   # depois de chamar o radar, espera ele terminar antes de pensar em chamar de novo
+          # Espera o radar pedido terminar e, se deu certo, chama o robô das artes.
+          artes_depois_do_radar() {
+            for _ in $(seq 1 30); do
+              sleep 60
+              estado=$(gh api "repos/$REPO/actions/workflows/radar-geek.yml/runs?per_page=5&event=workflow_dispatch" \
+                | jq -r --arg t "$1" '[.workflow_runs[] | select(.created_at >= $t)] | last
+                    | if . == null then "" else .status + " " + (.conclusion // "") end' || echo "")
+              case "$estado" in
+                "completed success")
+                  echo "Radar terminou: chamando o robô das artes."
+                  gh api -X POST "repos/$REPO/actions/workflows/artes-instagram.yml/dispatches" -f ref=main \
+                    || echo "::warning::Não consegui chamar o robô das artes."
+                  return 0;;
+                completed*)
+                  echo "::warning::O radar terminou com '$estado'; as artes ficam para a próxima rodada."
+                  return 0;;
+              esac
+            done
+            echo "::warning::O radar não terminou em 30 minutos; as artes ficam para a próxima rodada."
+          }
           while :; do
             agora=$(date +%s)
             idade=$(gh api -H "Accept: application/vnd.github.raw+json" "repos/$REPO/contents/noticias/news.json?ref=main" \
@@ -57,9 +81,13 @@ jobs:
             echo "$(date -u +%H:%MZ) notícias de ${idade:-?} min atrás; rodadas do radar em andamento: $rodando"
             if [ -n "$idade" ] && [ "$idade" -ge "$LIMITE" ] && [ "$rodando" = "0" ] && [ "$agora" -ge "$proxima" ]; then
               echo "Passou de $LIMITE minutos: chamando o Radar Geek."
-              gh api -X POST "repos/$REPO/actions/workflows/radar-geek.yml/dispatches" -f ref=main \
-                && proxima=$(( agora + 50 * 60 )) \
-                || echo "::warning::Não consegui chamar o radar; tento de novo em 10 minutos."
+              pedido=$(date -u -d '-30 seconds' +%Y-%m-%dT%H:%M:%SZ)
+              if gh api -X POST "repos/$REPO/actions/workflows/radar-geek.yml/dispatches" -f ref=main; then
+                proxima=$(( agora + 50 * 60 ))
+                artes_depois_do_radar "$pedido"
+              else
+                echo "::warning::Não consegui chamar o radar; tento de novo em 10 minutos."
+              fi
             fi
             [ $(( $(date +%s) + 600 )) -lt "$fim" ] || break
             sleep 600
