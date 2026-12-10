@@ -143,6 +143,9 @@ FONTES = [
     # --- Brasil ---
     {"nome": "Omelete", "gnews": "site:omelete.com.br", "idioma": "pt", "pais": "BR"},
     {"nome": "Jovem Nerd", "gnews": "site:jovemnerd.com.br", "idioma": "pt", "pais": "BR"},
+    # Pedido do dono (dez/2026). O site não abriu do ambiente do agente; a busca do Google News
+    # restrita a ele funciona como a do Omelete. "filtrar": só entra o que é do mundo geek.
+    {"nome": "Pop Collider", "gnews": "site:popcollider.com.br", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Legião dos Heróis", "url": "https://www.legiaodosherois.com.br/feed", "pais": "BR"},
     {"nome": "IGN Brasil", "url": "https://br.ign.com/feed.xml", "pais": "BR"},
     {"nome": "Critical Hits", "url": "https://criticalhits.com.br/feed/", "pais": "BR"},
