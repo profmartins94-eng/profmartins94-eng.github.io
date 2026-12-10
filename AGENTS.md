@@ -48,6 +48,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - A página tem as seções Escalações & Bastidores (inclui diretores), Luto no mundo geek,
   Análises & primeiras reações, Eventos, Saiu lá fora primeiro, Memes e as categorias
   (DC, Marvel, Animes, Games, Desenhos, Quadrinhos, Cultura Pop). Não remova seção.
+- A seção DC tem espaço maior que o `--max` (`LIMITE_POR_SECAO`), e as notícias da DC achadas no
+  Google vão na frente na busca do link original: o dono quer a DC o mais completa possível.
 - A prioridade de cada notícia está em `secao_da()`: meme, luto, escalação, análise,
   evento, furo e, por último, categoria.
 
@@ -69,6 +71,9 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - Canais do YouTube ficaram de fora porque o YouTube bloqueia leitura automática vinda do
   GitHub. Não tente contornar bloqueio de site (cookies falsos, disfarce de navegador);
   o caminho certo é a API oficial do YouTube, com chave do dono do repositório.
+- DC: buscas próprias no Google News (geral, diretores e chefes, troca de elenco, o elenco antigo do
+  DCEU e os grandes sites) e os feeds da tag DC de Deadline, Variety, THR, Bleeding Cool e AIPT
+  (`tema: "dc"`: tudo ali é DC). Pedido do dono (dez/2026). Não tire.
 - GTA 6 e Star Wars têm buscas próprias no Google News (Brasil e EUA) porque o dono quer os
   dois sempre no radar. Não tire. Eles não ganham prioridade na pontuação (o dono pediu assim).
 
@@ -100,6 +105,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   sai com o perfil da conta das postagens automáticas (Órbita News, release `perfil-automatico`),
   na release `artes-auto`; a página do criador escolhe o perfil no topo. Se ele falhar,
   as notícias dos dois sites seguem normais. Mantenha assim.
+- Aba DC do criador: mostra toda arte com `"dc"` em `franquias` (a arte também fica em
+  Marvel · DC · HP). `atualizar_franquias()` acrescenta franquias às artes antigas e nunca tira.
 - Páginas parceiras (de amigos do dono): ficam em `instagram-artes/perfis-extras.json`, com o logo
   na mesma pasta. Cada arte também sai com o perfil de cada uma (release `artes-<id>`; nome, @ e logo
   trocam na release `perfil-<id>`) e aparecem no "Arte para" do criador. Elas **nunca** são

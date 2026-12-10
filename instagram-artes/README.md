@@ -6,10 +6,12 @@ da notícia embaixo; o logo no canto.
 
 ## Onde ficam as artes
 
-Na página **https://profmartins94-eng.github.io/criador/**, com três abas:
+Na página **https://profmartins94-eng.github.io/criador/**, com quatro abas:
 
 - **Marvel · DC · HP**: Marvel, DC, Harry Potter, Doomsday, Batman, Liga da Justiça e tudo
   ligado a eles;
+- **DC**: só a DC, com tudo dela (heróis, vilões, filmes, séries, HQs e games). Essas artes
+  também aparecem em Marvel · DC · HP;
 - **Mais notícias**: luto, escalações, trailers e estreias de filmes, séries, animes e games;
 - **Perfil**: o logo e o @ que vão na arte, com o botão para trocar.
 

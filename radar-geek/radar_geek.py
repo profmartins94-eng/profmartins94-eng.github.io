@@ -115,6 +115,21 @@ FONTES = [
     {"nome": "Google News (EUA)", "gnews": "\"anime adaptation\" OR \"new anime\" announced", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "exclusive Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "en", "pais": "INT", "filtrar": True},
     # --- Lá fora: GTA 6 e Star Wars (o dono pediu que os dois apareçam sempre no radar) ---
+    # --- Lá fora: tudo da DC (o dono quer a DC o mais completa possível; "DC" sozinho não vale) ---
+    {"nome": "Google News (EUA)", "gnews": "\"DC Studios\" OR DCU OR \"DC Comics\" OR Batman OR Superman", "idioma": "en", "pais": "INT", "filtrar": True},
+    # diretores e chefes da DC
+    {"nome": "Google News (EUA)", "gnews": "\"James Gunn\" OR \"Peter Safran\" OR \"Matt Reeves\" OR \"Craig Gillespie\" OR \"Andy Muschietti\" OR \"James Watkins\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    # troca de elenco (saídas, substituições)
+    {"nome": "Google News (EUA)", "gnews": "recast OR recasting OR replaced OR exits OR \"drops out\" \"DC Studios\" OR DCU OR Batman OR Superman OR Supergirl", "idioma": "en", "pais": "INT", "filtrar": True},
+    # o pessoal da DC de antes (DCEU/Snyderverse) e o que eles andam fazendo
+    {"nome": "Google News (EUA)", "gnews": "\"Henry Cavill\" OR \"Ben Affleck\" OR \"Gal Gadot\" OR \"Ezra Miller\" OR \"Jason Momoa\" OR \"Zack Snyder\" OR \"Ray Fisher\" Batman OR Superman OR \"Justice League\" OR Snyderverse OR \"Wonder Woman\" OR Aquaman OR DCEU", "idioma": "en", "pais": "INT", "filtrar": True},
+    # os grandes sites, só na parte da DC (tag da DC no próprio site; tudo ali é DC)
+    {"nome": "Deadline", "url": "https://deadline.com/tag/dc-studios/feed/", "pais": "INT", "tema": "dc"},
+    {"nome": "Variety", "url": "https://variety.com/t/dc-studios/feed/", "pais": "INT", "tema": "dc"},
+    {"nome": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/t/dc-studios/feed/", "pais": "INT", "tema": "dc"},
+    {"nome": "Bleeding Cool", "url": "https://bleedingcool.com/tag/dc-comics/feed/", "pais": "INT", "tema": "dc"},
+    {"nome": "AIPT", "url": "https://aiptcomics.com/tag/dc-comics/feed/", "pais": "INT", "tema": "dc"},
+    {"nome": "Google News (EUA)", "gnews": "\"DC Studios\" OR DCU OR Batman OR Superman OR Supergirl site:ign.com OR site:screenrant.com OR site:cbr.com OR site:collider.com OR site:comicbook.com OR site:thewrap.com", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"Star Wars\" OR Lucasfilm OR Mandalorian OR Grogu", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"to direct\" OR \"set to direct\" OR \"in talks to direct\" Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR superhero OR anime OR \"video game\"", "idioma": "en", "pais": "INT", "filtrar": True},
@@ -166,6 +181,11 @@ FONTES = [
     {"nome": "Google News (BR)", "gnews": "Marvel OR \"DC Studios\" OR DCU elenco OR escalado OR \"vai interpretar\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "anime OR mangá", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "PlayStation OR Xbox OR Nintendo OR videogame", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"DC Studios\" OR DCU OR \"DC Comics\" OR Batman OR Superman OR \"Mulher-Maravilha\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"James Gunn\" OR \"Peter Safran\" OR \"Matt Reeves\" diretor OR direção OR \"DC Studios\" OR DCU OR Batman OR Superman", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"Henry Cavill\" OR \"Ben Affleck\" OR \"Gal Gadot\" OR \"Ezra Miller\" OR \"Jason Momoa\" OR \"Zack Snyder\" Batman OR Superman OR \"Liga da Justiça\" OR \"Mulher-Maravilha\" OR Aquaman", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "Batman OR Superman OR \"DC Studios\" OR DCU OR Supergirl substituído OR \"deixa o papel\" OR \"fora do elenco\" OR \"novo ator\" OR \"nova atriz\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"DC Comics\" OR \"DC Studios\" OR DCU OR Batman OR Superman site:omelete.com.br OR site:jovemnerd.com.br OR site:legiaodosherois.com.br OR site:br.ign.com", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"Star Wars\" OR Lucasfilm OR Mandalorian OR Grogu", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"vai dirigir\" OR dirigirá OR \"novo diretor\" Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "pt", "pais": "BR", "filtrar": True},
@@ -174,6 +194,9 @@ FONTES = [
     {"nome": "Google News (BR)", "gnews": "crítica OR análise OR \"primeiras reações\" Marvel OR \"DC Studios\" OR DCU OR anime OR \"Star Wars\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "CCXP OR \"Anime Friends\" OR \"Brasil Game Show\" OR Perifacon OR \"Geek City\"", "idioma": "pt", "pais": "BR", "filtrar": True},
 ]
+
+# Seções com espaço maior que o --max de cada rodada (o dono quer a DC o mais completa possível).
+LIMITE_POR_SECAO = {"dc": 40}
 
 # =============================================================================
 # CATEGORIAS: palavras-chave separadas por vírgula (maiúsculas e acentos não
@@ -190,7 +213,18 @@ CATEGORIAS = {
             besouro azul, swamp thing, monstro do pantano, teen titans, jovens titas, nightwing, asa noturna,
             batgirl, catwoman, mulher gato, constantine, sandman, watchmen, krypto, brainiac, man of tomorrow,
             the brave and the bold, creature commandos, booster gold, hawkgirl, mister terrific, guy gardner,
-            zatanna, deathstroke, static shock, absolute batman, absolute superman
+            zatanna, deathstroke, static shock, absolute batman, absolute superman,
+            batwoman, bruce wayne, dick grayson, jason todd, tim drake, damian wayne, red hood, capuz vermelho,
+            alfred pennyworth, comissario gordon, commissioner gordon, riddler, poison ivy, hera venenosa, mr freeze,
+            killer croc, ra's al ghul, slade wilson, john constantine, hellblazer, doom patrol, patrulha do destino,
+            starfire, mutano, beast boy, super choque, black adam, adao negro, hawkman, gaviao negro, mulher gaviao,
+            martian manhunter, cacador de marte, hal jordan, john stewart, sinestro, general zod, apokolips, steppenwolf,
+            mister miracle, senhor milagre, comando das criaturas, suicide squad, esquadrao suicida, amanda waller,
+            rick flag, plastic man, homem borracha, superboy, power girl, black manta, arraia negra, jonah hex,
+            smallville, kryptonita, kryptonite, batcaverna, batcave, batmobile, batmovel, arkham, themyscira,
+            temiscira, diana prince, snyder cut, snyderverse, david corenswet, milly alcock, rachel brosnahan,
+            barry allen, wally west, justice society, sociedade da justica, jim lee, dc animation, metallo,
+            absolute wonder woman, absolute flash, absolute green lantern, absolute martian manhunter
         """,
     },
     "marvel": {
@@ -1688,7 +1722,7 @@ def main() -> int:
     por_secao: Dict[str, List[Noticia]] = {}
     for n in sorted(noticias, key=lambda x: -x.pontuacao):
         lista = por_secao.setdefault(secao_da(n), [])
-        if len(lista) < args.max:
+        if len(lista) < max(args.max, LIMITE_POR_SECAO.get(secao_da(n), 0)):
             lista.append(n)
 
     if args.traduzir:
@@ -1700,7 +1734,9 @@ def main() -> int:
         if not tradutor.ativo:
             print("   ⚠️  O tradutor parou de responder; parte das notícias ficou em inglês.")
 
-    google = [n for lista in por_secao.values() for n in lista if n.via_google][:80]
+    # Só as 80 primeiras ganham o link original (sem ele a notícia não vai para o news.json): DC na frente.
+    google = sorted((n for lista in por_secao.values() for n in lista if n.via_google),
+                    key=lambda n: "dc" not in n.categorias)[:80]
     if google:
         print(f"🔗 Buscando o link original de {len(google)} notícias achadas no Google Notícias…")
         with cf.ThreadPoolExecutor(max_workers=4) as pool:

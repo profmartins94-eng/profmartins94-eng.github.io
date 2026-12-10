@@ -714,6 +714,32 @@ class Desenho(unittest.TestCase):
             self.assertFalse((Path(tmp) / "dados" / "logo-ana.png").exists())
             self.assertTrue((Path(tmp) / "dados" / "logo-auto.png").exists())
 
+    def test_aba_dc_guarda_as_franquias_de_cada_arte(self):
+        t0 = dt.datetime(2026, 12, 10, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            r = self.rodar(tmp, [artigo(1, title="Esquadrão Suicida ganha nova série na HBO"), artigo(2)], t0)
+            por_id = {i["id"]: i for i in r["itens"]}
+            self.assertEqual(por_id[artigo(1)["id"]]["franquias"], ["dc"])
+            self.assertEqual(por_id[artigo(1)["id"]]["aba"], "especial")
+            self.assertIn("DC", por_id[artigo(1)["id"]]["selos"])
+            self.assertEqual(por_id[artigo(2)["id"]]["franquias"], [])
+            dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
+            self.assertEqual(dados["abas"]["dc"], "DC")
+
+    def test_artes_antigas_ganham_as_franquias_sem_perder_nenhuma(self):
+        velha_dc = {"titulo": "Novo trailer chega hoje", "selos": ["DC", "Luto"], "aba": "especial"}   # sem "franquias"
+        g.atualizar_franquias(velha_dc)
+        self.assertEqual(velha_dc["franquias"], ["dc"])
+        nova_dc = {"titulo": "Amanda Waller volta em nova temporada", "selos": [], "aba": "outras"}     # a lista cresceu
+        g.atualizar_franquias(nova_dc)
+        self.assertEqual((nova_dc["franquias"], nova_dc["selos"], nova_dc["aba"]), (["dc"], ["DC"], "especial"))
+        marvel = {"titulo": "Trailer novo chega hoje", "franquias": ["marvel"], "selos": ["Marvel"], "aba": "especial"}
+        g.atualizar_franquias(marvel)
+        self.assertEqual(marvel["franquias"], ["marvel"])                 # o título não fala de Marvel, mas não perde
+        outra = {"titulo": "Mario Kart ganha atualização", "selos": [], "aba": "outras"}
+        g.atualizar_franquias(outra)
+        self.assertEqual((outra["franquias"], outra["aba"]), ([], "outras"))
+
     def test_sem_ia_o_banner_e_a_manchete_limpa(self):
         t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
         with tempfile.TemporaryDirectory() as tmp:
