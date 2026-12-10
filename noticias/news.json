@@ -1,7 +1,61 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T02:58:16.606601Z",
+  "updatedAt": "2026-12-10T05:03:37.417179Z",
   "articles": [
+    {
+      "id": "radar-3c389cf68d0d7727",
+      "title": "SUSHISNK será lançado para PC em 21 de dezembro",
+      "excerpt": "O desenvolvedor independente japonês Kariya Zucchini anunciou nesta quarta-feira, 9, que SUSHISNK será lançado em 21 de dezembro, por volta das 21h (horário de Brasília), para PC , via Steam .",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T02:14:02Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/sushisnk-data-lancamento-pc",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/SUSHISNK.png",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "SUSHISNK será lançado para PC em 21 de dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0f44e9aa44e88463",
+      "title": "Women-Led Games Showcase: The Game Awards Edition 2026: anúncios e trailers",
+      "excerpt": "A organização do Women-Led Games Showcase: The Game Awards Edition 2026 apresentou nesta quarta-feira, 9, uma seleção de 42 jogos de equipes lideradas por mulheres ou compostas majoritariamente por mulheres.",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T02:08:32Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/women-led-games-2026-resumo",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Women-Led-Games-Showcase-The-Game-Awards-Edition-2026.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Women-Led Games Showcase: The Game Awards Edition 2026: anúncios e trailers",
+      "tags": [
+        "evento"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-c3b83d408d0cd3fe",
       "title": "Os 7 Animes de Super-Heróis Mais Difíceis de Assistir",
@@ -48,6 +102,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Kevin Feige convenceu Robert Downey Jr. com arte de Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1efa70c9912efce1",
+      "title": "Bucky lamenta ausência de Palworld nos prêmios de 2026",
+      "excerpt": "A ausência de Palworld nas indicações às principais premiações de 2026 foi lamentada por Bucky, responsável por comunicação e publicação na Pocketpair.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T01:27:43Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/bucky-lamenta-ausencia-de-palworld-nos-premios-de-2026",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/bucky-lamenta-ausencia-de-palworld-nos-premios-de-2026-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Bucky lamenta ausência de Palworld nos prêmios de 2026",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -133,6 +213,32 @@
       }
     },
     {
+      "id": "radar-12fc622845252b55",
+      "title": "Street Fighter 6 supera 8 milhões de unidades vendidas",
+      "excerpt": "Street Fighter 6 ultrapassou 8 milhões de unidades vendidas, informou a Capcom em anúncio oficial.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:52:36Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/street-fighter-6-supera-8-milhoes-de-unidades-vendidas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/street-fighter-6-supera-8-milhoes-de-unidades-vendidas-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Street Fighter 6 supera 8 milhões de unidades vendidas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-5d0b4bb1120f3acd",
       "title": "Timothée Chalamet estreia na animação com romance extraterrestre",
       "excerpt": "Romance com interferência extraterrestreA Universal Pictures divulgou nesta quarta-feira (9/12) um novo trailer de “Interligados” (Not Alone), animação original da Illumination, produtora de “Meu Malvado Favorito” e “Minions”.",
@@ -152,6 +258,84 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Timothée Chalamet estreia na animação com romance extraterrestre",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-107bf14da05f0883",
+      "title": "FromSoftware pode testar nova tecnologia em nova versão de Dark Souls 3",
+      "excerpt": "Um rumor aponta que uma nova versão de Dark Souls 3 pode servir como campo de testes para tecnologias que a FromSoftware pretende usar em seu próximo grande jogo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:39:38Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/fromsoftware-pode-testar-nova-tecnologia-em-nova-versao-de-dark-souls-3",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fromsoftware-pode-testar-nova-tecnologia-em-nova-versao-de-dark-souls-3-featured-scaled.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "FromSoftware pode testar nova tecnologia em nova versão de Dark Souls 3",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-907286dcfd1080b0",
+      "title": "World of Warcraft: Forever ganha teste grátis até o nível 10",
+      "excerpt": "A Blizzard liberou um teste grátis de World of Warcraft: Forever para jogadores de PC.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:24:16Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/world-of-warcraft-forever-ganha-teste-gratis-ate-o-nivel-10",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/world-of-warcraft-forever-ganha-teste-gratis-ate-o-nivel-10-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "World of Warcraft: Forever ganha teste grátis até o nível 10",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-efe7329b7f9694d6",
+      "title": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
+      "excerpt": "A Crunchyroll anunciou um vídeo original animado pelo estúdio P.A.",
+      "body": [
+        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-10T00:19:29Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "AnimeNew",
+      "sourceUrl": "https://animenew.com.br/p-a-works-anima-video-da-crunchyroll-para-voos-da-delta",
+      "image": "https://animenew.com.br/wp-content/uploads/2026/12/P.A.-Works-anima-video-da-Crunchyroll-para-voos-da-Delta.webp",
+      "alt": "Imagem publicada por AnimeNew",
+      "imageCredit": "Imagem: AnimeNew",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "P.A. Works anima vídeo da Crunchyroll para voos da Delta",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -185,6 +369,35 @@
       }
     },
     {
+      "id": "radar-1afdef66d1a09864",
+      "title": "Dafne Keen revela que elenco de The Acolyte ironizava críticas em grupo privado",
+      "excerpt": "Dafne Keen contou que o elenco de The Acolyte encontrou humor nas críticas à série em conversas privadas, mesmo enquanto alguns atores eram atacados pessoalmente nas redes sociais.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T00:10:33Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/dafne-keen-revela-que-elenco-de-the-acolyte-ironizava-criticas-em-grupo-privado",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dafne-keen-revela-que-elenco-de-the-acolyte-ironizava-criticas-em-grupo-privado-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Dafne Keen revela que elenco de The Acolyte ironizava críticas em grupo privado",
+      "tags": [
+        "escalacao",
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-df4cc4d73aea6de1",
       "title": "Marvel revela nova armadura de Venom para 2027",
       "excerpt": "A armadura de Venom será apresentada em Venom #6, edição prevista para março de 2027.",
@@ -211,25 +424,131 @@
       }
     },
     {
-      "id": "radar-662b4410fa3b3064",
-      "title": "Trailer da 2ª temporada de O Cavaleiro dos Sete Reinos vaza na HBO Max e revela data de retorno da série",
-      "excerpt": "",
+      "id": "radar-4006c098ab613657",
+      "title": "Digital Foundry considera GTA 6 um marco técnico dos games",
+      "excerpt": "A equipe da Digital Foundry apontou GTA 6 como um dos maiores feitos técnicos da história dos jogos e destacou que o marco técnico não se explica apenas pelo orçamento estimado em US$ 1 bilhão.",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T23:48:00Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:08:10Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/trailer-da-2a-temporada-de-o-cavaleiro-dos-sete-reinos-vaza-na-hbo-max-data-retorno",
-      "image": "https://cdn.ome.lt/jiChRuBXWA8OjMGsXr8OaKmOujo=/1200x630/smart/filters:format(webp)/extras/conteudos/images85.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/digital-foundry-considera-gta-6-um-marco-tecnico-dos-games",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/digital-foundry-considera-gta-6-um-marco-tecnico-dos-games-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Trailer da 2ª temporada de O Cavaleiro dos Sete Reinos vaza na HBO Max e revela data de retorno da série",
+      "originalTitle": "Digital Foundry considera GTA 6 um marco técnico dos games",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f72000dcba978fcc",
+      "title": "Os 10 Melhores Filmes de Anime de Todos os Tempos",
+      "excerpt": "De dramas históricos a aventuras sobrenaturais, estes filmes de anime mostram como a animação japonesa pode contar histórias muito diferentes em longas-metragens.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-10T00:00:29Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-10-melhores-filmes-de-anime-de-todos-os-tempos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-melhores-filmes-de-anime-de-todos-os-tempos-5.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 10 Melhores Filmes de Anime de Todos os Tempos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-96dfde7209065866",
+      "title": "Análise: Thief: The Dark Project Remastered é um port fiel e competente, mas que mostra suas rugas do tempo",
+      "excerpt": "Muito do gênero stealth atual deve respeito à série Thief .",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/analise-thief-the-dark-project-remastered-switch-2.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgIiBoNaF70h8o2eCbTefFXiFnr8uYEiCoeqe6wuNcT_jRHUowZymXkMPDZVOy5fh8Ton4XTcGunOAFFs-ah1qlIeGyxyHSTAL5op1QMIkZdgkNf-eKzYMwJ6TjuYZJh-Coyy5gVYX7ep5ZfMu2CMDZ6s-DYFW4BzC8_l6d-sSWtCai8WTimhnjtKez9ni-/s72-w640-h360-c/image.png",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Análise: Thief: The Dark Project Remastered é um port fiel e competente, mas que mostra suas rugas do tempo",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d6c3fe184574d964",
+      "title": "The Demon’s Table Solitaire é anunciado para PC",
+      "excerpt": "A Bandit Island Games e a Bright Gambit apresentaram nesta quarta-feira, 9, durante o Women-Led Games Showcase: The Game Awards Edition 2026, The Demon’s Table Solitaire .",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T00:00:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/the-demons-table-solitaire-anuncio",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/The-Demons-Table-Solitaire-1024x589.png",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The Demon’s Table Solitaire é anunciado para PC",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ae0f954204e2b40d",
+      "title": "As 11 Técnicas Oculares de Naruto e Boruto Explicadas",
+      "excerpt": "A franquia Naruto reúne dōjutsu que vão da percepção aprimorada a poderes capazes de alterar o espaço e afetar o mundo inteiro.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T23:51:58Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-11-tecnicas-oculares-de-naruto-e-boruto-explicadas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-11-tecnicas-oculares-de-naruto-e-boruto-explicadas-6.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 11 Técnicas Oculares de Naruto e Boruto Explicadas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -263,6 +582,86 @@
       }
     },
     {
+      "id": "radar-ab99b2a7f9ed274d",
+      "title": "Quando GTA 6 será lançado no PC? Movimentação na Steam sugere anúncio no The Game Awards 2026",
+      "excerpt": "O Checkpoint desta quarta (9) chega com boas notícias sobre a possível estreia de GTA 6 no PC .",
+      "body": [
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T23:15:00Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/quando-gta-6-sera-lancado-no-pc-movimentacao-na-steam-sugere-anuncio-no-the-game-awards-2026",
+      "image": "https://www.estadao.com.br/resizer/v2/WGW3QMEIDRDBDLIZFSCZNLW4GY.jpg?quality=80&auth=e3654178a81ed8fc3f7b39515ecb746a8fd101f11c9a70f9d982450233e1a98f&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quando GTA 6 será lançado no PC? Movimentação na Steam sugere anúncio no The Game Awards 2026",
+      "tags": [
+        "evento"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fa81f32f697d572d",
+      "title": "O Cavaleiro dos Sete Reinos terá teaser da 2ª temporada nesta quinta",
+      "excerpt": "A HBO divulgará nesta quinta-feira, 10 de dezembro, o teaser da 2ª temporada de O Cavaleiro dos Sete Reinos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-09T23:12:20Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/o-cavaleiro-dos-sete-reinos-tera-teaser-da-2a-temporada-nesta-quinta",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-cavaleiro-dos-sete-reinos-tera-teaser-da-2a-temporada-nesta-quinta-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "O Cavaleiro dos Sete Reinos terá teaser da 2ª temporada nesta quinta",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-92d74ee28b9eb833",
+      "title": "Instinto de Vingança ganha primeiro trailer e chega ao Disney+ em 2027",
+      "excerpt": "A 20th Century Studios divulgou o primeiro trailer de Instinto de Vingança, thriller de ação estrelado por Amber Midthunder.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T23:11:26Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/instinto-de-vinganca-ganha-primeiro-trailer-e-chega-ao-disney-em-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/instinto-de-vinganca-ganha-primeiro-trailer-e-chega-ao-disney-em-2027-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Instinto de Vingança ganha primeiro trailer e chega ao Disney+ em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-b595cc3db5fcdbb7",
       "title": "Os 10 Melhores Quadrinhos de Frank Miller de Todos os Tempos",
       "excerpt": "A carreira de Frank Miller inclui histórias que mudaram a forma de retratar heróis como Batman e Demolidor.",
@@ -282,32 +681,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Os 10 Melhores Quadrinhos de Frank Miller de Todos os Tempos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-92d74ee28b9eb833",
-      "title": "Instinto de Vingança ganha primeiro trailer e chega ao Disney+ em 2027",
-      "excerpt": "A 20th Century Studios divulgou o primeiro trailer de Instinto de Vingança, thriller de ação estrelado por Amber Midthunder.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T22:59:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/instinto-de-vinganca-ganha-primeiro-trailer-e-chega-ao-disney-em-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/instinto-de-vinganca-ganha-primeiro-trailer-e-chega-ao-disney-em-2027-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Instinto de Vingança ganha primeiro trailer e chega ao Disney+ em 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -393,80 +766,28 @@
       }
     },
     {
-      "id": "radar-0b08cf6717e0686c",
-      "title": "Hal Barwood, veterano da Lucasfilm Games, morre aos 86 anos",
-      "excerpt": "",
+      "id": "radar-11444db645c0c9b2",
+      "title": "GTA 6, Resident Evil Veronica, Witcher 4 e mais: os jogos que podem aparecer no The Game Awards 2026",
+      "excerpt": "O The Game Awards 2026 será realizado nesta quinta-feira (10), às 21h30 (horário de Brasília), e mostrará algumas das principais novidades da indústria de games para o próximo ano.",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T22:07:57Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T22:00:00Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/hal-barwood-veterano-da-lucasfilm-games-morre-aos-86-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hal-barwood-veterano-da-lucasfilm-games-morre-aos-86-anos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/gta-6-resident-evil-veronica-witcher-4-e-mais-os-jogos-que-podem-aparecer-no-the-game-awards-2026",
+      "image": "https://www.estadao.com.br/resizer/v2/SLACFQARZBFV7G4WINELZOGS34.jpg?quality=80&auth=676d0c1886c512dc5195dff59ff20aa9fd76efe07cb0affaf72c9352585e4a80&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Hal Barwood, veterano da Lucasfilm Games, morre aos 86 anos",
+      "originalTitle": "GTA 6, Resident Evil Veronica, Witcher 4 e mais: os jogos que podem aparecer no The Game Awards 2026",
       "tags": [
-        "luto"
+        "evento"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fa81f32f697d572d",
-      "title": "O Cavaleiro dos Sete Reinos terá teaser da 2ª temporada nesta quinta",
-      "excerpt": "A HBO divulgará nesta quinta-feira, 10 de dezembro, o teaser da 2ª temporada de O Cavaleiro dos Sete Reinos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T21:49:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/o-cavaleiro-dos-sete-reinos-tera-teaser-da-2a-temporada-nesta-quinta",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-cavaleiro-dos-sete-reinos-tera-teaser-da-2a-temporada-nesta-quinta-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O Cavaleiro dos Sete Reinos terá teaser da 2ª temporada nesta quinta",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-726aaecb2c7ede63",
-      "title": "Nick Frost ganha mais cenas como Hagrid em Harry Potter da HBO",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T21:10:16Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/series-e-tv/nick-frost-ganha-mais-cenas-como-hagrid-em-harry-potter-da-hbo",
-      "image": "https://www.maquinanerd.com.br/media/21509b40-31be-4906-acd9-7c9b32baef3f/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Nick Frost ganha mais cenas como Hagrid em Harry Potter da HBO",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -533,7 +854,7 @@
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T18:43:00Z",
+      "publishedAt": "2026-12-09T19:11:43Z",
       "displayDate": "9 dez. 2026",
       "sourceName": "Cinepop",
       "sourceUrl": "https://cinepop.com.br/ultima-temporada-de-the-walking-dead-daryl-dixon-ganha-novo-teaser-e-data-de-estreia-confira-778973",
@@ -551,51 +872,53 @@
       }
     },
     {
-      "id": "radar-2da08e0b900b33c0",
-      "title": "De piada viral a trunfo da Jump: Kagurabachi crava estreia do anime e encurta fila de adaptações",
-      "excerpt": "",
+      "id": "radar-253bdd043dc9521d",
+      "title": "The Game Awards: relembre os jogos da Nintendo que foram indicados ao prêmio de Jogo do Ano",
+      "excerpt": "O fim do ano está chegando e, com ele, uma das principais celebrações da indústria dos videogames: o The Game Awards (TGA).",
       "body": [
-        "Confira o meme completo na publicação original de radiogeekbr.com.br."
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T18:30:28Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-09T19:00:00Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/kagurabachi-anime-data-estreia-jump-aposta-meme",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1796841034.webp",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/relembre-jogos-nintendo-indicados-the-game-awards.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgM9pC9kKIXJzP8WN4F7SO4H8p5cRzoBfH_qKLghkLufSHs9lAS4X3BcpfBeY3lF46IFSnlid5xTN1_-spGNQuQ_kvGjKZ4l4yfTR89GR4nIO84L8C8SaeED7twLwtQ6Tu186wjDEJax6WIdTs_fP9cUdwJonoLpaoGbna1cUsNP7mslotu0gGF0usc4mW5/s72-c/image.png",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
       "syndicated": true,
-      "meme": true,
+      "meme": false,
       "translated": false,
-      "originalTitle": "De piada viral a trunfo da Jump: Kagurabachi crava estreia do anime e encurta fila de adaptações",
-      "tags": [],
+      "originalTitle": "The Game Awards: relembre os jogos da Nintendo que foram indicados ao prêmio de Jogo do Ano",
+      "tags": [
+        "evento"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
       }
     },
     {
-      "id": "radar-90842e6a7b3dd07d",
-      "title": "Frank Miller aponta Lobo Solitário como influência para seu Batman",
-      "excerpt": "",
+      "id": "radar-271399436c7b748d",
+      "title": "RPG MAKER U2U apresenta sistema de batalhas em novo trailer",
+      "excerpt": "A Gotcha Gotcha Games divulgou nesta quarta-feira, 9, um novo trailer de RPG MAKER U2U , apresentando o sistema de batalhas da ferramenta de desenvolvimento de jogos.",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T17:58:24Z",
+      "publishedAt": "2026-12-09T18:49:21Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/frank-miller-aponta-lobo-solitario-como-influencia-para-seu-batman",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/frank-miller-aponta-lobo-solitario-como-influencia-para-seu-batman-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/rpg-maker-u2u-trailer-batalhas",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/RPG-MAKER-U2U.png",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Frank Miller aponta Lobo Solitário como influência para seu Batman",
+      "originalTitle": "RPG MAKER U2U apresenta sistema de batalhas em novo trailer",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -629,25 +952,25 @@
       }
     },
     {
-      "id": "radar-15825dceebc11a6e",
-      "title": "Criminal | Charlie Hunnam estrela série inspirada em HQs do Prime Video; veja trailer",
-      "excerpt": "",
+      "id": "radar-066e8290a42c7db9",
+      "title": "‘Os Vingadores’, ‘Procurando Nemo’ e outros títulos são selecionados para PRESERVAÇÃO pela Biblioteca do Congresso dos EUA",
+      "excerpt": "O adorado filme de super-heróis ‘Os Vingadores’, a aclamada comédia ‘Como Eliminar Seu Chefe’ e a animação vencedora do Oscar ‘Procurando Nemo’ estão entre os títulos selecionados pela Biblioteca do Congresso dos Estados Unidos como parte do National Film Registry deste ano.",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T17:06:11Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-09T16:55:35Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/criminal-serie-prime-video-hq-charlie-hunnam-trailer",
-      "image": "https://cdn.ome.lt/c9VxbttI_WpYtUDG7EjrNLGemjQ=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-09_135958.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/os-vingadores-procurando-nemo-e-outros-titulos-sao-selecionados-para-preservacao-pela-biblioteca-do-congresso-dos-eua-778950",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/os-vingadores.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Criminal | Charlie Hunnam estrela série inspirada em HQs do Prime Video; veja trailer",
+      "originalTitle": "‘Os Vingadores’, ‘Procurando Nemo’ e outros títulos são selecionados para PRESERVAÇÃO pela Biblioteca do Congresso dos EUA",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -674,58 +997,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Aventura de OUTRO mundo no trailer de ‘Not Alone’, animação com Timothée Chalamet e Selena Gomez",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-689f3aa5fdb4468b",
-      "title": "‘Astro Bot’, Jogo do Ano de 2024, chega ao PlayStation Plus Extra e Deluxe em dezembro",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Rolling Stone Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T16:38:30Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Rolling Stone Brasil",
-      "sourceUrl": "https://rollingstone.com.br/rs-gaming/astro-bot-jogo-do-ano-de-2024-chega-ao-playstation-plus-extra-e-deluxe-em-dezembro",
-      "image": "https://rollingstone.com.br/wp-content/uploads/2026/12/astro-bot-playstation.jpg",
-      "alt": "Imagem publicada por Rolling Stone Brasil",
-      "imageCredit": "Imagem: Rolling Stone Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Astro Bot’, Jogo do Ano de 2024, chega ao PlayStation Plus Extra e Deluxe em dezembro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f8fc6ddca1207173",
-      "title": "Interligados | Nova animação da Illumination ganha trailer com vozes de Timothée Chalamet e Selena Gomez",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T16:29:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/interligados-animacao-universal-illumination-novo-trailer",
-      "image": "https://cdn.ome.lt/nVH9SXKXTSxfjJyxWm_JAHpJ_LQ=/1200x630/smart/filters:format(webp)/extras/conteudos/04.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Interligados | Nova animação da Illumination ganha trailer com vozes de Timothée Chalamet e Selena Gomez",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -778,34 +1049,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Sonic 4 ganha trailer dublado com Amy e Metal Sonic",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bdcb0a0d3c2a4c7c",
-      "title": "Vídeo: Patrick Stewart é celebrado em último dia no set de \"Vingadores\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T14:16:55Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "CNN Brasil",
-      "sourceUrl": "https://www.cnnbrasil.com.br/pop/video-patrick-stewart-e-celebrado-em-ultimo-dia-no-set-de-vingadores",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/VIDEO-PATRICK-STEWART-1.png?w=1200&h=630&crop=1",
-      "alt": "Imagem publicada por CNN Brasil",
-      "imageCredit": "Imagem: CNN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vídeo: Patrick Stewart é celebrado em último dia no set de \"Vingadores\"",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -813,287 +1056,25 @@
       }
     },
     {
-      "id": "radar-a9c821301c8b0ff8",
-      "title": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
-      "excerpt": "A lista de indicados ao BAFTA Game Awards 2027 foi revelada nesta semana e trouxe um grande destaque já esperado: GTA 6 .",
-      "body": [
-        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T14:15:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "TecMundo",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/gta-6-lidera-indicacoes-no-bafta-game-awards-2027-veja-a-lista-completa",
-      "image": "https://www.estadao.com.br/resizer/v2/KIWHT2SZEZGG7CL2EMCR36PHVQ.jpg?quality=80&auth=4535fc58245dd0fbdbbe3b58bb593f4ef5d66bc7bd24a82091d8f981caa8bc76&width=710",
-      "alt": "Imagem publicada por TecMundo",
-      "imageCredit": "Imagem: TecMundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 lidera indicações no BAFTA Game Awards 2027! Veja a lista completa",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-73a898c7ac64550d",
-      "title": "Xerxes em 300, Rodrigo Santoro homenageia Frank Miller: “Mudou as HQs e o cinema”",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-09T13:40:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/morre-frank-miller-homenagem-rodrigo-santoro",
-      "image": "https://cdn.ome.lt/E_tQfUXOSoyMSF-o6s6KlXK9I7s=/1200x630/smart/filters:format(webp)/extras/conteudos/rodrigo-santoro-xerxes-warner_free_big.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Xerxes em 300, Rodrigo Santoro homenageia Frank Miller: “Mudou as HQs e o cinema”",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b41e3d563a4eba7e",
-      "title": "Vingadores: Doutor Destino | Irmãos Russo escrevem carta pedindo para fãs guardarem spoilers",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T13:21:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-carta-irmaos-russo-apelo-guardar-spoilers",
-      "image": "https://cdn.ome.lt/gbP4QiuNBWwL9Nc0CSMZPllj2QE=/1200x630/smart/filters:format(webp)/extras/conteudos/os-14-detalhes-do-trailer-final-de-avengers-doomsday-que-podem-ter-passado-featured.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Irmãos Russo escrevem carta pedindo para fãs guardarem spoilers",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d8c0ae7202d5b938",
-      "title": "Dracula vira herói jogável no Marvel Rivals em 11 de dezembro",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em The Game Times. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T13:16:53Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "The Game Times",
-      "sourceUrl": "https://gametimes.com.br/dracula-marvel-rivals-season-11-5",
-      "image": "https://media.gametimes.com.br/2026/12/capa-b3f5fb9c.jpg",
-      "alt": "Imagem publicada por The Game Times",
-      "imageCredit": "Imagem: The Game Times",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dracula vira herói jogável no Marvel Rivals em 11 de dezembro",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-37de2ffa305b702f",
-      "title": "Após fim da mídia física de PlayStation, Sony dá prazo para publishers encomendarem discos",
-      "excerpt": "A Sony estabeleceu uma data limite para que suas publishers façam os últimos pedidos de discos físicos de jogos para PS4 e PS5.",
-      "body": [
-        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T13:15:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "TecMundo",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/apos-fim-da-midia-fisica-de-playstation-sony-da-prazo-para-publishers-encomendarem-discos",
-      "image": "https://www.estadao.com.br/resizer/v2/XTQX7T7WZROERMIVTBJBEUJCTM.jpg?quality=80&auth=d07e2bcb3a2e1eed07d00265d8c0a5077d9cf3e006306c16d6792a206d3e01b6&width=710",
-      "alt": "Imagem publicada por TecMundo",
-      "imageCredit": "Imagem: TecMundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Após fim da mídia física de PlayStation, Sony dá prazo para publishers encomendarem discos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ed3db1ffefabdf88",
-      "title": "Talaka, roguelite brasileiro inspirado na mitologia afro-brasileira, chega em janeiro",
-      "excerpt": "Talaka, o roguelite da brasileira Potato Kid inspirado na mitologia afro-brasileira, será lançado em 21 de janeiro para consoles e PC.",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T13:00:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/talaka-roguelite-brasileiro-inspirado-na-mitologia-afro-brasileira-chega-em-janeiro",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/image-2.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Talaka, roguelite brasileiro inspirado na mitologia afro-brasileira, chega em janeiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7ce52d5c733d879f",
-      "title": "GTA 6 já pode ser jogado sem um console por meio de Smart TVs da Samsung e do Xbox Cloud Gaming",
-      "excerpt": "Agora, há outra maneira de começar sua nova vida em Leonida",
+      "id": "radar-7066714ea971b69c",
+      "title": "Imagens de Injustice 3 podem ter vazado na véspera do The Game Awards 2026",
+      "excerpt": "As imagens também teriam mostrado a Batwoman, uma personagem totalmente nova na série",
       "body": [
         "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-09T12:00:30Z",
+      "publishedAt": "2026-12-09T11:16:54Z",
       "displayDate": "9 dez. 2026",
       "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/grand-theft-auto-vi/158318/gta-6-ja-pode-ser-jogado-sem-um-console-por-meio-de-smart-tvs-da-samsung-e-do-xbox-cloud-gaming",
-      "image": "https://sm.ign.com/ign_br/news/g/gta-6-now-/gta-6-now-playable-without-a-console-via-samsung-smart-tvs-a_s2us.jpg",
+      "sourceUrl": "https://br.ign.com/injustice-3/158320/imagens-de-injustice-3-podem-ter-vazado-na-vespera-do-the-game-awards-2026",
+      "image": "https://sm.ign.com/ign_br/news/i/injustice-/injustice-3-screenshots-reportedly-leak-on-eve-of-the-game-a_pb28.jpg",
       "alt": "Imagem publicada por IGN Brasil",
       "imageCredit": "Imagem: IGN Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "GTA 6 já pode ser jogado sem um console por meio de Smart TVs da Samsung e do Xbox Cloud Gaming",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-548eea5a7a6b46cc",
-      "title": "A 7 dias da estreia, Marvel faz alerta aos fãs de Vingadores",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T11:00:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "UOL",
-      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/a-7-dias-da-estreia-marvel-faz-alerta-aos-fas-de-vingadores",
-      "image": "https://feira.tangerina.news/wp-content/uploads/2026/12/robert-downey-jr-mcu-vingadores-doutor-destino.jpg",
-      "alt": "Imagem publicada por UOL",
-      "imageCredit": "Imagem: UOL",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "A 7 dias da estreia, Marvel faz alerta aos fãs de Vingadores",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ca5fcd735e41709a",
-      "title": "Mangá de Os Quatro Cavaleiros do Apocalipse começa o arco final em 23 de dezembro",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T10:17:18Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/manga-de-os-quatro-cavaleiros-do-apocalipse-comeca-o-arco-final-em-23-de-dezembro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/manga-de-os-quatro-cavaleiros-do-apocalipse-comeca-o-arco-final-em-23-de-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Mangá de Os Quatro Cavaleiros do Apocalipse começa o arco final em 23 de dezembro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d5792a29287be193",
-      "title": "Golden Kamuy final do anime: data do trem desgovernado",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em FuransuJapon. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T09:35:48Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "FuransuJapon",
-      "sourceUrl": "https://furansujapon.com/pt/golden-kamuy-final-anime-trem-desgovernado",
-      "image": "https://furansujapon.com/wp-content/uploads/2026/12/golden-kamuy-runaway-train-arc-visuel-officiel.jpg",
-      "alt": "Imagem publicada por FuransuJapon",
-      "imageCredit": "Imagem: FuransuJapon",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Golden Kamuy final do anime: data do trem desgovernado",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0f44e9aa44e88463",
-      "title": "Women-Led Games Showcase: The Game Awards Edition 2026: anúncios e trailers",
-      "excerpt": "A organização do Women-Led Games Showcase: The Game Awards Edition 2026 apresentou nesta quarta-feira, 9, uma seleção de 42 jogos de equipes lideradas por mulheres ou compostas majoritariamente por mulheres.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T08:41:43Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/women-led-games-2026-resumo",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Women-Led-Games-Showcase-The-Game-Awards-Edition-2026.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Women-Led Games Showcase: The Game Awards Edition 2026: anúncios e trailers",
+      "originalTitle": "Imagens de Injustice 3 podem ter vazado na véspera do The Game Awards 2026",
       "tags": [
         "evento"
       ],
@@ -1103,80 +1084,26 @@
       }
     },
     {
-      "id": "radar-265ac834477d41b6",
-      "title": "Vingadores: Doutor Destino reúne heróis e promete surpresas",
-      "excerpt": "",
+      "id": "radar-036a9d151ca8d37a",
+      "title": "Relatos afirmam que James Gunn teria tentado integrar Batman de Robert Pattinson ao seu Universo DC, o que incomodou Matt Reeves",
+      "excerpt": "Gunn e Safran, segundo relatos, não estavam dispostos a compartilhar outros personagens da DC com Reeves",
       "body": [
-        "Confira a cobertura completa em Correio do Povo Penedo. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T08:34:02Z",
+      "publishedAt": "2026-12-09T10:00:17Z",
       "displayDate": "9 dez. 2026",
-      "sourceName": "Correio do Povo Penedo",
-      "sourceUrl": "https://correiodopovo-al.com.br/noticia/2026/12/09/vingadores-doutor-destino-reune-herois-e-promete-surpresas",
-      "image": "https://correiodopovoal-cms.nyc3.digitaloceanspaces.com/uploads/2d549d86053d3224e90f561c838a3eb3.jpg",
-      "alt": "Imagem publicada por Correio do Povo Penedo",
-      "imageCredit": "Imagem: Correio do Povo Penedo",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/the-batman-2/158314/relatos-afirmam-que-james-gunn-teria-tentado-integrar-batman-de-robert-pattinson-ao-seu-universo-dc",
+      "image": "https://sm.ign.com/ign_br/news/e/ex-dc-stud/ex-dc-studios-boss-james-gunn-reportedly-attempted-to-merge_434g.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino reúne heróis e promete surpresas",
+      "originalTitle": "Relatos afirmam que James Gunn teria tentado integrar Batman de Robert Pattinson ao seu Universo DC, o que incomodou Matt Reeves",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1b16fa288c0cebf3",
-      "title": "Robert Downey Jr ignora colega da Marvel e gera rumores de treta; entenda",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Notícias ao Minuto Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T07:38:03Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Notícias ao Minuto Brasil",
-      "sourceUrl": "https://www.noticiasaominuto.com.br/fama/2435296/robert-downey-jr-ignora-colega-da-marvel-e-gera-rumores-de-treta-entenda",
-      "image": "https://media-manager.noticiasaominuto.com.br/1280/naom_6b1907180620c.webp",
-      "alt": "Imagem publicada por Notícias ao Minuto Brasil",
-      "imageCredit": "Imagem: Notícias ao Minuto Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Downey Jr ignora colega da Marvel e gera rumores de treta; entenda",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c0c2f06af8097f2b",
-      "title": "Assista ao primeiro teaser trailer do anime ‘Ghost of Tsushima: Legends’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Hypebeast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T06:09:28Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Hypebeast",
-      "sourceUrl": "https://hypebeast.com/pt/2026/12/ghost-of-tsushima-legends-anime-trailer-crunchyroll-release-info",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbr.hypebeast.com%2Ffiles%2F2026%2F12%2Ftw-ghost-of-tsushima-legends-anime-trailer-crunchyroll-release-info.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-      "alt": "Imagem publicada por Hypebeast",
-      "imageCredit": "Imagem: Hypebeast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Assista ao primeiro teaser trailer do anime ‘Ghost of Tsushima: Legends’",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
