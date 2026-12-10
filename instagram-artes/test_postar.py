@@ -52,9 +52,11 @@ class Resposta:
 class MetaFalsa:
     """Responde como a Graph API e guarda cada pedido."""
 
-    def __init__(self, erros=None, estados=("FINISHED",)):
+    def __init__(self, erros=None, estados=("FINISHED",), da_pagina=True,
+                 permissoes=("instagram_content_publish", "pages_manage_posts", "pages_read_engagement")):
         self.pedidos, self.erros, self.estados = [], dict(erros or {}), list(estados)
-        self.n = 0
+        self.n = self.fotos = 0
+        self.da_pagina, self.permissoes = da_pagina, list(permissoes)
 
     def __call__(self, req, timeout=None):
         url = urllib.parse.urlsplit(req.full_url)
@@ -74,6 +76,13 @@ class MetaFalsa:
             return Resposta({"status_code": self.estados.pop(0) if len(self.estados) > 1 else self.estados[0]})
         if "/mcont" in url.path:
             return Resposta({"permalink": "https://www.instagram.com/p/xyz/"})
+        if url.path.endswith("/111/photos"):
+            self.fotos += 1
+            return Resposta({"id": f"foto{self.fotos}", "post_id": f"111_post{self.fotos}"})
+        if url.path.endswith("/me/permissions"):
+            return Resposta({"data": [{"permission": p, "status": "granted"} for p in self.permissoes]})
+        if url.path.endswith("/111") and "access_token" in corpo.get("fields", ""):
+            return Resposta({"id": "111", "access_token": "TOKEN-DA-PAGINA"} if self.da_pagina else {"id": "111"})
         if url.path.endswith("/me"):
             return Resposta({"id": "1", "name": "robo-orbita"})
         if url.path.endswith("/111"):
@@ -162,6 +171,69 @@ class Publicacao(unittest.TestCase):
                                  dict(CONFIG, intervalo_minutos=3), AGORA, dormir=esperas.append)
             self.assertEqual(len(feitos), 3)
             self.assertEqual(esperas, [180, 180])                     # entre os posts, não antes do primeiro
+
+    def publicar_com_facebook(self, meta, tmp, n=2, **config):
+        import contextlib
+        historico = self.fila(tmp, n)
+        saida = io.StringIO()
+        with contextlib.redirect_stdout(saida), contextlib.redirect_stderr(saida):
+            feitos = pi.publicar(pi.Meta("TOKEN-DO-ROBO", abrir=meta, dormir=lambda s: None), historico, Path(tmp) / "saida",
+                                 "dono/repo", dict(CONFIG, facebook=True, **config), AGORA, dormir=lambda s: None)
+        return feitos, historico, saida.getvalue()
+
+    def test_posta_tambem_na_pagina_do_facebook(self):
+        meta = MetaFalsa()
+        with tempfile.TemporaryDirectory() as tmp:
+            feitos, historico, log = self.publicar_com_facebook(meta, tmp)
+            fotos = [p for p in meta.pedidos if p[1].endswith("/111/photos")]
+            self.assertEqual(len(fotos), 2)
+            self.assertEqual(fotos[0][2]["url"], "https://raw.githubusercontent.com/dono/repo/artes-dados/postar/a1-auto.jpg")
+            self.assertEqual(fotos[0][2]["caption"], "Legenda 1 #orbitanewsbr")
+            for metodo, caminho, _, cabecalho, url in meta.pedidos:
+                esperado = "Bearer TOKEN-DA-PAGINA" if caminho.endswith("/photos") else "Bearer TOKEN-DO-ROBO"
+                self.assertEqual(cabecalho, esperado, caminho)           # cada token só no cabeçalho, e o certo
+                self.assertNotIn("TOKEN", url)
+            self.assertNotIn("TOKEN-DA-PAGINA", log)                     # o token da Página não vai para o log
+            self.assertEqual([(f["media"], f["facebook"], f["link_facebook"]) for f in feitos],
+                             [("mcont1", "111_post1", "https://www.facebook.com/111_post1"),
+                              ("mcont2", "111_post2", "https://www.facebook.com/111_post2")])
+            registro = json.loads((historico.parent / "postados.json").read_text(encoding="utf-8"))
+            self.assertEqual([r["facebook"] for r in registro], ["111_post1", "111_post2"])
+
+    def test_sem_acesso_a_pagina_o_instagram_segue(self):
+        meta = MetaFalsa(da_pagina=False)
+        with tempfile.TemporaryDirectory() as tmp:
+            feitos, _, log = self.publicar_com_facebook(meta, tmp)
+            self.assertEqual([f["media"] for f in feitos], ["mcont1", "mcont2"])
+            self.assertFalse(any(p[1].endswith("/photos") for p in meta.pedidos))
+            self.assertTrue(all("facebook" not in f for f in feitos))
+            self.assertIn("Facebook: não vou postar", log)
+
+    def test_erro_do_facebook_nao_para_o_instagram(self):
+        meta = MetaFalsa(erros={"/photos": (403, {"message": "Permissions error", "code": 200})})
+        with tempfile.TemporaryDirectory() as tmp:
+            feitos, _, _ = self.publicar_com_facebook(meta, tmp, n=3)
+            self.assertEqual(len(feitos), 3)                             # o Instagram postou as três
+            self.assertEqual(len([p for p in meta.pedidos if p[1].endswith("/photos")]), 1)   # o Facebook parou no 1º erro
+            self.assertTrue(all("facebook" not in f for f in feitos))
+
+    def test_instagram_barrado_o_facebook_segue(self):
+        meta = MetaFalsa(erros={"/media": (400, {"message": "limite", "code": 4})})
+        with tempfile.TemporaryDirectory() as tmp:
+            feitos, _, _ = self.publicar_com_facebook(meta, tmp, n=3)
+            self.assertEqual([f["facebook"] for f in feitos], ["111_post1", "111_post2", "111_post3"])
+            self.assertTrue(all("media" not in f for f in feitos))
+            self.assertEqual(len([p for p in meta.pedidos if p[1].endswith("/media")]), 1)   # o Instagram parou no 1º erro
+
+    def test_conferir_diz_se_da_para_postar_no_facebook(self):
+        ok = pi.conferir(pi.Meta("T", abrir=MetaFalsa()), dict(CONFIG, facebook=True))
+        self.assertEqual(ok["facebook"], "pronto para postar na Página")
+        sem = pi.conferir(pi.Meta("T", abrir=MetaFalsa(permissoes=("instagram_content_publish",))), dict(CONFIG, facebook=True))
+        self.assertIn("pages_manage_posts", sem["facebook"])
+        self.assertNotIn("facebook", pi.conferir(pi.Meta("T", abrir=MetaFalsa()), CONFIG))
+
+    def test_facebook_ligado_na_conta_automatica(self):
+        self.assertTrue(pi.ler_config()["facebook"])
 
     def test_limites_no_maximo_da_meta(self):
         config = pi.ler_config()

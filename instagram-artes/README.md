@@ -82,7 +82,14 @@ causa dela.
 ## Postagem automática (Órbita News)
 
 Depois de cada rodada, o robô posta sozinho na **@orbitanewsbr** as artes novas, na versão
-Órbita News, com a legenda terminando em `#orbitanewsbr`. Não passa por conferência.
+Órbita News, com a legenda terminando em `#orbitanewsbr`. Não passa por conferência. Com
+`"facebook": true` em `postagem.json`, a mesma arte e a mesma legenda vão também para a
+**Página do Facebook da Órbita News** (a mesma Página ligada ao Instagram).
+
+- Facebook: o robô pede à Meta o token da Página com o `INSTAGRAM_TOKEN`, que precisa da permissão
+  `pages_manage_posts`. Sem ela, o Instagram segue normal e o log avisa. Para testar sem postar: aba
+  Ações > Artes para o Instagram > Run workflow > postagem: `conferir` (mostra a linha `facebook:`).
+  Um erro do Facebook não para o Instagram, e o contrário também não.
 
 - Limites em `postagem.json`: até 9 por rodada (`por_rodada`), 100 a cada 24 horas
   (`por_dia`, o máximo que a Meta aceita nesta conta), 3 minutos entre um post e outro da mesma

@@ -204,8 +204,9 @@ jobs:
           echo "Pronto: https://github.com/$REPO/releases/tag/artes"
 
       # Conta das postagens automáticas (Órbita News): posta sozinha as artes novas desta
-      # rodada, nos limites de instagram-artes/postagem.json. Sem o segredo INSTAGRAM_TOKEN, não
-      # posta nada. Se a Meta recusar, o resto do robô (artes e página) segue normal.
+      # rodada no Instagram e na Página do Facebook ("facebook" em postagem.json), nos limites de
+      # instagram-artes/postagem.json. Sem o segredo INSTAGRAM_TOKEN, não posta nada. Se a Meta
+      # recusar, o resto do robô (artes e página) segue normal.
       - name: Postar na conta automática
         continue-on-error: true
         env:
