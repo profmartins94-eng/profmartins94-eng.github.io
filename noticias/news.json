@@ -1,27 +1,345 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-10T20:52:52.195169Z",
+  "updatedAt": "2026-12-10T22:58:06.408974Z",
   "articles": [
     {
-      "id": "radar-5b5cce5009502db3",
-      "title": "O Senhor dos Anéis: Os Anéis de Poder já foi vista por 185 milhões de fãs, diz chefe da Amazon",
+      "id": "radar-c323b798c2ae05c4",
+      "title": "As 10 Armaduras do Homem de Ferro Que Deveriam Aparecer no Jogo da Marvel",
+      "excerpt": "Motive Studios já mostrou os primeiros detalhes de Marvel’s Iron Man, jogo dedicado ao herói da Marvel, e as armaduras dos quadrinhos são uma das opções que poderiam ampliar a personalização.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T22:39:34Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/as-10-armaduras-do-homem-de-ferro-que-deveriam-aparecer-no-jogo-da-marvel",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-armaduras-do-homem-de-ferro-que-deveriam-aparecer-no-jogo-da-marvel-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 10 Armaduras do Homem de Ferro Que Deveriam Aparecer no Jogo da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a65a12d5d513c3a2",
+      "title": "Parris McBride, esposa de George R.R. Martin, morre aos 75 anos",
+      "excerpt": "Parris McBride, esposa de George R.R.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-10T22:37:52Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/parris-mcbride-esposa-de-george-r-r-martin-morre-aos-75-anos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/parris-mcbride-esposa-de-george-r-r-martin-morre-aos-75-anos-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Parris McBride, esposa de George R.R. Martin, morre aos 75 anos",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-801fae8c1af3e487",
+      "title": "Vazamento de GTA 6 reacende críticas ao capítulo final",
+      "excerpt": "Uma alegação feita em 2025 sobre o desenvolvimento de GTA 6 voltou a ser discutida após jogadores apontarem problemas no capítulo final e no conteúdo pós-jogo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T22:25:29Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/vazamento-de-gta-6-reacende-criticas-ao-capitulo-final",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vazamento-de-gta-6-reacende-criticas-ao-capitulo-final-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vazamento de GTA 6 reacende críticas ao capítulo final",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d46ca5aaa9fae4b0",
+      "title": "X-Men: o Fera nem sempre teve pelos. O que mudou?",
+      "excerpt": "Um experimento de Hank McCoy mudou seu visual nos quadrinhos",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-10T22:22:20Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/x-men-o-fera-nem-sempre-teve-pelos-o-que-mudou.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/11/legiao_Pn1DIGjsYrLq.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "X-Men: o Fera nem sempre teve pelos. O que mudou?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7d115e9585beac7c",
+      "title": "Novo XBOX prepara terreno para Vingadores: Doomsday, mas vem com \"pegadinha\"",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Canaltech. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T22:19:00Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Canaltech",
+      "sourceUrl": "https://canaltech.com.br/games/novo-xbox-prepara-terreno-para-vingadores-doomsday-mas-vem-com-pegadinha",
+      "image": "https://tl.ctcdn.com.br/tV4rMLeVj2iHtbBeDwY8ZZPlsbM=/1200x675/smart/filters:format(webp):quality(85)/b063c341-5802-4cc8-8eaf-639f74f3cf02.jpg",
+      "alt": "Imagem publicada por Canaltech",
+      "imageCredit": "Imagem: Canaltech",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Novo XBOX prepara terreno para Vingadores: Doomsday, mas vem com \"pegadinha\"",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6bbd61983538c9c9",
+      "title": "Frank Grillo confirma refilmagens de Homem do Amanhã",
+      "excerpt": "Frank Grillo confirmou que Homem do Amanhã, sequência de Superman, terá dois dias de gravações extras em Atlanta.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T22:10:05Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/frank-grillo-confirma-refilmagens-de-homem-do-amanha",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/frank-grillo-confirma-refilmagens-de-homem-do-amanha-featured-scaled.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Frank Grillo confirma refilmagens de Homem do Amanhã",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4d2c1788302f7adf",
+      "title": "Vingadores, Duna e Shrek são destaques da programação do Cine Gracher nesta semana",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Testo Notícias. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-10T21:57:38Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Testo Notícias",
+      "sourceUrl": "https://testonoticias.com.br/destaques/vingadores-duna-e-shrek-sao-destaques-da-programacao-do-cine-gracher-nesta-semana",
+      "image": "https://cdn.testonoticias.com.br/wp-content/uploads/2024/07/arrangement-cinema-objects-close-up.jpg",
+      "alt": "Imagem publicada por Testo Notícias",
+      "imageCredit": "Imagem: Testo Notícias",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores, Duna e Shrek são destaques da programação do Cine Gracher nesta semana",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a05d66244d56ce1d",
+      "title": "Crítica | Coringa: Um Conto de Natal (2026)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Plano Crítico. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T21:35:49Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Plano Crítico",
+      "sourceUrl": "https://www.planocritico.com/critica-coringa-um-conto-de-natal-2026",
+      "image": "https://www.planocritico.com/wp-content/uploads/2026/12/coringa_um_conto_de_natal_plano_critico.jpg",
+      "alt": "Imagem publicada por Plano Crítico",
+      "imageCredit": "Imagem: Plano Crítico",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Crítica | Coringa: Um Conto de Natal (2026)",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-929aca90b92273f9",
+      "title": "Skydance quer manter James Gunn na Saga do Superman, diz rumor",
+      "excerpt": "A Saga do Superman pode continuar sob a direção de James Gunn mesmo após a mudança de comando na DC Studios.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T21:30:07Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/skydance-quer-manter-james-gunn-na-saga-do-superman-diz-rumor",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/skydance-quer-manter-james-gunn-na-saga-do-superman-diz-rumor-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Skydance quer manter James Gunn na Saga do Superman, diz rumor",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c83f754f33f021ef",
+      "title": "Downey Jr. e Gwyneth Paltrow contam beijo antes de Homem de Ferro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Recorte Lírico. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T21:00:00Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Recorte Lírico",
+      "sourceUrl": "https://recortelirico.com.br/2026/rafaalexander/robert-downey-jr-gwyneth-paltrow-beijo-antes-homem-de-ferro-toronto",
+      "image": "https://recortelirico.com.br/wp-content/uploads/2026/12/capa-robert-downey-jr-gwyneth-paltrow-beijo-antes-homem-de-ferro-toronto.jpg",
+      "alt": "Imagem publicada por Recorte Lírico",
+      "imageCredit": "Imagem: Recorte Lírico",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Downey Jr. e Gwyneth Paltrow contam beijo antes de Homem de Ferro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-79b20a95f2bfe95b",
+      "title": "Mackie e Liu revelam que \"ranço\" por ator os uniu em Vingadores",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em tmc.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T20:55:42Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "tmc.com.br",
+      "sourceUrl": "https://tmc.com.br/entretenimento/simu-liu-mackie-odio-ator-bastidores-doutor-destino",
+      "image": "https://tmc.com.br/wp-content/uploads/2026/12/simu-liu-mackie-odio-ator-bastidores-doutor-destino.png",
+      "alt": "Imagem publicada por tmc.com.br",
+      "imageCredit": "Imagem: tmc.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mackie e Liu revelam que \"ranço\" por ator os uniu em Vingadores",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-38e115514e5211b5",
+      "title": "Corenswet elogia roteiro mais enxuto de Man of Tomorrow",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T20:52:44Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/corenswet-elogia-roteiro-mais-enxuto-de-man-of-tomorrow",
+      "image": "https://www.maquinanerd.com.br/media/fbe7cf59-c3c7-4130-9460-f294ed9b9b52/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Corenswet elogia roteiro mais enxuto de Man of Tomorrow",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cc754b99c7e52cb7",
+      "title": "Os Anéis de Poder já foi vista por 185 milhões de fãs, diz executivo da Amazon",
+      "excerpt": "Peter Friedlander, chefe de televisão global da Amazon MGM Studios, afirmou que 185 milhões de fãs já assistiram a O Senhor dos Anéis: Os Anéis de Poder.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
       "publishedAt": "2026-12-10T20:48:00Z",
       "displayDate": "10 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/o-senhor-dos-aneis-os-aneis-de-poder-audiencia-amazon",
-      "image": "https://cdn.ome.lt/-SF51Ymr9Zm-a7w55-DtXgBnySA=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-10_173044.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/os-aneis-de-poder-ja-foi-vista-por-185-milhoes-de-fas-diz-executivo-da-amazon",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-aneis-de-poder-ja-foi-vista-por-185-milhoes-de-fas-diz-executivo-da-amazon-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "O Senhor dos Anéis: Os Anéis de Poder já foi vista por 185 milhões de fãs, diz chefe da Amazon",
+      "originalTitle": "Os Anéis de Poder já foi vista por 185 milhões de fãs, diz executivo da Amazon",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,32 +373,6 @@
       }
     },
     {
-      "id": "radar-abc64f25c25c5af7",
-      "title": "Evo Brazil 2027 anuncia seis torneios em lineup da comunidade",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-10T20:25:00Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/games/evo-brazil-2027-anuncia-seis-torneios-em-lineup-da-comunidade",
-      "image": "https://cdn.ome.lt/Le2WYb_hqU1twyRe9L5JtYGsSZs=/1200x630/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-10_172456465.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Evo Brazil 2027 anuncia seis torneios em lineup da comunidade",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-6e0d8b9d2ea65a8f",
       "title": "DC anuncia série de seis edições sobre o Remendo Maluco",
       "excerpt": "A DC Comics anunciou uma série do Remendo Maluco, vilão do universo do Batman que tentará abandonar a vida criminosa em uma história de redenção.",
@@ -107,129 +399,25 @@
       }
     },
     {
-      "id": "radar-e88260911c61a207",
-      "title": "Microsoft e Marvel revelam a Doombox, uma Xbox Series X vestida de Doctor Doom",
+      "id": "radar-22a6d9566b01ac4d",
+      "title": "Batman: DC anuncia série do Remendo Maluco",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em IGN Portugal. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-10T20:11:53Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "IGN Portugal",
-      "sourceUrl": "https://pt.ign.com/avengers-doomsday/165247/microsoft-e-marvel-revelam-a-doombox-uma-xbox-series-x-vestida-de-doctor-doom",
-      "image": "https://sm.ign.com/t/ign_pt/news/x/xbox-partn/xbox-partners-with-avengers-doomsday-for-doombox-series-x-an_x9wx.1200.jpg",
-      "alt": "Imagem publicada por IGN Portugal",
-      "imageCredit": "Imagem: IGN Portugal",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Microsoft e Marvel revelam a Doombox, uma Xbox Series X vestida de Doctor Doom",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-190e32c12d40aca9",
-      "title": "Vingadores: Doutor Destino pode iniciar uma nova obsessão em Hollywood",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T20:00:00Z",
+      "publishedAt": "2026-12-10T20:19:33Z",
       "displayDate": "10 dez. 2026",
-      "sourceName": "UOL",
-      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/vingadores-doutor-destino-pode-iniciar-uma-nova-obsessao-em-hollywood",
-      "image": "https://feira.tangerina.news/wp-content/uploads/2026/12/doutor-destino-robert-downey-jr-vingadores.jpg",
-      "alt": "Imagem publicada por UOL",
-      "imageCredit": "Imagem: UOL",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/batman-dc-anuncia-serie-do-remendo-maluco",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261210-remendo-maluco-dc-destaque.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino pode iniciar uma nova obsessão em Hollywood",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c5add0cbf55537f6",
-      "title": "Concurso de Cosplay Marvel da Iron Studios terá prêmio do Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T19:52:51Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Alternativa Nerd",
-      "sourceUrl": "https://alternativanerd.com.br/hqs-livros/concurso-de-cosplay-marvel-da-iron-studios-tera-premio-do-doutor-destino",
-      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/07/AN_Vingadores-Doutor-Destino.webp",
-      "alt": "Imagem publicada por Alternativa Nerd",
-      "imageCredit": "Imagem: Alternativa Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Concurso de Cosplay Marvel da Iron Studios terá prêmio do Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8df6e5ad5d36606b",
-      "title": "ROBERT DOWNEY JR. VESTE MISCI POR AIRON MARTIN EM VISITA AO BRASIL DURANTE TURNÊ MUNDIAL DE VINGADORES: DOUTOR DESTINO",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em The Walt Disney Company Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T19:42:45Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "The Walt Disney Company Brasil",
-      "sourceUrl": "https://imprensa.disney.com.br/novidades/robert-downey-jr-veste-misci-por-airon-martin-em-visita-ao-brasil-durante-turn%C3%AA-mundial-de-vingadores-doutor-destino",
-      "image": "https://lumiere-a.akamaihd.net/v1/images/robert_25711563.png?region=86%2C0%2C295%2C295",
-      "alt": "Imagem publicada por The Walt Disney Company Brasil",
-      "imageCredit": "Imagem: The Walt Disney Company Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "ROBERT DOWNEY JR. VESTE MISCI POR AIRON MARTIN EM VISITA AO BRASIL DURANTE TURNÊ MUNDIAL DE VINGADORES: DOUTOR DESTINO",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-428ce871ed33458b",
-      "title": "GTA 6 esconde paródia de Batman com cartas colecionáveis Legends of Ratface",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Boa Informação. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-10T19:35:04Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Boa Informação",
-      "sourceUrl": "https://boainformacao.com.br/2026/12/gta-6-esconde-parodia-de-batman-com-cartas-colecionaveis-legends-of-ratface",
-      "image": "https://boainformacao.com.br/wp-content/uploads/boa-social-preview/ee/1714818-765d9622a36edf30.jpg",
-      "alt": "Imagem publicada por Boa Informação",
-      "imageCredit": "Imagem: Boa Informação",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 esconde paródia de Batman com cartas colecionáveis Legends of Ratface",
+      "originalTitle": "Batman: DC anuncia série do Remendo Maluco",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -263,58 +451,6 @@
       }
     },
     {
-      "id": "radar-b7d76c1483dc0b58",
-      "title": "Nosso Lar 3 inicia pré-venda antes da estreia em janeiro de 2027",
-      "excerpt": "A pré-venda de ingressos para Nosso Lar 3: Vida Eterna começou em 3 de dezembro.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-10T19:29:00Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/nosso-lar-3-inicia-pre-venda-antes-da-estreia-em-janeiro-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nosso-lar-3-inicia-pre-venda-antes-da-estreia-em-janeiro-de-2027-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Nosso Lar 3 inicia pré-venda antes da estreia em janeiro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0999c3b8b38701a2",
-      "title": "Arquivo Confidencial ganha trailer oficial com David Boreanaz",
-      "excerpt": "O reboot de Arquivo Confidencial ganhou trailer oficial e apresenta David Boreanaz como James “Jim” Rockford, investigador particular que ficou conhecido na série original dos anos 1970.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T19:26:00Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/arquivo-confidencial-ganha-trailer-oficial-com-david-boreanaz",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/arquivo-confidencial-ganha-trailer-oficial-com-david-boreanaz-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Arquivo Confidencial ganha trailer oficial com David Boreanaz",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-02d7e6fcc5fdc2ce",
       "title": "BioShock: trilogia recebe atualização gratuita \"Legacy\" com suporte a 60 fps no Switch 2; confira os detalhes",
       "excerpt": "Boas notícias para os nintendistas fãs de BioShock .",
@@ -341,27 +477,27 @@
       }
     },
     {
-      "id": "radar-ab74b04d1659aef6",
-      "title": "Análise Arkade — Warhammer 40K: Dawn of War IV é o ápice da franquia e um excelente RTS",
-      "excerpt": "Warhammer 40K: Dawn of War IV é um excelente RTS, capaz de agradar tanto aos fãs das antigas quanto os curiosos que estão chegando agora.",
+      "id": "radar-4831830ea4007605",
+      "title": "Ben Whishaw se junta a Zendaya e Emma D’Arcy em novo sci-fi de Alex Garland para a A24",
+      "excerpt": "Ben Whishaw (‘Black Doves‘) foi confirmado no elenco do novo filme de ficção científica da A24, ainda sem título oficial, que será dirigido por Alex Garland.",
       "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-10T19:00:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T19:05:50Z",
       "displayDate": "10 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/analise-arkade-warhammer-40k-dawn-of-war-iv",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/warhammer-40000-dawn-of-war-iv-pc_icon-1200-600_2-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/ben-whishaw-se-junta-a-zendaya-e-emma-darcy-em-novo-sci-fi-de-alex-garland-para-a-a24-779085",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/Ben-Whishaw.webp",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Análise Arkade — Warhammer 40K: Dawn of War IV é o ápice da franquia e um excelente RTS",
+      "originalTitle": "Ben Whishaw se junta a Zendaya e Emma D’Arcy em novo sci-fi de Alex Garland para a A24",
       "tags": [
-        "analise"
+        "escalacao"
       ],
       "editorialReview": {
         "status": "native",
@@ -551,6 +687,32 @@
       }
     },
     {
+      "id": "radar-3222a6c243bc5b62",
+      "title": "PlayStation convida fãs a moldarem a história de Until Dawn 2 em transmissão de gameplay ao vivo",
+      "excerpt": "Oferecendo ao público uma visão aprofundada do futuro título exclusivo de PlayStation 5",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T16:53:15Z",
+      "displayDate": "10 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/until-dawn-2/158360/playstation-convida-fas-a-moldarem-a-historia-de-until-dawn-2-em-transmissao-de-gameplay-ao-vivo",
+      "image": "https://sm.ign.com/ign_br/screenshot/default/blob_1v9t.png",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "PlayStation convida fãs a moldarem a história de Until Dawn 2 em transmissão de gameplay ao vivo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-1e22a472e4ad6f6f",
       "title": "Visual de Milei vira meme e presidente é comparado a vilão do Batman e até nota de dólar",
       "excerpt": "",
@@ -570,32 +732,6 @@
       "meme": true,
       "translated": false,
       "originalTitle": "Visual de Milei vira meme e presidente é comparado a vilão do Batman e até nota de dólar",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7a26e3f126522759",
-      "title": "Dias para Jogar de Graça: especial EA Sports com FC 27, UFC 6, F1 25 e mais",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-10T16:04:57Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Xbox Wire Brasil",
-      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/10/dias-para-jogar-de-graca-especial-ea-sports-com-fc-27-ufc-6-f1-25-e-mais",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/FY26-Social-FPD_12-10-2026_1920x1080-67adf97da69585d87274.jpg",
-      "alt": "Imagem publicada por Xbox Wire Brasil",
-      "imageCredit": "Imagem: Xbox Wire Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dias para Jogar de Graça: especial EA Sports com FC 27, UFC 6, F1 25 e mais",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -681,103 +817,25 @@
       }
     },
     {
-      "id": "radar-011397136261e376",
-      "title": "Batman Returns: Natal sombrio em Gotham",
+      "id": "radar-f1caa6a524e6b851",
+      "title": "[Rumor] Página da Microsoft Store vaza trailer e imagens do remake de Star Wars: KOTOR",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Project N. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T11:23:24Z",
+      "publishedAt": "2026-12-10T09:23:46Z",
       "displayDate": "10 dez. 2026",
-      "sourceName": "culpadolag.com.br",
-      "sourceUrl": "https://culpadolag.com.br/batman-returns-natal-sombrio-em-gotham",
-      "image": "https://culpadolag.com.br/storage/posts/9f63dc5a-5e9b-426e-9b62-fdf27065bee8.webp",
-      "alt": "Imagem publicada por culpadolag.com.br",
-      "imageCredit": "Imagem: culpadolag.com.br",
+      "sourceName": "Project N",
+      "sourceUrl": "https://projectn.com.br/rumor-star-wars-kotor-remake-vazamento-microsoft-store-trailer",
+      "image": "https://projectn.com.br/wp-content/uploads/2026/12/Star-Wars-Knights-of-the-Old-Republic-Remake.jpg",
+      "alt": "Imagem publicada por Project N",
+      "imageCredit": "Imagem: Project N",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Batman Returns: Natal sombrio em Gotham",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9fcf73216cdac6dd",
-      "title": "James Bond: Robert Pattinson diz que fazer 007 'ainda não parece real' enquanto filma 'Batman' e lança 'Duna'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em BBC. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T10:39:03Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "BBC",
-      "sourceUrl": "https://www.bbc.com/portuguese/articles/cq0l3y19yk2jo",
-      "image": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/7bfe/live/630fcaf0-f426-11f1-98bd-7b8833281694.jpg",
-      "alt": "Imagem publicada por BBC",
-      "imageCredit": "Imagem: BBC",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "James Bond: Robert Pattinson diz que fazer 007 'ainda não parece real' enquanto filma 'Batman' e lança 'Duna'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a9de245ffc01b37b",
-      "title": "Batman Knightfall | Bane leva o Cavaleiro das Trevas ao limite em nova animação da HBO Max",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em jwave.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-10T09:36:48Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "jwave.com.br",
-      "sourceUrl": "https://www.jwave.com.br/2026/12/batman-knightfall-bane-leva-o-cavaleiro-das-trevas-ao-limite-em-nova-animacao-da-hbo-max",
-      "image": "https://www.jwave.com.br/wp-content/uploads/2026/12/source-KNFL269Still10.jpg",
-      "alt": "Imagem publicada por jwave.com.br",
-      "imageCredit": "Imagem: jwave.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Batman Knightfall | Bane leva o Cavaleiro das Trevas ao limite em nova animação da HBO Max",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9fd15622d8cc6dd7",
-      "title": "Vazamento de Injustice 3 revela arte de Superman maligno e armadura do Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em gamecentral.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-10T09:33:37Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "gamecentral.com.br",
-      "sourceUrl": "https://gamecentral.com.br/post/vazamento-de-injustice-3-revela-arte-de-superman-maligno-e-armadura-do-batman",
-      "image": "https://midia.gamecentral.com.br/uploads/20261210-093322-e465904c0cd8687e.webp",
-      "alt": "Imagem publicada por gamecentral.com.br",
-      "imageCredit": "Imagem: gamecentral.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vazamento de Injustice 3 revela arte de Superman maligno e armadura do Batman",
+      "originalTitle": "[Rumor] Página da Microsoft Store vaza trailer e imagens do remake de Star Wars: KOTOR",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -811,25 +869,51 @@
       }
     },
     {
-      "id": "radar-3e55370f6dfd000a",
-      "title": "Em meio a uma onda de reformas chocantes, Batman \"salvou\" a DC Comics.",
-      "excerpt": "",
+      "id": "radar-9a7186f4a5286233",
+      "title": "GTA Online 2: multiplayer do game da Rockstar pode chegar só no meio de 2027",
+      "excerpt": "GTA 6 chegou ao mercado no mês passado como uma experiência exclusivamente single-player, mas os jogadores já aguardam ansiosos por novidades sobre o multiplayer.",
       "body": [
-        "Confira a cobertura completa em Vietnam.vn. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-10T07:05:04Z",
-      "displayDate": "10 dez. 2026",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://www.vietnam.vn/pt/giua-lan-song-cai-to-chan-dong-batman-cuu-thua-cho-dc-comics",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/11/12/1794477282090_dc.jpeg",
-      "alt": "Imagem publicada por Vietnam.vn",
-      "imageCredit": "Imagem: Vietnam.vn",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-10T02:04:42Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/gta-online-2-multiplayer-do-game-da-rockstar-pode-chegar-so-no-meio-de-2027",
+      "image": "https://www.estadao.com.br/resizer/v2/ANOSLJS66BP3HGCEI63ONQJTF4.jpg?quality=80&auth=034b3eb95284279334e56b92d55a40b6be7705f255143e4e4b99498dc3d321f4&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Em meio a uma onda de reformas chocantes, Batman \"salvou\" a DC Comics.",
+      "originalTitle": "GTA Online 2: multiplayer do game da Rockstar pode chegar só no meio de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9ae0a4d2119a2604",
+      "title": "Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-10T01:26:22Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=rio-de-janeiro&partnership=image&ing_source=api&ing_medium=link-filme&ing_campaign=image&ing_content=hey-joe",
+      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/vingadores-doutor-destino/40c501ab-ca27-4a49-a2a2-2be45e2b4f21.webp",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -941,84 +1025,6 @@
       }
     },
     {
-      "id": "radar-a1f1c2561ea0da73",
-      "title": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-      "excerpt": "A nova animação Ghost of Tsushima: Legends divulgou seu primeiro trailer de apresentação e anunciou Kappei Yamaguchi como novo integrante do elenco.",
-      "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-09T22:25:46Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Ghost-of-Tsushima-Legends-ganha-trailer-e-novo-dublador.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-406b2767071c876d",
-      "title": "UCI anuncia sessões antecipadas de Duna: Parte Três e Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T22:11:00Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/uci-anuncia-sessoes-antecipadas-duna-parte-3-vingadores-doutor-destino",
-      "image": "https://cdn.ome.lt/xfEieec5C9ZRKJV4Zd-NNsAoNiM=/1200x630/smart/filters:format(webp)/extras/conteudos/sem_nome63.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "UCI anuncia sessões antecipadas de Duna: Parte Três e Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b8bcad9395c67499",
-      "title": "GTA 6 Online não deve chegar pelo menos até metade de 2027",
-      "excerpt": "E isso pensando positivo Um novo relatório afirma que GTA 6 Online ainda falta cerca de seis meses para o lançamento, mas pode demorar ainda mais.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-09T21:31:44Z",
-      "displayDate": "9 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/grand-theft-auto-vi/158333/gta-6-online-nao-deve-chegar-pelo-menos-ate-metade-de-2027",
-      "image": "https://sm.ign.com/ign_br/news/g/gta-6-onli/gta-6-online-reportedly-wont-be-released-until-summer-2027-a_rthk.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 Online não deve chegar pelo menos até metade de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-68af390215dce61e",
       "title": "Ms. Marvel volta em Vingadores: Doutor Destino",
       "excerpt": "Marvel revelou a volta de Iman Vellani no podcast do filme",
@@ -1027,7 +1033,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-09T21:18:00Z",
+      "publishedAt": "2026-12-10T00:09:09Z",
       "displayDate": "9 dez. 2026",
       "sourceName": "Legião dos Heróis",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/ms-marvel-volta-em-vingadores-doutor-destino.html",
@@ -1041,6 +1047,32 @@
       "tags": [
         "escalacao"
       ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a1f1c2561ea0da73",
+      "title": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+      "excerpt": "A nova animação Ghost of Tsushima: Legends divulgou seu primeiro trailer de apresentação e anunciou Kappei Yamaguchi como novo integrante do elenco.",
+      "body": [
+        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-09T23:25:36Z",
+      "displayDate": "9 dez. 2026",
+      "sourceName": "AnimeNew",
+      "sourceUrl": "https://animenew.com.br/ghost-of-tsushima-legends-anime-trailer-elenco",
+      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Ghost-of-Tsushima-Legends-ganha-trailer-e-novo-dublador.webp",
+      "alt": "Imagem publicada por AnimeNew",
+      "imageCredit": "Imagem: AnimeNew",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ghost of Tsushima: Legends ganha trailer e novo dublador",
+      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
