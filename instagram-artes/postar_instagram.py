@@ -1,9 +1,12 @@
 #!/usr/bin/env python3
-"""Posta sozinho, na conta automática (Órbita News), as artes novas do robô.
+"""Posta sozinho, na conta automática (Órbita News), as artes novas do robô: no Instagram e,
+com "facebook": true em postagem.json, também na Página do Facebook dela.
 
 Usa a API do Instagram com login do Facebook (Graph API) e o token do usuário do sistema
 "robo-orbita", guardado no segredo INSTAGRAM_TOKEN do repositório. O token vai só no
-cabeçalho do pedido: nunca no endereço, no log ou no código.
+cabeçalho do pedido: nunca no endereço, no log ou no código. Para o Facebook, o robô pede à
+Meta o token da Página com esse token (precisa da permissão pages_manage_posts) e usa o da
+Página só na memória, também só no cabeçalho.
 
 A Meta baixa a imagem de um endereço público, então a postagem tem etapas:
   conferir  testa o token e mostra a conta (não posta nada)
@@ -86,6 +89,20 @@ class Meta:
     def post(self, caminho: str, **campos) -> dict:
         return self._pedir("POST", caminho, campos)
 
+    def da_pagina(self, pagina: str) -> "Meta":
+        """O mesmo cliente com o token da Página (para postar no Facebook). O token não sai daqui."""
+        token = str(self.get(pagina, fields="access_token").get("access_token") or "")
+        if not token:
+            raise MetaErro("a Meta não deu o token da Página (falta a permissão pages_manage_posts no token "
+                           "ou a Página no usuário do sistema)")
+        return Meta(token, self._abrir, self._dormir)
+
+    def publicar_no_facebook(self, pagina: str, url_imagem: str, legenda: str) -> dict:
+        """Post de foto na Página, com a legenda. Use com o cliente de da_pagina()."""
+        r = self.post(f"{pagina}/photos", url=url_imagem, caption=legenda, published="true")
+        post = str(r.get("post_id") or r.get("id") or "")
+        return {"post": post, "link": f"https://www.facebook.com/{post}" if post else ""}
+
     def publicar_imagem(self, ig: str, url_imagem: str, legenda: str) -> dict:
         """Cria o post (container), espera a Meta processar a imagem e publica."""
         container = self.post(f"{ig}/media", image_url=url_imagem, caption=legenda)["id"]
@@ -108,7 +125,7 @@ class Meta:
 
 def ler_config(caminho: Path = CONFIG) -> dict:
     padrao = {"ligado": True, "pagina": "", "instagram": "", "por_rodada": 3, "por_dia": 25, "horas_max": 8,
-              "intervalo_minutos": 0}
+              "intervalo_minutos": 0, "facebook": False}
     try:
         padrao.update(json.loads(Path(caminho).read_text(encoding="utf-8")))
     except (OSError, ValueError):
@@ -186,7 +203,8 @@ def preparar(historico: Path, saida: Path, perfil_auto_dir: Path | None = None, 
 
 def publicar(meta: Meta, historico: Path, saida: Path, repo: str, config: dict | None = None,
              agora: dt.datetime | None = None, dormir=time.sleep) -> list[dict]:
-    """Posta as artes preparadas e anota cada uma em <dados>/postados.json."""
+    """Posta as artes preparadas (Instagram e, se ligado, Página do Facebook) e anota cada uma em
+    <dados>/postados.json. Um erro do Facebook não para o Instagram, e o contrário também não."""
     config = config or ler_config()
     agora = agora or dt.datetime.now(dt.timezone.utc)
     pasta = Path(historico).parent
@@ -197,22 +215,47 @@ def publicar(meta: Meta, historico: Path, saida: Path, repo: str, config: dict |
     feitos = []
     base = f"https://raw.githubusercontent.com/{repo}/artes-dados/postar/"
     intervalo = max(0.0, float(config.get("intervalo_minutos") or 0)) * 60
+    pagina = str(config.get("pagina") or "")
+    instagram_ativo, facebook = True, None
+    if config.get("facebook") and fila:
+        try:
+            facebook = meta.da_pagina(pagina)
+        except MetaErro as erro:
+            print(f"Facebook: não vou postar nesta rodada ({erro})", file=sys.stderr)
     for n, item in enumerate(fila):
+        if not instagram_ativo and facebook is None:
+            break
         if n and feitos and intervalo:   # espaça os posts da rodada: rajada parece spam
             dormir(intervalo)
-        try:
-            r = meta.publicar_imagem(str(config["instagram"]), base + urllib.parse.quote(item["arquivo"]), item["legenda"])
-        except MetaErro as erro:
-            print(f"não postei: {item['titulo'][:60]} ({erro})", file=sys.stderr)
-            if erro.para_tudo:
-                print("parei a postagem desta rodada (token, permissão ou limite da Meta)", file=sys.stderr)
-                break
+        url = base + urllib.parse.quote(item["arquivo"])
+        r_ig = r_fb = None
+        if instagram_ativo:
+            try:
+                r_ig = meta.publicar_imagem(str(config["instagram"]), url, item["legenda"])
+            except MetaErro as erro:
+                print(f"não postei: {item['titulo'][:60]} ({erro})", file=sys.stderr)
+                if erro.para_tudo:
+                    print("parei a postagem desta rodada (token, permissão ou limite da Meta)", file=sys.stderr)
+                    instagram_ativo = False
+        if facebook is not None:
+            try:
+                r_fb = facebook.publicar_no_facebook(pagina, url, item["legenda"])
+            except MetaErro as erro:
+                print(f"não postei no Facebook: {item['titulo'][:60]} ({erro})", file=sys.stderr)
+                if erro.para_tudo:
+                    print("parei o Facebook nesta rodada (token, permissão ou limite da Meta)", file=sys.stderr)
+                    facebook = None
+        if not (r_ig or r_fb):
             continue
-        registro_item = {"id": item["id"], "arquivo": item["arquivo"], "media": r["media"], "link": r["link"],
+        registro_item = {"id": item["id"], "arquivo": item["arquivo"],
                          "quando": agora.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace("+00:00", "Z")}
+        if r_ig:
+            registro_item.update(media=r_ig["media"], link=r_ig["link"])
+        if r_fb:
+            registro_item.update(facebook=r_fb["post"], link_facebook=r_fb["link"])
         postados.append(registro_item)
         feitos.append(registro_item)
-        print(f"postado: {item['titulo'][:70]} {r['link']}")
+        print(f"postado: {item['titulo'][:70]} {(r_ig or {}).get('link', '')} {(r_fb or {}).get('link', '')}".rstrip())
     registro.write_text(json.dumps(postados, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for arquivo in (pasta / "postar").glob("*.jpg"):   # a Meta já copiou: não precisa mais ficar público
         arquivo.unlink()
@@ -234,7 +277,25 @@ def conferir(meta: Meta, config: dict | None = None) -> dict:
         resultado["limite_24h"] = (dados.get("config") or {}).get("quota_total")
     except MetaErro as erro:
         resultado["limite_24h"] = f"não consegui ver ({erro})"
+    if config.get("facebook"):
+        resultado["facebook"] = conferir_facebook(meta, str(config["pagina"]))
     return resultado
+
+
+def conferir_facebook(meta: Meta, pagina: str) -> str:
+    """Diz se o token consegue postar na Página (sem postar nada e sem mostrar token nenhum)."""
+    try:
+        permissoes = {p.get("permission") for p in meta.get("me/permissions").get("data") or []
+                      if p.get("status") == "granted"}
+    except MetaErro:
+        permissoes = set()          # alguns tokens não listam as permissões: vale o teste do token da Página
+    if permissoes and "pages_manage_posts" not in permissoes:
+        return "falta a permissão pages_manage_posts no token (gere um token novo com ela)"
+    try:
+        meta.da_pagina(pagina)
+    except MetaErro as erro:
+        return f"sem acesso à Página ({erro})"
+    return "pronto para postar na Página"
 
 
 def main(argv=None) -> int:
