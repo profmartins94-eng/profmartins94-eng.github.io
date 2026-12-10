@@ -48,8 +48,10 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - A página tem as seções Escalações & Bastidores (inclui diretores), Luto no mundo geek,
   Análises & primeiras reações, Eventos, Saiu lá fora primeiro, Memes e as categorias
   (DC, Marvel, Animes, Games, Desenhos, Quadrinhos, Cultura Pop). Não remova seção.
-- A seção DC tem espaço maior que o `--max` (`LIMITE_POR_SECAO`), e as notícias da DC achadas no
-  Google vão na frente na busca do link original: o dono quer a DC o mais completa possível.
+- As seções DC e Marvel têm espaço maior que o `--max` (`LIMITE_POR_SECAO`), e as notícias delas
+  achadas no Google vão na frente na busca do link original: o dono quer as duas o mais completas
+  possível. As buscas do Google Notícias vão no máximo 4 por vez, com uma nova tentativa se ele
+  barrar (erro 429).
 - A prioridade de cada notícia está em `secao_da()`: meme, luto, escalação, análise,
   evento, furo e, por último, categoria.
 
@@ -74,6 +76,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - DC: buscas próprias no Google News (geral, diretores e chefes, troca de elenco, o elenco antigo do
   DCEU e os grandes sites) e os feeds da tag DC de Deadline, Variety, THR, Bleeding Cool e AIPT
   (`tema: "dc"`: tudo ali é DC). Pedido do dono (dez/2026). Não tire.
+- Marvel: o mesmo conjunto da DC (geral, diretores e chefes, troca de elenco, elenco antigo,
+  grandes sites e os feeds da tag Marvel dos mesmos sites, `tema: "marvel"`). Não tire.
 - GTA 6 e Star Wars têm buscas próprias no Google News (Brasil e EUA) porque o dono quer os
   dois sempre no radar. Não tire. Eles não ganham prioridade na pontuação (o dono pediu assim).
 
@@ -105,8 +109,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   sai com o perfil da conta das postagens automáticas (Órbita News, release `perfil-automatico`),
   na release `artes-auto`; a página do criador escolhe o perfil no topo. Se ele falhar,
   as notícias dos dois sites seguem normais. Mantenha assim.
-- Aba DC do criador: mostra toda arte com `"dc"` em `franquias` (a arte também fica em
-  Marvel · DC · HP). `atualizar_franquias()` acrescenta franquias às artes antigas e nunca tira.
+- Abas Marvel e DC do criador: cada uma mostra toda arte com a franquia em `franquias` (a arte
+  também fica em Marvel · DC · HP). `atualizar_franquias()` acrescenta franquias às artes antigas e nunca tira.
 - Páginas parceiras (de amigos do dono): ficam em `instagram-artes/perfis-extras.json`, com o logo
   na mesma pasta. Cada arte também sai com o perfil de cada uma (release `artes-<id>`; nome, @ e logo
   trocam na release `perfil-<id>`) e aparecem no "Arte para" do criador. Elas **nunca** são

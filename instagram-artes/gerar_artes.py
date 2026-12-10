@@ -78,9 +78,9 @@ USER_AGENT = radar.USER_AGENT
 FUSO_BR = dt.timezone(dt.timedelta(hours=-3))
 
 ABAS = {"especial": "Marvel, DC e Harry Potter", "outras": "Mais notícias"}
-# Aba só da DC na página do criador: mostra toda arte com "dc" em "franquias" (ela também
-# continua na aba Marvel, DC e Harry Potter). O dono pediu tudo da DC ali (dez/2026).
-ABA_DC = {"dc": "DC"}
+# Abas só da Marvel e só da DC na página do criador: cada uma mostra toda arte com a franquia em
+# "franquias" (a arte também continua na aba Marvel, DC e Harry Potter). Pedido do dono (dez/2026).
+ABAS_FRANQUIA = {"marvel": "Marvel", "dc": "DC"}
 
 # ---------------------------------------------------------------- IA (opcional)
 MODELO_PADRAO = "claude-opus-5-5"
@@ -1089,7 +1089,7 @@ def notas_da_release(itens: list[dict], atualizado: str, repo: str = "", limite:
     pagina = pagina_do_criador(repo)
     linhas = ["# Artes para o Instagram", ""]
     if pagina:
-        linhas += [f"**Todas as artes, com as abas (Marvel, DC e Harry Potter numa aba só, e uma aba só da DC), o botão de copiar a "
+        linhas += [f"**Todas as artes, com as abas (Marvel, DC e Harry Potter numa aba só, e uma aba só da Marvel e outra só da DC), o botão de copiar a "
                    f"legenda e o editor do banner: {pagina}**", ""]
     linhas += [f"Atualizado em {atualizado}. As artes se acumulam por {DIAS_GUARDADOS} dias: nenhuma rodada apaga a anterior. "
                "Aqui embaixo ficam as mais recentes; confira antes de postar.", ""]
@@ -1313,7 +1313,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
 
     noticias = str(dados.get("updatedAt") or "")
     historico.write_text(json.dumps({
-        "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": {**ABAS, **ABA_DC},
+        "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": {**ABAS, **ABAS_FRANQUIA},
         "perfil": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logoUrl": perfil.get("logoUrl") or ""},
         "perfis": perfis,
         "itens": todos, "falhas": falhas,
