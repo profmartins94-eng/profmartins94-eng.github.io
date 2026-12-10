@@ -162,6 +162,43 @@ class GtaEStarWarsTests(unittest.TestCase):
             self.assertIn(categoria, n.categorias, titulo)
 
 
+class DcTests(unittest.TestCase):
+    """O dono quer tudo da DC no radar e na aba DC do criador (dez/2026)."""
+
+    def test_buscas_so_da_dc_no_brasil_e_la_fora_sem_dc_sozinho(self):
+        buscas = [f for f in radar.FONTES if f.get("gnews", "").startswith('"DC Studios" OR DCU OR "DC Comics"')]
+        self.assertEqual({f["pais"] for f in buscas}, {"BR", "INT"})
+        for f in buscas:
+            self.assertTrue(f["filtrar"])
+            self.assertNotRegex(f["gnews"], r'(^|\s)DC(\s|$)')          # "DC" sozinho pega cargo público na Índia
+
+    def test_nenhuma_busca_do_google_usa_dc_sozinho(self):
+        for f in radar.FONTES:
+            if f.get("gnews") and not f["gnews"].startswith("site:"):
+                self.assertNotRegex(f["gnews"].replace('"DC Studios"', "").replace('"DC Comics"', ""), r'(^|\s)DC(\s|$)', f["gnews"])
+
+    def test_diretores_troca_de_elenco_e_o_pessoal_antigo_da_dc(self):
+        buscas = " | ".join(f.get("gnews", "") for f in radar.FONTES)
+        for termo in ('"James Gunn"', '"Matt Reeves"', "recast", '"Henry Cavill"', '"Zack Snyder"', "substituído"):
+            self.assertIn(termo, buscas)
+        tags_dc = [f for f in radar.FONTES if f.get("tema") == "dc"]
+        self.assertGreaterEqual(len(tags_dc), 3)                         # a parte da DC dos grandes sites
+        self.assertGreater(radar.LIMITE_POR_SECAO["dc"], 15)
+
+    def test_herois_viloes_e_elenco_da_dc_viram_dc(self):
+        for titulo in ("Esquadrão Suicida ganha nova série", "Amanda Waller volta em nova temporada",
+                       "David Corenswet treina para Homem do Amanhã", "Ra's al Ghul aparece em nova HQ",
+                       "Smallville ganha reboot animado", "Poison Ivy ganha série solo", "Hal Jordan e John Stewart em Lanterns",
+                       "Mutano e Estelar no novo Jovens Titãs", "Adão Negro 2 é cancelado"):
+            n = analisar(titulo, pais="BR", filtrar=True, gnews="x")
+            self.assertTrue(n and "dc" in n.categorias, titulo)
+
+    def test_palavras_comuns_nao_viram_dc(self):
+        for titulo in ("Filme bizarro estreia na Netflix", "Lobo-guará é visto em parque", "O espantalho da fazenda"):
+            n = analisar(titulo, pais="BR", filtrar=True, gnews="x")
+            self.assertTrue(n is None or "dc" not in n.categorias, titulo)
+
+
 class GoogleNewsTests(unittest.TestCase):
     def test_links_que_nao_sao_do_google_ficam_como_estao(self):
         with patch.object(radar, "baixar", side_effect=AssertionError("não deveria acessar a rede")):

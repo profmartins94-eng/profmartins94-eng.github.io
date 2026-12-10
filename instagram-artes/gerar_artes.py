@@ -78,6 +78,9 @@ USER_AGENT = radar.USER_AGENT
 FUSO_BR = dt.timezone(dt.timedelta(hours=-3))
 
 ABAS = {"especial": "Marvel, DC e Harry Potter", "outras": "Mais notícias"}
+# Aba só da DC na página do criador: mostra toda arte com "dc" em "franquias" (ela também
+# continua na aba Marvel, DC e Harry Potter). O dono pediu tudo da DC ali (dez/2026).
+ABA_DC = {"dc": "DC"}
 
 # ---------------------------------------------------------------- IA (opcional)
 MODELO_PADRAO = "claude-opus-5-5"
@@ -1086,7 +1089,7 @@ def notas_da_release(itens: list[dict], atualizado: str, repo: str = "", limite:
     pagina = pagina_do_criador(repo)
     linhas = ["# Artes para o Instagram", ""]
     if pagina:
-        linhas += [f"**Todas as artes, com as abas (Marvel, DC e Harry Potter numa aba só), o botão de copiar a "
+        linhas += [f"**Todas as artes, com as abas (Marvel, DC e Harry Potter numa aba só, e uma aba só da DC), o botão de copiar a "
                    f"legenda e o editor do banner: {pagina}**", ""]
     linhas += [f"Atualizado em {atualizado}. As artes se acumulam por {DIAS_GUARDADOS} dias: nenhuma rodada apaga a anterior. "
                "Aqui embaixo ficam as mais recentes; confira antes de postar.", ""]
@@ -1117,6 +1120,21 @@ def artigo_do_item(item: dict) -> dict:
     tags = [t for t, nome in NOMES_TAG.items() if nome in (item.get("selos") or [])]
     return {"id": item.get("id"), "title": item.get("titulo") or "", "excerpt": "", "sourceName": item.get("fonte") or "",
             "sourceUrl": item.get("url") or "", "category": item.get("categoria") or "", "tags": tags}
+
+
+def atualizar_franquias(item: dict) -> None:
+    """Põe em "franquias" as de antes (ou as dos selos, nas artes mais velhas) mais as que o título
+    tem hoje. Achou franquia nova: ganha o selo e vai para a aba especial. Nunca tira nenhuma."""
+    selos = list(item.get("selos") or [])
+    antes = [f for f in item.get("franquias") or [] if f in NOMES_FRANQUIA]
+    antes += [f for f, nome in NOMES_FRANQUIA.items() if nome in selos]
+    achadas = set(antes) | set(franquias(artigo_do_item(item)))
+    item["franquias"] = [f for f in ORDEM_FRANQUIAS if f in achadas]
+    novos = [NOMES_FRANQUIA[f] for f in item["franquias"] if NOMES_FRANQUIA[f] not in selos]
+    if novos:
+        item["selos"] = novos + selos
+    if item["franquias"] and item.get("aba") != "especial":
+        item["aba"] = "especial"
 
 
 def nome_do_arquivo(artigo: dict, agora: dt.datetime) -> str:
@@ -1210,7 +1228,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
         foto_base(foto).save(pasta_dados / foto_rel, quality=82, optimize=True, progressive=True)
         falhas.pop(artigo["id"], None)
         criados.append({
-            "id": artigo["id"], "aba": av["aba"], "selos": av["selos"], "pontos": av["pontos"],
+            "id": artigo["id"], "aba": av["aba"], "franquias": av["franquias"], "selos": av["selos"], "pontos": av["pontos"],
             "arquivo": arquivo, "arquivoAuto": nome_auto(arquivo), "versoes": versoes, "foto": foto_rel, "titulo": titulo,
             "banner": banner, "sugestoes": sugestoes[:3],
             "fonte": str(artigo.get("sourceName") or "Fonte"), "url": str(artigo.get("sourceUrl") or ""),
@@ -1248,6 +1266,10 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
             arte(item.get("banner") or item.get("titulo") or "", base, perfil_auto).save(
                 novas_auto / nome_auto(item["arquivo"]), quality=92, optimize=True)
         item["arquivoAuto"] = nome_auto(item["arquivo"])
+
+    # Franquias das artes de antes (Marvel, DC, Harry Potter): só acrescenta, com as listas de agora.
+    for item in itens:
+        atualizar_franquias(item)
 
     # Página parceira nova: as artes de antes ganham a versão dela aos poucos (as mais novas primeiro).
     for item in itens:
@@ -1291,7 +1313,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
 
     noticias = str(dados.get("updatedAt") or "")
     historico.write_text(json.dumps({
-        "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": ABAS,
+        "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": {**ABAS, **ABA_DC},
         "perfil": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logoUrl": perfil.get("logoUrl") or ""},
         "perfis": perfis,
         "itens": todos, "falhas": falhas,
