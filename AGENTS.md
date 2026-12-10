@@ -129,7 +129,9 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   memória, também só no cabeçalho. O token (segredo `INSTAGRAM_TOKEN`)
   vai só no cabeçalho do pedido, nunca em log, endereço ou código. Só o perfil automático é postado;
   o Geek em Órbita continua manual. Não aumente os limites sem o dono pedir: conta que posta
-  demais é bloqueada como spam.
+  demais é bloqueada como spam. Já aconteceu: com ~95 posts por dia, a Meta travou a conta de
+  desenvolvedor por "atividade incomum" (10/dez/2026, erro "API access blocked", código 200) e o
+  dono baixou para 40 por dia.
 
 ## Privacidade e histórico (muito importante)
 - O histórico do `main` foi limpo: saíram dados pessoais e projetos de trabalho, que

@@ -238,6 +238,9 @@ class Publicacao(unittest.TestCase):
     def test_limites_no_maximo_da_meta(self):
         config = pi.ler_config()
         self.assertLessEqual(config["por_dia"], 100)                 # a Meta aceita até 100 por 24 h nesta conta
+        # Com ~95 por dia a Meta travou a conta de desenvolvedor (10/dez/2026); o dono baixou para 40.
+        self.assertLessEqual(config["por_dia"], 40)
+        self.assertGreaterEqual(config["intervalo_minutos"], 5)
         self.assertGreater(config["intervalo_minutos"], 0)
         self.assertLessEqual(config["por_rodada"] * config["intervalo_minutos"], 45)   # cabe no tempo do workflow
 

@@ -91,8 +91,9 @@ Depois de cada rodada, o robô posta sozinho na **@orbitanewsbr** as artes novas
   Ações > Artes para o Instagram > Run workflow > postagem: `conferir` (mostra a linha `facebook:`).
   Um erro do Facebook não para o Instagram, e o contrário também não.
 
-- Limites em `postagem.json`: até 9 por rodada (`por_rodada`), 100 a cada 24 horas
-  (`por_dia`, o máximo que a Meta aceita nesta conta), 3 minutos entre um post e outro da mesma
+- Limites em `postagem.json`: até 4 por rodada (`por_rodada`), 40 a cada 24 horas (`por_dia`;
+  a Meta aceita até 100 no Instagram, mas em 10/dez/2026 ela bloqueou a conta de desenvolvedor por
+  "atividade incomum" com ~95 por dia, e o dono baixou para 40), 5 minutos entre um post e outro da mesma
   rodada (`intervalo_minutos`) e só artes feitas nas últimas 8 horas (`horas_max`). Primeiro vão as da rodada
   mais nova, com legenda da IA e mais pontos. Para pausar, troque `"ligado": true` por `false`.
 - Usa o token do usuário do sistema "robo-orbita" (Meta), guardado no segredo
