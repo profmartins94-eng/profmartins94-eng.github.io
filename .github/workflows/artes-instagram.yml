@@ -9,6 +9,9 @@
 # - release "perfil": o nome, o @ e o logo das artes. Editar essa release roda o robô de novo.
 # - release "perfil-automatico": o mesmo, para a conta das postagens automáticas (Órbita News).
 #   Cada arte também sai numa versão com esse perfil, na release "artes-auto".
+# - páginas parceiras (instagram-artes/perfis-extras.json): cada arte também sai numa versão com o
+#   perfil de cada uma, na release "artes-<id>"; a release "perfil-<id>" troca o nome, o @ e o logo.
+#   Elas nunca são postadas sozinhas: a postagem automática é só da conta automática.
 #
 # Não mexe no radar nem na pasta noticias/: se este robô falhar, as notícias dos dois sites
 # continuam normais. Para rodar na hora: aba Ações > Artes para o Instagram > Run workflow.
@@ -45,7 +48,7 @@ jobs:
     if: >-
       github.event_name == 'workflow_dispatch'
       || (github.event_name == 'workflow_run' && github.event.workflow_run.conclusion == 'success')
-      || (github.event_name == 'release' && (github.event.release.tag_name == 'perfil' || github.event.release.tag_name == 'perfil-automatico'))
+      || (github.event_name == 'release' && startsWith(github.event.release.tag_name, 'perfil'))
     runs-on: ubuntu-latest
     timeout-minutes: 60   # a postagem espaça os posts da rodada (veja postagem.json)
     env:
@@ -82,7 +85,7 @@ jobs:
           fi
           ls dados
 
-      - name: Buscar os perfis (nome, @ e logo das releases "perfil" e "perfil-automatico")
+      - name: Buscar os perfis (nome, @ e logo das releases "perfil", "perfil-automatico" e "perfil-<id>")
         run: |
           # buscar <release> <pasta> <logo padrão> <texto padrão> <título>
           buscar() {
@@ -105,6 +108,19 @@ jobs:
           buscar perfil perfil instagram-artes/logo.webp instagram-artes/perfil-modelo.md "Perfil das artes (logo e @)"
           buscar perfil-automatico perfil-auto instagram-artes/logo-orbita-news.png instagram-artes/perfil-automatico-modelo.md \
             "Perfil da conta automática (logo e @)"
+          # Páginas parceiras: o gerador lê a pasta perfil-<id> de cada uma (veja perfis-extras.json).
+          total=$(jq '.perfis | length' instagram-artes/perfis-extras.json)
+          for i in $(seq 0 $((total - 1))); do
+            p=$(jq -c ".perfis[$i]" instagram-artes/perfis-extras.json)
+            id=$(jq -r '.id // ""' <<<"$p"); nome=$(jq -r '.nome // ""' <<<"$p"); arroba=$(jq -r '.arroba // ""' <<<"$p")
+            logo="instagram-artes/$(basename "$(jq -r '.logo // "-"' <<<"$p")")"
+            case "$id" in ''|*[!a-z0-9]*|principal|auto) echo "página parceira com id inválido: $id"; continue;; esac
+            [ -f "$logo" ] || { echo "página parceira $id sem logo: $logo"; continue; }
+            modelo="$RUNNER_TEMP/perfil-$id.md"
+            printf 'Perfil da página parceira %s (o logo e o @ da faixa branca das artes dela). Ela não é postada sozinha. Para trocar, edite esta release como a release "perfil": mude as duas linhas aqui embaixo ou arraste um logo novo para Attach binaries.\n\nnome: %s\narroba: %s\n' \
+              "$nome" "$nome" "$arroba" > "$modelo"
+            buscar "perfil-$id" "perfil-$id" "$logo" "$modelo" "Perfil de $nome (logo e @)"
+          done
 
       - name: Gerar as artes novas
         env:
@@ -116,7 +132,7 @@ jobs:
           elif [ -n "$GEMINI_API_KEY" ]; then echo "Legendas com IA (Gemini).";
           else echo "Sem os segredos GEMINI_API_KEY ou ANTHROPIC_API_KEY: legendas do modelo pronto."; fi
           python instagram-artes/gerar_artes.py --news noticias/news.json --historico dados/artes.json \
-            --perfil perfil --perfil-auto perfil-auto --saida saida
+            --perfil perfil --perfil-auto perfil-auto --pasta-perfis . --saida saida
 
       - name: Publicar
         run: |
@@ -139,6 +155,19 @@ jobs:
           if [ ${#novas_auto[@]} -gt 0 ]; then
             gh release upload artes-auto "${novas_auto[@]}" --clobber
           fi
+          # Páginas parceiras: uma release "artes-<id>" para cada (o gerador deixa saida/manter-<id>.txt).
+          for manter in saida/manter-*.txt; do
+            id=$(basename "$manter" .txt); id=${id#manter-}
+            case "$id" in auto|''|*[!a-z0-9]*) continue;; esac
+            if ! gh release view "artes-$id" >/dev/null 2>&1; then
+              printf 'Versão de cada arte com o perfil da página parceira "%s".\nVeja e baixe pela página do criador (escolha a página no topo).\n' "$id" > "saida/LEIA-$id.md"
+              gh release create "artes-$id" --title "Artes da página parceira $id" --notes-file "saida/LEIA-$id.md" --latest=false
+            fi
+            novas_id=(saida/novas-"$id"/*.jpg)
+            if [ ${#novas_id[@]} -gt 0 ]; then
+              gh release upload "artes-$id" "${novas_id[@]}" --clobber
+            fi
+          done
           # 2) Grava o histórico no branch artes-dados (a página do criador lê de lá).
           #    O branch guarda só a última versão, para não crescer: as artes já estão na release.
           git -C dados add -A
@@ -161,6 +190,16 @@ jobs:
               gh release delete-asset artes-auto "$nome" -y
             fi
           done < saida/na-release-auto.txt
+          for manter in saida/manter-*.txt; do
+            id=$(basename "$manter" .txt); id=${id#manter-}
+            case "$id" in auto|''|*[!a-z0-9]*) continue;; esac
+            gh release view "artes-$id" --json assets -q '.assets[].name' > "saida/na-release-$id.txt"
+            while read -r nome; do
+              if [ -n "$nome" ] && ! grep -qxF "$nome" "$manter"; then
+                gh release delete-asset "artes-$id" "$nome" -y
+              fi
+            done < "saida/na-release-$id.txt"
+          done
           gh release edit artes --notes-file saida/LEIA.md --latest=false
           echo "Pronto: https://github.com/$REPO/releases/tag/artes"
 

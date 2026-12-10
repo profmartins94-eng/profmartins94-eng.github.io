@@ -10,7 +10,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <!--
   Página das artes do Instagram feitas pelo robô (instagram-artes/gerar_artes.py).
-  Lê o artes.json do branch artes-dados; as artes prontas ficam na release "artes".
+  Lê o artes.json do branch artes-dados; as artes prontas ficam na release "artes" (e "artes-auto"
+  e "artes-<id>" para a conta automática e as páginas parceiras; a lista de perfis vem do artes.json).
   O editor do banner desenha a arte igual ao robô (função arte() do gerador): mudou lá, mude aqui.
 -->
 <style>
@@ -49,7 +50,7 @@ header.top{padding:20px 0 8px}
 .status{margin:12px 0 0;font-size:14px;color:var(--muted)}
 .para{display:flex;align-items:center;gap:8px;margin:14px 0 0;flex-wrap:wrap}
 .para > span{font-size:14px;color:var(--muted);font-weight:600}
-.seg{display:inline-flex;background:var(--line);border-radius:999px;padding:3px;gap:2px}
+.seg{display:inline-flex;flex-wrap:wrap;background:var(--line);border-radius:22px;padding:3px;gap:2px}
 .seg button{appearance:none;border:0;background:none;border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;color:var(--muted);cursor:pointer;min-height:40px}
 .seg button[aria-checked="true"]{background:var(--card);color:var(--ink);box-shadow:var(--shadow)}
 .seg button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
@@ -76,6 +77,7 @@ h2.dia span{color:var(--muted);font-weight:400}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .flag{position:absolute;top:10px;right:10px;background:var(--new);color:var(--new-ink);font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px}
 .flag.ok{background:var(--ok);color:var(--new-ink)}
+.flag.esq{right:auto;left:10px;background:var(--ink);color:var(--bg)}
 .body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:8px;flex:1}
 .chips{display:flex;flex-wrap:wrap;gap:6px}
 .chip{font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--soft);color:var(--accent)}
@@ -212,7 +214,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   const ultimaVisita = guardado.ler("ultimaVisita", "");
   let mostrarPostados = guardado.ler("mostrarPostados", true);
   let abaAtual = guardado.ler("aba", "especial");
-  let perfilAtual = guardado.ler("perfil", "principal") === "auto" ? "auto" : "principal";
+  let perfilAtual = String(guardado.ler("perfil", "principal") || "principal");
   let dados = null;
   let novas = new Set();
 
@@ -232,40 +234,66 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
 
   const seguro = (u) => (typeof u === "string" && /^https:\/\//i.test(u) ? u : "");
 
-  // ------------------------------------------------------------ perfis (Geek em Órbita e a conta automática)
-  // Cada arte sai em duas versões: a do perfil principal (release "artes") e a da conta das
-  // postagens automáticas (release "artes-auto"). A escolha no topo troca arte, logo, @ e hashtag.
+  // ------------------------------------------------------------ perfis
+  // Cada arte sai numa versão por perfil: a do Geek em Órbita (release "artes"), a da conta das
+  // postagens automáticas (release "artes-auto") e a de cada página parceira (release "artes-<id>",
+  // lista em instagram-artes/perfis-extras.json). A escolha no topo troca arte, logo, @ e hashtag.
   const PADRAO = {
-    principal: { nome: "Geek em Órbita", arroba: "@geekemorbita", logo: "logo.png", hashtag: "#geekemorbita", release: "artes", campo: "arquivo" },
-    auto: { nome: "Órbita News", arroba: "@orbitanewsbr", logo: "logo-auto.png", hashtag: "#orbitanewsbr", release: "artes-auto", campo: "arquivoAuto" },
+    principal: { nome: "Geek em Órbita", arroba: "@geekemorbita", logo: "logo.png", hashtag: "#geekemorbita", release: "artes", campo: "arquivo", logoRepo: "instagram-artes/logo.webp" },
+    auto: { nome: "Órbita News", arroba: "@orbitanewsbr", logo: "logo-auto.png", hashtag: "#orbitanewsbr", release: "artes-auto", campo: "arquivoAuto", logoRepo: "instagram-artes/logo-orbita-news.png" },
   };
+  const ID_PERFIL = /^[a-z0-9]{1,20}$/;
+  function idsPerfis() {
+    const ids = ["principal", "auto"];
+    for (const [id, p] of Object.entries((dados && dados.perfis) || {})) {
+      if (ID_PERFIL.test(id) && !ids.includes(id) && p && typeof p === "object") ids.push(id);
+    }
+    return ids;
+  }
+  const atual = () => (idsPerfis().includes(perfilAtual) ? perfilAtual : "principal");
   function perfilDe(id) {
     const vindo = (dados && dados.perfis && dados.perfis[id]) || {};
-    const base = { ...PADRAO[id] };
+    const base = { ...(PADRAO[id] || { nome: id, arroba: "", logo: `logo-${id}.png`, hashtag: "", release: `artes-${id}`, versao: id, logoRepo: "" }) };
     if (id === "principal" && dados && dados.perfil) Object.assign(base, { nome: dados.perfil.nome || base.nome, arroba: dados.perfil.arroba || base.arroba });
     for (const k of Object.keys(base)) if (typeof vindo[k] === "string" && vindo[k]) base[k] = vindo[k];
+    base.parceira = !PADRAO[id] && vindo.parceira === true;
     return base;
   }
   const nomeArquivo = (s) => String(s || "").replace(/[^\w.-]/g, "");
+  function logoReserva(id) {
+    const r = perfilDe(id).logoRepo;
+    return /^instagram-artes\/[\w.-]+$/.test(r) ? "../" + r : "../instagram-artes/logo.webp";
+  }
+  function arquivoDe(item, id = atual()) {
+    const p = perfilDe(id);
+    return nomeArquivo(p.campo ? item[p.campo] : (item.versoes && typeof item.versoes === "object" ? item.versoes[p.versao] : ""));
+  }
   function arteUrl(item) {
-    const p = perfilDe(perfilAtual);
-    const arquivo = item[p.campo] || "";
-    if (arquivo) return RELEASES + encodeURIComponent(p.release) + "/" + encodeURIComponent(nomeArquivo(arquivo));
-    return RELEASES + "artes/" + encodeURIComponent(nomeArquivo(item.arquivo));   // versão do outro perfil ainda não saiu
+    const p = perfilDe(atual()), arquivo = arquivoDe(item);
+    if (arquivo) return RELEASES + encodeURIComponent(p.release) + "/" + encodeURIComponent(arquivo);
+    return RELEASES + "artes/" + encodeURIComponent(nomeArquivo(item.arquivo));   // versão deste perfil ainda não saiu
   }
   function legendaDe(item) {
     const texto = String(item.legenda || "");
-    const de = perfilDe("principal").hashtag, para = perfilDe(perfilAtual).hashtag;
+    const de = perfilDe("principal").hashtag, para = perfilDe(atual()).hashtag;
     const i = texto.lastIndexOf(de);
-    return de === para || i < 0 ? texto : texto.slice(0, i) + para + texto.slice(i + de.length);
+    return !para || de === para || i < 0 ? texto : texto.slice(0, i) + para + texto.slice(i + de.length);
+  }
+  function escolherPerfil(id) {
+    perfilAtual = id; guardado.gravar("perfil", id); mostrarPerfil(); render();
   }
   function mostrarPerfil() {
-    const p = perfilDe(perfilAtual);
+    const id = atual(), p = perfilDe(id);
     $("quem").textContent = `${p.nome} · ${p.arroba}`;
-    $("logo").onerror = () => { $("logo").onerror = null; $("logo").src = perfilAtual === "principal" ? "../instagram-artes/logo.webp" : "../instagram-artes/logo-orbita-news.png"; };
-    $("logo").src = RAW + p.logo;
-    document.querySelectorAll("#perfis button").forEach((b) => {
-      b.setAttribute("aria-checked", String(b.dataset.perfil === perfilAtual));
+    $("logo").onerror = () => { $("logo").onerror = null; $("logo").src = logoReserva(id); };
+    $("logo").src = RAW + nomeArquivo(p.logo);
+    const grupo = $("perfis"), ids = idsPerfis();
+    if (grupo.dataset.ids !== ids.join(",")) {
+      grupo.replaceChildren(...ids.map((i) => el("button", { type: "button", role: "radio", "data-perfil": i, onclick: () => escolherPerfil(i) })));
+      grupo.dataset.ids = ids.join(",");
+    }
+    grupo.querySelectorAll("button").forEach((b) => {
+      b.setAttribute("aria-checked", String(b.dataset.perfil === id));
       b.textContent = perfilDe(b.dataset.perfil).nome;
     });
   }
@@ -403,8 +431,11 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
         guardado.gravar("postados", [...postados].slice(-2000));
         render();
       } }), "Já postei");
+    const pronta = !!arquivoDe(item);
+    if (!pronta) thumb.append(el("span", { class: "flag esq", text: "Prévia: versão sai na próxima rodada" }));
     const acoes = el("div", { class: "acoes" },
-      el("a", { class: "btn prim", href: url, text: editado ? "Baixar original" : "Baixar arte" }),
+      pronta ? el("a", { class: "btn prim", href: url, text: editado ? "Baixar original" : "Baixar arte" })
+        : el("button", { class: "btn prim", type: "button", text: "Montar arte", onclick: () => abrirEditor(item) }),
       el("button", { class: "btn", type: "button", text: "Copiar legenda", onclick: () => copiar(legendaDe(item)) }),
       el("button", { class: "btn full", type: "button", text: editado ? "Editar banner (editado)" : "Editar banner", onclick: () => abrirEditor(item) }));
     card.append(thumb, el("div", { class: "body" }, chips, el("h3", { text: banner }), meta, leg, check, acoes));
@@ -413,8 +444,8 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
 
   function cartaoPerfil(id, titulo, release, explica) {
     const p = perfilDe(id);
-    const img = el("img", { src: RAW + p.logo, alt: "Logo de " + p.nome });
-    img.onerror = () => { img.onerror = null; img.src = id === "principal" ? "../instagram-artes/logo.webp" : "../instagram-artes/logo-orbita-news.png"; };
+    const img = el("img", { src: RAW + nomeArquivo(p.logo), alt: "Logo de " + p.nome });
+    img.onerror = () => { img.onerror = null; img.src = logoReserva(id); };
     return [
       el("h2", { class: "dia", text: titulo }),
       el("div", { class: "card" },
@@ -431,6 +462,8 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
         "As artes que você escolhe e posta à mão. O nome, o @ e o logo vêm da release “perfil” do repositório."),
       ...cartaoPerfil("auto", "Conta das postagens automáticas", "perfil-automatico",
         "Cada arte também sai numa versão com este perfil (escolha “Arte para” no topo). Os dados vêm da release “perfil-automatico”."),
+      ...idsPerfis().filter((i) => perfilDe(i).parceira).flatMap((i) => cartaoPerfil(i, "Página parceira", "perfil-" + i,
+        `Cada arte também sai numa versão com esta página, para baixar e mandar. Ela não é postada sozinha. Os dados vêm da release “perfil-${i}”.`)),
       el("h2", { class: "dia", text: "Como trocar o logo ou o @" }),
       el("div", { class: "card" },
         el("ol", {},
@@ -448,9 +481,6 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
         el("a", { class: "btn", href: `https://github.com/${REPO}/tree/main/instagram-artes#legenda-com-ia`, target: "_blank", rel: "noopener", text: "Como ligar a IA" })));
   }
 
-  document.querySelectorAll("#perfis button").forEach((b) => b.addEventListener("click", () => {
-    perfilAtual = b.dataset.perfil; guardado.gravar("perfil", perfilAtual); mostrarPerfil(); render();
-  }));
   mostrarPerfil();
 
   document.querySelectorAll(".tab").forEach((t) => t.addEventListener("click", () => {
@@ -536,7 +566,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     ctx.restore();
   }
   function desenhar(titulo) {
-    const { nome, arroba } = perfilDe(perfilAtual);
+    const { nome, arroba } = perfilDe(atual());
     const L = layoutTitulo(titulo);
     ctx.fillStyle = "#fff"; ctx.fillRect(0, 0, W, H);
     ctx.textBaseline = "alphabetic"; ctx.textAlign = "left";
@@ -584,7 +614,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     $("editor").showModal();
     aviso("Carregando a foto…");
     try { await document.fonts.load("700 56px Inter"); await document.fonts.load("400 35px Inter"); } catch { /* usa a fonte do sistema */ }
-    try { edLogo = await imagem(RAW + perfilDe(perfilAtual).logo); } catch { edLogo = null; }
+    try { edLogo = await imagem(RAW + nomeArquivo(perfilDe(atual()).logo)); } catch { edLogo = null; }
     if (!item.foto) { aviso("Esta arte é de antes do editor e não tem a foto guardada. Use o Estúdio para refazer."); redesenhar(); return; }
     try { edFoto = await imagem(RAW + item.foto.split("/").map(encodeURIComponent).join("/")); aviso(""); }
     catch { aviso("Não deu para carregar a foto desta arte. Tente de novo em instantes."); }
@@ -603,7 +633,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   $("ed-copiar").addEventListener("click", () => edItem && copiar(legendaDe(edItem)));
   $("ed-fechar").addEventListener("click", () => $("editor").close());
   $("editor").addEventListener("close", () => { edItem = null; render(); });
-  function nomeEditado() { return nomeArquivo(edItem.arquivo).replace(/\.jpg$/i, "") + (perfilAtual === "auto" ? "-auto" : "") + "-editada.jpg"; }
+  function nomeEditado() { const id = atual(); return nomeArquivo(edItem.arquivo).replace(/\.jpg$/i, "") + (id === "principal" ? "" : "-" + id) + "-editada.jpg"; }
   function comBlob(fn) {
     if (!edFoto) { toast("Espere a foto carregar"); return; }
     if (edBlob) return fn(edBlob);

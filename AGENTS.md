@@ -69,6 +69,8 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
 - Canais do YouTube ficaram de fora porque o YouTube bloqueia leitura automática vinda do
   GitHub. Não tente contornar bloqueio de site (cookies falsos, disfarce de navegador);
   o caminho certo é a API oficial do YouTube, com chave do dono do repositório.
+- GTA 6 e Star Wars têm buscas próprias no Google News (Brasil e EUA) porque o dono quer os
+  dois sempre no radar. Não tire. Eles não ganham prioridade na pontuação (o dono pediu assim).
 
 ### Agendamento e publicação (`.github/workflows/radar-geek.yml`)
 - O cron roda **toda hora** e o job `verificar` só deixa atualizar quando a última
@@ -98,6 +100,10 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   sai com o perfil da conta das postagens automáticas (Órbita News, release `perfil-automatico`),
   na release `artes-auto`; a página do criador escolhe o perfil no topo. Se ele falhar,
   as notícias dos dois sites seguem normais. Mantenha assim.
+- Páginas parceiras (de amigos do dono): ficam em `instagram-artes/perfis-extras.json`, com o logo
+  na mesma pasta. Cada arte também sai com o perfil de cada uma (release `artes-<id>`; nome, @ e logo
+  trocam na release `perfil-<id>`) e aparecem no "Arte para" do criador. Elas **nunca** são
+  postadas sozinhas: a postagem automática é só da @orbitanewsbr.
 - As artes se acumulam por 7 dias: uma rodada não pode apagar as artes das anteriores.
 - Usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. Não leve
   nenhum deles para o radar.

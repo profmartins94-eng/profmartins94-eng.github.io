@@ -114,6 +114,9 @@ FONTES = [
     {"nome": "Google News (EUA)", "gnews": "\"screen test\" OR audition Marvel OR \"DC Studios\" OR DCU OR superhero", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"anime adaptation\" OR \"new anime\" announced", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "exclusive Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "en", "pais": "INT", "filtrar": True},
+    # --- Lá fora: GTA 6 e Star Wars (o dono pediu que os dois apareçam sempre no radar) ---
+    {"nome": "Google News (EUA)", "gnews": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    {"nome": "Google News (EUA)", "gnews": "\"Star Wars\" OR Lucasfilm OR Mandalorian OR Grogu", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"to direct\" OR \"set to direct\" OR \"in talks to direct\" Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR superhero OR anime OR \"video game\"", "idioma": "en", "pais": "INT", "filtrar": True},
     # --- Lá fora: luto (atores, dubladores, criadores) ---
     {"nome": "Google News (EUA)", "gnews": "\"voice actor\" OR \"voice actress\" OR seiyuu dies OR \"passed away\" OR \"has died\"", "idioma": "en", "pais": "INT", "filtrar": True},
@@ -160,6 +163,8 @@ FONTES = [
     {"nome": "Google News (BR)", "gnews": "Marvel OR \"DC Studios\" OR DCU elenco OR escalado OR \"vai interpretar\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "anime OR mangá", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "PlayStation OR Xbox OR Nintendo OR videogame", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"Star Wars\" OR Lucasfilm OR Mandalorian OR Grogu", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"vai dirigir\" OR dirigirá OR \"novo diretor\" Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "dublador OR dubladora morre OR faleceu OR falece", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "ator OR atriz OR diretor morre OR faleceu Marvel OR \"DC Studios\" OR DCU OR anime OR \"Star Wars\" OR \"Harry Potter\"", "idioma": "pt", "pais": "BR", "filtrar": True},
@@ -263,6 +268,7 @@ CATEGORIAS = {
         "nome": "Filmes, Séries & Cultura Pop", "emoji": "🍿", "hashtags": "#CulturaPop #Filmes #Series",
         "palavras": """
             star wars, mandalorian, grogu, andor, ahsoka, skeleton crew, jedi, sith, lucasfilm, star trek,
+            darth vader, skywalker, obi wan, kenobi, the acolyte, starfighter, boba fett, darth maul,
             lord of the rings, senhor dos aneis, rings of power, aneis de poder, hobbit, tolkien, harry potter,
             hogwarts, game of thrones, house of the dragon, casa do dragao, a knight of the seven kingdoms,
             stranger things, the boys, gen v, wandinha, wednesday addams, the witcher, witcher, doctor who,

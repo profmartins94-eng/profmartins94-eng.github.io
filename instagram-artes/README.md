@@ -13,9 +13,10 @@ Na página **https://profmartins94-eng.github.io/criador/**, com três abas:
 - **Mais notícias**: luto, escalações, trailers e estreias de filmes, séries, animes e games;
 - **Perfil**: o logo e o @ que vão na arte, com o botão para trocar.
 
-No topo, **Arte para: Geek em Órbita | Órbita News** escolhe o perfil: cada arte sai nas duas
-versões, e a escolha troca a arte, o logo, o @ e a hashtag da página no fim da legenda. A
-versão Órbita News é a da conta das postagens automáticas (@orbitanewsbr).
+No topo, **Arte para: Geek em Órbita | Órbita News | páginas parceiras** escolhe o perfil: cada
+arte sai numa versão para cada um, e a escolha troca a arte, o logo, o @ e a hashtag da página no
+fim da legenda. A versão Órbita News é a da conta das postagens automáticas (@orbitanewsbr).
+As páginas parceiras (de amigos) são só para baixar e mandar: nunca são postadas sozinhas.
 
 Cada arte tem os botões **Baixar arte**, **Copiar legenda** e **Editar banner** (troca o texto
 da faixa branca e refaz a arte na hora), e a caixa **Já postei**. A página marca as artes
@@ -92,9 +93,19 @@ Depois de cada rodada, o robô posta sozinho na **@orbitanewsbr** as artes novas
 - Para testar o token sem postar: aba Ações > Artes para o Instagram > Run workflow >
   postagem: `conferir`. Para uma rodada sem postar: `nao`.
 
+## Páginas parceiras
+
+A lista fica em `perfis-extras.json` (id, nome, arroba e o nome do arquivo do logo, que fica
+nesta pasta). Para acrescentar uma página: ponha o logo aqui (de preferência quadrado) e uma
+linha nova na lista, com um `id` só de letras minúsculas e números (nem `principal` nem `auto`).
+Na rodada seguinte o robô cria as releases `perfil-<id>` e `artes-<id>`, e as artes antigas
+ganham a versão da página nova aos poucos (até 150 por rodada). Tirar a página da lista tira o
+botão dela do criador.
+
 ## Trocar o logo e o @
 
-Cada perfil tem a sua release: **perfil** (Geek em Órbita) e **perfil-automatico** (Órbita News).
+Cada perfil tem a sua release: **perfil** (Geek em Órbita), **perfil-automatico** (Órbita News)
+e `perfil-<id>` (cada página parceira).
 Abra a release do perfil (ou o botão *Trocar logo e @* na aba Perfil da página),
 toque no lápis, mude as linhas `nome:` e `arroba:` e, para trocar o logo, arraste a imagem nova
 para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já saem com o perfil novo.
@@ -106,6 +117,8 @@ para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já sae
 | Artes prontas (`.jpg`) e `legendas.txt` | release `artes` (acumula 7 dias) |
 | Lista das artes, legendas e sugestões de banner (`artes.json`), foto base de cada arte e o logo | branch `artes-dados` (só a última versão) |
 | A mesma arte com o perfil da conta automática (`-auto.jpg`) | release `artes-auto` |
+| A mesma arte com o perfil de cada página parceira (`-<id>.jpg`) | release `artes-<id>` |
+| Lista das páginas parceiras e os logos delas | `perfis-extras.json` e os logos nesta pasta |
 | Nome, @ e logo | releases `perfil` e `perfil-automatico` (padrão: `logo-orbita-news.png`) |
 | Página das abas e do editor | `criador/index.html` (GitHub Pages) |
 

@@ -59,6 +59,12 @@ PERFIL_PADRAO = {"nome": "Geek em Órbita", "arroba": "@geekemorbita", "logo": s
 # (release "artes-auto"), e a página do criador deixa escolher para qual perfil é a arte.
 PERFIL_AUTOMATICO_PADRAO = {"nome": "Órbita News", "arroba": "@orbitanewsbr",
                             "logo": str(AQUI / "logo-orbita-news.png"), "logoUrl": ""}
+# Páginas parceiras (de amigos): cada arte também sai numa versão com o perfil de cada uma, para
+# baixar na página do criador (release "artes-<id>"). Nunca são postadas sozinhas. A lista fica
+# em perfis-extras.json; a release "perfil-<id>" de cada uma troca nome, @ e logo depois.
+PERFIS_EXTRAS = AQUI / "perfis-extras.json"
+IDS_RESERVADOS = {"principal", "auto"}
+MAX_VERSOES_ANTIGAS = 150   # por página parceira e por rodada: as artes de antes ganham a versão aos poucos
 TOTAL_HASHTAGS = 5
 DIAS_GUARDADOS = 7
 MAX_NOVAS_POR_RODADA = 30
@@ -807,6 +813,46 @@ def ler_perfil(pasta: Path | None, padrao: dict | None = None) -> dict:
     return perfil
 
 
+def ler_extras(config: Path | None = PERFIS_EXTRAS, pasta: Path | None = None) -> list[dict]:
+    """Perfis das páginas parceiras, na ordem de perfis-extras.json.
+
+    Cada um tem id (minúsculas e números), nome, arroba e logo (arquivo na pasta da lista).
+    pasta/perfil-<id>: a release "perfil-<id>" baixada pelo workflow, que pode trocar nome, @ e logo.
+    Perfil com id repetido ou inválido, @ inválido ou logo que não abre fica de fora, com aviso.
+    """
+    if not config or not Path(config).exists():
+        return []
+    try:
+        lista = json.loads(Path(config).read_text(encoding="utf-8")).get("perfis") or []
+    except (ValueError, OSError, AttributeError) as erro:
+        print(f"aviso: {config} não abriu ({erro}); sem páginas parceiras nesta rodada", file=sys.stderr)
+        return []
+    from PIL import Image
+    perfis, vistos = [], set()
+    for p in lista if isinstance(lista, list) else []:
+        p = p if isinstance(p, dict) else {}
+        pid = str(p.get("id") or "")
+        nome = " ".join(str(p.get("nome") or "").split())
+        arroba = re.sub(r"\s+", "", str(p.get("arroba") or "")).lstrip("@")
+        logo = Path(config).parent / Path(str(p.get("logo") or "-")).name   # na mesma pasta da lista
+        try:
+            with Image.open(logo) as im:
+                im.load()
+                logo_ok = min(im.size) >= 64
+        except Exception:
+            logo_ok = False
+        if (not re.fullmatch(r"[a-z0-9]{1,20}", pid) or pid in IDS_RESERVADOS or pid in vistos
+                or not 1 <= len(nome) <= 40 or not re.fullmatch(r"[A-Za-z0-9._]{1,30}", arroba) or not logo_ok):
+            print(f"aviso: página parceira {pid or '?'} ficou de fora (confira id, nome, arroba e logo)", file=sys.stderr)
+            continue
+        padrao = {"nome": nome, "arroba": "@" + arroba, "logo": str(logo), "logoUrl": ""}
+        perfil = ler_perfil(Path(pasta) / f"perfil-{pid}" if pasta else None, padrao)
+        perfil.update(id=pid, logoRepo=f"instagram-artes/{logo.name}")
+        perfis.append(perfil)
+        vistos.add(pid)
+    return perfis
+
+
 # ---------------------------------------------------------------- quebra do título
 
 def quebrar(texto: str, largura: float, medir) -> list[str]:
@@ -1083,6 +1129,11 @@ def nome_auto(arquivo: str) -> str:
     return re.sub(r"\.jpg$", "", arquivo) + "-auto.jpg"
 
 
+def nome_versao(arquivo: str, pid: str) -> str:
+    """Arquivo da versão da arte com o perfil de uma página parceira (release "artes-<id>")."""
+    return re.sub(r"\.jpg$", "", arquivo) + f"-{pid}.jpg"
+
+
 def _salvar_logo(perfil: dict, padrao: dict, destino: Path) -> None:
     """O logo do perfil em PNG quadrado, para a página do criador desenhar o banner."""
     from PIL import Image
@@ -1095,12 +1146,15 @@ def _salvar_logo(perfil: dict, padrao: dict, destino: Path) -> None:
 
 def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Path | None = None, repo: str = "",
           baixar=baixar_foto, ler=ler_materia, redator: Redator | None = None, agora: dt.datetime | None = None,
-          max_novas: int = MAX_NOVAS_POR_RODADA, dias: int = DIAS_GUARDADOS, perfil_auto_dir: Path | None = None) -> dict:
+          max_novas: int = MAX_NOVAS_POR_RODADA, dias: int = DIAS_GUARDADOS, perfil_auto_dir: Path | None = None,
+          extras: list[dict] | None = None, max_antigas: int = MAX_VERSOES_ANTIGAS) -> dict:
     """Acrescenta ao histórico as artes das notícias novas e escreve os arquivos de publicação.
 
     saida/novas/*.jpg: artes novas (vão para a release "artes").
     saida/novas-auto/*.jpg: as mesmas artes com o perfil das postagens automáticas (release
     "artes-auto"), mais as que faltavam dessa versão nas artes do histórico.
+    saida/novas-<id>/*.jpg: o mesmo para cada página parceira de `extras` (release "artes-<id>"),
+    com até `max_antigas` artes do histórico por rodada.
     historico (ou saida/artes.json): todas as artes dos últimos `dias`, que a página do criador lê.
     pasta do histórico/fotos/: a foto base de cada arte, para o editor do banner.
     saida/manter.txt: os arquivos que continuam na release (o resto pode ser apagado).
@@ -1125,6 +1179,10 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     novas.mkdir(parents=True, exist_ok=True)
     novas_auto = Path(saida) / "novas-auto"
     novas_auto.mkdir(parents=True, exist_ok=True)
+    extras = list(extras or [])
+    ids_extras = [p["id"] for p in extras]
+    for pid in ids_extras:
+        (Path(saida) / f"novas-{pid}").mkdir(parents=True, exist_ok=True)
     (pasta_dados / "fotos").mkdir(parents=True, exist_ok=True)
     fila = [(a, av) for a, av in selecionar(artigos)
             if a.get("id") not in ja_feitos and falhas.get(a.get("id"), 0) < TENTATIVAS_FOTO][:max(0, max_novas)]
@@ -1144,12 +1202,16 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
         arquivo = nome_do_arquivo(artigo, agora)
         arte(banner, foto, perfil).save(novas / arquivo, quality=92, optimize=True)
         arte(banner, foto, perfil_auto).save(novas_auto / nome_auto(arquivo), quality=92, optimize=True)
+        versoes = {}
+        for p in extras:
+            versoes[p["id"]] = nome_versao(arquivo, p["id"])
+            arte(banner, foto, p).save(Path(saida) / f"novas-{p['id']}" / versoes[p["id"]], quality=92, optimize=True)
         foto_rel = f"fotos/{arquivo}"
         foto_base(foto).save(pasta_dados / foto_rel, quality=82, optimize=True, progressive=True)
         falhas.pop(artigo["id"], None)
         criados.append({
             "id": artigo["id"], "aba": av["aba"], "selos": av["selos"], "pontos": av["pontos"],
-            "arquivo": arquivo, "arquivoAuto": nome_auto(arquivo), "foto": foto_rel, "titulo": titulo,
+            "arquivo": arquivo, "arquivoAuto": nome_auto(arquivo), "versoes": versoes, "foto": foto_rel, "titulo": titulo,
             "banner": banner, "sugestoes": sugestoes[:3],
             "fonte": str(artigo.get("sourceName") or "Fonte"), "url": str(artigo.get("sourceUrl") or ""),
             "categoria": str(artigo.get("category") or ""), "publicadoEm": str(artigo.get("publishedAt") or ""),
@@ -1187,6 +1249,18 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
                 novas_auto / nome_auto(item["arquivo"]), quality=92, optimize=True)
         item["arquivoAuto"] = nome_auto(item["arquivo"])
 
+    # Página parceira nova: as artes de antes ganham a versão dela aos poucos (as mais novas primeiro).
+    for item in itens:
+        item["versoes"] = {k: v for k, v in (item.get("versoes") or {}).items() if k in ids_extras}
+    for p in extras:
+        faltam = [i for i in itens if p["id"] not in i["versoes"] and i.get("foto") and (pasta_dados / i["foto"]).exists()]
+        faltam.sort(key=lambda i: str(i.get("criadoEm") or ""), reverse=True)
+        for item in faltam[:max(0, max_antigas)]:
+            with Image.open(pasta_dados / item["foto"]) as base:
+                arte(item.get("banner") or item.get("titulo") or "", base, p).save(
+                    Path(saida) / f"novas-{p['id']}" / nome_versao(item["arquivo"], p["id"]), quality=92, optimize=True)
+            item["versoes"][p["id"]] = nome_versao(item["arquivo"], p["id"])
+
     todos = criados + itens
     todos.sort(key=lambda i: (str(i.get("criadoEm") or ""), i.get("pontos") or 0), reverse=True)
     arquivos = {i["arquivo"] for i in todos}
@@ -1198,22 +1272,36 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     # Os logos, em PNG quadrado, para a página do criador desenhar o banner editado.
     _salvar_logo(perfil, PERFIL_PADRAO, pasta_dados / "logo.png")
     _salvar_logo(perfil_auto, PERFIL_AUTOMATICO_PADRAO, pasta_dados / "logo-auto.png")
+    logos = {"logo-auto.png"} | {f"logo-{pid}.png" for pid in ids_extras}
+    for p in extras:
+        _salvar_logo(p, p, pasta_dados / f"logo-{p['id']}.png")
+    for velho in pasta_dados.glob("logo-*.png"):   # página parceira que saiu da lista
+        if velho.name not in logos:
+            velho.unlink()
+    perfis = {
+        "principal": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logo": "logo.png",
+                      "hashtag": tag_da_pagina(perfil), "release": "artes", "campo": "arquivo"},
+        "auto": {"nome": perfil_auto["nome"], "arroba": perfil_auto["arroba"], "logo": "logo-auto.png",
+                 "hashtag": tag_da_pagina(perfil_auto), "release": "artes-auto", "campo": "arquivoAuto"},
+    }
+    for p in extras:
+        perfis[p["id"]] = {"nome": p["nome"], "arroba": p["arroba"], "logo": f"logo-{p['id']}.png",
+                           "logoRepo": p["logoRepo"], "hashtag": tag_da_pagina(p), "release": f"artes-{p['id']}",
+                           "versao": p["id"], "parceira": True}
 
     noticias = str(dados.get("updatedAt") or "")
     historico.write_text(json.dumps({
         "versao": 2, "atualizado": _iso(agora), "noticias": noticias, "dias": dias, "abas": ABAS,
         "perfil": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logoUrl": perfil.get("logoUrl") or ""},
-        "perfis": {
-            "principal": {"nome": perfil["nome"], "arroba": perfil["arroba"], "logo": "logo.png",
-                          "hashtag": tag_da_pagina(perfil), "release": "artes", "campo": "arquivo"},
-            "auto": {"nome": perfil_auto["nome"], "arroba": perfil_auto["arroba"], "logo": "logo-auto.png",
-                     "hashtag": tag_da_pagina(perfil_auto), "release": "artes-auto", "campo": "arquivoAuto"},
-        },
+        "perfis": perfis,
         "itens": todos, "falhas": falhas,
     }, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     (Path(saida) / "manter.txt").write_text("\n".join(sorted(arquivos | {"legendas.txt"})) + "\n", encoding="utf-8")
     (Path(saida) / "manter-auto.txt").write_text(
         "\n".join(sorted({i["arquivoAuto"] for i in todos if i.get("arquivoAuto")})) + "\n", encoding="utf-8")
+    for pid in ids_extras:
+        (Path(saida) / f"manter-{pid}.txt").write_text(
+            "\n".join(sorted({i["versoes"][pid] for i in todos if (i.get("versoes") or {}).get(pid)})) + "\n", encoding="utf-8")
     blocos = []
     for aba, nome_aba in ABAS.items():
         for i in (x for x in todos if x.get("aba") == aba):
@@ -1222,7 +1310,7 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     (Path(saida) / "LEIA.md").write_text(notas_da_release(todos, _iso(agora), repo), encoding="utf-8")
     if redator:
         print(f"legendas da IA ({redator.nome}) nesta rodada: {redator.feitas}")
-    return {"novos": criados, "itens": todos, "perfil": perfil, "perfil_auto": perfil_auto}
+    return {"novos": criados, "itens": todos, "perfil": perfil, "perfil_auto": perfil_auto, "extras": extras}
 
 
 def main(argv=None) -> int:
@@ -1233,6 +1321,9 @@ def main(argv=None) -> int:
     ap.add_argument("--perfil", default=None, type=Path, help="pasta com perfil.md e logo (da release perfil)")
     ap.add_argument("--perfil-auto", default=None, type=Path,
                     help="pasta com perfil.md e logo da conta das postagens automáticas (release perfil-automatico)")
+    ap.add_argument("--perfis-extras", default=PERFIS_EXTRAS, type=Path, help="lista das páginas parceiras")
+    ap.add_argument("--pasta-perfis", default=None, type=Path,
+                    help="pasta com as releases perfil-<id> das páginas parceiras (perfil-<id>/perfil.md e logo)")
     ap.add_argument("--repo", default=os.environ.get("GITHUB_REPOSITORY", ""),
                     help="dono/repositorio, para as prévias e o link da página das abas")
     ap.add_argument("--max-novas", default=MAX_NOVAS_POR_RODADA, type=int)
@@ -1241,10 +1332,11 @@ def main(argv=None) -> int:
     args = ap.parse_args(argv)
     redator = None if args.sem_ia else Redator.do_ambiente()
     feito = gerar(args.news, args.saida, args.historico, args.perfil, args.repo, redator=redator,
-                  max_novas=args.max_novas, dias=max(1, args.dias), perfil_auto_dir=args.perfil_auto)
+                  max_novas=args.max_novas, dias=max(1, args.dias), perfil_auto_dir=args.perfil_auto,
+                  extras=ler_extras(args.perfis_extras, args.pasta_perfis))
+    perfis = [feito["perfil"], feito["perfil_auto"], *feito["extras"]]
     print(f"{len(feito['novos'])} artes novas; {len(feito['itens'])} no histórico "
-          f"(perfis: {feito['perfil']['nome']} {feito['perfil']['arroba']} e "
-          f"{feito['perfil_auto']['nome']} {feito['perfil_auto']['arroba']})")
+          f"(perfis: {', '.join(p['nome'] + ' ' + p['arroba'] for p in perfis)})")
     return 0
 
 
