@@ -725,6 +725,16 @@ class Desenho(unittest.TestCase):
             self.assertEqual(por_id[artigo(2)["id"]]["franquias"], [])
             dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
             self.assertEqual(dados["abas"]["dc"], "DC")
+            self.assertEqual(dados["abas"]["marvel"], "Marvel")
+
+    def test_aba_marvel_guarda_a_franquia(self):
+        t0 = dt.datetime(2026, 12, 10, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            r = self.rodar(tmp, [artigo(1, title="Yelena Belova lidera os Novos Vingadores")], t0)
+            self.assertEqual(r["itens"][0]["franquias"], ["marvel"])
+        velha = {"titulo": "Thanos pode voltar", "selos": [], "aba": "outras"}
+        g.atualizar_franquias(velha)
+        self.assertEqual((velha["franquias"], velha["aba"]), (["marvel"], "especial"))
 
     def test_artes_antigas_ganham_as_franquias_sem_perder_nenhuma(self):
         velha_dc = {"titulo": "Novo trailer chega hoje", "selos": ["DC", "Luto"], "aba": "especial"}   # sem "franquias"

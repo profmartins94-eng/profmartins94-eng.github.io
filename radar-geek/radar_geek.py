@@ -114,6 +114,21 @@ FONTES = [
     {"nome": "Google News (EUA)", "gnews": "\"screen test\" OR audition Marvel OR \"DC Studios\" OR DCU OR superhero", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "\"anime adaptation\" OR \"new anime\" announced", "idioma": "en", "pais": "INT", "filtrar": True},
     {"nome": "Google News (EUA)", "gnews": "exclusive Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "en", "pais": "INT", "filtrar": True},
+    # --- Lá fora: tudo da Marvel (o dono quer a Marvel o mais completa possível) ---
+    {"nome": "Google News (EUA)", "gnews": "\"Marvel Studios\" OR MCU OR \"Marvel Comics\" OR Avengers OR \"Spider-Man\" OR \"X-Men\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    # diretores e chefes da Marvel
+    {"nome": "Google News (EUA)", "gnews": "\"Kevin Feige\" OR \"Russo brothers\" OR \"Destin Daniel Cretton\" OR \"Matt Shakman\" OR \"Brad Winderbaum\" OR \"Jake Schreier\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    # troca de elenco (saídas, substituições)
+    {"nome": "Google News (EUA)", "gnews": "recast OR recasting OR replaced OR exits OR \"drops out\" Marvel OR MCU OR Avengers OR \"Spider-Man\" OR \"X-Men\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    # o elenco antigo da Marvel e o que eles andam fazendo
+    {"nome": "Google News (EUA)", "gnews": "\"Robert Downey Jr\" OR \"Chris Evans\" OR \"Scarlett Johansson\" OR \"Chris Hemsworth\" OR \"Jonathan Majors\" OR \"Tobey Maguire\" OR \"Andrew Garfield\" OR \"Elizabeth Olsen\" Marvel OR MCU OR Avengers OR \"Spider-Man\"", "idioma": "en", "pais": "INT", "filtrar": True},
+    # os grandes sites, só na parte da Marvel (tag da Marvel no próprio site; tudo ali é Marvel)
+    {"nome": "Deadline", "url": "https://deadline.com/tag/marvel-studios/feed/", "pais": "INT", "tema": "marvel"},
+    {"nome": "Variety", "url": "https://variety.com/t/marvel-studios/feed/", "pais": "INT", "tema": "marvel"},
+    {"nome": "The Hollywood Reporter", "url": "https://www.hollywoodreporter.com/t/marvel-studios/feed/", "pais": "INT", "tema": "marvel"},
+    {"nome": "Bleeding Cool", "url": "https://bleedingcool.com/tag/marvel-comics/feed/", "pais": "INT", "tema": "marvel"},
+    {"nome": "AIPT", "url": "https://aiptcomics.com/tag/marvel-comics/feed/", "pais": "INT", "tema": "marvel"},
+    {"nome": "Google News (EUA)", "gnews": "\"Marvel Studios\" OR MCU OR Avengers OR \"Spider-Man\" OR \"X-Men\" site:ign.com OR site:screenrant.com OR site:cbr.com OR site:collider.com OR site:comicbook.com OR site:thewrap.com", "idioma": "en", "pais": "INT", "filtrar": True},
     # --- Lá fora: GTA 6 e Star Wars (o dono pediu que os dois apareçam sempre no radar) ---
     # --- Lá fora: tudo da DC (o dono quer a DC o mais completa possível; "DC" sozinho não vale) ---
     {"nome": "Google News (EUA)", "gnews": "\"DC Studios\" OR DCU OR \"DC Comics\" OR Batman OR Superman", "idioma": "en", "pais": "INT", "filtrar": True},
@@ -186,6 +201,11 @@ FONTES = [
     {"nome": "Google News (BR)", "gnews": "\"Henry Cavill\" OR \"Ben Affleck\" OR \"Gal Gadot\" OR \"Ezra Miller\" OR \"Jason Momoa\" OR \"Zack Snyder\" Batman OR Superman OR \"Liga da Justiça\" OR \"Mulher-Maravilha\" OR Aquaman", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "Batman OR Superman OR \"DC Studios\" OR DCU OR Supergirl substituído OR \"deixa o papel\" OR \"fora do elenco\" OR \"novo ator\" OR \"nova atriz\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"DC Comics\" OR \"DC Studios\" OR DCU OR Batman OR Superman site:omelete.com.br OR site:jovemnerd.com.br OR site:legiaodosherois.com.br OR site:br.ign.com", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"Marvel Studios\" OR MCU OR Vingadores OR \"Homem-Aranha\" OR \"X-Men\" OR \"Quarteto Fantástico\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"Kevin Feige\" OR \"irmãos Russo\" OR \"Destin Daniel Cretton\" OR \"Matt Shakman\" Marvel OR Vingadores OR \"Homem-Aranha\" OR diretor OR direção", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "\"Robert Downey Jr\" OR \"Chris Evans\" OR \"Scarlett Johansson\" OR \"Chris Hemsworth\" OR \"Jonathan Majors\" OR \"Tobey Maguire\" OR \"Andrew Garfield\" Marvel OR Vingadores OR \"Homem-Aranha\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "Marvel OR MCU OR Vingadores OR \"Homem-Aranha\" substituído OR \"deixa o papel\" OR \"fora do elenco\" OR \"novo ator\" OR \"nova atriz\"", "idioma": "pt", "pais": "BR", "filtrar": True},
+    {"nome": "Google News (BR)", "gnews": "Marvel OR MCU OR Vingadores OR \"Homem-Aranha\" site:omelete.com.br OR site:jovemnerd.com.br OR site:legiaodosherois.com.br OR site:br.ign.com", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"GTA 6\" OR \"GTA VI\" OR \"Grand Theft Auto VI\"", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"Star Wars\" OR Lucasfilm OR Mandalorian OR Grogu", "idioma": "pt", "pais": "BR", "filtrar": True},
     {"nome": "Google News (BR)", "gnews": "\"vai dirigir\" OR dirigirá OR \"novo diretor\" Marvel OR \"DC Studios\" OR DCU OR \"Star Wars\" OR anime", "idioma": "pt", "pais": "BR", "filtrar": True},
@@ -195,8 +215,8 @@ FONTES = [
     {"nome": "Google News (BR)", "gnews": "CCXP OR \"Anime Friends\" OR \"Brasil Game Show\" OR Perifacon OR \"Geek City\"", "idioma": "pt", "pais": "BR", "filtrar": True},
 ]
 
-# Seções com espaço maior que o --max de cada rodada (o dono quer a DC o mais completa possível).
-LIMITE_POR_SECAO = {"dc": 40}
+# Seções com espaço maior que o --max de cada rodada (o dono quer DC e Marvel o mais completas possível).
+LIMITE_POR_SECAO = {"dc": 40, "marvel": 40}
 
 # =============================================================================
 # CATEGORIAS: palavras-chave separadas por vírgula (maiúsculas e acentos não
@@ -238,7 +258,22 @@ CATEGORIAS = {
             feiticeira escarlate, wandavision, ms marvel, eternals, eternos, galactus, silver surfer,
             surfista prateado, magneto, wonder man, ironheart, coracao de ferro, black widow, viuva negra,
             hawkeye, gaviao arqueiro, ant man, homem formiga, guardians of the galaxy, guardioes da galaxia,
-            kraven, morbius, madame web, blade marvel, mephisto, agatha all along, visionquest
+            kraven, morbius, madame web, blade marvel, mephisto, agatha all along, visionquest,
+            avengers secret wars, vingadores guerras secretas, peter parker, miles morales, spider verse,
+            aranhaverso, tony stark, steve rogers, bucky barnes, winter soldier, soldado invernal,
+            natasha romanoff, yelena belova, clint barton, kate bishop, wanda maximoff, carol danvers,
+            captain marvel, capita marvel, monica rambeau, kamala khan, riri williams, jennifer walters,
+            mulher hulk, bruce banner, thanos, ultron, kang the conqueror, kang o conquistador, red hulk,
+            hulk vermelho, new avengers, novos vingadores, valentina allegra de fontaine, red guardian,
+            guardiao vermelho, professor x, professor xavier, jean grey, x men 97, reed richards, sue storm,
+            johnny storm, ben grimm, franklin richards, victor von doom, robert downey jr, irmaos russo,
+            russo brothers, joe russo, anthony russo, destin daniel cretton, matt shakman, jake schreier,
+            brad winderbaum, louis d esposito, marvel television, marvel animation, eyes of wakanda, wakanda,
+            vibranium, asgard, skrull, skrulls, secret invasion, daredevil born again, demolidor renascido,
+            matt murdock, wilson fisk, jessica jones, luke cage, iron fist, punho de ferro, marvel zombies,
+            marvel zumbis, spider noir, armor wars, guerra das armaduras, midnight sons, ghost rider,
+            motoqueiro fantasma, nick fury, marvel rivals, marvel snap, marvel 1943, marvel tokon, stan lee,
+            jack kirby, ultimates, ultimate universe
         """,
     },
     "animes": {
@@ -629,7 +664,23 @@ _ULTIMO_REDDIT = [0.0]
 PAUSA_REDDIT = 3.0
 
 
+# O Google Notícias também barra rajadas (erro 429): no máximo 4 buscas ao mesmo tempo e, se
+# ele barrar, mais uma tentativa depois de uma pausa.
+_VAGAS_GOOGLE = threading.BoundedSemaphore(4)
+PAUSA_GOOGLE = 5
+
+
 def baixar(url: str, timeout: int = 20) -> bytes:
+    if url.startswith("https://news.google.com/rss/search"):
+        with _VAGAS_GOOGLE:
+            for tentativa in range(2):
+                try:
+                    return _baixar(url, timeout)
+                except urllib.error.HTTPError as erro:
+                    if erro.code != 429 or tentativa:
+                        raise
+                    pedido = (erro.headers.get("Retry-After") or "").strip()
+                    time.sleep(min(int(pedido) if pedido.isdigit() else PAUSA_GOOGLE, 30))
     if "reddit.com/" not in url:
         return _baixar(url, timeout)
     with _TRAVA_REDDIT:
@@ -1734,9 +1785,10 @@ def main() -> int:
         if not tradutor.ativo:
             print("   ⚠️  O tradutor parou de responder; parte das notícias ficou em inglês.")
 
-    # Só as 80 primeiras ganham o link original (sem ele a notícia não vai para o news.json): DC na frente.
+    # Só as 80 primeiras ganham o link original (sem ele a notícia não vai para o news.json): DC e
+    # Marvel na frente.
     google = sorted((n for lista in por_secao.values() for n in lista if n.via_google),
-                    key=lambda n: "dc" not in n.categorias)[:80]
+                    key=lambda n: not {"dc", "marvel"} & set(n.categorias))[:80]
     if google:
         print(f"🔗 Buscando o link original de {len(google)} notícias achadas no Google Notícias…")
         with cf.ThreadPoolExecutor(max_workers=4) as pool:

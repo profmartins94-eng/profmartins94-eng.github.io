@@ -155,6 +155,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
 <nav class="tabs" aria-label="Abas">
   <div class="wrap" role="tablist">
     <button class="tab" role="tab" id="tab-especial" data-aba="especial" aria-selected="true">Marvel · DC · HP<span class="n">0</span></button>
+    <button class="tab" role="tab" id="tab-marvel" data-aba="marvel" aria-selected="false">Marvel<span class="n">0</span></button>
     <button class="tab" role="tab" id="tab-dc" data-aba="dc" aria-selected="false">DC<span class="n">0</span></button>
     <button class="tab" role="tab" id="tab-outras" data-aba="outras" aria-selected="false">Mais notícias<span class="n">0</span></button>
     <button class="tab" role="tab" id="tab-perfil" data-aba="perfil" aria-selected="false">Perfil</button>
@@ -214,7 +215,7 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
   let postados = new Set(guardado.ler("postados", []));
   const ultimaVisita = guardado.ler("ultimaVisita", "");
   let mostrarPostados = guardado.ler("mostrarPostados", true);
-  let abaAtual = ["especial", "dc", "outras", "perfil"].includes(guardado.ler("aba", "especial")) ? guardado.ler("aba", "especial") : "especial";
+  let abaAtual = ["especial", "marvel", "dc", "outras", "perfil"].includes(guardado.ler("aba", "especial")) ? guardado.ler("aba", "especial") : "especial";
   let perfilAtual = String(guardado.ler("perfil", "principal") || "principal");
   let dados = null;
   let novas = new Set();
@@ -362,15 +363,16 @@ footer{color:var(--muted);font-size:13px;padding:28px 0 36px}
     return n;
   }
 
-  // A aba DC mostra toda arte da DC (que também fica em Marvel · DC · HP). Artes antigas, sem
-  // "franquias", contam pelo selo "DC".
-  function ehDC(i) {
-    return Array.isArray(i.franquias) ? i.franquias.includes("dc") : Array.isArray(i.selos) && i.selos.includes("DC");
+  // As abas Marvel e DC mostram toda arte da franquia (que também fica em Marvel · DC · HP). Artes
+  // antigas, sem "franquias", contam pelo selo ("Marvel" ou "DC").
+  const ABAS_FRANQUIA = { marvel: "Marvel", dc: "DC" };
+  function daFranquia(i, f) {
+    return Array.isArray(i.franquias) ? i.franquias.includes(f) : Array.isArray(i.selos) && i.selos.includes(ABAS_FRANQUIA[f]);
   }
-  const naAba = (i, aba) => (aba === "dc" ? ehDC(i) : i.aba === aba);
+  const naAba = (i, aba) => (ABAS_FRANQUIA[aba] ? daFranquia(i, aba) : i.aba === aba);
 
   function contar() {
-    for (const aba of ["especial", "dc", "outras"]) {
+    for (const aba of ["especial", "marvel", "dc", "outras"]) {
       const lista = dados ? dados.itens.filter((i) => naAba(i, aba)) : [];
       const n = document.querySelector(`#tab-${aba} .n`);
       const novasAba = lista.filter((i) => novas.has(i.id)).length;

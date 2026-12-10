@@ -199,6 +199,57 @@ class DcTests(unittest.TestCase):
             self.assertTrue(n is None or "dc" not in n.categorias, titulo)
 
 
+class MarvelTests(unittest.TestCase):
+    """O dono quer a Marvel tão completa quanto a DC (dez/2026)."""
+
+    def test_buscas_diretores_troca_de_elenco_e_elenco_antigo(self):
+        buscas = " | ".join(f.get("gnews", "") for f in radar.FONTES)
+        for termo in ('"Kevin Feige"', '"Russo brothers"', '"irmãos Russo"', '"Robert Downey Jr"', '"Chris Evans"',
+                      'recast OR recasting OR replaced OR exits OR "drops out" Marvel'):
+            self.assertIn(termo, buscas)
+        gerais = [f for f in radar.FONTES if f.get("gnews", "").startswith('"Marvel Studios" OR MCU')]
+        self.assertEqual({f["pais"] for f in gerais}, {"BR", "INT"})
+        self.assertGreaterEqual(len([f for f in radar.FONTES if f.get("tema") == "marvel"]), 3)
+        self.assertEqual(radar.LIMITE_POR_SECAO["marvel"], radar.LIMITE_POR_SECAO["dc"])
+
+    def test_herois_viloes_e_bastidores_da_marvel_viram_marvel(self):
+        for titulo in ("Thanos pode voltar em Guerras Secretas", "Yelena Belova lidera os Novos Vingadores",
+                       "Matt Murdock e Wilson Fisk se enfrentam de novo", "Miles Morales ganha filme live-action",
+                       "Kevin Feige fala do futuro do MCU", "Irmãos Russo revelam bastidores", "Reed Richards e Sue Storm em nova foto"):
+            n = analisar(titulo, pais="BR", filtrar=True, gnews="x")
+            self.assertTrue(n and "marvel" in n.categorias, titulo)
+
+    def test_palavras_comuns_nao_viram_marvel(self):
+        for titulo in ("Polícia prende kingpin do tráfico", "Um novo dia para o cinema nacional", "Juggernaut do futebol vence de novo",
+                       "Taskmaster ganha nova temporada na TV britânica", "Agente americano é preso"):
+            n = analisar(titulo, pais="BR", filtrar=True, gnews="x")
+            self.assertTrue(n is None or "marvel" not in n.categorias, titulo)
+
+
+class GoogleNoticiasSemRajadaTests(unittest.TestCase):
+    def erro(self, codigo):
+        import urllib.error
+        return urllib.error.HTTPError("https://news.google.com/rss/search?q=x", codigo, "x", {}, None)
+
+    def test_tenta_de_novo_depois_do_429(self):
+        url = radar.url_google_news("Batman", "en", 1)
+        with patch.object(radar, "_baixar", side_effect=[self.erro(429), b"<rss/>"]) as baixar, \
+                patch.object(radar.time, "sleep") as dormir:
+            self.assertEqual(radar.baixar(url), b"<rss/>")
+        self.assertEqual(baixar.call_count, 2)
+        dormir.assert_called_once()
+
+    def test_outro_erro_ou_segundo_429_desiste(self):
+        url = radar.url_google_news("Batman", "en", 1)
+        with patch.object(radar, "_baixar", side_effect=[self.erro(429), self.erro(429)]), patch.object(radar.time, "sleep"):
+            with self.assertRaises(Exception):
+                radar.baixar(url)
+        with patch.object(radar, "_baixar", side_effect=[self.erro(500)]) as baixar, patch.object(radar.time, "sleep"):
+            with self.assertRaises(Exception):
+                radar.baixar(url)
+        self.assertEqual(baixar.call_count, 1)
+
+
 class GoogleNewsTests(unittest.TestCase):
     def test_links_que_nao_sao_do_google_ficam_como_estao(self):
         with patch.object(radar, "baixar", side_effect=AssertionError("não deveria acessar a rede")):
