@@ -140,6 +140,28 @@ class DirecaoTests(unittest.TestCase):
                 self.assertEqual(radar.secao_da(n), "escalacoes")
 
 
+class GtaEStarWarsTests(unittest.TestCase):
+    """O dono pediu que GTA 6 e Star Wars apareçam sempre no radar (dez/2026)."""
+
+    def test_buscas_proprias_no_brasil_e_la_fora(self):
+        for termo in ("GTA 6", "Star Wars"):
+            paises = {f["pais"] for f in radar.FONTES if f.get("gnews", "").startswith(f'"{termo}"') and not f.get("meme")}
+            self.assertEqual(paises, {"BR", "INT"}, termo)
+
+    def test_pop_collider_esta_nas_fontes(self):
+        fonte = next(f for f in radar.FONTES if f["nome"] == "Pop Collider")
+        self.assertEqual((fonte["gnews"], fonte["pais"], fonte["filtrar"]), ("site:popcollider.com.br", "BR", True))
+
+    def test_manchetes_das_buscas_passam_no_filtro(self):
+        casos = {"GTA 6 ganha novo trailer e data de lançamento": "games", "Rockstar mostra GTA VI rodando no PS5": "games",
+                 "Star Wars: novo filme de Rey ganha diretor": "pop", "The Mandalorian and Grogu ganha pôster final": "pop",
+                 "Darth Vader volta em nova série": "pop"}
+        for titulo, categoria in casos.items():
+            n = analisar(titulo, pais="BR", filtrar=True, gnews="x")
+            self.assertIsNotNone(n, titulo)
+            self.assertIn(categoria, n.categorias, titulo)
+
+
 class GoogleNewsTests(unittest.TestCase):
     def test_links_que_nao_sao_do_google_ficam_como_estao(self):
         with patch.object(radar, "baixar", side_effect=AssertionError("não deveria acessar a rede")):

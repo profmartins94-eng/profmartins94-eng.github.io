@@ -492,6 +492,47 @@ class Desenho(unittest.TestCase):
             self.assertGreater(r, 150)
             self.assertLess(gg, 90)
 
+    def test_paginas_parceiras_da_lista(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            Image.new("RGB", (300, 300), (10, 200, 10)).save(Path(tmp) / "logo-ana.png")
+            Image.new("RGB", (300, 300), (200, 10, 10)).save(Path(tmp) / "logo-bia.png")
+            (Path(tmp) / "quebrado.png").write_bytes(b"nao e imagem")
+            lista = Path(tmp) / "perfis-extras.json"
+            lista.write_text(json.dumps({"perfis": [
+                {"id": "ana", "nome": "Ana Geek", "arroba": "@ana.geek", "logo": "logo-ana.png"},
+                {"id": "bia", "nome": "Bia Nerd", "arroba": "bianerd", "logo": "../logo-bia.png"},   # só o nome do arquivo vale
+                {"id": "ana", "nome": "Repetida", "arroba": "@x", "logo": "logo-ana.png"},
+                {"id": "auto", "nome": "Reservado", "arroba": "@x", "logo": "logo-ana.png"},
+                {"id": "Com Espaco", "nome": "Id ruim", "arroba": "@x", "logo": "logo-ana.png"},
+                {"id": "sem", "nome": "Sem logo", "arroba": "@x", "logo": "quebrado.png"},
+                {"id": "arroba", "nome": "Arroba ruim", "arroba": "@não vale", "logo": "logo-ana.png"},
+            ]}), encoding="utf-8")
+            extras = g.ler_extras(lista)
+            self.assertEqual([(p["id"], p["nome"], p["arroba"]) for p in extras],
+                             [("ana", "Ana Geek", "@ana.geek"), ("bia", "Bia Nerd", "@bianerd")])
+            self.assertEqual(extras[1]["logo"], str(Path(tmp) / "logo-bia.png"))
+            self.assertEqual(g.tag_da_pagina(extras[0]), "#anageek")
+            # a release perfil-<id> troca nome e @ depois
+            (Path(tmp) / "perfil-ana").mkdir()
+            (Path(tmp) / "perfil-ana" / "perfil.md").write_text("nome: Ana Nova\narroba: @ananova", encoding="utf-8")
+            extras = g.ler_extras(lista, Path(tmp))
+            self.assertEqual((extras[0]["nome"], extras[0]["arroba"], extras[0]["id"]), ("Ana Nova", "@ananova", "ana"))
+
+    def test_lista_de_paginas_parceiras_ausente_ou_quebrada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            self.assertEqual(g.ler_extras(Path(tmp) / "nao-existe.json"), [])
+            (Path(tmp) / "ruim.json").write_text("{nao e json", encoding="utf-8")
+            self.assertEqual(g.ler_extras(Path(tmp) / "ruim.json"), [])
+        self.assertEqual(g.ler_extras(None), [])
+
+    def test_lista_do_repositorio_e_valida(self):
+        dados = json.loads(g.PERFIS_EXTRAS.read_text(encoding="utf-8"))
+        extras = g.ler_extras()
+        self.assertEqual(len(extras), len(dados["perfis"]))              # nenhuma ficou de fora
+        for p in extras:
+            self.assertTrue((g.AQUI / Path(p["logo"]).name).exists())
+            self.assertNotIn(p["id"], g.IDS_RESERVADOS)
+
     def test_logo_quebrado_fica_com_o_padrao(self):
         with tempfile.TemporaryDirectory() as tmp:
             (Path(tmp) / "logo").write_bytes(b"isto nao e imagem")
@@ -612,6 +653,66 @@ class Desenho(unittest.TestCase):
             item = r["itens"][0]
             self.assertEqual(item["arquivoAuto"], item["arquivo"][:-4] + "-auto.jpg")
             self.assertTrue((Path(tmp) / f"saida-{t1:%d%H}" / "novas-auto" / item["arquivoAuto"]).exists())
+
+    def extras(self, tmp, *ids):
+        lista = Path(tmp) / "extras" / "perfis-extras.json"
+        lista.parent.mkdir(exist_ok=True)
+        cores = [(10, 200, 10), (200, 10, 200), (240, 200, 0)]
+        for i, pid in enumerate(ids):
+            Image.new("RGB", (300, 300), cores[i % 3]).save(lista.parent / f"logo-{pid}.png")
+        lista.write_text(json.dumps({"perfis": [{"id": pid, "nome": f"Página {pid}", "arroba": f"@{pid}",
+                                                 "logo": f"logo-{pid}.png"} for pid in ids]}), encoding="utf-8")
+        return g.ler_extras(lista)
+
+    def test_cada_arte_sai_tambem_com_as_paginas_parceiras(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            r = self.rodar(tmp, [artigo(1), artigo(2)], t0, extras=self.extras(tmp, "ana", "bia"))
+            saida = Path(tmp) / f"saida-{t0:%d%H}"
+            for item in r["itens"]:
+                self.assertEqual(item["versoes"], {"ana": item["arquivo"][:-4] + "-ana.jpg", "bia": item["arquivo"][:-4] + "-bia.jpg"})
+                auto = Image.open(saida / "novas-auto" / item["arquivoAuto"])
+                ana = Image.open(saida / "novas-ana" / item["versoes"]["ana"])
+                self.assertEqual(ana.size, (1080, 1350))
+                r_, g_, b_ = ana.getpixel((48 + 58, 48 + 58))              # o logo verde da página parceira
+                self.assertGreater(g_, 150)
+                self.assertLess(r_, 90)
+                self.assertNotEqual(auto.crop((48, 48, 164, 164)).tobytes(), ana.crop((48, 48, 164, 164)).tobytes())
+                self.assertTrue((saida / "novas-bia" / item["versoes"]["bia"]).exists())
+                self.assertEqual(item["arquivoAuto"], item["arquivo"][:-4] + "-auto.jpg")   # a conta automática continua igual
+            self.assertEqual(sorted((saida / "manter-ana.txt").read_text().split()), sorted(i["versoes"]["ana"] for i in r["itens"]))
+            dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
+            self.assertEqual(list(dados["perfis"]), ["principal", "auto", "ana", "bia"])
+            ana = dados["perfis"]["ana"]
+            self.assertEqual((ana["nome"], ana["arroba"], ana["hashtag"], ana["release"], ana["versao"], ana["logo"]),
+                             ("Página ana", "@ana", "#ana", "artes-ana", "ana", "logo-ana.png"))
+            self.assertTrue(ana["parceira"])
+            self.assertTrue((Path(tmp) / "dados" / "logo-ana.png").exists())
+
+    def test_artes_antigas_ganham_a_versao_da_pagina_parceira_aos_poucos(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.rodar(tmp, [artigo(1), artigo(2), artigo(3)], t0)               # antes da página parceira
+            extras = self.extras(tmp, "ana")
+            t1 = t0 + dt.timedelta(hours=2)
+            r = self.rodar(tmp, [], t1, extras=extras, max_antigas=2)
+            self.assertEqual(sum(1 for i in r["itens"] if "ana" in i["versoes"]), 2)
+            self.assertEqual(len(list((Path(tmp) / f"saida-{t1:%d%H}" / "novas-ana").glob("*.jpg"))), 2)
+            t2 = t1 + dt.timedelta(hours=2)
+            r = self.rodar(tmp, [], t2, extras=extras, max_antigas=2)
+            self.assertTrue(all("ana" in i["versoes"] for i in r["itens"]))      # a que faltava saiu na rodada seguinte
+            self.assertEqual(len(list((Path(tmp) / f"saida-{t2:%d%H}" / "novas-ana").glob("*.jpg"))), 1)
+
+    def test_pagina_parceira_que_sai_da_lista_some_do_historico(self):
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        with tempfile.TemporaryDirectory() as tmp:
+            self.rodar(tmp, [artigo(1)], t0, extras=self.extras(tmp, "ana"))
+            r = self.rodar(tmp, [artigo(2)], t0 + dt.timedelta(hours=2))
+            self.assertTrue(all(i["versoes"] == {} for i in r["itens"]))
+            dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
+            self.assertEqual(list(dados["perfis"]), ["principal", "auto"])
+            self.assertFalse((Path(tmp) / "dados" / "logo-ana.png").exists())
+            self.assertTrue((Path(tmp) / "dados" / "logo-auto.png").exists())
 
     def test_sem_ia_o_banner_e_a_manchete_limpa(self):
         t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
