@@ -1,27 +1,443 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T14:59:26.123199Z",
+  "updatedAt": "2026-12-12T17:04:43.173315Z",
   "articles": [
     {
-      "id": "radar-9322a14ee29c1e08",
-      "title": "Diários de uma Apotecária estreia nos cinemas brasileiros em março de 2027",
-      "excerpt": "Diários de uma Apotecária ganhará seu primeiro filme, que chegará aos cinemas brasileiros em 25 de março de 2027.",
+      "id": "radar-e4a42a0bed9eadbf",
+      "title": "Rapture é refeita do zero no primeiro trailer do remake de BioShock, marcado para 2028",
+      "excerpt": "Remake feito pela Certain Affinity expande Rapture, atualiza o combate e inclui cenas inéditas; lançamento é no começo de 2028 para PS5, Xbox Series X|S e PC.",
+      "body": [
+        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-12T17:00:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Arkade",
+      "sourceUrl": "https://arkade.com.br/rapture-e-refeita-do-zero-no-primeiro-trailer-do-remake-de-bioshock-marcado-para-2028",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/12/bioshock-remake-big-daddy-rapture-1.webp",
+      "alt": "Imagem publicada por Arkade",
+      "imageCredit": "Imagem: Arkade",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Rapture é refeita do zero no primeiro trailer do remake de BioShock, marcado para 2028",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fb7675bafa970d24",
+      "title": "Posse de Lula terá astros da Marvel e grandes nomes da música brasileira",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Plantão Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T16:46:37Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Plantão Brasil",
+      "sourceUrl": "https://www.plantaobrasil.net/noticias/168720-posse-de-lula-tera-astros-da-marvel-e-grandes-nomes-da-musica-brasileira",
+      "image": "https://www.plantaobrasil.net/social-photo/168720/729f4c12ce31e568231e44119205d2aaa329ebe2b039e3c6e9a63612d556b1bd.jpg",
+      "alt": "Imagem publicada por Plantão Brasil",
+      "imageCredit": "Imagem: Plantão Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Posse de Lula terá astros da Marvel e grandes nomes da música brasileira",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7701601d00a846ff",
+      "title": "Irmãos Russo sugerem muitas cenas nos créditos de Doomsday",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T16:43:19Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/irmaos-russo-sugerem-muitas-cenas-nos-creditos-de-doomsday",
+      "image": "https://www.maquinanerd.com.br/media/1ca06007-940a-4089-bce9-258cc82b4fb3/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Irmãos Russo sugerem muitas cenas nos créditos de Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5e9274409ae7c8f4",
+      "title": "Villeneuve ainda avalia filmar o novo James Bond em IMAX",
+      "excerpt": "Denis Villeneuve ainda não decidiu se o novo James Bond será filmado com câmeras IMAX.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T14:53:23Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T16:39:00Z",
       "displayDate": "12 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-estreia-nos-cinemas-brasileiros-em-marco-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-estreia-nos-cinemas-brasileiros-em-marco-de-2027-featured.png",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/villeneuve-ainda-avalia-filmar-o-novo-james-bond-em-imax",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/villeneuve-ainda-avalia-filmar-o-novo-james-bond-em-imax-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Diários de uma Apotecária estreia nos cinemas brasileiros em março de 2027",
+      "originalTitle": "Villeneuve ainda avalia filmar o novo James Bond em IMAX",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b463870f929eb03a",
+      "title": "He-Man DC Comics Presents #47: Primeiro crossover com Superman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T16:28:21Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/he-man-dc-comics-presents-47-primeiro-crossover-com-superman",
+      "image": "https://culpadolag.com.br/storage/posts/a5bac6b4-1df2-43bc-a439-364f1bd01a44.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "He-Man DC Comics Presents #47: Primeiro crossover com Superman",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fcb3046f4b53af00",
+      "title": "Riot pode ter reformulado shooter de extração de VALORANT após demissões",
+      "excerpt": "Um shooter de extração ambientado no universo de VALORANT pode ter mudado de direção após demissões na Riot Games, mas o estado atual do projeto ainda é desconhecido.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-12T16:24:28Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/riot-pode-ter-reformulado-shooter-de-extracao-de-valorant-apos-demissoes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/riot-pode-ter-reformulado-shooter-de-extracao-de-valorant-apos-demissoes-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Riot pode ter reformulado shooter de extração de VALORANT após demissões",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-48f06a996079c9d2",
+      "title": "UNO de Zelda chega em 20 de janeiro de 2027",
+      "excerpt": "Mattel lançará UNO de Zelda em 20 de janeiro de 2027, com cartas inspiradas na série de jogos da Nintendo e uma regra especial ligada à Triforce.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-12T16:23:39Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/card-games/uno-de-zelda-chega-em-20-de-janeiro-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/uno-de-zelda-chega-em-20-de-janeiro-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "UNO de Zelda chega em 20 de janeiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f72a1d968912290e",
+      "title": "Quiz | Uma noite patrulhando Gotham: que tipo de aliado do Batman você seria?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T16:22:08Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/quiz/quiz-uma-noite-patrulhando-gotham-que-tipo-de-aliado-do-batman-voce-seria.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_sc9mRvbBz0t1.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quiz | Uma noite patrulhando Gotham: que tipo de aliado do Batman você seria?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-54c925fc84ea3add",
+      "title": "Mass Effect 3 ganha o mod Take Earth Back para reformular missão final",
+      "excerpt": "O mod Take Earth Back reformula a missão final de Mass Effect 3 e dá mais espaço aos aliados reunidos por Shepard ao longo da trilogia.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T16:12:44Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/mods/mass-effect-3-ganha-o-mod-take-earth-back-para-reformular-missao-final",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mass-effect-3-ganha-o-mod-take-earth-back-para-reformular-missao-final-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mass Effect 3 ganha o mod Take Earth Back para reformular missão final",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2a9bf3a05f631e6f",
+      "title": "Rick Riordan prepara o fim da jornada de Percy Jackson, mas manterá o universo",
+      "excerpt": "Rick Riordan indicou que a jornada de Percy Jackson nos livros pode estar perto do fim, embora não pretenda encerrar o universo de histórias que construiu.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T16:11:03Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/livros/rick-riordan-prepara-o-fim-da-jornada-de-percy-jackson-mas-mantera-o-universo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rick-riordan-prepara-o-fim-da-jornada-de-percy-jackson-mas-mantera-o-universo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Rick Riordan prepara o fim da jornada de Percy Jackson, mas manterá o universo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ecfeb95908b1bd02",
+      "title": "Revista de One Piece sugere que Nami pode despertar Haki da Observação",
+      "excerpt": "O volume 21 da revista de One Piece, lançado em 11 de dezembro de 2026, destacou uma habilidade de Nami que lembra o Haki da Observação.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T16:09:38Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/revista-de-one-piece-sugere-que-nami-pode-despertar-haki-da-observacao",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/revista-de-one-piece-sugere-que-nami-pode-despertar-haki-da-observacao-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Revista de One Piece sugere que Nami pode despertar Haki da Observação",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9b2ce77ad666e07e",
+      "title": "Slam Dunk causa revolta em cidade japonesa: fãs do anime defecam e urinam no local e leva governo a cirar banheiros públicos, mesmo a contragosto da comunidade",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T16:00:30Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/slam-dunk/158377/slam-dunk-causa-revolta-em-cidade-japonesa-fas-do-anime-defecam-e-urinam-no-local-e-leva-governo-a-c",
+      "image": "https://sm.ign.com/ign_br/screenshot/default/sd-20261210-170617-0000_sqjq.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Slam Dunk causa revolta em cidade japonesa: fãs do anime defecam e urinam no local e leva governo a cirar banheiros públicos, mesmo a contragosto da comunidade",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bee752a026457cbf",
+      "title": "5 Animes Como Solo Leveling Com Personagens Mais Bem Desenvolvidos",
+      "excerpt": "Embora Solo Leveling seja conhecido pelas lutas e pela evolução de Sung Jin-woo, outros animes como Solo Leveling dão mais espaço ao desenvolvimento do elenco.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T15:58:07Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/5-animes-como-solo-leveling-com-personagens-mais-bem-desenvolvidos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-animes-como-solo-leveling-com-personagens-mais-bem-desenvolvidos-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "5 Animes Como Solo Leveling Com Personagens Mais Bem Desenvolvidos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1c59315d63c739ab",
+      "title": "Mark Ruffalo e Robert Downey Jr. são convidados por Janja à posse de Lula",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T15:57:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Metrópoles",
+      "sourceUrl": "https://www.metropoles.com/entretenimento/mark-ruffalo-e-robert-downey-jr-sao-convidados-por-janja-a-posse-de-lula",
+      "image": "https://i.metroimg.com/PLR_byhRw_ryjdshWaXTY3rUW3jghkfVQR60ylxPFrU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/lula.jpg",
+      "alt": "Imagem publicada por Metrópoles",
+      "imageCredit": "Imagem: Metrópoles",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mark Ruffalo e Robert Downey Jr. são convidados por Janja à posse de Lula",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-094a4204599fb594",
+      "title": "36 anos depois da estreia, Esqueceram de Mim supera os Vingadores e tira Ridley Scott do topo mundial do Disney+",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Revista Bula. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T15:47:03Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Revista Bula",
+      "sourceUrl": "https://www.revistabula.com/181078-esqueceram-de-mim-disney-plus",
+      "image": "https://www.revistabula.com/wp/wp-content/uploads/2026/12/Home-Alone-1280x720-1797089520.webp",
+      "alt": "Imagem publicada por Revista Bula",
+      "imageCredit": "Imagem: Revista Bula",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "36 anos depois da estreia, Esqueceram de Mim supera os Vingadores e tira Ridley Scott do topo mundial do Disney+",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f185acb9e2638710",
+      "title": "DC revela capa da HQ que une Batman e Kamen Rider Zero-One",
+      "excerpt": "Durante a Tokyo Comic Con, a DC apresentou a capa da HQ que reúne Batman e Kamen Rider Zero-One.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T15:11:56Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/dc-revela-capa-da-hq-que-une-batman-e-kamen-rider-zero-one",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dc-revela-capa-da-hq-que-une-batman-e-kamen-rider-zero-one-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "DC revela capa da HQ que une Batman e Kamen Rider Zero-One",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7c39227bc2e45388",
+      "title": "Vingadores: Doutor Destino' terá cena pós-crédito? O que sabemos até agora",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T15:08:14Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "UOL",
+      "sourceUrl": "https://www.uol.com.br/splash/noticias/2026/12/12/novo-filme-dos-vingadores-pode-ter-varias-cenas-pos-creditos-diz-site.htm",
+      "image": "https://conteudo.imguol.com.br/c/entretenimento/4d/2026/12/04/anthony-mackie-pedro-pascal-robert-downey-jr-letitia-wright-e-simu-liu-na-coletiva-de-vingadores-doutor-destino-em-sao-paulo-1796403289674_v2_615x300.jpg",
+      "alt": "Imagem publicada por UOL",
+      "imageCredit": "Imagem: UOL",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino' terá cena pós-crédito? O que sabemos até agora",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,51 +471,25 @@
       }
     },
     {
-      "id": "radar-81a0878230a16cb3",
-      "title": "Por que Rachel aparece tão pouco na 3ª temporada de Percy Jackson?",
-      "excerpt": "Rachel Elizabeth Dare mal aparece na terceira temporada de Percy Jackson.",
+      "id": "radar-a8d10a4065d147ed",
+      "title": "Taxa para ‘Vingadores’: cinemas cobram mais caro por filmes disputados nos EUA",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Bloomberg Línea Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T14:30:04Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T14:09:45Z",
       "displayDate": "12 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-rachel-aparece-tao-pouco-na-3a-temporada-de-percy-jackson.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_0KM1ugx3noky.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
+      "sourceName": "Bloomberg Línea Brasil",
+      "sourceUrl": "https://www.bloomberglinea.com.br/estilo-de-vida/taxa-para-vingadores-cinemas-cobram-mais-caro-por-filmes-disputados-nos-eua",
+      "image": "https://www.bloomberglinea.com/resizer/v2/MQTJCOSFPNE7ZAEUVF6FV7PSDU.jpg?auth=fc0e2d9a21f294aad37e2e6901fb81a1f3f91b060f281114d8f9377631b9daf5&width=1200&height=630&quality=80&smart=true",
+      "alt": "Imagem publicada por Bloomberg Línea Brasil",
+      "imageCredit": "Imagem: Bloomberg Línea Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Por que Rachel aparece tão pouco na 3ª temporada de Percy Jackson?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2c8cf3cd24d6b57c",
-      "title": "Netflix adiciona novas temporadas de Blue Exorcist em dezembro e janeiro",
-      "excerpt": "A Netflix programou a chegada de novas temporadas de Blue Exorcist ao catálogo da América Latina e dos Estados Unidos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T14:24:38Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/netflix-adiciona-novas-temporadas-de-blue-exorcist-em-dezembro-e-janeiro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-adiciona-novas-temporadas-de-blue-exorcist-em-dezembro-e-janeiro-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix adiciona novas temporadas de Blue Exorcist em dezembro e janeiro",
+      "originalTitle": "Taxa para ‘Vingadores’: cinemas cobram mais caro por filmes disputados nos EUA",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -159,105 +549,25 @@
       }
     },
     {
-      "id": "radar-ed85963ac134f470",
-      "title": "5 Animes com Vilões Mais Complexos que Fullmetal Alchemist: Brotherhood",
-      "excerpt": "Algumas histórias tornam difícil separar heróis de vilões, e cinco animes exploram essa ambiguidade com mais profundidade do que Fullmetal Alchemist: Brotherhood.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T13:58:01Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/5-animes-com-viloes-mais-complexos-que-fullmetal-alchemist-brotherhood",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-animes-com-viloes-mais-complexos-que-fullmetal-alchemist-brotherhood-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "5 Animes com Vilões Mais Complexos que Fullmetal Alchemist: Brotherhood",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-52849757553c6156",
-      "title": "Papai Noel da Marvel ganha versão de gigante ligado a Thor",
-      "excerpt": "O Papai Noel da Marvel vai surgir como uma figura colossal ligada à magia do inverno em Thor #804, edição prevista para 16 de dezembro.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T13:54:42Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/quadrinhos/papai-noel-da-marvel-ganha-versao-de-gigante-ligado-a-thor",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/papai-noel-da-marvel-ganha-versao-de-gigante-ligado-a-thor-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Papai Noel da Marvel ganha versão de gigante ligado a Thor",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1c4d939e487ce834",
-      "title": "Análise: Vingadores Ultmato Encore ( 2019/2026)",
+      "id": "radar-bc822f8c7a8b62b6",
+      "title": "10 melhores HQs da DC de 2026, ranqueadas",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Sou Mais Pop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T13:54:19Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Sou Mais Pop",
-      "sourceUrl": "https://soumaispop.com.br/2026/12/12/analise-vingadores-ultmato-encore-2019-2026",
-      "image": "https://soumaispop.com.br/wp-content/uploads/2026/12/Thumbnail-Ultimato-Encore-final.webp",
-      "alt": "Imagem publicada por Sou Mais Pop",
-      "imageCredit": "Imagem: Sou Mais Pop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise: Vingadores Ultmato Encore ( 2019/2026)",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d64a68b570c40a7b",
-      "title": "Dungeons of Dusk chega ao acesso antecipado da Steam em fevereiro de 2027",
-      "excerpt": "Dungeons of Dusk será lançado em acesso antecipado na Steam em fevereiro de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T13:23:06Z",
+      "publishedAt": "2026-12-12T13:27:32Z",
       "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/dungeons-of-dusk-chega-ao-acesso-antecipado-da-steam-em-fevereiro-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dungeons-of-dusk-chega-ao-acesso-antecipado-da-steam-em-fevereiro-de-2027-featured.png",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/10-melhores-hqs-da-dc-de-2026-ranqueadas.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_2XNqr_UFePZu.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Dungeons of Dusk chega ao acesso antecipado da Steam em fevereiro de 2027",
+      "originalTitle": "10 melhores HQs da DC de 2026, ranqueadas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -267,7 +577,7 @@
     {
       "id": "radar-2c6d3a19542f5a22",
       "title": "Seu Amigão da Vizinhança Homem-Aranha traz Venom e Gwen Stacy na 2ª temporada",
-      "excerpt": "A 2ª temporada de Seu Amigão da Vizinhança Homem-Aranha estreia no Disney+ em 13 de janeiro de 2027 e colocará Venom e Gwen Stacy entre as novidades da animação.",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
@@ -310,32 +620,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Duna 3 ou Vingadores? Veja quando começam as sessões no Brasil",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-47957dd33e35b6b0",
-      "title": "As 10 Melhores Franquias de Anime de Todos os Tempos",
-      "excerpt": "As franquias de anime mais marcantes vão além de uma série de sucesso: elas criam mundos, personagens e histórias que continuam despertando interesse por gerações.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-12T12:57:57Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/as-10-melhores-franquias-de-anime-de-todos-os-tempos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-melhores-franquias-de-anime-de-todos-os-tempos-11.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 10 Melhores Franquias de Anime de Todos os Tempos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -395,51 +679,25 @@
       }
     },
     {
-      "id": "radar-7bc8f50ef1f3dee1",
-      "title": "Netflix anuncia Eddie and the Beanstalk para 2027",
-      "excerpt": "Rich Moore, diretor de Zootopia: Essa Cidade é o Bicho e Detona Ralph, comandará Eddie and the Beanstalk, novo filme de animação da Netflix previsto para 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T12:00:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-anuncia-eddie-and-the-beanstalk-para-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-anuncia-eddie-and-the-beanstalk-para-2027-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix anuncia Eddie and the Beanstalk para 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b55134e6ced38ef8",
-      "title": "Robert Downey Jr. chamou roteiro de sua estreia na Marvel de 'lixo' e rasgou várias páginas, revela Gwyneth Paltrow",
+      "id": "radar-fb37253cdf717f08",
+      "title": "Jesse Eisenberg diz que recebeu ameaças de morte na época de Batman vs. Superman: “Não gosto dessa gente”",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T11:47:54Z",
+      "publishedAt": "2026-12-12T11:15:00Z",
       "displayDate": "12 dez. 2026",
-      "sourceName": "Globo",
-      "sourceUrl": "https://revistamonet.globo.com/filmes/noticia/2026/12/robert-downey-jr-chamou-roteiro-de-sua-estreia-na-marvel-de-lixo-e-rasgou-varias-paginas-revela-gwyneth-paltrow.ghtml",
-      "image": "https://s2-monet.glbimg.com/C_5HCWrowLTrzPk83bUrw5KGqNs=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2026/b/x/nMoAyoTmCwokNvtHApIg/robert-downeyjr-gwynethpaltrow.png",
-      "alt": "Imagem publicada por Globo",
-      "imageCredit": "Imagem: Globo",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/jesse-eisenberg-diz-que-recebeu-ameacas-de-morte-epoca-de-batman-vs-superman",
+      "image": "https://cdn.ome.lt/4hmBHPiZJPAauqpzIqPK-WgI0to=/1200x630/smart/filters:format(webp)/extras/conteudos/Jesse-Eisenberg-BATMAN-V-SUPERMA.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Robert Downey Jr. chamou roteiro de sua estreia na Marvel de 'lixo' e rasgou várias páginas, revela Gwyneth Paltrow",
+      "originalTitle": "Jesse Eisenberg diz que recebeu ameaças de morte na época de Batman vs. Superman: “Não gosto dessa gente”",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -499,6 +757,58 @@
       }
     },
     {
+      "id": "radar-e080896bae1741dd",
+      "title": "Duna: Parte Três e Vingadores: Doutor Destino estreiam na mesma semana",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Jornal de Barueri. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T09:20:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Jornal de Barueri",
+      "sourceUrl": "https://jornaldebarueri.com.br/entretenimento/duna-parte-tres-e-vingadores-doutor-destino-estreiam-na-mesma-semana",
+      "image": "https://jornaldebarueri.com.br/.netlify/images?url=https%3A%2F%2Fimage.tmdb.org%2Ft%2Fp%2Foriginal%2FAb0xvjvnZIbqKUItfX08jf1qH17.jpg&w=1200&h=630&fit=cover&fm=jpg&q=85",
+      "alt": "Imagem publicada por Jornal de Barueri",
+      "imageCredit": "Imagem: Jornal de Barueri",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna: Parte Três e Vingadores: Doutor Destino estreiam na mesma semana",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e38161b372dba384",
+      "title": "Robert Downey Jr. diz que viver vilão da Marvel foi 'desorientador'",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Band. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T08:49:12Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Band",
+      "sourceUrl": "https://www.band.com.br/entretenimento/filmes-e-series/robert-downey-jr-diz-que-viver-vilao-da-marvel-foi-desorientador",
+      "image": "https://img.band.com.br/image/2026/12/Robert-Downey-Jr.-em-evento-de-divulgacao-de-Vingadores-Doomsday-em-Londres-scaled-1.jpg",
+      "alt": "Imagem publicada por Band",
+      "imageCredit": "Imagem: Band",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. diz que viver vilão da Marvel foi 'desorientador'",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-f15db9e0ff953d58",
       "title": "David Corenswet revela que fez teste para Han Solo em Solo",
       "excerpt": "",
@@ -551,25 +861,25 @@
       }
     },
     {
-      "id": "radar-d18a80acfb79c5d0",
-      "title": "Clayface chega ao digital após bilheteria de US$ 135 milhões",
+      "id": "radar-2aa3d0af83f36c01",
+      "title": "Supergirl, Digger e mais: 10 filmes que decepcionaram em 2026",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em TechTudo. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T01:54:05Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/clayface-chega-ao-digital-apos-bilheteria-de-us-135-milhoes-2",
-      "image": "https://www.maquinanerd.com.br/media/94f324f8-b289-43b7-ade5-7e3ecb18c842/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
+      "publishedAt": "2026-12-12T03:01:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "TechTudo",
+      "sourceUrl": "https://www.techtudo.com.br/google/amp/listas/2026/12/supergirl-digger-e-mais-10-filmes-que-decepcionaram-em-2026-streaming.ghtml",
+      "image": "https://s2-techtudo.glbimg.com/295Vk9iD4y-fa0g4IXZIwRuaeEc=/1432x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/l/o/1AtliFSt6pXCesV40eWQ/captura-de-tela-2026-06-14-170429.png",
+      "alt": "Imagem publicada por TechTudo",
+      "imageCredit": "Imagem: TechTudo",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Clayface chega ao digital após bilheteria de US$ 135 milhões",
+      "originalTitle": "Supergirl, Digger e mais: 10 filmes que decepcionaram em 2026",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -577,25 +887,25 @@
       }
     },
     {
-      "id": "radar-0b85b877df9da6aa",
-      "title": "Clayface: filme vira sucesso digital no streaming",
+      "id": "radar-2e415c9dbe08cf74",
+      "title": "James Gray diz que seria demitido em dois dias fazendo Batman",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T01:17:56Z",
+      "publishedAt": "2026-12-12T01:59:05Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "culpadolag.com.br",
-      "sourceUrl": "https://culpadolag.com.br/clayface-filme-vira-sucesso-digital-no-streaming",
-      "image": "https://culpadolag.com.br/storage/posts/a81eb915-3b97-48e8-b665-42804ae1944f.webp",
-      "alt": "Imagem publicada por culpadolag.com.br",
-      "imageCredit": "Imagem: culpadolag.com.br",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/james-gray-diz-que-seria-demitido-em-dois-dias-fazendo-batman",
+      "image": "https://www.maquinanerd.com.br/media/971c0abf-b014-49e9-9e2c-6bd1b264cebd/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Clayface: filme vira sucesso digital no streaming",
+      "originalTitle": "James Gray diz que seria demitido em dois dias fazendo Batman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -622,84 +932,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Vingadores: Doutor Destino | Simu Liu comenta sobre suposto excesso de personagens; veja",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7e71904947998e45",
-      "title": "Injustice 3 é revelado oficialmente com a eterna luta entre um Superman Tirano e Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Xbox Power. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T00:45:51Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Xbox Power",
-      "sourceUrl": "https://www.xboxpower.com.br/2026/12/11/injustice-3-e-revelado-oficialmente-com-a-eterna-luta-entre-um-superman-tirano-e-batman",
-      "image": "https://xboxpower-wp.s3.amazonaws.com/wp-content/uploads/2026/12/injustice-3.jpg",
-      "alt": "Imagem publicada por Xbox Power",
-      "imageCredit": "Imagem: Xbox Power",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Injustice 3 é revelado oficialmente com a eterna luta entre um Superman Tirano e Batman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-07e3a10e110994e7",
-      "title": "Injustice 3 inicia pré-venda com Arlequina de bônus e custa até R$ 480",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Adrenaline. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T00:44:00Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Adrenaline",
-      "sourceUrl": "https://www.adrenaline.com.br/games/injustice-3-inicia-pre-venda-com-arlequina-de-bonus-e-custa-ate-r-480",
-      "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/injustice-3-3.webp",
-      "alt": "Imagem publicada por Adrenaline",
-      "imageCredit": "Imagem: Adrenaline",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Injustice 3 inicia pré-venda com Arlequina de bônus e custa até R$ 480",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-44c7ac9805ab6ab5",
-      "title": "Superman: por que James Gunn voltou ao set de Homem do Amanhã?",
-      "excerpt": "James Gunn voltou ao set de Homem do Amanhã para gravar cenas adicionais que já estavam previstas para a sequência de Superman.",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T00:15:44Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/superman-james-gunn-volta-ao-set-de-homem-do-amanha.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_gosNz16rvcMw.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Superman: por que James Gunn voltou ao set de Homem do Amanhã?",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -759,32 +991,6 @@
       }
     },
     {
-      "id": "radar-f5ae83e691fdefa2",
-      "title": "Man of Tomorrow: Frank Grillo confirma reshoots",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T21:30:10Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "culpadolag.com.br",
-      "sourceUrl": "https://culpadolag.com.br/man-of-tomorrow-frank-grillo-confirma-reshoots",
-      "image": "https://culpadolag.com.br/storage/posts/afdeb7ca-aa93-455a-b664-6f0be899b2ca.webp",
-      "alt": "Imagem publicada por culpadolag.com.br",
-      "imageCredit": "Imagem: culpadolag.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Man of Tomorrow: Frank Grillo confirma reshoots",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-3b7b504aa8056197",
       "title": "Vingadores: Doutor Destino | Vídeo promocional da Hot Toys parece confirmar identidade das Bruxas da Latvéria; veja",
       "excerpt": "",
@@ -804,32 +1010,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Vingadores: Doutor Destino | Vídeo promocional da Hot Toys parece confirmar identidade das Bruxas da Latvéria; veja",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0a8502e4b5252066",
-      "title": "Cinemark personaliza experiência digital para venda de ingressos de 'Vingadores: Doutor Destino'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T20:11:32Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "bra1.com.br",
-      "sourceUrl": "https://www.bra1.com.br/geral/id-743665/cinemark_personaliza_experiencia_digital_para_venda_de_ingressos_de_e_39vingadores__doutor_destinoe_39",
-      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/743665.webp",
-      "alt": "Imagem publicada por bra1.com.br",
-      "imageCredit": "Imagem: bra1.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Cinemark personaliza experiência digital para venda de ingressos de 'Vingadores: Doutor Destino'",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -863,25 +1043,25 @@
       }
     },
     {
-      "id": "radar-0633539570104cb8",
-      "title": "Próxima semana em XBOX: novos jogos de 14 a 18 de dezembro",
-      "excerpt": "",
+      "id": "radar-e093f388912bddf6",
+      "title": "Anime de The Fake Alchemist tem estreia marcada para 2027",
+      "excerpt": "Novo pôster foi divulgado para a adaptação.",
       "body": [
-        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T18:40:19Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-11T18:22:48Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "Xbox Wire Brasil",
-      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/proxima-semana-em-xbox-novos-jogos-de-14-a-18-de-dezembro",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/nwox-hero_1-1e0bd90c7c269e9fb4a5.jpg",
-      "alt": "Imagem publicada por Xbox Wire Brasil",
-      "imageCredit": "Imagem: Xbox Wire Brasil",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/the-fake-alchemist-poster-data-2027",
+      "image": "https://a.storyblok.com/f/178900/960x540/3442e845b3/the-fake-alchemist.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Próxima semana em XBOX: novos jogos de 14 a 18 de dezembro",
+      "originalTitle": "Anime de The Fake Alchemist tem estreia marcada para 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -915,28 +1095,26 @@
       }
     },
     {
-      "id": "radar-f009ef6d3cca8019",
-      "title": "Morre Frank Miller, lendário quadrinista de \"Batman: O Cavaleiro das Trevas\" e \"Sin City\", aos 69 anos",
+      "id": "radar-300cbd0ce6b54b42",
+      "title": "Sebastian Stan diz que Batman: Parte II é filmado em ordem cronológica",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Brasil Fora da Caverna. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-11T17:39:33Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-11T17:59:33Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "Brasil Fora da Caverna",
-      "sourceUrl": "https://brasilforadacaverna.com.br/morre-frank-miller-lendario-quadrinista-de-batman-o-cavaleiro-das-trevas-e-sin-city-aos-69-anos",
-      "image": "https://brasilforadacaverna.com.br/wp-content/uploads/2026/12/Thumbnail-34.png",
-      "alt": "Imagem publicada por Brasil Fora da Caverna",
-      "imageCredit": "Imagem: Brasil Fora da Caverna",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/sebastian-stan-diz-que-batman-parte-ii-e-filmado-em-ordem-cronologica",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sebastian-stan-diz-que-batman-parte-ii-tem-o-papel-mais-dificil-de-sua-carreira-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Morre Frank Miller, lendário quadrinista de \"Batman: O Cavaleiro das Trevas\" e \"Sin City\", aos 69 anos",
-      "tags": [
-        "luto"
-      ],
+      "originalTitle": "Sebastian Stan diz que Batman: Parte II é filmado em ordem cronológica",
+      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -951,7 +1129,7 @@
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-11T16:43:04Z",
+      "publishedAt": "2026-12-11T17:57:31Z",
       "displayDate": "11 dez. 2026",
       "sourceName": "Crunchyroll Brasil",
       "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/black-night-parade-anime-anuncio-2027",
@@ -971,25 +1149,25 @@
       }
     },
     {
-      "id": "radar-4a09a40efc278467",
-      "title": "Sebastian Stan diz que Batman: Parte II está sendo produzido de forma cronológica",
+      "id": "radar-1a1c09129a500175",
+      "title": "Vingadores: Doutor Destino ganha novo teaser com música de MF DOOM",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T16:19:28Z",
+      "publishedAt": "2026-12-11T17:42:00Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/sebastian-stan-diz-que-batman-parte-ii-esta-sendo-produzido-de-forma-cronologica",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/05/20260512-sebastian-stan-e-batman-parte-2.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-teaser-musica-mf-doom",
+      "image": "https://cdn.ome.lt/ncMjnzK3oaGNwfKLQqXtzO7Hk-Q=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-11T144000.341_mpXo6cj.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Sebastian Stan diz que Batman: Parte II está sendo produzido de forma cronológica",
+      "originalTitle": "Vingadores: Doutor Destino ganha novo teaser com música de MF DOOM",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1005,7 +1183,7 @@
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-11T16:17:50Z",
+      "publishedAt": "2026-12-11T17:06:01Z",
       "displayDate": "11 dez. 2026",
       "sourceName": "Legião dos Heróis",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/quem-e-aurelia-vanderhoff-a-vila-de-lady-gaga-em-the-witcher-4.html",
@@ -1019,162 +1197,6 @@
       "tags": [
         "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8c5d16189de22363",
-      "title": "Kingdom Hearts IV destaca mundos de Mansão Mal-Assombrada e Zootopia em novo trailer",
-      "excerpt": "Vincent Valentine, de Final Fantasy VII, aparece como destaque no novo trailer.",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T16:13:00Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/kingdom-hearts-4-trailer-mansao-mal-assombrada-zootopia-vincent-valentine-final-fantasy-7-trailer",
-      "image": "https://a.storyblok.com/f/178900/960x537/e9d62e69b9/kh4-tga.jpg",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Kingdom Hearts IV destaca mundos de Mansão Mal-Assombrada e Zootopia em novo trailer",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e093f388912bddf6",
-      "title": "Anime de The Fake Alchemist tem estreia marcada para 2027",
-      "excerpt": "Novo pôster foi divulgado para a adaptação.",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-11T15:54:52Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/the-fake-alchemist-poster-data-2027",
-      "image": "https://a.storyblok.com/f/178900/960x540/3442e845b3/the-fake-alchemist.jpg",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Anime de The Fake Alchemist tem estreia marcada para 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-43e7b6ab9bee03c1",
-      "title": "Vingadores: Doutor Destino terá surpresas nos créditos",
-      "excerpt": "Vingadores: Doutor Destino deve reservar surpresas nos créditos finais, incluindo novidades que vão além de uma cena pós-créditos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T15:54:33Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-surpresas-nos-creditos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-surpresas-nos-creditos-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino terá surpresas nos créditos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a6a2ade454df61b0",
-      "title": "Xolo Maridueña admite: futuro do Besouro Azul não tem garantia",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T15:08:02Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Alternativa Nerd",
-      "sourceUrl": "https://alternativanerd.com.br/filmes/futuro-do-besouro-azul",
-      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2023/06/AN_Besouro-Azul.webp",
-      "alt": "Imagem publicada por Alternativa Nerd",
-      "imageCredit": "Imagem: Alternativa Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Xolo Maridueña admite: futuro do Besouro Azul não tem garantia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-adf494929dd596ed",
-      "title": "The Simpsons: Hit & Run está de volta na metade de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T15:03:09Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Xbox Wire Brasil",
-      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/the-simpsons-hit-run-esta-de-volta-na-metade-de-2027",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/Simpsons_HitRun_Logo_RGB-aee2256a1ca0921daaca-1997ad7bc2634145a378.jpg",
-      "alt": "Imagem publicada por Xbox Wire Brasil",
-      "imageCredit": "Imagem: Xbox Wire Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Simpsons: Hit & Run está de volta na metade de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2960c072b8aa4fb3",
-      "title": "Keanu Reeves volta a Cyberpunk em nova série da Netflix; veja o trailer",
-      "excerpt": "Johnny Silverhand volta aos palcos antes dos eventos do jogo",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T15:02:45Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/keanu-reeves-volta-a-cyberpunk-em-nova-serie-da-netflix-veja-o-trailer.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_lIcbKEonHAV9.png",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Keanu Reeves volta a Cyberpunk em nova série da Netflix; veja o trailer",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
