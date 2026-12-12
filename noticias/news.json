@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-12T12:55:57.885938Z",
+  "updatedAt": "2026-12-12T14:59:26.123199Z",
   "articles": [
     {
-      "id": "radar-402b02278cc31795",
-      "title": "Atlus avalia remakes de Persona 1 e 2, mas vê grande desafio",
-      "excerpt": "Kazuhisa Wada, produtor da franquia, afirmou que a Atlus discute internamente remakes de Persona 1 e 2.",
+      "id": "radar-9322a14ee29c1e08",
+      "title": "Diários de uma Apotecária estreia nos cinemas brasileiros em março de 2027",
+      "excerpt": "Diários de uma Apotecária ganhará seu primeiro filme, que chegará aos cinemas brasileiros em 25 de março de 2027.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-12T12:38:46Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T14:53:23Z",
       "displayDate": "12 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/atlus-avalia-remakes-de-persona-1-e-2-mas-ve-grande-desafio",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/atlus-avalia-remakes-de-persona-1-e-2-mas-ve-grande-desafio-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/diarios-de-uma-apotecaria-estreia-nos-cinemas-brasileiros-em-marco-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diarios-de-uma-apotecaria-estreia-nos-cinemas-brasileiros-em-marco-de-2027-featured.png",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Atlus avalia remakes de Persona 1 e 2, mas vê grande desafio",
+      "originalTitle": "Diários de uma Apotecária estreia nos cinemas brasileiros em março de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,25 +29,339 @@
       }
     },
     {
-      "id": "radar-c734fb8f392fce56",
-      "title": "Hulu abandona piloto inspirado em O Pentelho com Jake Johnson",
-      "excerpt": "O piloto inspirado em O Pentelho não vai virar série: Hulu decidiu não levar o projeto adiante.",
+      "id": "radar-d7e1d1c98df6f1a0",
+      "title": "Digimon Data Squad ganha arte inédita pelos 20 anos do anime",
+      "excerpt": "A Toei Animation divulgou uma arte inédita de Digimon Data Squad para celebrar os 20 anos do anime, que estreou na televisão japonesa em abril de 2006.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T12:26:26Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T14:37:01Z",
       "displayDate": "12 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/hulu-abandona-piloto-inspirado-em-o-pentelho-com-jake-johnson",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hulu-abandona-piloto-inspirado-em-o-pentelho-com-jake-johnson-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/digimon-data-squad-ganha-arte-inedita-pelos-20-anos-do-anime",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/digimon-data-squad-ganha-arte-inedita-pelos-20-anos-do-anime-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Hulu abandona piloto inspirado em O Pentelho com Jake Johnson",
+      "originalTitle": "Digimon Data Squad ganha arte inédita pelos 20 anos do anime",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-81a0878230a16cb3",
+      "title": "Por que Rachel aparece tão pouco na 3ª temporada de Percy Jackson?",
+      "excerpt": "Rachel Elizabeth Dare mal aparece na terceira temporada de Percy Jackson.",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T14:30:04Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-rachel-aparece-tao-pouco-na-3a-temporada-de-percy-jackson.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_0KM1ugx3noky.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Por que Rachel aparece tão pouco na 3ª temporada de Percy Jackson?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2c8cf3cd24d6b57c",
+      "title": "Netflix adiciona novas temporadas de Blue Exorcist em dezembro e janeiro",
+      "excerpt": "A Netflix programou a chegada de novas temporadas de Blue Exorcist ao catálogo da América Latina e dos Estados Unidos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T14:24:38Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/netflix-adiciona-novas-temporadas-de-blue-exorcist-em-dezembro-e-janeiro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-adiciona-novas-temporadas-de-blue-exorcist-em-dezembro-e-janeiro-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Netflix adiciona novas temporadas de Blue Exorcist em dezembro e janeiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-21b901d32bbe8c0e",
+      "title": "Harry Potter: Estreia da série da HBO terá quase duração de um filme; veja",
+      "excerpt": "Nova adaptação da saga terá mais de duas horas de conteúdo em seu dia de estreia A estreia de Harry Potter está cada vez mais próxima, e os fãs já podem se preparar para passar algumas horas no mundo bruxo no dia de Natal.",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T14:04:39Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/harry-potter-estreia-da-serie-da-hbo-tera-quase-duracao-de-um-filme-veja.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/11/legiao_hQyUNTItg7lB.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Harry Potter: Estreia da série da HBO terá quase duração de um filme; veja",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a8aa202b80f2e761",
+      "title": "Vingadores: Doutor Destino pode finalmente apresentar equipe secreta",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T14:00:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "UOL",
+      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/vingadores-doutor-destino-pode-finalmente-apresentar-equipe-secreta",
+      "image": "https://feira.tangerina.news/wp-content/uploads/2026/12/Iman-Vellani-as-marvels.jpg",
+      "alt": "Imagem publicada por UOL",
+      "imageCredit": "Imagem: UOL",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino pode finalmente apresentar equipe secreta",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ed85963ac134f470",
+      "title": "5 Animes com Vilões Mais Complexos que Fullmetal Alchemist: Brotherhood",
+      "excerpt": "Algumas histórias tornam difícil separar heróis de vilões, e cinco animes exploram essa ambiguidade com mais profundidade do que Fullmetal Alchemist: Brotherhood.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T13:58:01Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/5-animes-com-viloes-mais-complexos-que-fullmetal-alchemist-brotherhood",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/5-animes-com-viloes-mais-complexos-que-fullmetal-alchemist-brotherhood-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "5 Animes com Vilões Mais Complexos que Fullmetal Alchemist: Brotherhood",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-52849757553c6156",
+      "title": "Papai Noel da Marvel ganha versão de gigante ligado a Thor",
+      "excerpt": "O Papai Noel da Marvel vai surgir como uma figura colossal ligada à magia do inverno em Thor #804, edição prevista para 16 de dezembro.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T13:54:42Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/quadrinhos/papai-noel-da-marvel-ganha-versao-de-gigante-ligado-a-thor",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/papai-noel-da-marvel-ganha-versao-de-gigante-ligado-a-thor-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Papai Noel da Marvel ganha versão de gigante ligado a Thor",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1c4d939e487ce834",
+      "title": "Análise: Vingadores Ultmato Encore ( 2019/2026)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Sou Mais Pop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T13:54:19Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Sou Mais Pop",
+      "sourceUrl": "https://soumaispop.com.br/2026/12/12/analise-vingadores-ultmato-encore-2019-2026",
+      "image": "https://soumaispop.com.br/wp-content/uploads/2026/12/Thumbnail-Ultimato-Encore-final.webp",
+      "alt": "Imagem publicada por Sou Mais Pop",
+      "imageCredit": "Imagem: Sou Mais Pop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Análise: Vingadores Ultmato Encore ( 2019/2026)",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d64a68b570c40a7b",
+      "title": "Dungeons of Dusk chega ao acesso antecipado da Steam em fevereiro de 2027",
+      "excerpt": "Dungeons of Dusk será lançado em acesso antecipado na Steam em fevereiro de 2027.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-12T13:23:06Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/dungeons-of-dusk-chega-ao-acesso-antecipado-da-steam-em-fevereiro-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dungeons-of-dusk-chega-ao-acesso-antecipado-da-steam-em-fevereiro-de-2027-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Dungeons of Dusk chega ao acesso antecipado da Steam em fevereiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2c6d3a19542f5a22",
+      "title": "Seu Amigão da Vizinhança Homem-Aranha traz Venom e Gwen Stacy na 2ª temporada",
+      "excerpt": "A 2ª temporada de Seu Amigão da Vizinhança Homem-Aranha estreia no Disney+ em 13 de janeiro de 2027 e colocará Venom e Gwen Stacy entre as novidades da animação.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T13:08:55Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/seu-amigao-da-vizinhanca-homem-aranha-traz-venom-e-gwen-stacy-na-2a-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/seu-amigao-da-vizinhanca-homem-aranha-traz-venom-e-gwen-stacy-na-2a-temporada-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Seu Amigão da Vizinhança Homem-Aranha traz Venom e Gwen Stacy na 2ª temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bc248f1c2a50d67e",
+      "title": "Duna 3 ou Vingadores? Veja quando começam as sessões no Brasil",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Band. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T13:00:00Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Band",
+      "sourceUrl": "https://www.band.com.br/entretenimento/filmes-e-series/duna-3-ou-vingadores-veja-quando-comecam-as-sessoes-no-brasil",
+      "image": "https://img.band.com.br/image/2026/12/Vingadores-e-duna-3-202611-1.webp",
+      "alt": "Imagem publicada por Band",
+      "imageCredit": "Imagem: Band",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna 3 ou Vingadores? Veja quando começam as sessões no Brasil",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-47957dd33e35b6b0",
+      "title": "As 10 Melhores Franquias de Anime de Todos os Tempos",
+      "excerpt": "As franquias de anime mais marcantes vão além de uma série de sucesso: elas criam mundos, personagens e histórias que continuam despertando interesse por gerações.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-12T12:57:57Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-10-melhores-franquias-de-anime-de-todos-os-tempos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-melhores-franquias-de-anime-de-todos-os-tempos-11.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 10 Melhores Franquias de Anime de Todos os Tempos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-58a8fbf80fba1507",
+      "title": "Trailer - Homem-Aranha: Além do Aranhaverso / Spider-Man: Beyond the Spider-Verse (2027)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em filmSPOT. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-12T12:52:16Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "filmSPOT",
+      "sourceUrl": "https://filmspot.pt/trailer/spider-man-beyond-the-spider-verse-911916",
+      "image": "https://filmspot.com.pt/images/filmes/posters/big/911916.jpg",
+      "alt": "Imagem publicada por filmSPOT",
+      "imageCredit": "Imagem: filmSPOT",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailer - Homem-Aranha: Além do Aranhaverso / Spider-Man: Beyond the Spider-Verse (2027)",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -81,58 +395,6 @@
       }
     },
     {
-      "id": "radar-1a645bd78b28f6e4",
-      "title": "Harry Potter: Magic Awakened será encerrado em março de 2027",
-      "excerpt": "A NetEase confirmou que Harry Potter: Magic Awakened deixará de funcionar em 3 de março de 2027, quando o jogo será retirado do ar por causa do encerramento de seu contrato de licenciamento.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-12T12:09:57Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/harry-potter-magic-awakened-sera-encerrado-em-marco-de-2027-2",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/harry-potter-magic-awakened-sera-encerrado-em-marco-de-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Harry Potter: Magic Awakened será encerrado em março de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-db21c1c280fe4bc1",
-      "title": "Dave Franco e Alison Brie entram em novo terror de Christopher Landon",
-      "excerpt": "Dave Franco e Alison Brie foram escalados para o novo terror de Christopher Landon, que também reunirá Jessica Rothe e Stephanie Hsu.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T12:00:04Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/dave-franco-e-alison-brie-entram-em-novo-terror-de-christopher-landon",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dave-franco-e-alison-brie-entram-em-novo-terror-de-christopher-landon-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dave Franco e Alison Brie entram em novo terror de Christopher Landon",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-7bc8f50ef1f3dee1",
       "title": "Netflix anuncia Eddie and the Beanstalk para 2027",
       "excerpt": "Rich Moore, diretor de Zootopia: Essa Cidade é o Bicho e Detona Ralph, comandará Eddie and the Beanstalk, novo filme de animação da Netflix previsto para 2027.",
@@ -152,58 +414,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Netflix anuncia Eddie and the Beanstalk para 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5e1567eaef9b4a24",
-      "title": "Os 5 Uchiha Mais Poderosos de Naruto do Menos ao Mais Forte",
-      "excerpt": "Entre os Uchiha mais poderosos de Naruto, Shisui se destaca pelo genjutsu quase impossível de perceber, enquanto Madara chega ao topo graças a uma combinação de força, habilidades oculares e controle das Bestas com Cauda.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T11:57:55Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-5-uchiha-mais-poderosos-de-naruto-do-menos-ao-mais-forte",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-uchiha-mais-poderosos-de-naruto-do-menos-ao-mais-forte-3.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 5 Uchiha Mais Poderosos de Naruto do Menos ao Mais Forte",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e4cc082059e13cab",
-      "title": "Witch on the Holy Night ganha trailer dublado e estreia no Brasil em janeiro",
-      "excerpt": "Crunchyroll e Sony Pictures Entertainment divulgaram o trailer dublado de Witch on the Holy Night – O Filme, que chega aos cinemas brasileiros em 28 de janeiro de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T11:55:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/witch-on-the-holy-night-ganha-trailer-dublado-e-estreia-no-brasil-em-janeiro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/witch-on-the-holy-night-ganha-trailer-dublado-e-estreia-no-brasil-em-janeiro-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Witch on the Holy Night ganha trailer dublado e estreia no Brasil em janeiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -237,58 +447,6 @@
       }
     },
     {
-      "id": "radar-fb81857ddac67e61",
-      "title": "Game of Thrones: Legends recebe evento de House of the Dragon em 24 de dezembro",
-      "excerpt": "Game of Thrones: Legends terá um evento de House of the Dragon entre 24 e 28 de dezembro de 2026, com personagens da série disponíveis como campeões lendários.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T11:31:18Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/game-of-thrones-legends-recebe-evento-de-house-of-the-dragon-em-24-de-dezembro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/game-of-thrones-legends-recebe-evento-de-house-of-the-dragon-em-24-de-dezembro-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Game of Thrones: Legends recebe evento de House of the Dragon em 24 de dezembro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fb37253cdf717f08",
-      "title": "Jesse Eisenberg diz que recebeu ameaças de morte na época de Batman vs. Superman: “Não gosto dessa gente”",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T11:15:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/jesse-eisenberg-diz-que-recebeu-ameacas-de-morte-epoca-de-batman-vs-superman",
-      "image": "https://cdn.ome.lt/4hmBHPiZJPAauqpzIqPK-WgI0to=/1200x630/smart/filters:format(webp)/extras/conteudos/Jesse-Eisenberg-BATMAN-V-SUPERMA.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Jesse Eisenberg diz que recebeu ameaças de morte na época de Batman vs. Superman: “Não gosto dessa gente”",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-f32149fe1ca47a38",
       "title": "Ex-Superman diz ter rejeitado proposta para namorar Teri Hatcher, sua Lois Lane, mesmo ela sendo casada",
       "excerpt": "",
@@ -308,136 +466,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Ex-Superman diz ter rejeitado proposta para namorar Teri Hatcher, sua Lois Lane, mesmo ela sendo casada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-75a10b1ac5908898",
-      "title": "The Cat and the Dragon estreia nova temporada em 9 de janeiro",
-      "excerpt": "A segunda temporada de The Cat and the Dragon chega em 9 de janeiro de 2027, com exibição simultânea no Brasil pela Crunchyroll.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T11:08:29Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/the-cat-and-the-dragon-estreia-nova-temporada-em-9-de-janeiro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-cat-and-the-dragon-estreia-nova-temporada-em-9-de-janeiro-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Cat and the Dragon estreia nova temporada em 9 de janeiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7f7a1372f86fb7eb",
-      "title": "Primeiro anime feito quase inteiramente com inteligência artificial está prestes a trazer de volta uma série controversa dos anos 90",
-      "excerpt": "A inteligência artificial está gerando debates em todos os setores, e o mundo dos animes não é exceção",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T11:00:28Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/anime/158373/primeiro-anime-feito-quase-inteiramente-com-inteligencia-artificial-esta-prestes-a-trazer-de-volta-u",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/blob_tn2q.png",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Primeiro anime feito quase inteiramente com inteligência artificial está prestes a trazer de volta uma série controversa dos anos 90",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-23d8360d5db7a55d",
-      "title": "Arco do Distrito do Entretenimento segue como destaque de Demon Slayer após cinco anos",
-      "excerpt": "O Distrito do Entretenimento estreou no anime em 5 de dezembro de 2021 e, cinco anos depois, continua entre os arcos mais marcantes de Demon Slayer.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-12T10:47:44Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/arco-do-distrito-do-entretenimento-segue-como-destaque-de-demon-slayer-apos-cinco-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/arco-do-distrito-do-entretenimento-segue-como-destaque-de-demon-slayer-apos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Arco do Distrito do Entretenimento segue como destaque de Demon Slayer após cinco anos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d1d517078ed3914f",
-      "title": "Bob Iger sugeriu romance para Viúva Negra em Os Vingadores",
-      "excerpt": "Em março de 2011, Bob Iger pediu mudanças no roteiro de Os Vingadores e defendeu mais espaço para as personagens femininas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T10:35:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/bob-iger-sugeriu-romance-para-viuva-negra-em-os-vingadores",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/bob-iger-sugeriu-romance-para-viuva-negra-em-os-vingadores-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Bob Iger sugeriu romance para Viúva Negra em Os Vingadores",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c9464ead1deeb649",
-      "title": "‘Percy Jackson’: Walker Scobell comenta mortes chocantes, futuro de Percabeth e retorno de Nico no final da 3ª temporada",
-      "excerpt": "ATENÇÃO: O TEXTO A SEGUIR CONTÉM SPOILERS DO FINAL DA 3ª TEMPORADA!",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T10:16:47Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/percy-jackson-walker-scobell-comenta-mortes-chocantes-futuro-de-percabeth-e-retorno-de-nico-no-final-da-3a-temporada-779262",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/11/percy-jackson-3.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Percy Jackson’: Walker Scobell comenta mortes chocantes, futuro de Percabeth e retorno de Nico no final da 3ª temporada",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -465,86 +493,6 @@
       "translated": false,
       "originalTitle": "Robert Downey Jr. revela que ‘Vingadores: Doutor Destibo’ foi um desafio “desorientador” e admite desejo de trazer Gwyneth Paltrow de volta",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-78535f78d5176593",
-      "title": "Os Vingadores, Batman e mais são selecionados para preservação histórica pelo Congresso dos EUA",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T10:00:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/os-vingadores-batman-e-mais-selecionados-preservacao-historica-congresso-dos-eua",
-      "image": "https://cdn.ome.lt/BZYDQPR5OisS4IngdECYj4EjYgU=/1200x630/smart/filters:format(webp)/extras/conteudos/sem_nome62.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os Vingadores, Batman e mais são selecionados para preservação histórica pelo Congresso dos EUA",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5125b9ac86731af2",
-      "title": "Vingadores: Doutor Destino é novo capítulo e Guerras Secretas é um \"novo mundo\" para o MCU, dizem diretores",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T10:00:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-novo-capitulo-guerras-secretas-novo-mundo-mcu",
-      "image": "https://cdn.ome.lt/F9aZ98XsMXp-NCvD5GCfB2ShNK8=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-11_180607.png",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino é novo capítulo e Guerras Secretas é um \"novo mundo\" para o MCU, dizem diretores",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-870d6b0c83fccbfb",
-      "title": "Análise: Vingadores: Guerra Infinita ( 2018)",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Sou Mais Pop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T07:03:18Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Sou Mais Pop",
-      "sourceUrl": "https://soumaispop.com.br/2026/12/12/analise-vingadores-guerra-infinita-2018",
-      "image": "https://soumaispop.com.br/wp-content/uploads/2026/12/Muse_20261212_021527.webp",
-      "alt": "Imagem publicada por Sou Mais Pop",
-      "imageCredit": "Imagem: Sou Mais Pop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise: Vingadores: Guerra Infinita ( 2018)",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -596,58 +544,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Nijuuseiki Denki Mokuroku ganha visual de evento especial ilustrado pela Kyoto Animation",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2aa3d0af83f36c01",
-      "title": "Supergirl, Digger e mais: 10 filmes que decepcionaram em 2026",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TechTudo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T03:01:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "TechTudo",
-      "sourceUrl": "https://www.techtudo.com.br/google/amp/listas/2026/12/supergirl-digger-e-mais-10-filmes-que-decepcionaram-em-2026-streaming.ghtml",
-      "image": "https://s2-techtudo.glbimg.com/295Vk9iD4y-fa0g4IXZIwRuaeEc=/1432x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/l/o/1AtliFSt6pXCesV40eWQ/captura-de-tela-2026-06-14-170429.png",
-      "alt": "Imagem publicada por TechTudo",
-      "imageCredit": "Imagem: TechTudo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Supergirl, Digger e mais: 10 filmes que decepcionaram em 2026",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2e415c9dbe08cf74",
-      "title": "James Gray diz que seria demitido em dois dias fazendo Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T01:59:05Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/james-gray-diz-que-seria-demitido-em-dois-dias-fazendo-batman",
-      "image": "https://www.maquinanerd.com.br/media/971c0abf-b014-49e9-9e2c-6bd1b264cebd/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "James Gray diz que seria demitido em dois dias fazendo Batman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -811,32 +707,6 @@
       }
     },
     {
-      "id": "radar-f2d5454faf15b18d",
-      "title": "Batman: Knightfall – Parte 1 é maior sucesso do HBO Max",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T23:10:05Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "culpadolag.com.br",
-      "sourceUrl": "https://culpadolag.com.br/batman-knightfall-parte-1-e-maior-sucesso-do-hbo-max",
-      "image": "https://culpadolag.com.br/storage/posts/f3f65883-237f-4dfa-9515-c7d90d208ff3.webp",
-      "alt": "Imagem publicada por culpadolag.com.br",
-      "imageCredit": "Imagem: culpadolag.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Batman: Knightfall – Parte 1 é maior sucesso do HBO Max",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-0e9d81ad890d4875",
       "title": "Com mudança na voz do Batman, Injustice 3 ganha trailer dublado; Confira",
       "excerpt": "",
@@ -889,25 +759,25 @@
       }
     },
     {
-      "id": "radar-627b03431bcad363",
-      "title": "As vastas e sombrias terras de The Witcher 4",
+      "id": "radar-f5ae83e691fdefa2",
+      "title": "Man of Tomorrow: Frank Grillo confirma reshoots",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T21:26:20Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-11T21:30:10Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "Xbox Wire Brasil",
-      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/as-vastas-e-sombrias-terras-de-the-witcher-4",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/ss_12d1070d34bbbbe10c964935db09f0a0066e0bfe.1920x1080-0989e640b7c7897e8f42.jpg",
-      "alt": "Imagem publicada por Xbox Wire Brasil",
-      "imageCredit": "Imagem: Xbox Wire Brasil",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/man-of-tomorrow-frank-grillo-confirma-reshoots",
+      "image": "https://culpadolag.com.br/storage/posts/afdeb7ca-aa93-455a-b664-6f0be899b2ca.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "As vastas e sombrias terras de The Witcher 4",
+      "originalTitle": "Man of Tomorrow: Frank Grillo confirma reshoots",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -941,25 +811,25 @@
       }
     },
     {
-      "id": "radar-d425ced74de6fa20",
-      "title": "Injustice 3 | Super Choque e lançamento em abril",
+      "id": "radar-0a8502e4b5252066",
+      "title": "Cinemark personaliza experiência digital para venda de ingressos de 'Vingadores: Doutor Destino'",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Cromossomo Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T21:13:07Z",
+      "publishedAt": "2026-12-11T20:11:32Z",
       "displayDate": "11 dez. 2026",
-      "sourceName": "Cromossomo Nerd",
-      "sourceUrl": "https://cromossomonerd.com.br/games/injustice-3-super-choque-data-lancamento",
-      "image": "https://cromossomonerd.com.br/wp-content/uploads/2026/12/injustice-super-choque-fullhd.jpg",
-      "alt": "Imagem publicada por Cromossomo Nerd",
-      "imageCredit": "Imagem: Cromossomo Nerd",
+      "sourceName": "bra1.com.br",
+      "sourceUrl": "https://www.bra1.com.br/geral/id-743665/cinemark_personaliza_experiencia_digital_para_venda_de_ingressos_de_e_39vingadores__doutor_destinoe_39",
+      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/743665.webp",
+      "alt": "Imagem publicada por bra1.com.br",
+      "imageCredit": "Imagem: bra1.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Injustice 3 | Super Choque e lançamento em abril",
+      "originalTitle": "Cinemark personaliza experiência digital para venda de ingressos de 'Vingadores: Doutor Destino'",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -993,6 +863,32 @@
       }
     },
     {
+      "id": "radar-0633539570104cb8",
+      "title": "Próxima semana em XBOX: novos jogos de 14 a 18 de dezembro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-11T18:40:19Z",
+      "displayDate": "11 dez. 2026",
+      "sourceName": "Xbox Wire Brasil",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/proxima-semana-em-xbox-novos-jogos-de-14-a-18-de-dezembro",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/nwox-hero_1-1e0bd90c7c269e9fb4a5.jpg",
+      "alt": "Imagem publicada por Xbox Wire Brasil",
+      "imageCredit": "Imagem: Xbox Wire Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Próxima semana em XBOX: novos jogos de 14 a 18 de dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-2a0c3002e81fe327",
       "title": "O RETORNO do Snyderverse? Henry Cavill não descarta voltar como o Superman",
       "excerpt": "",
@@ -1012,32 +908,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "O RETORNO do Snyderverse? Henry Cavill não descarta voltar como o Superman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-03e8a82356cbf301",
-      "title": "‘Harry Potter’: J.K. Rowling não vai participar da estreia global da série em Londres",
-      "excerpt": "De acordo com o Variety, a autora J.K.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T17:58:00Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/harry-potter-j-k-rowling-nao-vai-participar-da-estreia-global-da-serie-em-londres-779225",
-      "image": "https://cinepop.com.br/wp-content/uploads/2023/04/harry-potter-j.k.-rowling-1.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Harry Potter’: J.K. Rowling não vai participar da estreia global da série em Londres",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1066,6 +936,34 @@
       "originalTitle": "Morre Frank Miller, lendário quadrinista de \"Batman: O Cavaleiro das Trevas\" e \"Sin City\", aos 69 anos",
       "tags": [
         "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a5efac16f6a0a9a7",
+      "title": "Black Night Parade tem anime anunciado para 2027",
+      "excerpt": "O primeiro trailer e detalhes foram divulgados.",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-11T16:43:04Z",
+      "displayDate": "11 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/black-night-parade-anime-anuncio-2027",
+      "image": "https://a.storyblok.com/f/178900/1460x821/47e65de624/black-night-parade.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Black Night Parade tem anime anunciado para 2027",
+      "tags": [
+        "escalacao"
       ],
       "editorialReview": {
         "status": "native",
@@ -1179,6 +1077,32 @@
       }
     },
     {
+      "id": "radar-43e7b6ab9bee03c1",
+      "title": "Vingadores: Doutor Destino terá surpresas nos créditos",
+      "excerpt": "Vingadores: Doutor Destino deve reservar surpresas nos créditos finais, incluindo novidades que vão além de uma cena pós-créditos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-11T15:54:33Z",
+      "displayDate": "11 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-tera-surpresas-nos-creditos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-tera-surpresas-nos-creditos-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino terá surpresas nos créditos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-a6a2ade454df61b0",
       "title": "Xolo Maridueña admite: futuro do Besouro Azul não tem garantia",
       "excerpt": "",
@@ -1198,6 +1122,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Xolo Maridueña admite: futuro do Besouro Azul não tem garantia",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-adf494929dd596ed",
+      "title": "The Simpsons: Hit & Run está de volta na metade de 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-11T15:03:09Z",
+      "displayDate": "11 dez. 2026",
+      "sourceName": "Xbox Wire Brasil",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/the-simpsons-hit-run-esta-de-volta-na-metade-de-2027",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/Simpsons_HitRun_Logo_RGB-aee2256a1ca0921daaca-1997ad7bc2634145a378.jpg",
+      "alt": "Imagem publicada por Xbox Wire Brasil",
+      "imageCredit": "Imagem: Xbox Wire Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The Simpsons: Hit & Run está de volta na metade de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1225,166 +1175,6 @@
       "translated": false,
       "originalTitle": "Keanu Reeves volta a Cyberpunk em nova série da Netflix; veja o trailer",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-229a853a86a008b4",
-      "title": "O que é 'Dunesday'? Entenda o meme que une 'Vingadores: Doutor Destino' e 'Duna 3' nos cinemas",
-      "excerpt": "",
-      "body": [
-        "Confira o meme completo na publicação original de ND Mais."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-11T14:37:16Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "ND Mais",
-      "sourceUrl": "https://ndmais.com.br/cinema/o-que-e-dunesday-entenda-o-meme-que-une-vingadores-doutor-destino-e-duna-3-nos-cinemas",
-      "image": "https://static.ndmais.com.br/2026/12/capa-unica-216-1200x675.jpg",
-      "alt": "Imagem publicada por ND Mais",
-      "imageCredit": "Imagem: ND Mais",
-      "syndicated": true,
-      "meme": true,
-      "translated": false,
-      "originalTitle": "O que é 'Dunesday'? Entenda o meme que une 'Vingadores: Doutor Destino' e 'Duna 3' nos cinemas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4c7681709b876252",
-      "title": "O novo trailer da história de God of War Laufey mostra a magia letal da Faye",
-      "excerpt": "O trailer da história de God of War Laufey estreou no The Game Awards, revelando detalhes inéditos sobre a aventura da Faye pelo pós-vida dos deuses.",
-      "body": [
-        "Confira a cobertura completa em PlayStation Blog Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T14:14:56Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "PlayStation Blog Brasil",
-      "sourceUrl": "https://blog.br.playstation.com/2026/12/11/o-novo-trailer-da-historia-de-god-of-war-laufey-mostra-a-magia-letal-da-faye",
-      "image": "https://i.ytimg.com/vi/wtjGNj3tBtg/hqdefault.jpg",
-      "alt": "Imagem publicada por PlayStation Blog Brasil",
-      "imageCredit": "Imagem: PlayStation Blog Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O novo trailer da história de God of War Laufey mostra a magia letal da Faye",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-adf494929dd596ed",
-      "title": "The Simpsons: Hit & Run está de volta na metade de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-11T14:00:41Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Xbox Wire Brasil",
-      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/11/the-simpsons-hit-run-esta-de-volta-na-metade-de-2027",
-      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/Simpsons_HitRun_Logo_RGB-aee2256a1ca0921daaca-1997ad7bc2634145a378.jpg",
-      "alt": "Imagem publicada por Xbox Wire Brasil",
-      "imageCredit": "Imagem: Xbox Wire Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Simpsons: Hit & Run está de volta na metade de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a5efac16f6a0a9a7",
-      "title": "Black Night Parade tem anime anunciado para 2027",
-      "excerpt": "O primeiro trailer e detalhes foram divulgados.",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-11T13:36:57Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/11/black-night-parade-anime-anuncio-2027",
-      "image": "https://a.storyblok.com/f/178900/1460x821/47e65de624/black-night-parade.jpg",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Black Night Parade tem anime anunciado para 2027",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-3367c34ffdb21e38",
-      "title": "Batman: Parte II | Michael Giacchino revela primeiras impressões sobre o filme da DC",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T13:25:30Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/batman-parte-ii-michael-giacchino-revela-primeiras-impressoes-sobre-o-filme-da-dc",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/11/20261117-robert-pattinson-e-batman-3.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Batman: Parte II | Michael Giacchino revela primeiras impressões sobre o filme da DC",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c713c9ce629c767c",
-      "title": "Vingadores: Doutor Destino | Data de estreia, elenco confirmado e tudo o que já sabemos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Canaltech. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-11T13:00:00Z",
-      "displayDate": "11 dez. 2026",
-      "sourceName": "Canaltech",
-      "sourceUrl": "https://canaltech.com.br/entretenimento/vingadores-doutor-destino-data-de-estreia-elenco-confirmado-e-tudo-o-que-ja-sabemos",
-      "image": "https://tl.ctcdn.com.br/WJBa9IfvpD4YkV81jpHYSgo9OeA=/1200x675/smart/filters:format(webp):quality(85)/7f8b7d87-47d9-4bab-9eee-e1e3e34a2581.jpg",
-      "alt": "Imagem publicada por Canaltech",
-      "imageCredit": "Imagem: Canaltech",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Data de estreia, elenco confirmado e tudo o que já sabemos",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
