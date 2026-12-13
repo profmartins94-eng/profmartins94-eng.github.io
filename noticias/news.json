@@ -1,27 +1,575 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13T15:48:29.236514Z",
+  "updatedAt": "2026-12-13T17:52:51.241770Z",
   "articles": [
     {
-      "id": "radar-ed5947923a30b986",
-      "title": "Sonic Heroes ganha versão para PC com melhorias feitas por fãs",
-      "excerpt": "Uma versão de fã leva Sonic Heroes para PC moderno com suporte a tela widescreen, resolução aprimorada e taxas de até 240 quadros por segundo.",
+      "id": "radar-9544816851d51f0b",
+      "title": "Denis Villeneuve explica escolha de Robert Pattinson para James Bond",
+      "excerpt": "Denis Villeneuve contou o que o convenceu a escolher Robert Pattinson como o novo James Bond: a ousadia do ator.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-13T15:29:02Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T17:46:59Z",
       "displayDate": "13 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/sonic-heroes-ganha-versao-para-pc-com-melhorias-feitas-por-fas",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sonic-heroes-ganha-versao-para-pc-com-melhorias-feitas-por-fas-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/denis-villeneuve-explica-escolha-de-robert-pattinson-para-james-bond",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/denis-villeneuve-explica-escolha-de-robert-pattinson-para-james-bond-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Sonic Heroes ganha versão para PC com melhorias feitas por fãs",
+      "originalTitle": "Denis Villeneuve explica escolha de Robert Pattinson para James Bond",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-945606609831dfbe",
+      "title": "Irmãos Russo explicam por que Doutor Destino é mais imprevisível que Thanos",
+      "excerpt": "Para os diretores, as motivações pessoais de Victor mudam o jogo",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T17:43:21Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/irmaos-russo-explicam-por-que-doutor-destino-e-mais-imprevisivel-que-thanos.html",
+      "image": "https://kanto.legiaodosherois.com.br/w760-h398-gnw-cfill-q95/wp-content/uploads/2018/06/legiao_VK7qZrxtG4321_U6bveMjyIpEkW8fomH0ngcNlSR9s.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Irmãos Russo explicam por que Doutor Destino é mais imprevisível que Thanos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5a4323d059b518b6",
+      "title": "Deen Castronovo morreu aos 62 anos após deixar o Journey",
+      "excerpt": "Deen Castronovo, baterista e vocalista do Journey, morreu aos 62 anos no sábado, 12 de dezembro, após uma emergência médica em Scottsdale, no Arizona.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T17:39:26Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/musica/deen-castronovo-morreu-aos-62-anos-apos-deixar-o-journey",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/deen-castronovo-morreu-aos-62-anos-apos-deixar-o-journey-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Deen Castronovo morreu aos 62 anos após deixar o Journey",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-43b3db0679115692",
+      "title": "Por que Duna 3 não se chama Messias de Duna?",
+      "excerpt": "Villeneuve explica por que preferiu não usar o título do livro",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T17:37:29Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-duna-3-nao-se-chama-messias-de-duna.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_3U5NpAMTRVIw.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Por que Duna 3 não se chama Messias de Duna?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6192e3df9a5c0e8a",
+      "title": "Duna: Parte 3 tem cenas pós-créditos?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T17:28:14Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/duna-parte-3-tem-cenas-pos-creditos.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_eFTrlZsIN3gX-scaled.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna: Parte 3 tem cenas pós-créditos?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1bb476e8d8a76ca9",
+      "title": "James Marsden revela o que conseguia enxergar pelo viseira do Criclopies em Vingadores: Doomsday",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em www.bra1.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T17:26:58Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "www.bra1.com.br",
+      "sourceUrl": "https://www.bra1.com.br/geral/id-744874/james_marsden_revela_o_que_conseguia_enxergar_pelo_viseira_do_criclopies_em_vingadores__doomsday",
+      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/744874.webp",
+      "alt": "Imagem publicada por www.bra1.com.br",
+      "imageCredit": "Imagem: www.bra1.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "James Marsden revela o que conseguia enxergar pelo viseira do Criclopies em Vingadores: Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0cfdd47cac9e340c",
+      "title": "3 Animes Shonen Imperdíveis do Inverno de 2027",
+      "excerpt": "Três animes shonen vão chamar atenção no início de 2027: MASHLE: MAGIC AND MUSCLES e Sakamoto Days retornam com novas temporadas, enquanto The One Piece apresenta uma nova versão da história de Luffy.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T17:12:02Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/3-animes-shonen-imperdiveis-do-inverno-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3-animes-shonen-imperdiveis-do-inverno-de-2027-3.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "3 Animes Shonen Imperdíveis do Inverno de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6f0b5e9ea18abc76",
+      "title": "The Simpsons: Hit & Run terá novidades em 19 de abril de 2027",
+      "excerpt": "A Activision reservou 19 de abril de 2027 para divulgar novidades de The Simpsons: Hit & Run.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T17:09:07Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/the-simpsons-hit-run-tera-novidades-em-19-de-abril-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-simpsons-hit-run-tera-novidades-em-19-de-abril-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The Simpsons: Hit & Run terá novidades em 19 de abril de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4adbf313ca9585d0",
+      "title": "Filme cristão com Jim Caviezel lidera bilheteria dos EUA antes de Vingadores",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T17:07:00Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "UOL",
+      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/filme-cristao-com-jim-caviezel-lidera-bilheteria-dos-eua-antes-de-vingadores",
+      "image": "https://feira.tangerina.news/wp-content/uploads/2026/12/jim-caviezel-herodes-filme-nascimento-de-cristo-zero-dc-angel-studios.jpg",
+      "alt": "Imagem publicada por UOL",
+      "imageCredit": "Imagem: UOL",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Filme cristão com Jim Caviezel lidera bilheteria dos EUA antes de Vingadores",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-45977f9bcf6b975e",
+      "title": "As 10 melhores HQs da Marvel de 2026",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T17:01:03Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/as-10-melhores-hqs-da-marvel-de-2026.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_W3MxqkpbRmZc.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 10 melhores HQs da Marvel de 2026",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7925bfa2b7fcb3d2",
+      "title": "Madoka Magica ganha trailer com dublagem em inglês do novo filme",
+      "excerpt": "O novo filme de Madoka Magica ganhou um trailer com a dublagem em inglês, antes de chegar aos cinemas dos Estados Unidos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T16:54:23Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/madoka-magica-ganha-trailer-com-dublagem-em-ingles-do-novo-filme",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/madoka-magica-ganha-trailer-dublado-do-novo-filme-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Madoka Magica ganha trailer com dublagem em inglês do novo filme",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-be55d4c7c21ccad1",
+      "title": "Oda confirma que os Piratas de Bonney se separaram durante o timeskip",
+      "excerpt": "Eiichiro Oda revelou que os Piratas de Bonney se separaram durante o timeskip de One Piece.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T16:53:18Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/oda-confirma-que-os-piratas-de-bonney-se-separaram-durante-o-timeskip",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oda-confirma-que-os-piratas-de-bonney-se-separaram-durante-o-timeskip-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Oda confirma que os Piratas de Bonney se separaram durante o timeskip",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8dbb8d7a0b4c25b9",
+      "title": "Os 8 Melhores Jogos e Expansões da CD Projekt Red do Mais Forte ao Mais Fraco",
+      "excerpt": "Com The Witcher 4 previsto para 2028 e equipes em expansão para trabalhar em diferentes projetos, a CD Projekt Red se prepara para uma nova fase.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-13T16:52:32Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/os-8-melhores-jogos-e-expansoes-da-cd-projekt-red-do-mais-forte-ao-mais-fraco",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-melhores-jogos-e-expansoes-da-cd-projekt-red-do-mais-forte-ao-mais-fraco-3.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 8 Melhores Jogos e Expansões da CD Projekt Red do Mais Forte ao Mais Fraco",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8f730e5b7a3effe1",
+      "title": "O Melhor Assassino do Mundo terá 12 episódios na 2ª temporada",
+      "excerpt": "O Melhor Assassino do Mundo Reencarna em Outro Mundo como um Aristocrata volta em janeiro de 2027 com uma segunda temporada de 12 episódios.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T16:22:51Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/o-melhor-assassino-do-mundo-tera-12-episodios-na-2a-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-melhor-assassino-do-mundo-tera-12-episodios-na-2a-temporada-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "O Melhor Assassino do Mundo terá 12 episódios na 2ª temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1debef09bb34d407",
+      "title": "Quiz | Qual X-Men você chamaria pra sua primeira missão?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T16:15:07Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/quiz/quiz-qual-x-men-voce-chamaria-pra-sua-primeira-missao.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_DyobWRureOC7.webp.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quiz | Qual X-Men você chamaria pra sua primeira missão?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-60223ea400e8452d",
+      "title": "Série de Angela, irmã de Thor, estreia nos quadrinhos em fevereiro de 2027",
+      "excerpt": "A série de Angela chega aos quadrinhos da Marvel em fevereiro de 2027 e coloca a irmã de Thor no centro de uma nova aventura.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T16:14:20Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/quadrinhos/serie-de-angela-irma-de-thor-estreia-nos-quadrinhos-em-fevereiro-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-lanca-serie-de-angela-em-fevereiro-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Série de Angela, irmã de Thor, estreia nos quadrinhos em fevereiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c048a98ad5bb10d6",
+      "title": "Os 10 Animes Pré-2000 Mais Difíceis de Assistir",
+      "excerpt": "De animações truncadas a dramas que repetem os mesmos conflitos, estes animes pré-2000 mostram que o peso da nostalgia nem sempre basta para tornar uma obra agradável.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T16:12:03Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-10-animes-pre-2000-mais-dificeis-de-assistir",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-animes-pre-2000-mais-dificeis-de-assistir-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 10 Animes Pré-2000 Mais Difíceis de Assistir",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2b4f0c0ac80d3f79",
+      "title": "Desembargador descreve crueldade de “Waguinho Batman” em morte de homem por asfixia",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Diário de São Paulo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T16:01:01Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Diário de São Paulo",
+      "sourceUrl": "https://spdiario.com.br/noticias/jair-viana/desembargador-descreve-crueldade-de-waguinho-batman-em-morte-de-homem-por-asfixia.html",
+      "image": "https://spdiario.com.br/media/_versions/crueldade_de_batman_widelg.jpg",
+      "alt": "Imagem publicada por Diário de São Paulo",
+      "imageCredit": "Imagem: Diário de São Paulo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Desembargador descreve crueldade de “Waguinho Batman” em morte de homem por asfixia",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c1835310c652e2f5",
+      "title": "\"Vingadores: Doutor Destino\": As regras essenciais para entender o multiverso da Marvel",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Aventuras na História. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T16:00:11Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Aventuras na História",
+      "sourceUrl": "https://aventurasnahistoria.com.br/noticias/personagem/vingadores-doutor-destino-as-regras-essenciais-para-entender-o-multiverso-da-marvel.phtml",
+      "image": "https://aventurasnahistoria.com.br/wp-content/uploads/2026/12/doomsday.jpg",
+      "alt": "Imagem publicada por Aventuras na História",
+      "imageCredit": "Imagem: Aventuras na História",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "\"Vingadores: Doutor Destino\": As regras essenciais para entender o multiverso da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d6d2f525c934c55a",
+      "title": "Campeões de Bilheteria hoje: Eternos, da Marvel, reúne Gemma Chan, Richard Madden e Angelina Jolie",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T16:00:00Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Globo",
+      "sourceUrl": "https://redeglobo.globo.com/rpc/noticia/campeoes-de-bilheteria-hoje-eternos-marvel-gemma-chan-angelina-jolie.ghtml",
+      "image": "https://s2-redeglobo.glbimg.com/eM7pfXkv5anTOL358KqFGDIpSRU=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_b58693ed41d04a39826739159bf600a0/internal_photos/bs/2026/T/Y/1FvrGkRSO5tWwm6NCkvQ/campeoes-de-bilheteria-eternos.jpg",
+      "alt": "Imagem publicada por Globo",
+      "imageCredit": "Imagem: Globo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Campeões de Bilheteria hoje: Eternos, da Marvel, reúne Gemma Chan, Richard Madden e Angelina Jolie",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-788bcdf6c6b391b6",
+      "title": "Por que o novo chefe de Batman e Superman assusta a esquerda em Hollywood",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Gazeta do Povo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T16:00:00Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Gazeta do Povo",
+      "sourceUrl": "https://www.gazetadopovo.com.br/opiniao/artigos/por-que-o-novo-chefe-de-batman-e-superman-assusta-a-esquerda-em-hollywood",
+      "image": "https://media.gazetadopovo.com.br/2026/12/11123352/Gemini_Generated_Image_uf2r2buf2r2buf2r.jpeg",
+      "alt": "Imagem publicada por Gazeta do Povo",
+      "imageCredit": "Imagem: Gazeta do Povo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Por que o novo chefe de Batman e Superman assusta a esquerda em Hollywood",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ed37a53688847efc",
+      "title": "John Leguizamo temeu ser odiado por cena com cães em A Odisseia",
+      "excerpt": "John Leguizamo ficou preocupado com a reação do público à cena com cães em A Odisseia, na qual Eumeu, seu personagem, parece jogar filhotes de um penhasco.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T15:55:05Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/john-leguizamo-temeu-ser-odiado-por-cena-com-caes-em-a-odisseia",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/john-leguizamo-temeu-ser-odiado-por-cena-com-caes-em-a-odisseia-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "John Leguizamo temeu ser odiado por cena com cães em A Odisseia",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -57,32 +605,6 @@
       }
     },
     {
-      "id": "radar-7ce735e987a55f08",
-      "title": "Dean DeBlois se diz aberto ao remake de Como Treinar o Seu Dragão 3",
-      "excerpt": "Dean DeBlois está aberto a dirigir o remake de Como Treinar o Seu Dragão 3, mas a Universal Pictures ainda não iniciou conversas sobre a produção.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T15:25:29Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/dean-deblois-se-diz-aberto-ao-remake-de-como-treinar-o-seu-dragao-3",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dean-deblois-se-diz-aberto-ao-remake-de-como-treinar-o-seu-dragao-3-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dean DeBlois se diz aberto ao remake de Como Treinar o Seu Dragão 3",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-2c18eb75db2a4460",
       "title": "Supersemana: Duna e Vingadores chegam aos cinemas",
       "excerpt": "",
@@ -109,58 +631,6 @@
       }
     },
     {
-      "id": "radar-510e9fe231348dbb",
-      "title": "Back 4 Blood 2 troca cartas por mapas abertos e chega em 2027",
-      "excerpt": "Back 4 Blood 2 terá mapas abertos, chefes gigantes e confrontos com centenas de inimigos, mas deixará de lado o sistema de cartas do primeiro jogo.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-13T15:24:23Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/back-4-blood-2-troca-cartas-por-mapas-abertos-e-chega-em-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/back-4-blood-2-troca-cartas-por-mapas-abertos-e-chega-em-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Back 4 Blood 2 troca cartas por mapas abertos e chega em 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-284ea2f58aa476b9",
-      "title": "The World’s Finest Assassin ganha trailer da 2ª temporada, prevista para 2027",
-      "excerpt": "A Kadokawa divulgou um trailer da 2ª temporada de The World’s Finest Assassin, que estreia em janeiro de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-13T15:23:41Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/the-worlds-finest-assassin-ganha-trailer-da-2a-temporada-prevista-para-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-worlds-finest-assassin-ganha-trailer-da-2a-temporada-prevista-para-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The World’s Finest Assassin ganha trailer da 2ª temporada, prevista para 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-6b207e9f7c7b63e5",
       "title": "Os 10 Personagens Mais Cativantes do Universo Cinematográfico da Marvel em Todos os Tempos",
       "excerpt": "",
@@ -180,58 +650,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Os 10 Personagens Mais Cativantes do Universo Cinematográfico da Marvel em Todos os Tempos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0192346258ae3627",
-      "title": "Os 10 melhores filmes da Marvel, segundo a MHD",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Magazine.HD. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T15:15:46Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Magazine.HD",
-      "sourceUrl": "https://www.magazine-hd.com/apps/wp/top-10-mhd-melhores-filmes-marvel-capitao-america-homem-aranha-vingadores",
-      "image": "https://www.magazine-hd.com/apps/wp/wp-content/uploads/2026/12/winter-soldier.webp",
-      "alt": "Imagem publicada por Magazine.HD",
-      "imageCredit": "Imagem: Magazine.HD",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 10 melhores filmes da Marvel, segundo a MHD",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7d14ed56f8dddf0c",
-      "title": "Os 8 Heróis dos X-Men que Precisam dos Poderes Para Sobreviver",
-      "excerpt": "Oito heróis dos X-Men dependem de seus poderes não apenas para lutar: perder as habilidades pode levá-los à morte ou deixar seus corpos sem condições de funcionar.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T15:12:01Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/quadrinhos/os-8-herois-dos-x-men-que-precisam-dos-poderes-para-sobreviver",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-herois-dos-x-men-que-precisam-dos-poderes-para-sobreviver-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 8 Heróis dos X-Men que Precisam dos Poderes Para Sobreviver",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -291,84 +709,6 @@
       }
     },
     {
-      "id": "radar-cb1a811cd37e2349",
-      "title": "Os filmes \"Vingadores: Juízo Final\" e \"Duna 3\" causam uma verdadeira corrida por ingressos nos cinemas vietnamitas.",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Vietnam.vn. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T14:55:57Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://www.vietnam.vn/pt/avengers-ngay-tan-the-va-dune-3-tao-con-sot-ve-dat-truoc-tai-rap-viet",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/13/1797160980248_hinh-anh-2026-12-13-131118495-49765984474565030387671-03505138990235826795096.webp",
-      "alt": "Imagem publicada por Vietnam.vn",
-      "imageCredit": "Imagem: Vietnam.vn",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os filmes \"Vingadores: Juízo Final\" e \"Duna 3\" causam uma verdadeira corrida por ingressos nos cinemas vietnamitas.",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b97dfa7f44e4127c",
-      "title": "As 5 Armas Mais Poderosas de Transformers",
-      "excerpt": "Entre as armas mais poderosas de Transformers, algumas conseguem mudar o rumo de uma batalha e outras chegam a ameaçar planetas ou universos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T14:52:29Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/artigos/as-5-armas-mais-poderosas-de-transformers",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-5-armas-mais-poderosas-de-transformers-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 5 Armas Mais Poderosas de Transformers",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-951667daffed81c1",
-      "title": "Japão redireciona domínios do BATO.TO para serviços legais",
-      "excerpt": "Os antigos domínios do BATO.TO agora encaminham os leitores a serviços oficiais de mangá e a histórias curtas contra a pirataria.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-13T14:44:27Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/japao-redireciona-dominios-do-bato-to-para-servicos-legais",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/japao-redireciona-dominios-do-bato-to-para-servicos-legais-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Japão redireciona domínios do BATO.TO para serviços legais",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-df677a4964019c76",
       "title": "Série de Absolute Batman avança com Bruce Wayne da classe operária",
       "excerpt": "",
@@ -388,32 +728,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Série de Absolute Batman avança com Bruce Wayne da classe operária",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6322c353d0f70947",
-      "title": "Cinema inglês batiza estreia de Vingadores: Doutor Destino e Duna: Parte 3 como \"Pughsday\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T14:40:00Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/cinema-ingles-batiza-estreia-vingadores-doutor-destino-duna-parte-3-pughsday",
-      "image": "https://cdn.ome.lt/zrBrUhWBx_SKsJHojg2JpJyKmhY=/1200x630/smart/filters:format(webp)/extras/conteudos/1797172085295129.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Cinema inglês batiza estreia de Vingadores: Doutor Destino e Duna: Parte 3 como \"Pughsday\"",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -447,103 +761,25 @@
       }
     },
     {
-      "id": "radar-b618ead3b309f41f",
-      "title": "‘O Senhor dos Anéis’ ganhará game focado no elfo arqueiro Legolas;",
-      "excerpt": "Boas notícias para os fãs de ‘O Senhor dos Anéis’.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T14:29:49Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/o-senhor-dos-aneis-ganhara-game-focado-no-elfo-arqueiro-legolas-saiba-mais-779298",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/the-lord-of-the-rings-legolas.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘O Senhor dos Anéis’ ganhará game focado no elfo arqueiro Legolas;",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-03833350e27cfcc4",
-      "title": "Vingadores: Doutor Destino | Channing Tatum e Simu Liu compartilham história sobre confusão de Ian McKellen no set",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T14:19:00Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/channing-tatum-simu-liu-ian-mckellen-vingadores-doutor-destino-confusao-set",
-      "image": "https://cdn.ome.lt/-GkSp8PWmGmE3ZaO8bcEvTVW4aU=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_1_RaNV5IG.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Channing Tatum e Simu Liu compartilham história sobre confusão de Ian McKellen no set",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c46f7bebec3adaf3",
-      "title": "Teaser de Vingadores: Doutor Destino mostra Thor carregando Mjolnir para Steve Rogers",
-      "excerpt": "O novo teaser de Vingadores: Doutor Destino mostra Thor usando a Força de Odin para carregar o Mjolnir antes de Steve Rogers chamar o martelo de volta.",
+      "id": "radar-dfcb47a44b8d1e87",
+      "title": "Roger Craig Smith pode dublar Batman no próximo jogo Arkham da Rocksteady",
+      "excerpt": "Roger Craig Smith pode interpretar Batman também no próximo jogo Arkham da Rocksteady.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T14:11:24Z",
+      "publishedAt": "2026-12-13T14:02:17Z",
       "displayDate": "13 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/teaser-de-vingadores-doutor-destino-mostra-thor-carregando-mjolnir-para-steve-rogers",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/teaser-de-vingadores-doutor-destino-mostra-thor-carregando-mjolnir-para-steve-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/games/roger-craig-smith-pode-dublar-batman-no-proximo-jogo-arkham-da-rocksteady",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/roger-craig-smith-pode-dublar-batman-no-proximo-jogo-arkham-da-rocksteady-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Teaser de Vingadores: Doutor Destino mostra Thor carregando Mjolnir para Steve Rogers",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b6244e89fd553055",
-      "title": "Owen Wilson confirma participação de Mobius e encontro com novos heróis em Vingadores: Doomsday",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T14:09:09Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/owen-wilson-confirma-participacao-de-mobius-e-encontro-com-novos-herois-em-vingadores-doomsday",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/owen-wilson-confirma-participacao-de-mobius-e-encontro-com-novos-herois-em-vingadores-doomsday-afb32cc545.avif",
-      "alt": "Imagem publicada por popcollider.com.br",
-      "imageCredit": "Imagem: popcollider.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Owen Wilson confirma participação de Mobius e encontro com novos heróis em Vingadores: Doomsday",
+      "originalTitle": "Roger Craig Smith pode dublar Batman no próximo jogo Arkham da Rocksteady",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -577,37 +813,9 @@
       }
     },
     {
-      "id": "radar-e411b4c9721cab5e",
-      "title": "Lee Majors morre aos 87 anos e deixa legado em O Homem de Seis Milhões de Dólares",
-      "excerpt": "A televisão americana se despediu de Lee Majors no sábado, 12 de dezembro: o ator morreu aos 87 anos, conhecido mundialmente pelo papel em O Homem de Seis Milhões de Dólares.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T13:52:58Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/lee-majors-morre-aos-87-anos-e-deixa-legado-em-o-homem-de-seis-milhoes-de-dolares",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lee-majors-morre-aos-87-anos-e-deixa-legado-em-o-homem-de-seis-milhoes-de-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Lee Majors morre aos 87 anos e deixa legado em O Homem de Seis Milhões de Dólares",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-8a535dcdde0f1eeb",
       "title": "Absolute Batman revela nova origem de Professor Pyg",
-      "excerpt": "Absolute Batman apresenta uma nova origem de Professor Pyg: nesta versão, o vilão não é um criminoso que desenvolveu sozinho suas obsessões, mas um produto de um sistema de treinamento secreto ligado às instalações de Ark-M.",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
@@ -624,32 +832,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Absolute Batman revela nova origem de Professor Pyg",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a8573fcbf58d03a5",
-      "title": "7 Novos Animes Isekai da Temporada de Inverno de 2027",
-      "excerpt": "A temporada de inverno de 2027 terá sete animes isekai com propostas variadas, de uma elfa reencarnada em busca de domínio da magia a um protagonista que precisa sobreviver com apenas 1 ponto de vida.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-13T13:11:59Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/7-novos-animes-isekai-da-temporada-de-inverno-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/7-novos-animes-isekai-da-temporada-de-inverno-de-2027-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "7 Novos Animes Isekai da Temporada de Inverno de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -676,6 +858,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "GTA: confira lista com 10 referências e easter eggs escondidos no game",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b36b479cdcbc6cdf",
+      "title": "Diretor de Clair Obscur cobra a Capcom por Devil May Cry 6",
+      "excerpt": "Guillaume Broche, diretor de Clair Obscur: Expedition 33, aproveitou o The Game Awards 2026 para pedir publicamente que a Capcom desenvolva Devil May Cry 6.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-13T09:09:21Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/diretor-de-clair-obscur-cobra-a-capcom-por-devil-may-cry-6",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diretor-de-clair-obscur-cobra-a-capcom-por-devil-may-cry-6-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Diretor de Clair Obscur cobra a Capcom por Devil May Cry 6",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -789,6 +997,32 @@
       }
     },
     {
+      "id": "radar-37a1947d60dd65e6",
+      "title": "Kevin Feige despista possível participação de Miles Morales em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T23:46:37Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/kevin-feige-despista-possivel-participacao-de-miles-morales-em-vingadores-doutor-destino",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-kevin-feige-miles-morales-e-vingadores.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Kevin Feige despista possível participação de Miles Morales em Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-6207aa61a1793460",
       "title": "Injustice 3 é revelado no TGA 2026 com Constantine e Super Choque; veja o trailer",
       "excerpt": "",
@@ -841,34 +1075,6 @@
       }
     },
     {
-      "id": "radar-bd99e40097d85a25",
-      "title": "Simu Liu rebate críticas de excesso de heróis em Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Recorte Lírico. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T23:00:00Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Recorte Lírico",
-      "sourceUrl": "https://recortelirico.com.br/2026/rafaalexander/simu-liu-responde-excesso-de-personagens-vingadores-doutor-destino-estreia-17-de-dezembro",
-      "image": "https://recortelirico.com.br/wp-content/uploads/2026/12/capa-simu-liu-responde-excesso-de-personagens-vingadores-doutor-destino-estreia-17-de-dezembro.jpg",
-      "alt": "Imagem publicada por Recorte Lírico",
-      "imageCredit": "Imagem: Recorte Lírico",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Simu Liu rebate críticas de excesso de heróis em Doutor Destino",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-ab518e7d83a70697",
       "title": "Andrew Garfield nega participação em Avengers: Doomsday",
       "excerpt": "",
@@ -888,6 +1094,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Andrew Garfield nega participação em Avengers: Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-efdcf7a2149a3edf",
+      "title": "Robert Pattinson revela inspiração para Batman: Parte II",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-12T20:47:32Z",
+      "displayDate": "12 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/robert-pattinson-revela-inspiracao-para-batman-parte-ii",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-batman_41d7ae.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Pattinson revela inspiração para Batman: Parte II",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -947,60 +1179,6 @@
       }
     },
     {
-      "id": "radar-6b3ba4a7142ce2a0",
-      "title": "Giacchino confirma trilha de The Batman 2 para o próximo ano",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T18:00:24Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/giacchino-confirma-trilha-de-the-batman-2-para-o-proximo-ano",
-      "image": "https://www.maquinanerd.com.br/media/9a5fe53a-343f-43f0-97bd-95b16620f0c2/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Giacchino confirma trilha de The Batman 2 para o próximo ano",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f009ef6d3cca8019",
-      "title": "Morre Frank Miller, lendário quadrinista de \"Batman: O Cavaleiro das Trevas\" e \"Sin City\", aos 69 anos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Brasil Fora da Caverna. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-12T16:38:32Z",
-      "displayDate": "12 dez. 2026",
-      "sourceName": "Brasil Fora da Caverna",
-      "sourceUrl": "https://brasilforadacaverna.com.br/morre-frank-miller-lendario-quadrinista-de-batman-o-cavaleiro-das-trevas-e-sin-city-aos-69-anos",
-      "image": "https://brasilforadacaverna.com.br/wp-content/uploads/2026/12/Thumbnail-34.png",
-      "alt": "Imagem publicada por Brasil Fora da Caverna",
-      "imageCredit": "Imagem: Brasil Fora da Caverna",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Morre Frank Miller, lendário quadrinista de \"Batman: O Cavaleiro das Trevas\" e \"Sin City\", aos 69 anos",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-2b5e32154b7ae149",
       "title": "Preciso assistir a Loki para entender Vingadores: Doutor Destino?",
       "excerpt": "A série explica qual Loki volta e o que mudou para ele",
@@ -1009,7 +1187,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T16:06:26Z",
+      "publishedAt": "2026-12-12T18:20:35Z",
       "displayDate": "12 dez. 2026",
       "sourceName": "Legião dos Heróis",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/preciso-assistir-a-loki-para-entender-vingadores-doutor-destino.html",
@@ -1020,32 +1198,34 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Preciso assistir a Loki para entender Vingadores: Doutor Destino?",
-      "tags": [],
+      "tags": [
+        "escalacao"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
       }
     },
     {
-      "id": "radar-1c59315d63c739ab",
-      "title": "Mark Ruffalo e Robert Downey Jr. são convidados por Janja à posse de Lula",
+      "id": "radar-897ab2687ec5f0ae",
+      "title": "Janja revela convite a Mark Ruffalo, Robert Downey Jr. e mais para posse de Lula; entenda",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-12T15:57:00Z",
+      "publishedAt": "2026-12-12T17:57:00Z",
       "displayDate": "12 dez. 2026",
-      "sourceName": "Metrópoles",
-      "sourceUrl": "https://www.metropoles.com/entretenimento/mark-ruffalo-e-robert-downey-jr-sao-convidados-por-janja-a-posse-de-lula",
-      "image": "https://i.metroimg.com/PLR_byhRw_ryjdshWaXTY3rUW3jghkfVQR60ylxPFrU/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/lula.jpg",
-      "alt": "Imagem publicada por Metrópoles",
-      "imageCredit": "Imagem: Metrópoles",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/personalidades/janja-revela-convite-mark-ruffalo-robert-downey-jr-posse-lula",
+      "image": "https://cdn.ome.lt/BKCoqFIMIrouccrGsR2zj0D8Sv8=/1200x630/smart/filters:format(webp)/extras/conteudos/1797097536463332.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Mark Ruffalo e Robert Downey Jr. são convidados por Janja à posse de Lula",
+      "originalTitle": "Janja revela convite a Mark Ruffalo, Robert Downey Jr. e mais para posse de Lula; entenda",
       "tags": [],
       "editorialReview": {
         "status": "native",
