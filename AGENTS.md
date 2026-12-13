@@ -133,6 +133,25 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   desenvolvedor por "atividade incomum" (10/dez/2026, erro "API access blocked", código 200) e o
   dono baixou para 40 por dia.
 
+## Posts feitos à mão para o @geekemorbita (pedidos do dono)
+Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o Instagram:
+- **Todo post leva o padrão da página, sem exceção:** faixa branca em cima com o logo redondo,
+  "Geek em Órbita", o selo azul de verificado, o @geekemorbita e o título em maiúsculas (Inter Bold,
+  até 56 px); as imagens embaixo; e o nosso logo a 35% no canto de baixo à direita. Vale também para
+  meme e montagem. Use `arte()` de `instagram-artes/gerar_artes.py` (ou o mesmo desenho em escala
+  maior). Em carrossel, o banner vai no 1º slide e a marca nos outros. Quando a imagem precisa de
+  espaço (meme, montagem), o banner fica fininho, com o título numa linha só, sem cortar rostos.
+- Nunca cortar cabeça ou rosto, e nunca quebrar um nome em duas linhas.
+- Texto em cima de imagem tem que aparecer bem (contorno ou fundo escuro).
+- Marca, contador, barra do celular e legenda de outra página saem da imagem; o crédito vai só na
+  legenda do post. Desenho de outro artista (fan art) não leva a nossa marca, só o crédito.
+- Só fatos conferidos. Boato e imagem feita por IA ou por fã levam aviso.
+- Legenda do post: em estrofes (gancho, o que aconteceu, algo a mais, a voz da página, uma pergunta,
+  fontes e créditos, hashtags), no máximo 1 emoji e exatamente 5 hashtags, a última #geekemorbita.
+  Meme tem legenda curta. A mensagem que entrega a legenda traz só a legenda e as hashtags, para o
+  dono copiar e colar.
+- Saída em alta: 2160×2700 (o dobro de 1080×1350); 4K (3840×4800) quando as fotos aguentam.
+
 ## Privacidade e histórico (muito importante)
 - O histórico do `main` foi limpo: saíram dados pessoais e projetos de trabalho, que
   agora ficam num repositório **privado**. Este repositório guarda só o site de notícias
