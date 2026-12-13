@@ -139,7 +139,8 @@ Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o
   "Geek em Órbita", o selo azul de verificado, o @geekemorbita e o título em maiúsculas (Inter Bold,
   até 56 px); as imagens embaixo; e o nosso logo a 35% no canto de baixo à direita. Vale também para
   meme e montagem. Use `arte()` de `instagram-artes/gerar_artes.py` (ou o mesmo desenho em escala
-  maior). Em carrossel, o banner vai no 1º slide e a marca nos outros.
+  maior). Em carrossel, o banner vai no 1º slide e a marca nos outros. Quando a imagem precisa de
+  espaço (meme, montagem), o banner fica fininho, com o título numa linha só, sem cortar rostos.
 - Nunca cortar cabeça ou rosto, e nunca quebrar um nome em duas linhas.
 - Texto em cima de imagem tem que aparecer bem (contorno ou fundo escuro).
 - Marca, contador, barra do celular e legenda de outra página saem da imagem; o crédito vai só na
