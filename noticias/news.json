@@ -1,11 +1,349 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T10:12:58.495303Z",
+  "updatedAt": "2026-12-14T12:18:09.877518Z",
   "articles": [
+    {
+      "id": "radar-9310e4e7aa992189",
+      "title": "Remake de The Simpsons: Hit & Run não menciona Xbox Game Pass e jogadores temem ajuste na estratégia da Microsoft",
+      "excerpt": "O remake de The Simpsons: Hit & Run, revelado no The Game Awards 2026, não traz qualquer referência ao Xbox Game Pass no trailer.",
+      "body": [
+        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-14T12:15:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Arkade",
+      "sourceUrl": "https://arkade.com.br/remake-de-the-simpsons-hit-run-nao-menciona-xbox-game-pass-e-jogadores-temem-ajuste-na-estrategia-da-microsoft",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/12/IMG_6157-1.webp",
+      "alt": "Imagem publicada por Arkade",
+      "imageCredit": "Imagem: Arkade",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Remake de The Simpsons: Hit & Run não menciona Xbox Game Pass e jogadores temem ajuste na estratégia da Microsoft",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a9be7a09a5efea2d",
+      "title": "Ciara Berkeley elogia Doug Cockle pela recepção em The Witcher 4",
+      "excerpt": "Ciara Berkeley, nova intérprete de Ciri em The Witcher 4, destacou o apoio de Doug Cockle durante o trabalho no jogo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-14T12:13:56Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/ciara-berkeley-elogia-doug-cockle-pela-recepcao-em-the-witcher-4",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ciara-berkeley-elogia-doug-cockle-pela-recepcao-em-the-witcher-4-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ciara Berkeley elogia Doug Cockle pela recepção em The Witcher 4",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f8aeaa2ff55b7396",
+      "title": "Archetype libera demo gratuita de Exodus e busca conquistar fãs da BioWare",
+      "excerpt": "A Archetype Entertainment disponibilizou uma demo gratuita de Exodus durante o The Game Awards 2026.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-14T12:12:21Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/archetype-libera-demo-gratuita-de-exodus-e-busca-conquistar-fas-da-bioware",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/archetype-libera-demo-gratuita-de-exodus-e-busca-conquistar-fas-da-bioware-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Archetype libera demo gratuita de Exodus e busca conquistar fãs da BioWare",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-515b057a85b283d4",
+      "title": "Avatar: A Lenda de Aang ganha livro sobre Sonam em julho de 2027",
+      "excerpt": "Avatar: A Lenda de Aang ganhará um livro sobre Sonam em 20 de julho de 2027.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T12:09:55Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/livros/avatar-a-lenda-de-aang-ganha-livro-sobre-sonam-em-julho-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/avatar-a-lenda-de-aang-ganha-livro-sobre-sonam-em-julho-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Avatar: A Lenda de Aang ganha livro sobre Sonam em julho de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6358a12d47193388",
+      "title": "As 10 Formas de Vida Artificiais Mais Fortes dos Animes",
+      "excerpt": "Seres criados por alquimia, experimentos científicos ou forças cósmicas estão entre as formas de vida artificiais mais poderosas dos animes.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T11:56:24Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-10-formas-de-vida-artificiais-mais-fortes-dos-animes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-formas-de-vida-artificiais-mais-fortes-dos-animes-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 10 Formas de Vida Artificiais Mais Fortes dos Animes",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-abab52848105189d",
+      "title": "Tom Hiddleston é um dos poucos atores que sabem o futuro do MCU pós-Saga do Multiverso: “Sei para onde isso vai”",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T11:55:36Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/tom-hiddleston-e-um-dos-poucos-atores-que-sabem-o-futuro-do-mcu-pos-saga-do-multiverso-sei-para-onde-isso-vai",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261214-tom-hiddleston-e-loki-em-vingadores-doutor-destino.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Tom Hiddleston é um dos poucos atores que sabem o futuro do MCU pós-Saga do Multiverso: “Sei para onde isso vai”",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-99167fa350719843",
+      "title": "Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Clube de Criação. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T11:54:47Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Clube de Criação",
+      "sourceUrl": "https://clubedecriacao.com.br/ultimas/doutor-destino",
+      "image": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-14-080832.png",
+      "alt": "Imagem publicada por Clube de Criação",
+      "imageCredit": "Imagem: Clube de Criação",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ed194871818efdfe",
+      "title": "Walking Home with You ganha trailer e confirma estreia para abril de 2027",
+      "excerpt": "A adaptação em anime de Walking Home with You ganhou um trailer, um visual teaser e os primeiros detalhes do elenco principal.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T11:48:17Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/walking-home-with-you-ganha-trailer-e-confirma-estreia-para-abril-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/walking-home-with-you-ganha-trailer-e-confirma-estreia-para-abril-de-2027-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Walking Home with You ganha trailer e confirma estreia para abril de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a7a9c706d8183d47",
+      "title": "The One Piece ganha arte inédita para capa da revista Switch",
+      "excerpt": "Uma arte inédita de The One Piece, remake em anime da obra de Eiichiro Oda, vai estampar a capa da próxima edição da revista japonesa Switch, prevista para 20 de fevereiro.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T11:39:09Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/the-one-piece-ganha-arte-inedita-para-capa-da-revista-switch",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-one-piece-ganha-arte-inedita-para-capa-da-revista-switch-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The One Piece ganha arte inédita para capa da revista Switch",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9083d55fe60e65b6",
+      "title": "10 Donghua Chineses Para Conhecer",
+      "excerpt": "Com histórias que vão da fantasia de cultivo à comédia escolar, os donghua chineses oferecem estilos de animação e referências culturais diferentes dos mais conhecidos animes japoneses.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T10:56:21Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/10-donghua-chineses-para-conhecer",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-donghua-chineses-para-conhecer-3.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "10 Donghua Chineses Para Conhecer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-81621f60a9b015e7",
+      "title": "6 Animes Para Quem Gostou de Sword Art Online e Jogos de Alto Risco",
+      "excerpt": "Quem procura jogos de alto risco em histórias de anime encontra opções que vão além de ficar preso em uma realidade virtual.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T10:36:52Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/6-animes-para-quem-gostou-de-sword-art-online-e-jogos-de-alto-risco",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/6-animes-para-quem-gostou-de-sword-art-online-e-jogos-de-alto-risco-5.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "6 Animes Para Quem Gostou de Sword Art Online e Jogos de Alto Risco",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-763e56b3be397cb9",
+      "title": "The World’s Finest Assassin marca estreia em 13 de janeiro para a 2ª temporada",
+      "excerpt": "A segunda temporada de The World’s Finest Assassin tem estreia em 13 de janeiro de 2027, conforme confirma um novo trailer divulgado pela Kadokawa.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T10:23:21Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/the-worlds-finest-assassin-marca-estreia-em-13-de-janeiro-para-a-2a-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-worlds-finest-assassin-marca-estreia-em-13-de-janeiro-para-a-2a-temporada-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The World’s Finest Assassin marca estreia em 13 de janeiro para a 2ª temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-53cacf26df7c6dd6",
+      "title": "Filme Grotesqqque estreia na Netflix em 25 de dezembro de 2026",
+      "excerpt": "A CloverWorks lançará o filme Grotesqqque na Netflix em todo o mundo no dia 25 de dezembro de 2026.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T10:13:12Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/filme-grotesqqque-estreia-na-netflix-em-25-de-dezembro-de-2026",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/filme-grotesqqque-estreia-na-netflix-em-25-de-dezembro-de-2026-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Filme Grotesqqque estreia na Netflix em 25 de dezembro de 2026",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-5b60ab65627c8f51",
       "title": "Novo Batman: Arkham pode chegar no fim de 2028, diz rumor",
-      "excerpt": "O novo Batman: Arkham pode ser lançado no fim de 2028, com possibilidade de adiamento para 2029, segundo informações ainda não confirmadas.",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
@@ -29,77 +367,25 @@
       }
     },
     {
-      "id": "radar-a9e98cdc24a37fd1",
-      "title": "Rocket League pode trocar de motor gráfico na Temporada 26",
-      "excerpt": "Rocket League pode deixar a Unreal Engine 3 e passar para a Unreal Engine 6 na Temporada 26, prevista para março de 2027.",
+      "id": "radar-0e1b570e5bfb8770",
+      "title": "Rebecca Romijn nega exigência para voltar como Mística em Vingadores: Doutor Destino",
+      "excerpt": "Rebecca Romijn negou ter imposto qualquer condição para voltar como Mística em Vingadores: Doutor Destino.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T10:11:36Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T10:07:12Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/rocket-league-pode-trocar-de-motor-grafico-na-temporada-26",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rocket-league-pode-trocar-de-motor-grafico-na-temporada-26-featured-scaled.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/rebecca-romijn-nega-exigencia-para-voltar-como-mistica-em-vingadores-doutor-destino",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rebecca-romijn-nega-exigencia-para-voltar-como-mistica-em-vingadores-doutor-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Rocket League pode trocar de motor gráfico na Temporada 26",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1bf5ef6cc009b0f9",
-      "title": "Silver Palace estreia grátis no PS5, PC e celulares",
-      "excerpt": "Silver Palace estreia grátis no PS5, PC, iOS e Android como um RPG de ação em mundo aberto feito com Unreal Engine 5.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T10:10:55Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/silver-palace-estreia-gratis-no-ps5-pc-e-celulares",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/silver-palace-estreia-gratis-no-ps5-pc-e-celulares-featured.png",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Silver Palace estreia grátis no PS5, PC e celulares",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fdbf1a7f4bc7ca93",
-      "title": "Remake de Resident Evil Zero pode ficar para o segundo semestre de 2028",
-      "excerpt": "O remake de Resident Evil Zero pode chegar apenas no segundo semestre de 2028, após problemas com o trabalho terceirizado levarem a CAPCOM a assumir o desenvolvimento.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T10:09:01Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/remake-de-resident-evil-zero-pode-ficar-para-o-segundo-semestre-de-2028",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/remake-de-resident-evil-zero-pode-ficar-para-o-segundo-semestre-de-2028-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Remake de Resident Evil Zero pode ficar para o segundo semestre de 2028",
+      "originalTitle": "Rebecca Romijn nega exigência para voltar como Mística em Vingadores: Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -133,181 +419,25 @@
       }
     },
     {
-      "id": "radar-6add16b9c3f0a519",
-      "title": "10 Vilões Mais Poderosos da Marvel Entre o 20º e o 11º Lugar",
-      "excerpt": "Deuses antigos, entidades cósmicas e figuras capazes de distorcer a realidade aparecem entre os vilões mais poderosos da Marvel.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-14T09:56:21Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/quadrinhos/10-viloes-mais-poderosos-da-marvel-entre-o-20o-e-o-11o-lugar",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-viloes-mais-poderosos-da-marvel-entre-o-20o-e-o-11o-lugar-5.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "10 Vilões Mais Poderosos da Marvel Entre o 20º e o 11º Lugar",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9faf7fc2b73a60db",
-      "title": "Ator deixado no vácuo por Robert Downey Jr. elogia postura de Patrick Stewart em set da Marvel pouco antes de morrer",
+      "id": "radar-9f1c78e7b00702e3",
+      "title": "Batman: A Queda do Morcego – Parte 3",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T09:54:28Z",
+      "publishedAt": "2026-12-14T09:15:51Z",
       "displayDate": "14 dez. 2026",
-      "sourceName": "Globo",
-      "sourceUrl": "https://revistamonet.globo.com/filmes/noticia/2026/12/ator-deixado-no-vacuo-por-robert-downey-jr-elogia-postura-de-patrick-stewart-em-set-da-marvel-pouco-antes-de-morrer.ghtml",
-      "image": "https://s2-monet.glbimg.com/MThBJddaQdrQWHC1ynAer9Z9XPU=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2026/G/E/BLmic1TvAytKAwH8sVvQ/simuliu-patrickstewart.png",
-      "alt": "Imagem publicada por Globo",
-      "imageCredit": "Imagem: Globo",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/filmes/filme-1000048111",
+      "image": "https://br.web.img3.acsta.net/img/3b/f6/3bf6516cde4e1bc676220ef2801603ed.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Ator deixado no vácuo por Robert Downey Jr. elogia postura de Patrick Stewart em set da Marvel pouco antes de morrer",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-16564f6a99727bb6",
-      "title": "Os 10 Itens Mágicos Mais Poderosos de Sailor Moon",
-      "excerpt": "Os itens mágicos de Sailor Moon vão de acessórios de transformação a armas capazes de afetar o destino de planetas e galáxias.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T09:36:55Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-10-itens-magicos-mais-poderosos-de-sailor-moon",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-10-itens-magicos-mais-poderosos-de-sailor-moon-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 10 Itens Mágicos Mais Poderosos de Sailor Moon",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-42f327d18c78186d",
-      "title": "Ex-esposa sai em defesa de ator apontado como pivô de tensões no set de 'Vingadores: Doutor Destino'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T09:34:53Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Globo",
-      "sourceUrl": "https://revistamonet.globo.com/filmes/noticia/2026/12/ex-esposa-sai-em-defesa-de-ator-apontado-como-pivo-de-tensoes-no-set-de-vingadores-doutor-destino.ghtml",
-      "image": "https://s2-monet.glbimg.com/2lrBd7ET-i0cjdn-zzEf_nXIisE=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2026/v/q/tORMO8RpynjWYMaWqByQ/kelsey-camille-fera-abre.png",
-      "alt": "Imagem publicada por Globo",
-      "imageCredit": "Imagem: Globo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ex-esposa sai em defesa de ator apontado como pivô de tensões no set de 'Vingadores: Doutor Destino'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-63d35bae7c3304b4",
-      "title": "Antes de Doutor Destino, preciso admitir: Eu sou fã da era flop da Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T09:00:00Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-reavaliando-a-fase-flop-do-mcu",
-      "image": "https://cdn.ome.lt/ZAQTgyNIPd08a-l7yPZ3pfstFfQ=/1200x630/smart/filters:format(webp)/extras/conteudos/eternals_sZTMMww.jpg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Antes de Doutor Destino, preciso admitir: Eu sou fã da era flop da Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-07e7857b720e51f8",
-      "title": "Os 8 Robôs de Anime Mais Fortes de Todos os Tempos",
-      "excerpt": "De nanomáquinas capazes de apagar civilizações a mechas maiores que o universo observável, os robôs de anime mais fortes desafiam qualquer escala de poder.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T08:36:51Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-8-robos-de-anime-mais-fortes-de-todos-os-tempos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-robos-de-anime-mais-fortes-de-todos-os-tempos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 8 Robôs de Anime Mais Fortes de Todos os Tempos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b1955b9392e74a42",
-      "title": "Os 5 Maiores Arcos de Redenção dos Animes do Século 21",
-      "excerpt": "Os arcos de redenção mais marcantes dos animes mostram que mudar não apaga os erros do passado.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T07:36:48Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-5-maiores-arcos-de-redencao-dos-animes-do-seculo-21",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-maiores-arcos-de-redencao-dos-animes-do-seculo-21-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 5 Maiores Arcos de Redenção dos Animes do Século 21",
+      "originalTitle": "Batman: A Queda do Morcego – Parte 3",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -341,136 +471,6 @@
       }
     },
     {
-      "id": "radar-86da2a8f1b03107c",
-      "title": "Solo Leveling: Arise apresenta versão maligna de Choi Jong-In",
-      "excerpt": "A próxima atualização de Solo Leveling: Arise apresentará uma versão maligna de Choi Jong-In, um dos Caçadores de Rank S mais conhecidos da Coreia do Sul.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T07:02:44Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/solo-leveling-arise-apresenta-versao-maligna-de-choi-jong-in",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/solo-leveling-arise-apresenta-versao-maligna-de-choi-jong-in-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Solo Leveling: Arise apresenta versão maligna de Choi Jong-In",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e65383936503b3e3",
-      "title": "Denis Villeneuve confirma que reboot de 007 se passa nos dias atuais",
-      "excerpt": "A nova fase de 007 será ambientada no presente, e não nos anos 1950 ou 1960.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-14T07:02:22Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/denis-villeneuve-confirma-que-reboot-de-007-se-passa-nos-dias-atuais",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-pattinson-diz-estar-surpreso-com-escalacao-para-james-bond-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Denis Villeneuve confirma que reboot de 007 se passa nos dias atuais",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2d891ecabcf65629",
-      "title": "Yūki Tabata deixa em aberto o futuro amoroso de Asta em Black Clover",
-      "excerpt": "O futuro amoroso de Asta continua sem resposta em Black Clover: Yūki Tabata admitiu que não conseguiu escolher entre Noelle Silva e Mimosa Vermillion.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T07:01:52Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/yuki-tabata-deixa-em-aberto-o-futuro-amoroso-de-asta-em-black-clover",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/yuki-tabata-deixa-em-aberto-o-futuro-amoroso-de-asta-em-black-clover-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Yūki Tabata deixa em aberto o futuro amoroso de Asta em Black Clover",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c6299a1745651df0",
-      "title": "Solo Leveling mostra por que Suho ainda está longe de superar Jinwoo",
-      "excerpt": "Em Solo Leveling: Ragnarok, Sung Suho já chegou ao rank S, mas ainda está muito distante de superar Jinwoo, seu pai e o caçador mais poderoso da humanidade.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T07:01:10Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/solo-leveling-mostra-por-que-suho-ainda-esta-longe-de-superar-jinwoo",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/solo-leveling-mostra-por-que-suho-ainda-esta-longe-de-superar-jinwoo-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Solo Leveling mostra por que Suho ainda está longe de superar Jinwoo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-95ff31b55c919e04",
-      "title": "God of War Laufey ganha data de lançamento no PS5",
-      "excerpt": "A PlayStation e a Santa Monica Studio revelaram um trailer de história e confirmaram que God of War Laufey será lançado em 20 de maio de 2027 para PS5.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T06:30:43Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/god-of-war-laufey-ganha-data-de-lancamento-no-ps5",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/10/God-Of-War-Laufey-Brings-Back-GOW-Gameplay-Feature-Not-Seen-in-13-Years-news.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "God of War Laufey ganha data de lançamento no PS5",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-e0f72c42c5831ae6",
       "title": "Série Supergirl Entra no Top 10 da Apple TV Enquanto Futuro do DCU Permanece em Discussão",
       "excerpt": "",
@@ -490,6 +490,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Série Supergirl Entra no Top 10 da Apple TV Enquanto Futuro do DCU Permanece em Discussão",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bb5b962e96113484",
+      "title": "Apostas Batman Petrolspor - Antalyaspor",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Gainblers. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T04:30:03Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Gainblers",
+      "sourceUrl": "https://gainblers.com/pt/apostas/futebol/turquia/1-lig/batmanpetrolspor-antalyaspor",
+      "image": "https://gainblers.com/images/gainblers_redes.png",
+      "alt": "Imagem publicada por Gainblers",
+      "imageCredit": "Imagem: Gainblers",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Apostas Batman Petrolspor - Antalyaspor",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -601,34 +627,6 @@
       }
     },
     {
-      "id": "radar-ed949b13f4bf9bcd",
-      "title": "Russos descartam mudar Secret Wars por reações do público",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T22:37:11Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/russos-descartam-mudar-secret-wars-por-reacoes-do-publico",
-      "image": "https://www.maquinanerd.com.br/media/14982dbb-7a33-45ba-b49c-53df763a78e6/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Russos descartam mudar Secret Wars por reações do público",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-c7e8537d595080e6",
       "title": "Pixar é o tema dos novos copos ‘MiniMark’ do Cinemark Brasil",
       "excerpt": "O Cinemark Brasil lança novos MiniMarks com temática Disney Pixar, trazendo copos colecionáveis e pelúcias blind box de personagens como Woody, Jessie e Buzz Lightyear.",
@@ -674,6 +672,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Clayface Ganha Data de Lançamento Digital e Cena Deletada com Detalhes da Trama",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-74fd9b71b849bef7",
+      "title": "DUNESDAY VEM AÍ! ‘Duna 3’ e ‘Vingadores: Doutor Destino’ devem superar US$ 1 BILHÃO em estreia global",
+      "excerpt": "De acordo com o Deadline, o confronto direto entre ‘Duna 3‘ e ‘Vingadores: Doutor Destino‘ deve esquentar os cinemas nesta reta final do ano.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T20:52:30Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/dunesday-vem-ai-duna-3-e-vingadores-doutor-destino-devem-superar-us-1-bilhao-em-estreia-global-779331",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/dunesday.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "DUNESDAY VEM AÍ! ‘Duna 3’ e ‘Vingadores: Doutor Destino’ devem superar US$ 1 BILHÃO em estreia global",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -733,51 +757,25 @@
       }
     },
     {
-      "id": "radar-10eb9d0083257e23",
-      "title": "Suposto teaser da colaboração entre Vingadores: Doutor Destino e Fortnite surge na web; confira",
+      "id": "radar-52da5b0255c2f38c",
+      "title": "Sheldon Mashugana transforma 'Jingle Bells' numa paródia natalina inspirada no Batman",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Os Garotos de Liverpool. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-13T18:29:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T18:00:00Z",
       "displayDate": "13 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/games/suposto-teaser-fortnite-vingadores-doutor-destino",
-      "image": "https://cdn.ome.lt/aObsp38Pbe8FH4HkI4KpwAwgSo8=/1200x630/smart/filters:format(webp)/extras/conteudos/latveria_ARLV3kV.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Os Garotos de Liverpool",
+      "sourceUrl": "https://www.osgarotosdeliverpool.com.br/2026/12/sheldon-mashugana-transforma-jingle.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPAxy8N82ngY6NmZ08tdFiNQvrDvo6akUNt3HPlBHWHQZ81NjCHXhV38m-9owGPdLk9jCWVNhygNdXZUWgPN_8RtpNNs2d8V4tGFzM51ABVVtRJTSHrmlvnjP6RrjVEa0uGVPtp7kVezym66Uw_-rVTDswdYfRu8fgQRqEuH1PHRO07zev3MfUtzaRWtbT/s1600/image.png",
+      "alt": "Imagem publicada por Os Garotos de Liverpool",
+      "imageCredit": "Imagem: Os Garotos de Liverpool",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Suposto teaser da colaboração entre Vingadores: Doutor Destino e Fortnite surge na web; confira",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-72be1f8ab5801331",
-      "title": "Spider-Man: Beyond the Spider-Verse Ganha Primeiro Trailer Oficial pela Sony",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-13T17:57:08Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/spider-man-beyond-the-spider-verse-ganha-primeiro-trailer-oficial-pela-sony",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/spider-man-beyond-the-spider-verse-ganha-primeiro-trailer-oficial-pela-sony-891f800614.avif",
-      "alt": "Imagem publicada por popcollider.com.br",
-      "imageCredit": "Imagem: popcollider.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Spider-Man: Beyond the Spider-Verse Ganha Primeiro Trailer Oficial pela Sony",
+      "originalTitle": "Sheldon Mashugana transforma 'Jingle Bells' numa paródia natalina inspirada no Batman",
       "tags": [],
       "editorialReview": {
         "status": "native",
