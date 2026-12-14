@@ -150,6 +150,11 @@ Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o
   fontes e créditos, hashtags), no máximo 1 emoji e exatamente 5 hashtags, a última #geekemorbita.
   Meme tem legenda curta. A mensagem que entrega a legenda traz só a legenda e as hashtags, para o
   dono copiar e colar.
+- **Na resposta que entrega a legenda, não escreva nenhuma outra palavra, nem antes de usar
+  ferramentas.** O app do dono junta todo o texto da resposta numa mensagem só, e ele copia tudo direto
+  para o Instagram: um recado em cima da legenda já foi parar no post (14/dez/2026). Recado, aviso,
+  correção ou desculpa vão no texto do card do arquivo enviado ou no resumo da caixa de próximo passo,
+  nunca no texto da resposta junto com a legenda.
 - Saída em alta: 2160×2700 (o dobro de 1080×1350); 4K (3840×4800) quando as fotos aguentam.
 
 ## Privacidade e histórico (muito importante)
