@@ -1,105 +1,185 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-14T12:18:09.877518Z",
+  "updatedAt": "2026-12-14T14:22:27.248543Z",
   "articles": [
     {
-      "id": "radar-9310e4e7aa992189",
-      "title": "Remake de The Simpsons: Hit & Run não menciona Xbox Game Pass e jogadores temem ajuste na estratégia da Microsoft",
-      "excerpt": "O remake de The Simpsons: Hit & Run, revelado no The Game Awards 2026, não traz qualquer referência ao Xbox Game Pass no trailer.",
+      "id": "radar-35db5424c5dc88ab",
+      "title": "Rebecca Romijn revela sofrimento durante gravações de X-Men e comemora retorno como Mística",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em www.noveen.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T14:16:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "www.noveen.com.br",
+      "sourceUrl": "https://www.noveen.com.br/entrevista/rebecca-romijn-revela-sofrimento-durante-gravacoes-de-x-men-e-comemora-retorno-como-mistica/50252",
+      "image": "https://cdn.noveen.com.br/storage/webdisco/2026/12/14/1200x900/430d9e02ef54656ff28d523dcc0f04c6.png",
+      "alt": "Imagem publicada por www.noveen.com.br",
+      "imageCredit": "Imagem: www.noveen.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Rebecca Romijn revela sofrimento durante gravações de X-Men e comemora retorno como Mística",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4bcfdf7b7de60a64",
+      "title": "X-Men revela que Fera suprimiu os poderes de Ciclope",
+      "excerpt": "A edição X-Men #42 revela que Hank McCoy, o Fera, alterou a genética de Scott Summers e suprimiu os poderes de Ciclope.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-14T14:13:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/quadrinhos/x-men-revela-que-fera-suprimiu-os-poderes-de-ciclope",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/x-men-revela-que-fera-suprimiu-os-poderes-de-ciclope-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "X-Men revela que Fera suprimiu os poderes de Ciclope",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0ad7622667e45d0b",
+      "title": "Remake de Knights of the Old Republic abandona regras de D&D",
+      "excerpt": "O remake de Knights of the Old Republic vai deixar de lado as regras de D&D que serviram de base para o combate do jogo original, mas manterá a estrutura de grupo e as batalhas táticas.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-14T14:10:17Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/remake-de-knights-of-the-old-republic-abandona-regras-de-dd",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/remake-de-knights-of-the-old-republic-abandona-regras-de-dd-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Remake de Knights of the Old Republic abandona regras de D&D",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5b4608d82f08047e",
+      "title": "KOTOR Remake defende protagonistas com voz, apesar da dúvida dos fãs",
+      "excerpt": "O diretor de Star Wars: Knights of the Old Republic Remake, Ivan Zorkić, diz que a equipe acredita ter acertado ao dar voz aos protagonistas do RPG.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-14T14:09:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/kotor-remake-defende-protagonistas-com-voz-apesar-da-duvida-dos-fas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kotor-remake-defende-protagonistas-com-voz-apesar-da-duvida-dos-fas-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "KOTOR Remake defende protagonistas com voz, apesar da dúvida dos fãs",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-126a6511bdd03fed",
+      "title": "Tem cena pós-créditos em Vingadores: Doutor Destino? Veja o que já sabemos",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Quero Bolsa. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T14:03:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Quero Bolsa",
+      "sourceUrl": "https://querobolsa.com.br/revista/tem-cena-pos-creditos-vingadores-doutor-destino",
+      "image": "https://wordpress-cms-revista-prod-assets.quero.space/uploads/2026/12/vingadores-Doomsday-1.jpg",
+      "alt": "Imagem publicada por Quero Bolsa",
+      "imageCredit": "Imagem: Quero Bolsa",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Tem cena pós-créditos em Vingadores: Doutor Destino? Veja o que já sabemos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1f7eaf4001561396",
+      "title": "Análise Arkade: Encerrando uma trilogia com violência em Remothered: Red Nun’s Legacy",
+      "excerpt": "Depois de 8 anos, finalmente a franquia Remothered chega a seu final com Red Nun's Legacy!",
       "body": [
         "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-14T12:15:00Z",
+      "publishedAt": "2026-12-14T14:00:00Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/remake-de-the-simpsons-hit-run-nao-menciona-xbox-game-pass-e-jogadores-temem-ajuste-na-estrategia-da-microsoft",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/IMG_6157-1.webp",
+      "sourceUrl": "https://arkade.com.br/analise-arkade-encerrando-uma-trilogia-com-violencia-em-remothered-red-nuns-legacy",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/12/de2e5641fda9680d459dd86adac160820d02d2f2268c2d851-1.webp",
       "alt": "Imagem publicada por Arkade",
       "imageCredit": "Imagem: Arkade",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Remake de The Simpsons: Hit & Run não menciona Xbox Game Pass e jogadores temem ajuste na estratégia da Microsoft",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a9be7a09a5efea2d",
-      "title": "Ciara Berkeley elogia Doug Cockle pela recepção em The Witcher 4",
-      "excerpt": "Ciara Berkeley, nova intérprete de Ciri em The Witcher 4, destacou o apoio de Doug Cockle durante o trabalho no jogo.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      "originalTitle": "Análise Arkade: Encerrando uma trilogia com violência em Remothered: Red Nun’s Legacy",
+      "tags": [
+        "analise"
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T12:13:56Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/ciara-berkeley-elogia-doug-cockle-pela-recepcao-em-the-witcher-4",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ciara-berkeley-elogia-doug-cockle-pela-recepcao-em-the-witcher-4-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ciara Berkeley elogia Doug Cockle pela recepção em The Witcher 4",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
       }
     },
     {
-      "id": "radar-f8aeaa2ff55b7396",
-      "title": "Archetype libera demo gratuita de Exodus e busca conquistar fãs da BioWare",
-      "excerpt": "A Archetype Entertainment disponibilizou uma demo gratuita de Exodus durante o The Game Awards 2026.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-14T12:12:21Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/archetype-libera-demo-gratuita-de-exodus-e-busca-conquistar-fas-da-bioware",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/archetype-libera-demo-gratuita-de-exodus-e-busca-conquistar-fas-da-bioware-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Archetype libera demo gratuita de Exodus e busca conquistar fãs da BioWare",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-515b057a85b283d4",
-      "title": "Avatar: A Lenda de Aang ganha livro sobre Sonam em julho de 2027",
-      "excerpt": "Avatar: A Lenda de Aang ganhará um livro sobre Sonam em 20 de julho de 2027.",
+      "id": "radar-8927048faac258fa",
+      "title": "One Piece da Netflix adia revelações sobre Luffy e Chopper",
+      "excerpt": "A adaptação live-action de One Piece ainda não revelou tudo sobre as Frutas do Diabo de Luffy e Chopper.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-14T12:09:55Z",
+      "publishedAt": "2026-12-14T13:57:23Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/livros/avatar-a-lenda-de-aang-ganha-livro-sobre-sonam-em-julho-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/avatar-a-lenda-de-aang-ganha-livro-sobre-sonam-em-julho-de-2027-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/one-piece-da-netflix-adia-revelacoes-sobre-luffy-e-chopper",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/one-piece-da-netflix-adia-revelacoes-sobre-luffy-e-chopper-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Avatar: A Lenda de Aang ganha livro sobre Sonam em julho de 2027",
+      "originalTitle": "One Piece da Netflix adia revelações sobre Luffy e Chopper",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,51 +187,25 @@
       }
     },
     {
-      "id": "radar-6358a12d47193388",
-      "title": "As 10 Formas de Vida Artificiais Mais Fortes dos Animes",
-      "excerpt": "Seres criados por alquimia, experimentos científicos ou forças cósmicas estão entre as formas de vida artificiais mais poderosas dos animes.",
+      "id": "radar-a79a7cb9ade12417",
+      "title": "Irmãos Russo mantêm planos para Guerras Secretas apesar da polêmica",
+      "excerpt": "Os irmãos Russo não pretendem mudar os planos para Vingadores: Guerras Secretas por causa das reações controversas a Vingadores: Doutor Destino, que estreia nos cinemas nesta semana.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T11:56:24Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/as-10-formas-de-vida-artificiais-mais-fortes-dos-animes",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-formas-de-vida-artificiais-mais-fortes-dos-animes-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 10 Formas de Vida Artificiais Mais Fortes dos Animes",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-abab52848105189d",
-      "title": "Tom Hiddleston é um dos poucos atores que sabem o futuro do MCU pós-Saga do Multiverso: “Sei para onde isso vai”",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T11:55:36Z",
+      "publishedAt": "2026-12-14T13:56:15Z",
       "displayDate": "14 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/tom-hiddleston-e-um-dos-poucos-atores-que-sabem-o-futuro-do-mcu-pos-saga-do-multiverso-sei-para-onde-isso-vai",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261214-tom-hiddleston-e-loki-em-vingadores-doutor-destino.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-mantem-planos-para-guerras-secretas-apesar-da-polemica",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-mantem-planos-para-guerras-secretas-apesar-da-polemica-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Tom Hiddleston é um dos poucos atores que sabem o futuro do MCU pós-Saga do Multiverso: “Sei para onde isso vai”",
+      "originalTitle": "Irmãos Russo mantêm planos para Guerras Secretas apesar da polêmica",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -159,25 +213,129 @@
       }
     },
     {
-      "id": "radar-99167fa350719843",
-      "title": "Doutor Destino",
+      "id": "radar-c7ae054e647179a2",
+      "title": "Shrek 5 revela novos visuais de Shrek, Burro e Biscoito",
+      "excerpt": "Imagens promocionais de Shrek 5 apresentam novos visuais para Shrek, Burro e Biscoito, indicando uma mudança na aparência dos personagens em relação aos filmes anteriores.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T13:53:50Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/shrek-5-revela-novos-visuais-de-shrek-burro-e-biscoito",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/shrek-5-revela-novos-visuais-de-shrek-burro-e-biscoito-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Shrek 5 revela novos visuais de Shrek, Burro e Biscoito",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f4aca633f4076dc4",
+      "title": "Diga-Me em Segredo ganha teaser e previsão de estreia para março de 2027",
+      "excerpt": "Prime Video divulgou o primeiro teaser de Diga-Me em Segredo, sequência de Diga-Me Baixinho, filme lançado em 2025.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-14T13:50:00Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/diga-me-em-segredo-ganha-teaser-e-previsao-de-estreia-para-marco-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/diga-me-em-segredo-ganha-teaser-e-previsao-de-estreia-para-marco-de-2027-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Diga-Me em Segredo ganha teaser e previsão de estreia para março de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e04db84fd428f9dd",
+      "title": "Um dos animes mais surpreendentes de 2026 confirma data de retorno para 2027 em janeiro",
+      "excerpt": "Though I Am an Inept Villainess retorna para a 2ª parte da 1ª temporada A 2ª parte de Though I Am an Inept Villainess finalmente ganhou uma data exata de retorno , agora marcado para 10 de janeiro na Crunchyroll.",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T13:27:44Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/anime/158488/um-dos-animes-mais-surpreendentes-de-2026-confirma-data-de-retorno-para-2027-em-janeiro",
+      "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261214-101910-0000_3usr.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Um dos animes mais surpreendentes de 2026 confirma data de retorno para 2027 em janeiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a2633ec239320c39",
+      "title": "Expansão de Digimon Story Time Stranger recebe trailer",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Clube de Criação. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Eurogamer.pt. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-14T13:18:20Z",
+      "displayDate": "14 dez. 2026",
+      "sourceName": "Eurogamer.pt",
+      "sourceUrl": "https://www.eurogamer.pt/expansao-de-digimon-story-time-stranger-recebe-trailer",
+      "image": "https://assetsio.gnwcdn.com/image001_XtaWy95.jpg?width=1200&height=630&fit=crop&enable=upscale&auto=webp",
+      "alt": "Imagem publicada por Eurogamer.pt",
+      "imageCredit": "Imagem: Eurogamer.pt",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Expansão de Digimon Story Time Stranger recebe trailer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cd4956e2c750e07a",
+      "title": "Robert Downey Jr. sugere Doutor Destino como Mago Supremo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T11:54:47Z",
+      "publishedAt": "2026-12-14T12:19:55Z",
       "displayDate": "14 dez. 2026",
-      "sourceName": "Clube de Criação",
-      "sourceUrl": "https://clubedecriacao.com.br/ultimas/doutor-destino",
-      "image": "https://clubedecriacao.com.br/wp-content/uploads/2026/12/Captura-de-tela-2026-12-14-080832.png",
-      "alt": "Imagem publicada por Clube de Criação",
-      "imageCredit": "Imagem: Clube de Criação",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-downey-jr-sugere-doutor-destino-como-mago-supremo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-downey-jr-sugere-doutor-destino-como-mago-supremo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Doutor Destino",
+      "originalTitle": "Robert Downey Jr. sugere Doutor Destino como Mago Supremo",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -185,25 +343,25 @@
       }
     },
     {
-      "id": "radar-ed194871818efdfe",
-      "title": "Walking Home with You ganha trailer e confirma estreia para abril de 2027",
-      "excerpt": "A adaptação em anime de Walking Home with You ganhou um trailer, um visual teaser e os primeiros detalhes do elenco principal.",
+      "id": "radar-6a257308ea160e78",
+      "title": "Novo Batman Arkham já está em desenvolvimento ativo, aponta rumores",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Portal do Nerd. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T11:48:17Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T12:18:00Z",
       "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/walking-home-with-you-ganha-trailer-e-confirma-estreia-para-abril-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/walking-home-with-you-ganha-trailer-e-confirma-estreia-para-abril-de-2027-featured.png",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Portal do Nerd",
+      "sourceUrl": "https://www.portaldonerd.com.br/novo-batman-arkham-desenvolvimento-ativo",
+      "image": "https://i0.wp.com/www.portaldonerd.com.br/wp-content/uploads/2026/12/batman-arkham.jpg",
+      "alt": "Imagem publicada por Portal do Nerd",
+      "imageCredit": "Imagem: Portal do Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Walking Home with You ganha trailer e confirma estreia para abril de 2027",
+      "originalTitle": "Novo Batman Arkham já está em desenvolvimento ativo, aponta rumores",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -211,25 +369,25 @@
       }
     },
     {
-      "id": "radar-a7a9c706d8183d47",
-      "title": "The One Piece ganha arte inédita para capa da revista Switch",
-      "excerpt": "Uma arte inédita de The One Piece, remake em anime da obra de Eiichiro Oda, vai estampar a capa da próxima edição da revista japonesa Switch, prevista para 20 de fevereiro.",
+      "id": "radar-dd5d1629bf8aa05c",
+      "title": "O Espetáculo Vai Começar ganha trailer da Parte 2 na Netflix",
+      "excerpt": "O trailer da Parte 2 de O Espetáculo Vai Começar mostra Min-ja e Dong-gu cada vez mais perto de alcançar o sucesso que desejam.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T11:39:09Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T11:47:00Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/the-one-piece-ganha-arte-inedita-para-capa-da-revista-switch",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-one-piece-ganha-arte-inedita-para-capa-da-revista-switch-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/o-espetaculo-vai-comecar-ganha-trailer-da-parte-2-na-netflix",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-espetaculo-vai-comecar-ganha-trailer-da-parte-2-na-netflix-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "The One Piece ganha arte inédita para capa da revista Switch",
+      "originalTitle": "O Espetáculo Vai Começar ganha trailer da Parte 2 na Netflix",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -237,25 +395,25 @@
       }
     },
     {
-      "id": "radar-9083d55fe60e65b6",
-      "title": "10 Donghua Chineses Para Conhecer",
-      "excerpt": "Com histórias que vão da fantasia de cultivo à comédia escolar, os donghua chineses oferecem estilos de animação e referências culturais diferentes dos mais conhecidos animes japoneses.",
+      "id": "radar-1951335efee292c3",
+      "title": "Chris Evans explica por que Steve Rogers usa camiseta preta em Vingadores: Doutor Destino",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T10:56:21Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T11:24:45Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/10-donghua-chineses-para-conhecer",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-donghua-chineses-para-conhecer-3.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/chris-evans-explica-por-que-steve-rogers-usa-camiseta-preta-em-vingadores-doutor-destino",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/chris-evans-explica-por-que-steve-rogers-usa-camiseta-preta-em-vingadores-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "10 Donghua Chineses Para Conhecer",
+      "originalTitle": "Chris Evans explica por que Steve Rogers usa camiseta preta em Vingadores: Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -263,25 +421,25 @@
       }
     },
     {
-      "id": "radar-81621f60a9b015e7",
-      "title": "6 Animes Para Quem Gostou de Sword Art Online e Jogos de Alto Risco",
-      "excerpt": "Quem procura jogos de alto risco em histórias de anime encontra opções que vão além de ficar preso em uma realidade virtual.",
+      "id": "radar-1e615610b4ac0bb9",
+      "title": "Kevin Feige descarta Miles Morales em Vingadores: Guerras Secretas",
+      "excerpt": "Kevin Feige afirmou que Miles Morales não faz parte da história planejada para Vingadores: Guerras Secretas.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-14T10:36:52Z",
+      "publishedAt": "2026-12-14T10:33:33Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/6-animes-para-quem-gostou-de-sword-art-online-e-jogos-de-alto-risco",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/6-animes-para-quem-gostou-de-sword-art-online-e-jogos-de-alto-risco-5.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/kevin-feige-descarta-miles-morales-em-vingadores-guerras-secretas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kevin-feige-descarta-miles-morales-em-vingadores-guerras-secretas-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "6 Animes Para Quem Gostou de Sword Art Online e Jogos de Alto Risco",
+      "originalTitle": "Kevin Feige descarta Miles Morales em Vingadores: Guerras Secretas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -289,51 +447,25 @@
       }
     },
     {
-      "id": "radar-763e56b3be397cb9",
-      "title": "The World’s Finest Assassin marca estreia em 13 de janeiro para a 2ª temporada",
-      "excerpt": "A segunda temporada de The World’s Finest Assassin tem estreia em 13 de janeiro de 2027, conforme confirma um novo trailer divulgado pela Kadokawa.",
+      "id": "radar-24666ef9b5d5598a",
+      "title": "Superman (1978): a frase de Lois Lane que ainda domina",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T10:23:21Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-14T10:29:12Z",
       "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/the-worlds-finest-assassin-marca-estreia-em-13-de-janeiro-para-a-2a-temporada",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-worlds-finest-assassin-marca-estreia-em-13-de-janeiro-para-a-2a-temporada-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/superman-1978-a-frase-de-lois-lane-que-ainda-domina",
+      "image": "https://culpadolag.com.br/storage/posts/579f547d-3b5e-4b6c-b596-d4300d3d16c1.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "The World’s Finest Assassin marca estreia em 13 de janeiro para a 2ª temporada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-53cacf26df7c6dd6",
-      "title": "Filme Grotesqqque estreia na Netflix em 25 de dezembro de 2026",
-      "excerpt": "A CloverWorks lançará o filme Grotesqqque na Netflix em todo o mundo no dia 25 de dezembro de 2026.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-14T10:13:12Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/filme-grotesqqque-estreia-na-netflix-em-25-de-dezembro-de-2026",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/filme-grotesqqque-estreia-na-netflix-em-25-de-dezembro-de-2026-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Filme Grotesqqque estreia na Netflix em 25 de dezembro de 2026",
+      "originalTitle": "Superman (1978): a frase de Lois Lane que ainda domina",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -360,58 +492,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Novo Batman: Arkham pode chegar no fim de 2028, diz rumor",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0e1b570e5bfb8770",
-      "title": "Rebecca Romijn nega exigência para voltar como Mística em Vingadores: Doutor Destino",
-      "excerpt": "Rebecca Romijn negou ter imposto qualquer condição para voltar como Mística em Vingadores: Doutor Destino.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T10:07:12Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/rebecca-romijn-nega-exigencia-para-voltar-como-mistica-em-vingadores-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/rebecca-romijn-nega-exigencia-para-voltar-como-mistica-em-vingadores-doutor-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Rebecca Romijn nega exigência para voltar como Mística em Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-901be98bd633f182",
-      "title": "Ter recebido 5.467 jogos em novembro não é o principal problema para o Steam no momento; há algo muito pior",
-      "excerpt": "Avalanche de games prejudica jogadores, desenvolvedores e a própria plataforma Jogos com \"IA de baixa qualidade\" não estão roubando tantos jogadores quanto se pensava anteriormente, mas estão causando outros problemas no Steam.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-14T10:03:20Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/steam/158313/ter-recebido-5467-jogos-em-novembro-nao-e-o-principal-problema-para-o-steam-no-momento-ha-algo-muito",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_dmzj.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ter recebido 5.467 jogos em novembro não é o principal problema para o Steam no momento; há algo muito pior",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -601,6 +681,32 @@
       }
     },
     {
+      "id": "radar-ec3d695af7fe1f11",
+      "title": "Super Choque em \"Injustice 3\": trailer, preço e data",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Rap Mídia. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-13T23:08:00Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Rap Mídia",
+      "sourceUrl": "https://rapmidia.com.br/super-choque-injustice-3-trailer-lil-baby",
+      "image": "https://rapmidia.com.br/wp-content/uploads/2026/12/super-choque-injustice-3-trailer.webp",
+      "alt": "Imagem publicada por Rap Mídia",
+      "imageCredit": "Imagem: Rap Mídia",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Super Choque em \"Injustice 3\": trailer, preço e data",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-694f41224c76fbcd",
       "title": "2ª temporada do anime The Unwanted Undead Adventurer tem estreia anunciada para abril de 2027 e ganha ilustração promocional",
       "excerpt": "A 1ª temporada está disponível atualmente na Crunchyroll",
@@ -653,58 +759,6 @@
       }
     },
     {
-      "id": "radar-1f0461866fdbef2c",
-      "title": "Clayface Ganha Data de Lançamento Digital e Cena Deletada com Detalhes da Trama",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T20:57:04Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/clayface-ganha-data-de-lancamento-digital-e-cena-deletada-com-detalhes-da-trama",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/clayface-ganha-data-de-lancamento-digital-e-cena-deletada-com-detalhes-da-trama-63386fa044.avif",
-      "alt": "Imagem publicada por popcollider.com.br",
-      "imageCredit": "Imagem: popcollider.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Clayface Ganha Data de Lançamento Digital e Cena Deletada com Detalhes da Trama",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-74fd9b71b849bef7",
-      "title": "DUNESDAY VEM AÍ! ‘Duna 3’ e ‘Vingadores: Doutor Destino’ devem superar US$ 1 BILHÃO em estreia global",
-      "excerpt": "De acordo com o Deadline, o confronto direto entre ‘Duna 3‘ e ‘Vingadores: Doutor Destino‘ deve esquentar os cinemas nesta reta final do ano.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T20:52:30Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/dunesday-vem-ai-duna-3-e-vingadores-doutor-destino-devem-superar-us-1-bilhao-em-estreia-global-779331",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/dunesday.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "DUNESDAY VEM AÍ! ‘Duna 3’ e ‘Vingadores: Doutor Destino’ devem superar US$ 1 BILHÃO em estreia global",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-2119247ecc38aef5",
       "title": "Vingadores e Duna podem superar US$ 1 bilhão na bilheteria de estreia",
       "excerpt": "",
@@ -731,51 +785,25 @@
       }
     },
     {
-      "id": "radar-9153a5890f226586",
-      "title": "Vingadores: Guerras Secretas | Rumor aponta que Noah Jupe será versão adulta de Franklin Richards",
-      "excerpt": "",
+      "id": "radar-f3a616e5968ac40c",
+      "title": "Qual é a relação entre Doutor Destino e o Quarteto Fantástico?",
+      "excerpt": "A briga começou com Reed, mas chegou à família toda",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T19:26:00Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-13T18:39:24Z",
       "displayDate": "13 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-noah-jupe-versao-adulta-franklin-richards-rumor",
-      "image": "https://cdn.ome.lt/A_2aFtZyBrKCZXDnb5xjSiM7BGc=/1200x630/smart/filters:format(webp)/extras/conteudos/1797189412948730.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-relacao-entre-doutor-destino-e-o-quarteto-fantastico.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_qv9GEDQMTCJY.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Guerras Secretas | Rumor aponta que Noah Jupe será versão adulta de Franklin Richards",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-52da5b0255c2f38c",
-      "title": "Sheldon Mashugana transforma 'Jingle Bells' numa paródia natalina inspirada no Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Os Garotos de Liverpool. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T18:00:00Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Os Garotos de Liverpool",
-      "sourceUrl": "https://www.osgarotosdeliverpool.com.br/2026/12/sheldon-mashugana-transforma-jingle.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPAxy8N82ngY6NmZ08tdFiNQvrDvo6akUNt3HPlBHWHQZ81NjCHXhV38m-9owGPdLk9jCWVNhygNdXZUWgPN_8RtpNNs2d8V4tGFzM51ABVVtRJTSHrmlvnjP6RrjVEa0uGVPtp7kVezym66Uw_-rVTDswdYfRu8fgQRqEuH1PHRO07zev3MfUtzaRWtbT/s1600/image.png",
-      "alt": "Imagem publicada por Os Garotos de Liverpool",
-      "imageCredit": "Imagem: Os Garotos de Liverpool",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sheldon Mashugana transforma 'Jingle Bells' numa paródia natalina inspirada no Batman",
+      "originalTitle": "Qual é a relação entre Doutor Destino e o Quarteto Fantástico?",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -835,6 +863,60 @@
       }
     },
     {
+      "id": "radar-92de66fb11ac24f0",
+      "title": "Anime de Girl meets Rock! é anunciado para julho de 2027",
+      "excerpt": "A-1 Pictures e Psyde Kick Studio assinam a produção, com direção de Takayuki Kikuchi",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-13T15:09:00Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/13/girl-meets-rock-anime-anunciado-julho-2027",
+      "image": "https://a.storyblok.com/f/178900/960x540/9cfa69086a/girl-meets-rock-hero.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Anime de Girl meets Rock! é anunciado para julho de 2027",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-01b0162fe25cf27b",
+      "title": "Vingadores chegam ao Fortnite com teaser do confronto entre Magneto e Doutor Destino",
+      "excerpt": "Confronto de vilõesA Epic Games divulgou neste domingo (13/12) um vídeo promocional da colaboração entre “Fortnite” e “Vingadores: Doutor Destino” que inclui uma cena inédita da superprodução da Marvel.",
+      "body": [
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-13T15:00:52Z",
+      "displayDate": "13 dez. 2026",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/fortnite-magneto-doutor-destino",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/Robert-Downey-Jr-Doctor-Doom-Fortnite-Avengers-Doomsday-800x549.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores chegam ao Fortnite com teaser do confronto entre Magneto e Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0f18ca548eda34d1",
       "title": "Cineasta usa IA para gerar filme alternativo do Batman em apenas 14 dias; assista",
       "excerpt": "Usando ferramentas de inteligência artificial, o cineasta independente Mark Lalonde gastou apenas 14 dias para criar um curta-metragem do Batman que viralizou nas redes sociais, esta semana, mostrando uma história alternativa do Cavaleiro das Trevas.",
@@ -855,62 +937,6 @@
       "translated": false,
       "originalTitle": "Cineasta usa IA para gerar filme alternativo do Batman em apenas 14 dias; assista",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bbaa6afd9bf2582f",
-      "title": "Roger Craig Smith será a voz de Batman em Injustice 3, no lugar de Kevin Conroy",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em MeuPlayStation. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-13T13:00:59Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "MeuPlayStation",
-      "sourceUrl": "https://meups.com.br/noticias/roger-craig-smith-sera-a-voz-de-batman-em-injustice-3-no-lugar-de-kevin-conroy",
-      "image": "https://meups.com.br/wp-content/uploads/2026/12/injustice-3-4.jpg",
-      "alt": "Imagem publicada por MeuPlayStation",
-      "imageCredit": "Imagem: MeuPlayStation",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Roger Craig Smith será a voz de Batman em Injustice 3, no lugar de Kevin Conroy",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f3a616e5968ac40c",
-      "title": "Qual é a relação entre Doutor Destino e o Quarteto Fantástico?",
-      "excerpt": "A briga começou com Reed, mas chegou à família toda",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-13T12:27:31Z",
-      "displayDate": "13 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-relacao-entre-doutor-destino-e-o-quarteto-fantastico.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_qv9GEDQMTCJY.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Qual é a relação entre Doutor Destino e o Quarteto Fantástico?",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
