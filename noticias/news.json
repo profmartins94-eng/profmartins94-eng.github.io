@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:51:25.242133Z",
+  "updatedAt": "2026-12-15T22:47:51.149684Z",
   "articles": [
     {
-      "id": "radar-2894d9f8a5bb8a23",
-      "title": "THEA1200 resgata o Amiga 1200 com 25 jogos clássicos",
-      "excerpt": "A Plaion Replai iniciou em 15 de dezembro as vendas do THEA1200, uma nova versão do Amiga 1200 que mantém o visual do computador clássico e chega com 25 jogos instalados.",
+      "id": "radar-474e2a3593960284",
+      "title": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
+      "excerpt": "A Lucasfilm anunciou novas edições dos livros de Star Wars que adaptam a trilogia sequência.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T20:27:14Z",
+      "publishedAt": "2026-12-15T22:38:21Z",
       "displayDate": "15 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/tech/thea1200-resgata-o-amiga-1200-com-25-jogos-classicos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/thea1200-resgata-o-amiga-1200-com-25-jogos-classicos-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/livros/lucasfilm-lanca-novas-edicoes-dos-livros-de-star-wars-para-aniversario-de-50-anos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lucasfilm-lanca-novas-edicoes-dos-livros-de-star-wars-para-aniversario-de-50-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "THEA1200 resgata o Amiga 1200 com 25 jogos clássicos",
+      "originalTitle": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,25 +29,51 @@
       }
     },
     {
-      "id": "radar-1431d41fb1b34028",
-      "title": "Adolpho Veloso entra na pré-lista do Oscar 2027 por Rainha ao Mar",
-      "excerpt": "O brasileiro Adolpho Veloso está na pré-lista do Oscar 2027 na categoria de Melhor Fotografia pelo trabalho em Rainha ao Mar, filme dirigido por Lance Hammer.",
+      "id": "radar-c5791c31a8a3f7ad",
+      "title": "Por que a Marvel não mostrou o Capitão América devolvendo as Joias?",
+      "excerpt": "Kevin Feige confirma que a viagem de Steve Rogers chegou a ser discutida",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T22:35:41Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-a-marvel-nao-mostrou-o-capitao-america-devolvendo-as-joias.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_oN95XcKIm8ih.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Por que a Marvel não mostrou o Capitão América devolvendo as Joias?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2a55253a058ec670",
+      "title": "Saber Interactive mira o maior remake de todos os tempos com KOTOR",
+      "excerpt": "A Saber Interactive quer transformar o remake de Star Wars: Knights of the Old Republic no maior remake de todos os tempos, afirmou Matthew Karch, CEO do estúdio.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T20:26:12Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T22:27:53Z",
       "displayDate": "15 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/adolpho-veloso-entra-na-pre-lista-do-oscar-2027-por-rainha-ao-mar",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/adolpho-veloso-entra-na-pre-lista-do-oscar-2027-por-rainha-ao-mar-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/games/saber-interactive-mira-o-maior-remake-de-todos-os-tempos-com-kotor",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/saber-interactive-mira-o-maior-remake-de-todos-os-tempos-com-kotor-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Adolpho Veloso entra na pré-lista do Oscar 2027 por Rainha ao Mar",
+      "originalTitle": "Saber Interactive mira o maior remake de todos os tempos com KOTOR",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,78 +81,158 @@
       }
     },
     {
-      "id": "radar-42ae019408ad3f38",
-      "title": "As 10 Transformações de Anime Que Mudaram a Personalidade dos Heróis",
-      "excerpt": "Em diferentes séries, transformações de anime vão além de mudanças visuais ou aumentos de poder: elas também revelam lados inesperados dos personagens.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T20:24:35Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/as-10-transformacoes-de-anime-que-mudaram-a-personalidade-dos-herois",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-10-transformacoes-de-anime-que-mudaram-a-personalidade-dos-herois-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "As 10 Transformações de Anime Que Mudaram a Personalidade dos Heróis",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ad1092e7abcc1875",
-      "title": "DC revela novo visual de Diana adolescente em série ambientada no século 31",
-      "excerpt": "A DC apresentou uma nova versão de Diana adolescente para a série em quadrinhos Wonder Woman and the Pantheon of Super-Heroes, uma história Elseworlds ambientada no século 31.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T20:12:10Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/quadrinhos/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "DC revela novo visual de Diana adolescente em série ambientada no século 31",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-eaae11f0389660b0",
-      "title": "Oscar 2027 deixa Feito Pipa fora da pré-lista de Filme Internacional",
-      "excerpt": "Oscar 2027 não terá o brasileiro Feito Pipa na pré-lista de Melhor Filme Internacional.",
+      "id": "radar-8553efaae4c92b68",
+      "title": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
+      "excerpt": "O Santo ganhará uma nova adaptação para o cinema, com Gore Verbinski cotado para dirigir o projeto da Paramount.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T19:26:00Z",
+      "publishedAt": "2026-12-15T22:14:00Z",
       "displayDate": "15 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/oscar-2027-deixa-feito-pipa-fora-da-pre-lista-de-filme-internacional-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Oscar 2027 deixa Feito Pipa fora da pré-lista de Filme Internacional",
+      "originalTitle": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7adc7ac67b958fd1",
+      "title": "7 Animes Mecha Que São Obras-Primas do Gênero",
+      "excerpt": "A história dos animes mecha reúne séries que vão muito além de robôs gigantes em combate.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-15T21:24:36Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/7-animes-mecha-que-sao-obras-primas-do-genero",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/7-animes-mecha-que-sao-obras-primas-do-genero-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "7 Animes Mecha Que São Obras-Primas do Gênero",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-20fe9efeb5666e95",
+      "title": "Série de Harry Potter transforma David Bowie e Prince em bruxos",
+      "excerpt": "A nova série de Harry Potter vai incluir artistas e referências do mundo real na vida cotidiana do mundo bruxo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T21:04:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/serie-de-harry-potter-transforma-david-bowie-e-prince-em-bruxos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/serie-de-harry-potter-transforma-david-bowie-e-prince-em-bruxos-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Série de Harry Potter transforma David Bowie e Prince em bruxos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0497137796fd4b4b",
+      "title": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+      "excerpt": "Grand Theft Auto VI é um fenômeno fora da curva.",
+      "body": [
+        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T21:00:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "TecMundo",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/jason-e-lucia-sao-rasos-rockstar-games-explica-a-construcao-do-casal-de-gta-6",
+      "image": "https://www.estadao.com.br/resizer/v2/UQUNVAIIZZP2FJFVDGXX7W4BXM.jpg?quality=80&auth=60822a27d25704967324b5af6bb4f77aa2c772ef8a8c2c1dd4ff4bfd94eb1f5f&width=710",
+      "alt": "Imagem publicada por TecMundo",
+      "imageCredit": "Imagem: TecMundo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-49d485dddc78c1a6",
+      "title": "Robert Downey Jr. ganha estrela na Calçada da Fama e homenageia colegas da Marvel",
+      "excerpt": "Robert Downey Jr.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T20:29:33Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-downey-jr-ganha-estrela-na-calcada-da-fama-e-homenageia-colegas-da-marvel",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-downey-jr-ganha-estrela-na-calcada-da-fama-e-homenageia-colegas-da-marvel-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. ganha estrela na Calçada da Fama e homenageia colegas da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-559e7f1be1342ccd",
+      "title": "‘Vingadores: Doutor Destino’ tem cena pós-créditos? Saiba se vale a pena ficar até o fim",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T20:07:11Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-cena-pos-creditos",
+      "image": "https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/6732/b0451598504a97a2f18b63f325936a3d.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "‘Vingadores: Doutor Destino’ tem cena pós-créditos? Saiba se vale a pena ficar até o fim",
+      "tags": [
+        "analise"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -185,34 +291,6 @@
       }
     },
     {
-      "id": "radar-7242926f243fff7e",
-      "title": "Análise: Coral Island é a melhor experiência de cozy game após Stardew Valley",
-      "excerpt": "Poucas vezes tive a oportunidade de acompanhar tão de perto a evolução de um game quanto o caso de Coral Island .",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T19:00:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/coral-island-switch2-analise-review.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgC_QRHFTvtVV0Hli1AqHXLOmzF5fdlEjT9iEwpzyK9q4hXRDFUxYMdOQpX5BoyHhkdb80E6vdjL56Oyg64yJJcIzq2w-5LygsaTyD4h4szwlDvNGa7LlpNxMubyc2xR10HSqYCQMGeAlwpZ2C8OJompYMGQtohVSuxJ4a0GiIKXDQCo8RHtG3zCT5HUUY/s72-w640-h360-c/Coral-Island-Key-Art-1920x1080-1.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise: Coral Island é a melhor experiência de cozy game após Stardew Valley",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-abbe5c2e17c4f519",
       "title": "Astro Bot entra para o Catálogo de Jogos hoje, e fazemos uma retrospectiva PlayStation Plus de 2026",
       "excerpt": "As festas de fim de ano chegaram e 2026 está chegando ao fim, mas ainda há tempo para mais uma aventura.",
@@ -239,51 +317,25 @@
       }
     },
     {
-      "id": "radar-0e1babee03e21d68",
-      "title": "Warframe ganha modo de 40 Hz e VRR no Nintendo Switch 2",
-      "excerpt": "Warframe recebeu um modo de 40 Hz e suporte a VRR no Nintendo Switch 2 com a atualização Warframe: Tau, considerada a maior expansão do jogo até agora.",
+      "id": "radar-80beba43dc1e00a6",
+      "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março de 2027",
+      "excerpt": "A versão de Aliens: Fireteam Elite 2 para Nintendo Switch 2 será lançada em 9 de março de 2027.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-15T18:50:40Z",
+      "publishedAt": "2026-12-15T18:27:37Z",
       "displayDate": "15 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/warframe-ganha-modo-de-40-hz-e-vrr-no-nintendo-switch-2",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warframe-ganha-modo-de-40-hz-e-vrr-no-nintendo-switch-2-featured.png",
+      "sourceUrl": "https://criticalhits.com.br/games/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Warframe ganha modo de 40 Hz e VRR no Nintendo Switch 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2bed72d74638e912",
-      "title": "Dragon Ball Super sugere o Instinto Superior na luta contra Freeza",
-      "excerpt": "Uma transição rápida na transformação de Goku reacendeu a teoria de que Dragon Ball Super antecipou o Instinto Superior ainda durante a luta contra Freeza.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T18:42:10Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/dragon-ball-super-sugere-o-instinto-superior-na-luta-contra-freeza",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-ball-super-sugere-o-instinto-superior-na-luta-contra-freeza-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dragon Ball Super sugere o Instinto Superior na luta contra Freeza",
+      "originalTitle": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -447,6 +499,32 @@
       }
     },
     {
+      "id": "radar-4dcaaddf85a07b51",
+      "title": "5 HQs essenciais para entender 'Vingadores: Doutor Destino'",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-15T16:38:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/5-hqs-essenciais-para-entender-vingadores-doutor-destino,32de9ac64e25f3fbbed10ed453890c9br7r5jyds.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/15/1493691894-robert-downey-jr-sobre-personalidade-de-vilao-em-vingadores-doutor-destino-ele-nao-e-racional-divulgacaomarvel-studios.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "5 HQs essenciais para entender 'Vingadores: Doutor Destino'",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-b0ea0a1536890288",
       "title": "Como garantir que seus filhos joguem no XBOX de forma divertida, segura e acolhedora neste fim de ano",
       "excerpt": "",
@@ -551,58 +629,6 @@
       }
     },
     {
-      "id": "radar-46d6f8fb349ee5b1",
-      "title": "'Duna: Parte 3' e 'Vingadores: Doutor Destino' agitam os cinemas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Band. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T14:11:23Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Band",
-      "sourceUrl": "https://www.band.com.br/entretenimento/filmes-e-series/duna-parte-3-e-vingadores-doutor-destino-agitam-os-cinemas",
-      "image": "https://img.band.com.br/image/2026/12/lancamentos-dos-cinemas-terceira-semana-de-dez-scaled-1.webp",
-      "alt": "Imagem publicada por Band",
-      "imageCredit": "Imagem: Band",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "'Duna: Parte 3' e 'Vingadores: Doutor Destino' agitam os cinemas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-60f8068f925e6d88",
-      "title": "Fortnite | Vingadores e Doutor Destino entram em guerra na nova ilha do Reload",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em jwave.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T14:05:51Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "jwave.com.br",
-      "sourceUrl": "https://www.jwave.com.br/2026/12/fortnite-vingadores-e-doutor-destino-entram-em-guerra-na-nova-ilha-do-reload",
-      "image": "https://www.jwave.com.br/wp-content/uploads/2026/12/fortnite-reload-doomsday-key-art-pt-br.jpeg",
-      "alt": "Imagem publicada por jwave.com.br",
-      "imageCredit": "Imagem: jwave.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Fortnite | Vingadores e Doutor Destino entram em guerra na nova ilha do Reload",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-0b38af0234491357",
       "title": "Kevin Feige diz que Kang pode voltar ao MCU algum dia",
       "excerpt": "",
@@ -655,25 +681,25 @@
       }
     },
     {
-      "id": "radar-6a38eb7b4431af4d",
-      "title": "Mago: Hyperdelicious Edition será lançado para Nintendo Switch em 28 de janeiro",
-      "excerpt": "A desenvolvedora Dream Potion Games anunciou que Mago: Hyperdelicious Edition chegará ao Nintendo Switch em 28 de janeiro de 2027.",
+      "id": "radar-9b447c95e7546008",
+      "title": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
+      "excerpt": "A melhor pista está nas HQs de Jonathan Hickman",
       "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T12:31:28.275000Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-15T12:30:00Z",
       "displayDate": "15 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/mago-hyperdelicious-edition-sera-lancado-para-nintendo-switch-em-28-de-janeiro.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiWU7xBig16EKMJw_oTCi6dwkJzSoTRrvpJtjwBd6vtHus8jlPNDCZqZSWaOLeKAq4SIxjMT-fL6Chxdjre8N5eGUU_0jNtVNxWBzTLGh5WLrgsoYi-qD6O_6oRiLCmUaNQ3WxDm7iNBrEaCoHzqUy-Bp-Cam6vd9NNKpWAjltE3f2XS1Id9BBlEk0BNVpg/s72-c/image.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-adapta-quais-quadrinhos-da-marvel.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_AY6Hm1GNihZ0.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Mago: Hyperdelicious Edition será lançado para Nintendo Switch em 28 de janeiro",
+      "originalTitle": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -762,7 +788,7 @@
     },
     {
       "id": "radar-5d8e71d5d0ed4266",
-      "title": "Hygon DCU-4G vs Nvidia B300: specs e desempenho comparado",
+      "title": "Hygon detalha DCU-4G e diz alcançar até 64% do desempenho do Nvidia B300",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em iMasters. A matéria original reúne os detalhes desta atualização."
@@ -779,7 +805,7 @@
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Hygon DCU-4G vs Nvidia B300: specs e desempenho comparado",
+      "originalTitle": "Hygon detalha DCU-4G e diz alcançar até 64% do desempenho do Nvidia B300",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -813,6 +839,34 @@
       }
     },
     {
+      "id": "radar-24b9e533263176ab",
+      "title": "Chris Hemsworth diz que precisou convencer a filha a reprisar o papel dela na Marvel",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T08:20:58Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Globo",
+      "sourceUrl": "https://revistaquem.globo.com/entretenimento/series-e-filmes/noticia/2026/12/chris-hemsworth-diz-que-precisou-convencer-a-filha-a-reprisar-o-papel-dela-na-marvel.ghtml",
+      "image": "https://s2-quem.glbimg.com/BuuJzvW2pmdbpAAiAXTtuD0wnT8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_b0f0e84207c948ab8b8777be5a6a4395/internal_photos/bs/2026/B/Y/hyTSAdRt2HRRR02QbvWA/whatsapp-image-2026-12-15-at-05.16.37.jpeg",
+      "alt": "Imagem publicada por Globo",
+      "imageCredit": "Imagem: Globo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Chris Hemsworth diz que precisou convencer a filha a reprisar o papel dela na Marvel",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-12e553e7700d1f4e",
       "title": "Em autobiografia, Frank Miller questiona sua própria influência nas HQs e se irrita com canonização de Batman",
       "excerpt": "",
@@ -839,27 +893,27 @@
       }
     },
     {
-      "id": "radar-519031a14b52c26d",
-      "title": "Vingadores: Doutor Destino ganha elogios da crítica",
-      "excerpt": "",
+      "id": "radar-9f9cd724c46bc79e",
+      "title": "Qual é a duração de Vingadores: Doutor Destino?",
+      "excerpt": "Reserve cerca de duas horas e meia para a sessão",
       "body": [
-        "Confira a cobertura completa em Cabana do Leitor. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-15T06:22:14Z",
       "displayDate": "15 dez. 2026",
-      "sourceName": "Cabana do Leitor",
-      "sourceUrl": "https://cabanadoleitor.com.br/vingadores-doutor-destino-ganha-elogios-da-critica",
-      "image": "https://cabanadoleitor.com.br/wp-content/uploads/rmc-social-cards/post-204812-cdl-discover-safe-og-72887d68.jpg",
-      "alt": "Imagem publicada por Cabana do Leitor",
-      "imageCredit": "Imagem: Cabana do Leitor",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-duracao-de-vingadores-doutor-destino.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_KiX6l7pyO2FY.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino ganha elogios da crítica",
+      "originalTitle": "Qual é a duração de Vingadores: Doutor Destino?",
       "tags": [
-        "analise"
+        "escalacao"
       ],
       "editorialReview": {
         "status": "native",
@@ -1025,34 +1079,6 @@
       }
     },
     {
-      "id": "radar-9b447c95e7546008",
-      "title": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
-      "excerpt": "A melhor pista está nas HQs de Jonathan Hickman",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-14T21:29:18Z",
-      "displayDate": "14 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-adapta-quais-quadrinhos-da-marvel.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_AY6Hm1GNihZ0.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-e5adae6fc9115c6c",
       "title": "Kevin Feige está aberto à possibilidade de James Gunn retornar para a Marvel",
       "excerpt": "Guardiões da Galáxia 4?",
@@ -1061,7 +1087,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-14T21:04:51Z",
+      "publishedAt": "2026-12-14T22:53:27Z",
       "displayDate": "14 dez. 2026",
       "sourceName": "IGN Brasil",
       "sourceUrl": "https://br.ign.com/guardioes-da-galaxia-vol-3/158527/kevin-feige-esta-aberto-a-possibilidade-de-james-gunn-retornar-para-a-marvel",

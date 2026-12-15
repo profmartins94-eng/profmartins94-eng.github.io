@@ -1,7 +1,103 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-15T20:51:25.242133Z",
+  "updatedAt": "2026-12-15T22:47:51.149684Z",
   "articles": [
+    {
+      "id": "radar-474e2a3593960284",
+      "publishedAt": "2026-12-15T22:38:21Z",
+      "title": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
+      "sourceUrl": "https://criticalhits.com.br/livros/lucasfilm-lanca-novas-edicoes-dos-livros-de-star-wars-para-aniversario-de-50-anos",
+      "originalTitle": "Lucasfilm lança novas edições dos livros de Star Wars para aniversário de 50 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c5791c31a8a3f7ad",
+      "publishedAt": "2026-12-15T22:35:41Z",
+      "title": "Por que a Marvel não mostrou o Capitão América devolvendo as Joias?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-a-marvel-nao-mostrou-o-capitao-america-devolvendo-as-joias.html",
+      "originalTitle": "Por que a Marvel não mostrou o Capitão América devolvendo as Joias?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2a55253a058ec670",
+      "publishedAt": "2026-12-15T22:27:53Z",
+      "title": "Saber Interactive mira o maior remake de todos os tempos com KOTOR",
+      "sourceUrl": "https://criticalhits.com.br/games/saber-interactive-mira-o-maior-remake-de-todos-os-tempos-com-kotor",
+      "originalTitle": "Saber Interactive mira o maior remake de todos os tempos com KOTOR",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8553efaae4c92b68",
+      "publishedAt": "2026-12-15T22:14:00Z",
+      "title": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/o-santo-ganhara-novo-filme-com-diretor-de-piratas-do-caribe",
+      "originalTitle": "O Santo ganhará novo filme com diretor de Piratas do Caribe",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7adc7ac67b958fd1",
+      "publishedAt": "2026-12-15T21:24:36Z",
+      "title": "7 Animes Mecha Que São Obras-Primas do Gênero",
+      "sourceUrl": "https://criticalhits.com.br/anime/7-animes-mecha-que-sao-obras-primas-do-genero",
+      "originalTitle": "7 Animes Mecha Que São Obras-Primas do Gênero",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-20fe9efeb5666e95",
+      "publishedAt": "2026-12-15T21:04:00Z",
+      "title": "Série de Harry Potter transforma David Bowie e Prince em bruxos",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/serie-de-harry-potter-transforma-david-bowie-e-prince-em-bruxos",
+      "originalTitle": "Série de Harry Potter transforma David Bowie e Prince em bruxos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0497137796fd4b4b",
+      "publishedAt": "2026-12-15T21:00:00Z",
+      "title": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/jason-e-lucia-sao-rasos-rockstar-games-explica-a-construcao-do-casal-de-gta-6",
+      "originalTitle": "Jason e Lucia são rasos? Rockstar Games explica a construção do casal de GTA 6",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-49d485dddc78c1a6",
+      "publishedAt": "2026-12-15T20:29:33Z",
+      "title": "Robert Downey Jr. ganha estrela na Calçada da Fama e homenageia colegas da Marvel",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-downey-jr-ganha-estrela-na-calcada-da-fama-e-homenageia-colegas-da-marvel",
+      "originalTitle": "Robert Downey Jr. ganha estrela na Calçada da Fama e homenageia colegas da Marvel",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-2894d9f8a5bb8a23",
       "publishedAt": "2026-12-15T20:27:14Z",
@@ -44,6 +140,18 @@
       "title": "DC revela novo visual de Diana adolescente em série ambientada no século 31",
       "sourceUrl": "https://criticalhits.com.br/quadrinhos/dc-revela-novo-visual-de-diana-adolescente-em-serie-ambientada-no-seculo-31",
       "originalTitle": "DC revela novo visual de Diana adolescente em série ambientada no século 31",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-559e7f1be1342ccd",
+      "publishedAt": "2026-12-15T20:07:11Z",
+      "title": "‘Vingadores: Doutor Destino’ tem cena pós-créditos? Saiba se vale a pena ficar até o fim",
+      "sourceUrl": "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-cena-pos-creditos",
+      "originalTitle": "‘Vingadores: Doutor Destino’ tem cena pós-créditos? Saiba se vale a pena ficar até o fim",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -140,6 +248,18 @@
       "title": "Until Dawn 2 State of Play June 2026 Reveal Trailer - Screenshots",
       "sourceUrl": "https://br.ign.com/until-dawn-2/158550/until-dawn-2-state-of-play-june-2026-reveal-trailer-screenshots",
       "originalTitle": "Until Dawn 2 State of Play June 2026 Reveal Trailer - Screenshots",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-80beba43dc1e00a6",
+      "publishedAt": "2026-12-15T18:27:37Z",
+      "title": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março de 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/aliens-fireteam-elite-2-chega-ao-switch-2-em-9-de-marco-de-2027",
+      "originalTitle": "Aliens: Fireteam Elite 2 chega ao Switch 2 em 9 de março de 2027",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -615,6 +735,18 @@
       }
     },
     {
+      "id": "radar-9b447c95e7546008",
+      "publishedAt": "2026-12-15T12:30:00Z",
+      "title": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-adapta-quais-quadrinhos-da-marvel.html",
+      "originalTitle": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-32a741911a55ef13",
       "publishedAt": "2026-12-15T12:29:56Z",
       "title": "Black Desert revela Despertar do Agent e novidades para 2027",
@@ -833,9 +965,9 @@
     {
       "id": "radar-5d8e71d5d0ed4266",
       "publishedAt": "2026-12-15T09:08:21Z",
-      "title": "Hygon DCU-4G vs Nvidia B300: specs e desempenho comparado",
+      "title": "Hygon detalha DCU-4G e diz alcançar até 64% do desempenho do Nvidia B300",
       "sourceUrl": "https://imasters.com.br/tecnologia/hygon-detalha-dcu-4g-e-diz-alcancar-ate-64-do-desempenho-do-nvidia-b300",
-      "originalTitle": "Hygon DCU-4G vs Nvidia B300: specs e desempenho comparado",
+      "originalTitle": "Hygon detalha DCU-4G e diz alcançar até 64% do desempenho do Nvidia B300",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -956,6 +1088,18 @@
       "title": "Vingadores: Doutor Destino ganha elogios da crítica",
       "sourceUrl": "https://cabanadoleitor.com.br/vingadores-doutor-destino-ganha-elogios-da-critica",
       "originalTitle": "Vingadores: Doutor Destino ganha elogios da crítica",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9f9cd724c46bc79e",
+      "publishedAt": "2026-12-15T06:22:14Z",
+      "title": "Qual é a duração de Vingadores: Doutor Destino?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-duracao-de-vingadores-doutor-destino.html",
+      "originalTitle": "Qual é a duração de Vingadores: Doutor Destino?",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1179,6 +1323,18 @@
       }
     },
     {
+      "id": "radar-e5adae6fc9115c6c",
+      "publishedAt": "2026-12-14T22:53:27Z",
+      "title": "Kevin Feige está aberto à possibilidade de James Gunn retornar para a Marvel",
+      "sourceUrl": "https://br.ign.com/guardioes-da-galaxia-vol-3/158527/kevin-feige-esta-aberto-a-possibilidade-de-james-gunn-retornar-para-a-marvel",
+      "originalTitle": "Kevin Feige está aberto à possibilidade de James Gunn retornar para a Marvel",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-3a51eb7609a03b03",
       "publishedAt": "2026-12-14T22:30:58Z",
       "title": "“Vingadores: Doutor Destino” tem cena pós-créditos?",
@@ -1299,18 +1455,6 @@
       }
     },
     {
-      "id": "radar-9b447c95e7546008",
-      "publishedAt": "2026-12-14T21:29:18Z",
-      "title": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-adapta-quais-quadrinhos-da-marvel.html",
-      "originalTitle": "Vingadores: Doutor Destino adapta quais quadrinhos da Marvel?",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-ace1a382546525ba",
       "publishedAt": "2026-12-14T21:28:47Z",
       "title": "South Park muda as regras das mortes de Kenny na temporada 29",
@@ -1388,18 +1532,6 @@
       "title": "Vingadores: Guerras Secretas terá gravações em região de Game of Thrones",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-guerras-secretas-tera-gravacoes-em-regiao-de-game-of-thrones",
       "originalTitle": "Vingadores: Guerras Secretas terá gravações em região de Game of Thrones",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e5adae6fc9115c6c",
-      "publishedAt": "2026-12-14T21:04:51Z",
-      "title": "Kevin Feige está aberto à possibilidade de James Gunn retornar para a Marvel",
-      "sourceUrl": "https://br.ign.com/guardioes-da-galaxia-vol-3/158527/kevin-feige-esta-aberto-a-possibilidade-de-james-gunn-retornar-para-a-marvel",
-      "originalTitle": "Kevin Feige está aberto à possibilidade de James Gunn retornar para a Marvel",
       "translated": false,
       "editorialReview": {
         "status": "native",
