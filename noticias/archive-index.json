@@ -1,7 +1,211 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T09:10:58.626949Z",
+  "updatedAt": "2026-12-16T11:15:25.543991Z",
   "articles": [
+    {
+      "id": "radar-85e6e3bb19c728ec",
+      "publishedAt": "2026-12-16T11:10:01Z",
+      "title": "Path of Exile 2 recebe ajustes na liga e libera mapas que ficaram fora da versão 1.0",
+      "sourceUrl": "https://criticalhits.com.br/games/path-of-exile-2-recebe-ajustes-na-liga-e-libera-mapas-que-ficaram-fora-da-versao-1-0",
+      "originalTitle": "Path of Exile 2 recebe ajustes na liga e libera mapas que ficaram fora da versão 1.0",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-40109a99c33da030",
+      "publishedAt": "2026-12-16T11:08:21Z",
+      "title": "Fãs assistiram a mais de 1 bilhão de horas de filmes da Marvel na reta final para o lançamento de Vingadores: Doutor Destino",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158572/fas-assistiram-a-mais-de-1-bilhao-de-horas-de-filmes-da-marvel-na-reta-final-para-o-lancamento-de-vi",
+      "originalTitle": "Fãs assistiram a mais de 1 bilhão de horas de filmes da Marvel na reta final para o lançamento de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1fe3333df07b2a55",
+      "publishedAt": "2026-12-16T11:00:57Z",
+      "title": "Em 'Vingadores: Doutor Destino', Marvel admite fracasso com fan service desesperadamente ridículo",
+      "sourceUrl": "https://rollingstone.com.br/cinema/vingadores-doutor-destino-critica",
+      "originalTitle": "Em 'Vingadores: Doutor Destino', Marvel admite fracasso com fan service desesperadamente ridículo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-26e0fb08cfcdf688",
+      "publishedAt": "2026-12-16T10:53:35Z",
+      "title": "HBO divulga novo teaser da série de Harry Potter com cenas de Quadribol",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/hbo-divulga-novo-teaser-da-serie-de-harry-potter-com-cenas-de-quadribol",
+      "originalTitle": "HBO divulga novo teaser da série de Harry Potter com cenas de Quadribol",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-54a289d67290be45",
+      "publishedAt": "2026-12-16T10:47:47Z",
+      "title": "Vingadores: Doutor Destino tem maior bilheteria de pré-venda de estreia da história dos Estados Unidos",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-maior-bilheteria-pre-venda-estreia-historia-eua",
+      "originalTitle": "Vingadores: Doutor Destino tem maior bilheteria de pré-venda de estreia da história dos Estados Unidos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-882fe627c4b24a0e",
+      "publishedAt": "2026-12-16T10:43:00Z",
+      "title": "De Loki ou de gaiato, fãs lotam cinema para assistir ao novo Vingadores",
+      "sourceUrl": "https://www.campograndenews.com.br/lado-b/diversao/de-loki-ou-de-gaiato-fas-lotam-cinema-para-assistir-ao-novo-vingadores",
+      "originalTitle": "De Loki ou de gaiato, fãs lotam cinema para assistir ao novo Vingadores",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-15a23539f872da3d",
+      "publishedAt": "2026-12-16T10:37:34Z",
+      "title": "Warner teria testado trailer de Homem do Amanhã em sessão de Duna: Parte 3",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/warner-teria-testado-trailer-de-homem-do-amanha-em-sessao-de-duna-parte-3",
+      "originalTitle": "Warner teria testado trailer de Homem do Amanhã em sessão de Duna: Parte 3",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9241fbbb8f640361",
+      "publishedAt": "2026-12-16T10:28:33Z",
+      "title": "\"Vingadores: Doomsday\" É Melhor do Que o Esperado, Mas Não o Suficiente",
+      "sourceUrl": "https://www.nssmag.com/pt/lifestyle/48104/vingadores-doomsday-e-melhor-do-que-o-esperado-mas-nao-o-suficiente",
+      "originalTitle": "\"Vingadores: Doomsday\" É Melhor do Que o Esperado, Mas Não o Suficiente",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-161c60a33907f40a",
+      "publishedAt": "2026-12-16T10:26:08Z",
+      "title": "My Hero Academia: Vigilantes revela visual alternativo de Aizawa",
+      "sourceUrl": "https://criticalhits.com.br/anime/my-hero-academia-vigilantes-revela-visual-alternativo-de-aizawa",
+      "originalTitle": "My Hero Academia: Vigilantes revela visual alternativo de Aizawa",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-54e15c51cf108f10",
+      "publishedAt": "2026-12-16T10:21:25Z",
+      "title": "Site de apostas suspende palpites em Avengers: Doomsday após indícios de vazamento de enredo",
+      "sourceUrl": "https://popcollider.com.br/materia/site-de-apostas-suspende-palpites-em-avengers-doomsday-apos-indicios-de-vazamento-de-enredo",
+      "originalTitle": "Site de apostas suspende palpites em Avengers: Doomsday após indícios de vazamento de enredo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-948af1f86e635702",
+      "publishedAt": "2026-12-16T10:08:45Z",
+      "title": "Sakamoto Days volta em 18 de janeiro de 2027 com segunda temporada",
+      "sourceUrl": "https://criticalhits.com.br/anime/sakamoto-days-volta-em-18-de-janeiro-de-2027-com-segunda-temporada",
+      "originalTitle": "Sakamoto Days volta em 18 de janeiro de 2027 com segunda temporada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-936a69edab0ab188",
+      "publishedAt": "2026-12-16T10:07:57Z",
+      "title": "Pedro Pascal divide fãs da Marvel com beijinho 'esquisito' em Robert Downey Jr. no red carpet",
+      "sourceUrl": "https://revistamonet.globo.com/celebridades/noticia/2026/12/pedro-pascal-divide-fas-da-marvel-com-beijinho-esquisito-em-robert-downey-jr-no-red-carpet.ghtml",
+      "originalTitle": "Pedro Pascal divide fãs da Marvel com beijinho 'esquisito' em Robert Downey Jr. no red carpet",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6ef6308d3c8c61ce",
+      "publishedAt": "2026-12-16T10:01:44Z",
+      "title": "Slideshow: Avengers: Doomsday Images",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158569/avengers-doomsday-images",
+      "originalTitle": "Slideshow: Avengers: Doomsday Images",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ce4461fcf1354db5",
+      "publishedAt": "2026-12-16T10:00:26Z",
+      "title": "\"Eles ignoraram tudo\": Star Trek Voyager é aclamada pelos fãs, mas os filhos da Capitã Janeway nunca viram a mãe na série",
+      "sourceUrl": "https://br.ign.com/star-trek/158552/eles-ignoraram-tudo-star-trek-voyager-e-aclamada-pelos-fas-mas-os-filhos-da-capita-janeway-nunca-vir",
+      "originalTitle": "\"Eles ignoraram tudo\": Star Trek Voyager é aclamada pelos fãs, mas os filhos da Capitã Janeway nunca viram a mãe na série",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a1ec705f8a1b132c",
+      "publishedAt": "2026-12-16T09:50:55Z",
+      "title": "Clima 'gelado' entre Chris Hemsworth e esposa em evento da Marvel viraliza e amplifica rumores de crise no casamento",
+      "sourceUrl": "https://revistamonet.globo.com/celebridades/noticia/2026/12/clima-gelado-entre-chris-hemsworth-e-esposa-em-evento-da-marvel-viraliza-e-amplifica-rumores-de-crise-no-casamento.ghtml",
+      "originalTitle": "Clima 'gelado' entre Chris Hemsworth e esposa em evento da Marvel viraliza e amplifica rumores de crise no casamento",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-85bf492f71ef688f",
+      "publishedAt": "2026-12-16T09:27:57Z",
+      "title": "Robert Downey Jr. faz primeira aparição em anos com filho mais velho que também enfrentou vício",
+      "sourceUrl": "https://revistamonet.globo.com/celebridades/noticia/2026/12/robert-downey-jr-faz-primeira-aparicao-em-anos-com-filho-mais-velho-que-tambem-enfrentou-vicio.ghtml",
+      "originalTitle": "Robert Downey Jr. faz primeira aparição em anos com filho mais velho que também enfrentou vício",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-48407e25ec9b9eec",
+      "publishedAt": "2026-12-16T09:18:08Z",
+      "title": "Cena pós-créditos de Vingadores: Doutor Destino estará disponível apenas nas salas Infinity Vision, confirma Disney",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158568/cena-pos-creditos-de-vingadores-doutor-destino-estara-disponivel-apenas-nas-salas-infinity-vision-co",
+      "originalTitle": "Cena pós-créditos de Vingadores: Doutor Destino estará disponível apenas nas salas Infinity Vision, confirma Disney",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-0a4148a0b03d486e",
       "publishedAt": "2026-12-16T08:18:06Z",
@@ -44,18 +248,6 @@
       "title": "Oscar 2027: Duna 3 impõe primeira derrota a Vingadores",
       "sourceUrl": "https://tangerina.uol.com.br/filmes-series/oscar-2027-duna-3-impoe-primeira-derrota-a-vingadores",
       "originalTitle": "Oscar 2027: Duna 3 impõe primeira derrota a Vingadores",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-54a289d67290be45",
-      "publishedAt": "2026-12-16T07:45:22Z",
-      "title": "Vingadores: Doutor Destino tem maior bilheteria de pré-venda de estreia da história dos Estados Unidos",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-maior-bilheteria-pre-venda-estreia-historia-eua",
-      "originalTitle": "Vingadores: Doutor Destino tem maior bilheteria de pré-venda de estreia da história dos Estados Unidos",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -164,6 +356,18 @@
       "title": "‘Vingadores: Doutor Destino’ sofre com bagunça da Marvel e mostra uma força capenga",
       "sourceUrl": "https://entretenimento.r7.com/prisma/cinema-de-segunda/vingadores-doutor-destino-sofre-com-bagunca-da-marvel-e-mostra-uma-forca-capenga-16122026",
       "originalTitle": "‘Vingadores: Doutor Destino’ sofre com bagunça da Marvel e mostra uma força capenga",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-eb927513c37154b2",
+      "publishedAt": "2026-12-16T04:26:13Z",
+      "title": "PS5 ganha fundo animado de lareira com áudio no Hub de Boas-Vindas",
+      "sourceUrl": "https://criticalhits.com.br/games/ps5-ganha-fundo-animado-de-lareira-com-audio-no-hub-de-boas-vindas",
+      "originalTitle": "PS5 ganha fundo animado de lareira com áudio no Hub de Boas-Vindas",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -507,6 +711,18 @@
       }
     },
     {
+      "id": "radar-7a1206a758c01d20",
+      "publishedAt": "2026-12-15T21:44:30Z",
+      "title": "Vingadores: Doutor Destino | Marvel age contra spoilers",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-marvel-age-contra-spoilers",
+      "originalTitle": "Vingadores: Doutor Destino | Marvel age contra spoilers",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-7adc7ac67b958fd1",
       "publishedAt": "2026-12-15T21:24:36Z",
       "title": "7 Animes Mecha Que São Obras-Primas do Gênero",
@@ -776,6 +992,18 @@
       "title": "Black Clover explica por que Licita deixou Asta na igreja",
       "sourceUrl": "https://criticalhits.com.br/anime/black-clover-explica-por-que-licita-deixou-asta-na-igreja",
       "originalTitle": "Black Clover explica por que Licita deixou Asta na igreja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-618a9d36ea0077c7",
+      "publishedAt": "2026-12-15T17:53:06Z",
+      "title": "Star Wars: Knights of the Old Republic Remake terá combate em tempo real",
+      "sourceUrl": "https://criticalhits.com.br/games/star-wars-knights-of-the-old-republic-remake-tera-combate-em-tempo-real",
+      "originalTitle": "Star Wars: Knights of the Old Republic Remake terá combate em tempo real",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1119,6 +1347,18 @@
       }
     },
     {
+      "id": "radar-fe25fd4bc25a6338",
+      "publishedAt": "2026-12-15T13:57:52.090000Z",
+      "title": "Metroid Ravenous Direct é anunciado para 7 de janeiro de 2027",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/metroid-ravenous-direct-anunciado-para-7de-janeiro-de-2027.html",
+      "originalTitle": "Metroid Ravenous Direct é anunciado para 7 de janeiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-e24a441c44bd1d7b",
       "publishedAt": "2026-12-15T13:38:01Z",
       "title": "One Piece leva dublagem do arco de Wano à Netflix",
@@ -1287,6 +1527,18 @@
       }
     },
     {
+      "id": "radar-0fe4e9bdff58f52c",
+      "publishedAt": "2026-12-15T12:20:00Z",
+      "title": "‘Vingadores: Doutor Destino’ divide opiniões em primeiras reações da crítica",
+      "sourceUrl": "https://www.estadao.com.br/minha-serie/radar-pop/vingadores-doutor-destino-divide-opinioes-em-primeiras-reacoes-da-critica",
+      "originalTitle": "‘Vingadores: Doutor Destino’ divide opiniões em primeiras reações da crítica",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-7c3c39ae6dd87645",
       "publishedAt": "2026-12-15T12:15:01Z",
       "title": "Necromancer Isekai ganha primeiro teaser e estreia em 2027",
@@ -1419,6 +1671,30 @@
       }
     },
     {
+      "id": "radar-9f9cd724c46bc79e",
+      "publishedAt": "2026-12-15T11:37:48Z",
+      "title": "Qual é a duração de Vingadores: Doutor Destino?",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-duracao-de-vingadores-doutor-destino.html",
+      "originalTitle": "Qual é a duração de Vingadores: Doutor Destino?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c956fc97ceac9ebb",
+      "publishedAt": "2026-12-15T11:28:00Z",
+      "title": "O que Kevin Feige acha de um possível retorno de James Gunn à Marvel? Produtor responde",
+      "sourceUrl": "https://rollingstone.com.br/cinema/o-que-kevin-feige-acha-de-um-possivel-retorno-de-james-gunn-a-marvel-produtor-responde",
+      "originalTitle": "O que Kevin Feige acha de um possível retorno de James Gunn à Marvel? Produtor responde",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-4738f1987973ba02",
       "publishedAt": "2026-12-15T11:16:25Z",
       "title": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
@@ -1472,18 +1748,6 @@
       "title": "Vingadores: Doutor Destino | Primeiras reações chamam filme de ambicioso e divisivo",
       "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-primeiras-impressoes",
       "originalTitle": "Vingadores: Doutor Destino | Primeiras reações chamam filme de ambicioso e divisivo",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9f9cd724c46bc79e",
-      "publishedAt": "2026-12-15T10:21:00Z",
-      "title": "Qual é a duração de Vingadores: Doutor Destino?",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-duracao-de-vingadores-doutor-destino.html",
-      "originalTitle": "Qual é a duração de Vingadores: Doutor Destino?",
       "translated": false,
       "editorialReview": {
         "status": "native",
