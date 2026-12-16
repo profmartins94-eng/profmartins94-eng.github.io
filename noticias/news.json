@@ -1,27 +1,131 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:16:06.739475Z",
+  "updatedAt": "2026-12-16T17:12:20.565821Z",
   "articles": [
     {
-      "id": "radar-706499baa1bfdfe6",
-      "title": "Agito: Guerra Paranormal estreia de graça no YouTube em 16 de dezembro",
-      "excerpt": "O longa Agito: Guerra Paranormal chega gratuitamente ao YouTube nesta quarta-feira, 16 de dezembro, pelo canal oficial TokuSato.",
+      "id": "radar-cfe86e7ffcb2aa66",
+      "title": "\"Vingadores: Doutor Destino\" e \"Duna: Parte 3\" disputam atenção do público",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:05:44Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "CNN Brasil",
+      "sourceUrl": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-e-duna-parte-3-disputam-atencao-do-publico",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/VINGADORES-DUNA-3.jpg?w=1200&h=630&crop=1",
+      "alt": "Imagem publicada por CNN Brasil",
+      "imageCredit": "Imagem: CNN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "\"Vingadores: Doutor Destino\" e \"Duna: Parte 3\" disputam atenção do público",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bc87e774a19f6916",
+      "title": "Vingadores: Doutor Destino entretém, mas também expõe o maior problema da Marvel",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Notícias da TV. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Notícias da TV",
+      "sourceUrl": "https://noticiasdatv.uol.com.br/noticia/filmes-na-tv/vingadores-doutor-destino-entretem-mas-tambem-expoe-o-maior-problema-da-marvel-160948",
+      "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/marvel-vingadores-doutor-destino-robert-downey-jr.jpg",
+      "alt": "Imagem publicada por Notícias da TV",
+      "imageCredit": "Imagem: Notícias da TV",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino entretém, mas também expõe o maior problema da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-448388668274077b",
+      "title": "The Duskbloods tem data no Switch 2 e traz console vermelho e edição de colecionador",
+      "excerpt": "O jogo multiplayer da FromSoftware, exclusivo do Nintendo Switch 2, sai em 18 de março de 2027 e já tem pré-venda nos Estados Unidos, com edição de colecionador e um console em edição limitada.",
+      "body": [
+        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Arkade",
+      "sourceUrl": "https://arkade.com.br/the-duskbloods-tem-data-no-switch-2-e-traz-console-vermelho-e-edicao-de-colecionador",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/12/the-duskbloods-bloodsworn-lua-vermelha-1.webp",
+      "alt": "Imagem publicada por Arkade",
+      "imageCredit": "Imagem: Arkade",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The Duskbloods tem data no Switch 2 e traz console vermelho e edição de colecionador",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-99b6b44c157130fb",
+      "title": "Vingadores: Doutor Destino quebra tradição da Marvel — e essa pode ter sido a decisão mais sensata possível",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:57:22Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000237567",
+      "image": "https://br.web.img3.acsta.net/img/77/59/7759427007e50e68de2dc370cbf29920.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino quebra tradição da Marvel — e essa pode ter sido a decisão mais sensata possível",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-020978c7ec67d765",
+      "title": "Série de Quarta Asa avança com possíveis protagonistas definidos",
+      "excerpt": "A série de Quarta Asa, adaptação dos livros de Rebecca Yarros para o Prime Video, pode ter encontrado seus protagonistas: relatos apontam Emilio Sakraya como Xaden Riorson e Esther McGregor como Violet Sorrengail.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-16T15:11:51Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:55:23Z",
       "displayDate": "16 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/agito-guerra-paranormal-estreia-de-graca-no-youtube-em-16-de-dezembro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/agito-guerra-paranormal-estreia-de-graca-no-youtube-em-16-de-dezembro-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/serie-de-quarta-asa-avanca-com-possiveis-protagonistas-definidos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/serie-de-quarta-asa-avanca-com-possiveis-protagonistas-definidos-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Agito: Guerra Paranormal estreia de graça no YouTube em 16 de dezembro",
+      "originalTitle": "Série de Quarta Asa avança com possíveis protagonistas definidos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,51 +133,25 @@
       }
     },
     {
-      "id": "radar-7e18a1702efc1dbc",
-      "title": "Como Vingadores: Doutor Destino prepara o terreno para Guerras Secretas? Explicando o final do novo filme da Marvel",
-      "excerpt": "A Saga do Multiverso do MCU atinge um ponto dramático A seguir, spoilers completos de Doutor Destino!",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T15:01:24Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158584/como-vingadores-doutor-destino-prepara-o-terreno-para-guerras-secretas-explicando-o-final-do-novo-fi",
-      "image": "https://sm.ign.com/ign_br/feature/a/avengers-d/avengers-doomsday-ending-explained-how-this-bleak-marvel-mov_tz48.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Como Vingadores: Doutor Destino prepara o terreno para Guerras Secretas? Explicando o final do novo filme da Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7e2ba02f1bfc71ae",
-      "title": "The Revenge of La Llorona revela trama sobre família e entidade",
-      "excerpt": "The Revenge of La Llorona teve os primeiros detalhes da trama revelados, com uma história centrada na família Olvera e em uma tentativa arriscada de deter a entidade.",
+      "id": "radar-9640d3da881d0241",
+      "title": "Os 5 Melhores Animes de 2026 Que Não São Sequências",
+      "excerpt": "O calendário de 2026 também abriu espaço para histórias inéditas, longe das continuações de franquias conhecidas.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-16T14:58:23Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:52:47Z",
       "displayDate": "16 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-revenge-of-la-llorona-revela-trama-sobre-familia-e-entidade",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-revenge-of-la-llorona-revela-trama-sobre-familia-e-entidade-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-5-melhores-animes-de-2026-que-nao-sao-sequencias",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-melhores-animes-de-2026-que-nao-sao-sequencias-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "The Revenge of La Llorona revela trama sobre família e entidade",
+      "originalTitle": "Os 5 Melhores Animes de 2026 Que Não São Sequências",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -81,25 +159,25 @@
       }
     },
     {
-      "id": "radar-4adb741b27de844c",
-      "title": "Vingadores: Guerras Secretas terá exclusividade IMAX em dezembro de 2027; O Senhor dos Anéis ficará fora",
+      "id": "radar-2a33dfad54b25690",
+      "title": "Quiz | Monte sua equipe de Vingadores e descubra se ela conseguiria derrotar o Doutor Destino",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:52:00Z",
+      "publishedAt": "2026-12-16T16:47:05Z",
       "displayDate": "16 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-tera-exclusividade-imax-dezembro-2027",
-      "image": "https://cdn.ome.lt/xC7NAXgr4nldeh_FZnPM1gmcYoY=/1200x630/smart/filters:format(webp)/extras/conteudos/download_DBWsBh3.jpeg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/quiz/quiz-monte-sua-equipe-de-vingadores-e-descubra-se-ela-conseguiria-derrotar-o-doutor-destino.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_qg6L2deV953G.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Guerras Secretas terá exclusividade IMAX em dezembro de 2027; O Senhor dos Anéis ficará fora",
+      "originalTitle": "Quiz | Monte sua equipe de Vingadores e descubra se ela conseguiria derrotar o Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,25 +185,25 @@
       }
     },
     {
-      "id": "radar-d3009d15620cc306",
-      "title": "Predador transforma símbolo do Justiceiro em ameaça na nova HQ",
-      "excerpt": "O Predador recria o símbolo do Justiceiro com sangue em Predator vs.",
+      "id": "radar-9b1475785c5a3a58",
+      "title": "Nippon Sangoku retorna com capítulo 52 após seis meses de hiato",
+      "excerpt": "Ikka Matsuki retomou Nippon Sangoku: A Guerra das Três Nações com a publicação do capítulo 52, após uma pausa de seis meses.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-16T14:41:46Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:45:01Z",
       "displayDate": "16 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/quadrinhos/predador-transforma-simbolo-do-justiceiro-em-ameaca-na-nova-hq",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/predador-transforma-simbolo-do-justiceiro-em-ameaca-na-nova-hq-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/nippon-sangoku-retorna-com-capitulo-52-apos-seis-meses-de-hiato",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nippon-sangoku-retorna-com-capitulo-52-apos-seis-meses-de-hiato-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Predador transforma símbolo do Justiceiro em ameaça na nova HQ",
+      "originalTitle": "Nippon Sangoku retorna com capítulo 52 após seis meses de hiato",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -133,25 +211,25 @@
       }
     },
     {
-      "id": "radar-9ff37f1640b9c39e",
-      "title": "Tobey Maguire volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
-      "excerpt": "",
+      "id": "radar-d6ab5201ef5b9e82",
+      "title": "South Park terá 10 episódios e voltará ao nome original em 2027",
+      "excerpt": "A temporada 30 de South Park chegará em 2027 com dez episódios e a volta ao nome original da série.",
       "body": [
-        "Confira a cobertura completa em Exame. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:34:13Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:43:12Z",
       "displayDate": "16 dez. 2026",
-      "sourceName": "Exame",
-      "sourceUrl": "https://exame.com/pop/tobey-maguire-volta-como-homem-aranha-em-vingadores-doutor-destino",
-      "image": "https://classic.exame.com/wp-content/uploads/2026/12/tobey-maguire-homem-aranha.jpg",
-      "alt": "Imagem publicada por Exame",
-      "imageCredit": "Imagem: Exame",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/south-park-tera-10-episodios-e-voltara-ao-nome-original-em-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/south-park-tera-10-episodios-e-voltara-ao-nome-original-em-2027-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Tobey Maguire volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
+      "originalTitle": "South Park terá 10 episódios e voltará ao nome original em 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -159,25 +237,233 @@
       }
     },
     {
-      "id": "radar-1cc78d98b472d471",
-      "title": "Avengers: Doomsday Divide Críticos e Traz Dinâmica Multiversal com Robert Downey Jr. como Doutor Destino",
-      "excerpt": "",
+      "id": "radar-1d58d1e8d1d94418",
+      "title": "Gothic 1 Remake vende 1 milhão de cópias e terá grandes atualizações",
+      "excerpt": "Gothic 1 Remake ultrapassou 1 milhão de cópias vendidas em seis meses, e a THQ Nordic e a Alkimia Interactive já trabalham em novos patches e grandes atualizações para o RPG.",
       "body": [
-        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:33:24Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T16:38:59Z",
       "displayDate": "16 dez. 2026",
-      "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/avengers-doomsday-divide-criticos-e-traz-dinamica-multiversal-com-robert-downey-jr-como-doutor-destino",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/avengers-doomsday-divide-criticos-e-traz-dinamica-multiversal-com-robert-downey-jr-como-doutor-destino-664401ed19-1024x575.webp",
-      "alt": "Imagem publicada por popcollider.com.br",
-      "imageCredit": "Imagem: popcollider.com.br",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/gothic-1-remake-vende-1-milhao-de-copias-e-tera-grandes-atualizacoes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gothic-1-remake-vende-1-milhao-de-copias-e-tera-grandes-atualizacoes-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Avengers: Doomsday Divide Críticos e Traz Dinâmica Multiversal com Robert Downey Jr. como Doutor Destino",
+      "originalTitle": "Gothic 1 Remake vende 1 milhão de cópias e terá grandes atualizações",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d3dccb85225c3e26",
+      "title": "David Corenswet se pronuncia sobre Superman de Henry Cavill e Zack Snyder: “Muito arriscado”",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:31:13Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/david-corenswet-se-pronuncia-sobre-superman-de-henry-cavill-e-zack-snyder-muito-arriscado",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261216-ovicio-superman-dc-david-henry.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet se pronuncia sobre Superman de Henry Cavill e Zack Snyder: “Muito arriscado”",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-feb8c816d596d4e4",
+      "title": "Robert Downey Jr. diz que máscara do Doutor Destino ajuda atuação",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:29:03Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/robert-downey-jr-diz-que-mascara-do-doutor-destino-ajuda-atuacao",
+      "image": "https://www.maquinanerd.com.br/media/a6afd7b3-2b88-4b42-a8b8-b80a3d60b95d/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. diz que máscara do Doutor Destino ajuda atuação",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-959a8f304428ebe5",
+      "title": "Honor of Kings recebe temporada Fantasy Winter e colaboração com A Lenda de Hei",
+      "excerpt": "A Level Infinite anunciou nesta quarta-feira, 16, que Honor of Kings , desenvolvido pelo TiMi Studio Group , recebeu a temporada Fantasy Winter.",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:26:19Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/honor-of-kings-fantasy-winter",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Lenda-de-Hei-Honor-of-Kings.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Honor of Kings recebe temporada Fantasy Winter e colaboração com A Lenda de Hei",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ba3d0de4a8bdfe55",
+      "title": "David Corenswet vive jogador de futebol americano AZARÃO no trailer final de ‘A Vida Por Um Sonho’; Confira!",
+      "excerpt": "A Paramount Pictures divulgou o trailer final de ‘A Vida Por Um Sonho‘ (Mr.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:25:47Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/david-corenswet-vive-jogador-de-futebol-americano-azarao-no-trailer-final-de-a-vida-por-um-sonho-confira-779742",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/09/mr.-irrelevant.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet vive jogador de futebol americano AZARÃO no trailer final de ‘A Vida Por Um Sonho’; Confira!",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-763bad3386052b90",
+      "title": "“Vingadores: Doutor Destino” promete encontro épico entre heróis da Marvel",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Portal A12. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:19:06Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Portal A12",
+      "sourceUrl": "https://a12.com/radio/cultura/vingadores-doutor-destino-promete-encontro-epico-entre-herois-da-marvel",
+      "image": "https://static.a12.com/uploads/2026/12/Cartaz-Vingadores-capa-16x9-1.webp",
+      "alt": "Imagem publicada por Portal A12",
+      "imageCredit": "Imagem: Portal A12",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "“Vingadores: Doutor Destino” promete encontro épico entre heróis da Marvel",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b65516752825a249",
+      "title": "Os 6 Animes de Ficção Científica que Terminaram nos Últimos 10 Anos",
+      "excerpt": "De histórias sobre a reconstrução da civilização a mistérios envolvendo robôs, estes seis animes de ficção científica chegaram ao fim nos últimos dez anos.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:18:14Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-animes-de-ficcao-cientifica-que-terminaram-nos-ultimos-10-anos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-animes-de-ficcao-cientifica-que-terminaram-nos-ultimos-10-anos-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 6 Animes de Ficção Científica que Terminaram nos Últimos 10 Anos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-45b6d35617a5ceb3",
+      "title": "Estreia de \"Vingadores: Doutor Destino\" impulsiona procura por produtos geek em Pelotas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em GZH. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:10:47Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "GZH",
+      "sourceUrl": "https://gauchazh.clicrbs.com.br/zona-sul/cultura-e-lazer/noticia/2026/12/estreia-de-vingadores-doutor-destino-impulsiona-procura-por-produtos-geek-em-pelotas-cmxqbqkvi00o001g981nygqkd.html",
+      "image": "https://www.rbsdirect.com.br/filestore/7/9/6/7/3/2/6_e2559f6614194a2/6237697_cad50d6030a3d52.jpg?w=1024&h=512&a=c&version=1575255600",
+      "alt": "Imagem publicada por GZH",
+      "imageCredit": "Imagem: GZH",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Estreia de \"Vingadores: Doutor Destino\" impulsiona procura por produtos geek em Pelotas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b8e8ac48645e24a8",
+      "title": "Como Frank Miller e Grant Morrison influenciaram o Batman nos quadrinhos e nos cinemas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T15:51:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/como-frank-miller-e-grant-morrison-influenciaram-o-batman-nos-quadrinhos-e-nos-cinemas,e273a3488f88f0fe17104f671b89f2c0lseblvdg.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/16/36566229-frank-miller-quadrinista-das-hqs-de-o-cavaleiro-das-trevas-sin-city-e-demolidor-morre-aos-69-anos-savion-washingtonfilmmagic-2296467932.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Como Frank Miller e Grant Morrison influenciaram o Batman nos quadrinhos e nos cinemas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -211,84 +497,6 @@
       }
     },
     {
-      "id": "radar-f23eec5d8fe81b10",
-      "title": "Marvel considerou filme do Capitão América que mostraria Steve Rogers devolvendo todas as Joias do Infinito depois de Vingadores: Ultimato",
-      "excerpt": "Longa responderia algumas grandes questões A Marvel considerou fazer um filme mostrando Steve Rogers retornando as Joias do Infinito aos seus devidos lugares da linha do tempo após Vingadores: Ultimato , confirmou Kevin Feige.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:30:06Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/vingadores-4/158583/marvel-considerou-filme-do-capitao-america-que-mostraria-steve-rogers-devolvendo-todas-as-joias-do-i",
-      "image": "https://sm.ign.com/ign_br/news/f/first-prop/first-proper-avengers-doomsday-trailer-reveals-thor-steve-ro_8trh.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Marvel considerou filme do Capitão América que mostraria Steve Rogers devolvendo todas as Joias do Infinito depois de Vingadores: Ultimato",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-145a178bfac64d5b",
-      "title": "Dunesday nos cinemas: Vingadores e Duna no Brasil",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Estação Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:30:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Estação Nerd",
-      "sourceUrl": "https://estacaonerd.com/dunesday-vingadores-duna-cinemas",
-      "image": "https://i0.wp.com/cloud.estacaonerd.com/wp-content/uploads/2026/12/16081439/capa-dunesday-vingadores-deserto-v2.webp?fit=1280%2C720&ssl=1",
-      "alt": "Imagem publicada por Estação Nerd",
-      "imageCredit": "Imagem: Estação Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dunesday nos cinemas: Vingadores e Duna no Brasil",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8814026d35300263",
-      "title": "Netflix marca estreia da 5ª temporada de The Lincoln Lawyer para 11 de fevereiro",
-      "excerpt": "A 5ª temporada de The Lincoln Lawyer estreia na Netflix em 11 de fevereiro e será a última da série.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:29:07Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-marca-estreia-da-5a-temporada-de-the-lincoln-lawyer-para-11-de-fevereiro",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-marca-estreia-da-5a-temporada-de-the-lincoln-lawyer-para-11-de-fevereiro-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix marca estreia da 5ª temporada de The Lincoln Lawyer para 11 de fevereiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-7a9670e8a07b570f",
       "title": "Curse of the Crimson Stag será lançado em 18 de janeiro",
       "excerpt": "A Daedalic Entertainment e a ONE O ONE GAMES anunciaram nesta quarta-feira, 16, que Curse of the Crimson Stag será lançado em 18 de janeiro de 2027 para PC, via Steam, PlayStation 5, Xbox Series X|S e Nintendo Switch.",
@@ -308,110 +516,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Curse of the Crimson Stag será lançado em 18 de janeiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d69e9b0b82841dcd",
-      "title": "Os 7 Novos Animes de Romance do Inverno de 2027",
-      "excerpt": "A temporada de inverno de 2027 terá animes de romance sobre criadores de mangá que fingem namorar, encontros sobrenaturais e relações que desafiam diferenças sociais.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T14:18:12Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-7-novos-animes-de-romance-do-inverno-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-7-novos-animes-de-romance-do-inverno-de-2027-3.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 7 Novos Animes de Romance do Inverno de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5dfb26a7b57d2860",
-      "title": "Pré-estreia de “Vingadores: Doutor Destino” reúne famosos em sessão VIP em São Paulo - Portal IN",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Portal IN - Pompeu Vasconcelos. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T14:14:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Portal IN - Pompeu Vasconcelos",
-      "sourceUrl": "https://www.portalin.com.br/happening/pre-estreia-de-vingadores-doutor-destino-reune-famosos-em-sessao-vip-em-sao-paulo",
-      "image": "https://www.portalin.com.br/wp-content/uploads/2026/12/img_1322.jpeg",
-      "alt": "Imagem publicada por Portal IN - Pompeu Vasconcelos",
-      "imageCredit": "Imagem: Portal IN - Pompeu Vasconcelos",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pré-estreia de “Vingadores: Doutor Destino” reúne famosos em sessão VIP em São Paulo - Portal IN",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-79d333ef99bdd49c",
-      "title": "PlayStation resgata visual clássico dos anos 2000 com nova coleção para PS5",
-      "excerpt": "Se você teve um videogame ou algum eletrônico no começo dos anos 2000, provavelmente já teve um aparelho transparente em casa.",
-      "body": [
-        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-16T14:00:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "TecMundo",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/playstation-resgata-visual-classico-dos-anos-2000-com-nova-colecao-para-ps5",
-      "image": "https://www.estadao.com.br/resizer/v2/RETA5DAXFVCLNEYHO4DWPWD2GY.jpg?quality=80&auth=0b03e96491480c8bb0dd57a0e43f0a9fa7b038eb53188c7d3a2befa5fe9b639f&width=710",
-      "alt": "Imagem publicada por TecMundo",
-      "imageCredit": "Imagem: TecMundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "PlayStation resgata visual clássico dos anos 2000 com nova coleção para PS5",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-cea516b28e9021a5",
-      "title": "Irmãos Russo dizem que já sabiam onde surgiriam as polêmicas de 'Vingadores: Doutor Destino'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T13:35:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/irmaos-russo-dizem-que-ja-sabiam-onde-surgiriam-as-polemicas-de-vingadores-doutor-destino,05d9439e3d47f012869c14308bb087b1yy866qj7.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/16/1493691894-robert-downey-jr-sobre-personalidade-de-vilao-em-vingadores-doutor-destino-ele-nao-e-racional-divulgacaomarvel-studios.jpg",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Irmãos Russo dizem que já sabiam onde surgiriam as polêmicas de 'Vingadores: Doutor Destino'",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -497,25 +601,53 @@
       }
     },
     {
-      "id": "radar-eb208b9952a19998",
-      "title": "Bless You Again será lançado para PC em janeiro de 2027",
-      "excerpt": "A GINO, Inc.",
+      "id": "radar-a3c44ab10d02b770",
+      "title": "Vingadores: Doomsday tem a pior avaliação da franquia no Rotten Tomatoes",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T12:00:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T12:23:00Z",
       "displayDate": "16 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/bless-you-again-data-lancamento",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Bless-You-Again.png",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
+      "sourceName": "Metrópoles",
+      "sourceUrl": "https://www.metropoles.com/colunas/metropoles-games/vingadores-doomsday-tem-a-pior-avaliacao-da-franquia-no-rotten-tomatoes",
+      "image": "https://i.metroimg.com/L27SjAfd3OzSV35z6OhQz-ITfKXpCxi_w73SIWjJYgo/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/vingadores-1.jpg",
+      "alt": "Imagem publicada por Metrópoles",
+      "imageCredit": "Imagem: Metrópoles",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Bless You Again será lançado para PC em janeiro de 2027",
+      "originalTitle": "Vingadores: Doomsday tem a pior avaliação da franquia no Rotten Tomatoes",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-49f1b68a1dbc70dc",
+      "title": "Into the Dead: Our Darkest Days tem lançamento confirmado para 10 de março de 2027 para Switch 2",
+      "excerpt": "A desenvolvedora neozelandesa PikPok divulgou, nesta quarta-feira (16), um teaser de Into the Dead: Our Darkest Days para anunciar a data de lançamento para o Nintendo Switch 2.",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T11:15:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/into-the-dead-our-darkest-days-lancamento-confirmado-10-marco-2027-switch2.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuT_Mc-zCvZDMfQ_7fDyDoUrAqjdZ8YfWPBTCWArZFITYg8inKKrL4zzJ_1-8ro9DqbqAV9VKXQohASZcqoS4xHA4Tiye9PSa6NtquiYW3lAqsswQKEyqb9CtW6ro6-by55GxYADa62f1V-oJTV5DKbjaYFN9dkezGS8w-UQIj_92lDRVL_aiPV_9HWVE/s72-w640-h360-c/drs_1.0_keyart_X_1600x900_02.png",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Into the Dead: Our Darkest Days tem lançamento confirmado para 10 de março de 2027 para Switch 2",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -587,7 +719,7 @@
       "displayDate": "16 dez. 2026",
       "sourceName": "Cinepop",
       "sourceUrl": "https://cinepop.com.br/harry-potter-hbo-pede-para-fas-ficarem-longe-da-pre-estreia-mundial-em-londres-779693",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hbo-pede-que-fas-evitem-a-estreia-da-serie-de-harry-potter-em-londres-featured.webp",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/harry-potter-serie.webp",
       "alt": "Imagem publicada por Cinepop",
       "imageCredit": "Imagem: Cinepop",
       "syndicated": true,
@@ -679,62 +811,6 @@
       }
     },
     {
-      "id": "radar-41fd8969c91f8528",
-      "title": "Digimon Crest Azul – Novo anime ganha título, elenco, equipe e estreia em 4 de abril",
-      "excerpt": "A franquia revelou Digimon Crest Azul com vídeo promocional, visual principal e ambientação inédita em uma escola de elite para tamers.",
-      "body": [
-        "Confira a cobertura completa em Anime United. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T01:02:28Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Anime United",
-      "sourceUrl": "https://www.animeunited.com.br/sem-categoria/digimon-crest-azul-novo-anime-ganha-titulo-elenco-equipe-e-estreia-em-4-de-abril",
-      "image": "https://www.animeunited.com.br/wp-content/uploads/2026/12/image-56-1024x576.png",
-      "alt": "Imagem publicada por Anime United",
-      "imageCredit": "Imagem: Anime United",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Digimon Crest Azul – Novo anime ganha título, elenco, equipe e estreia em 4 de abril",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2d9893d979d596cb",
-      "title": "Crítica sem spoilers | “Vingadores: Doutor Destino” transforma um potencial épico em “aventura da semana”",
-      "excerpt": "Houve um tempo em que a Marvel era referência de inovações.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T00:57:46Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/critica-sem-spoilers-vingadores-doutor-destino-transforma-um-potencial-epico-em-aventura-da-semana-779656",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/11/vingadoresdoutordestinocapa.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Crítica sem spoilers | “Vingadores: Doutor Destino” transforma um potencial épico em “aventura da semana”",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-10e51c94ae03b5eb",
       "title": "O dia em que Superman levou o Caçador de Marte para passar o Natal em Smallville",
       "excerpt": "Um episódio de Liga da Justiça troca a batalha pela ceia dos Kent Como é que os pais do Superman escondem os presentes de um filho com visão de raio X?",
@@ -783,32 +859,6 @@
       "tags": [
         "analise"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9971fa10d844c7ee",
-      "title": "O que assistir para entender 'Vingadores: Doutor Destino'; veja a ordem cronológica do Universo Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Rádio Itatiaia. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T20:32:30Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Rádio Itatiaia",
-      "sourceUrl": "https://www.itatiaia.com.br/entretenimento/o-que-assistir-para-entender-vingadores-doutor-destino-veja-a-ordem-cronologica-do-universo-marvel",
-      "image": "https://admin.itatiaia.com.br/wp-content/uploads/sites/27/2026/11/Vingadores-Doomsday-tem-retorno-de-Chris-Evans-como-Capitao-America.jpg?resize=1280%2C720&w=1280&h=720&quality=75&crop=1",
-      "alt": "Imagem publicada por Rádio Itatiaia",
-      "imageCredit": "Imagem: Rádio Itatiaia",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O que assistir para entender 'Vingadores: Doutor Destino'; veja a ordem cronológica do Universo Marvel",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -889,190 +939,6 @@
       "translated": false,
       "originalTitle": "Monster Jam Mania será lançado para Nintendo Switch e Switch 2 em 18 de fevereiro",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4738f1987973ba02",
-      "title": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
-      "excerpt": "GTA 6 parece ter conquistado jogadores de diferentes gerações.",
-      "body": [
-        "Confira a cobertura completa em TecMundo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T17:15:02Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "TecMundo",
-      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/idosas-jogam-gta-6-em-casa-de-repouso-jogo-ajuda-a-esquecer-momentos-de-tristeza",
-      "image": "https://www.estadao.com.br/resizer/v2/7MAHCK3LTBFLBGD3NTU3M4US54.png?quality=80&auth=4cab6c915cbc5e1c3efcffe21bf1c1443e285aa547a8069148c059266b2f3278&width=710",
-      "alt": "Imagem publicada por TecMundo",
-      "imageCredit": "Imagem: TecMundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Idosas jogam GTA 6 em casa de repouso: jogo ajuda a ‘esquecer momentos de tristeza’",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-375741b41ce94c31",
-      "title": "Roger Craig Smith assume a voz do Batman em Injustice 3",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T17:12:43Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/roger-craig-smith-assume-a-voz-do-batman-em-injustice-3",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/roger-craig-smith-assume-a-voz-do-batman-em-injustice-3-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Roger Craig Smith assume a voz do Batman em Injustice 3",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2603636c9b7a5fa7",
-      "title": "Diretor de operações da Epic Games afirma que criar um jogo como GTA 6 “não está fora do alcance” da IA",
-      "excerpt": "“GTA é uma obra-prima de recursos decomponíveis, mas nenhum deles está fora do alcance da IA\"",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T16:55:02Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/grand-theft-auto-vi/158541/diretor-de-operacoes-da-epic-games-afirma-que-criar-um-jogo-como-gta-6-nao-esta-fora-do-alcance-da-i",
-      "image": "https://sm.ign.com/ign_br/news/e/epic-games/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-r_rbcm.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Diretor de operações da Epic Games afirma que criar um jogo como GTA 6 “não está fora do alcance” da IA",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-598a4c8cd1aa8302",
-      "title": "Batman: Arkham pode trazer de volta dublador conhecido",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Pichau Arena. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T16:54:55Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Pichau Arena",
-      "sourceUrl": "https://www.pichauarena.com.br/games/batman-arkham-trazer-doblador-conhecido",
-      "image": "https://www.pichauarena.com.br/wp-content/uploads/2026/12/batman-arkham.webp",
-      "alt": "Imagem publicada por Pichau Arena",
-      "imageCredit": "Imagem: Pichau Arena",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Batman: Arkham pode trazer de volta dublador conhecido",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4dcaaddf85a07b51",
-      "title": "5 HQs essenciais para entender 'Vingadores: Doutor Destino'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T16:38:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/5-hqs-essenciais-para-entender-vingadores-doutor-destino,32de9ac64e25f3fbbed10ed453890c9br7r5jyds.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/15/1493691894-robert-downey-jr-sobre-personalidade-de-vilao-em-vingadores-doutor-destino-ele-nao-e-racional-divulgacaomarvel-studios.jpg",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "5 HQs essenciais para entender 'Vingadores: Doutor Destino'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-76bfbfe85b5f0577",
-      "title": "Injustice 3 confirma novo ator responsável pela voz de Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Adrenaline. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T16:22:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Adrenaline",
-      "sourceUrl": "https://www.adrenaline.com.br/games/injustice-3-confirma-novo-ator-responsavel-pela-voz-de-batman",
-      "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/Injustice-3-Ator-Voz-Batman.jpg",
-      "alt": "Imagem publicada por Adrenaline",
-      "imageCredit": "Imagem: Adrenaline",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Injustice 3 confirma novo ator responsável pela voz de Batman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-def194b87fd538e5",
-      "title": "‘Vingadores: Doutor Destino’ DIVIDE a crítica internacional com 49% de aprovação no RT",
-      "excerpt": "‘Vingadores: Doutor Destino’, filme que dá início à conclusão da Saga do Multiverso do MCU, prometia resgatar as gloriosas raízes do Universo Cinemático Marvel – mas parece que a crítica não teve um consenso positivo com o ambicioso projeto.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T16:06:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-divide-a-critica-internacional-com-49-de-aprovacao-no-rt-779653",
-      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/11/Avengers-Doomsday-800x632.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ DIVIDE a crítica internacional com 49% de aprovação no RT",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2

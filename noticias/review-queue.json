@@ -1,7 +1,883 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T15:16:06.739475Z",
+  "updatedAt": "2026-12-16T17:12:20.565821Z",
   "articles": [
+    {
+      "id": "radar-7caf03c2101fbc9c",
+      "title": "DC revela o primeiro olhar sobre os interiores e capas variantes de BATMAN: ANO DA JUSTIÇA",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em www.comicsbeat.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:11:23Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "www.comicsbeat.com",
+      "sourceUrl": "https://www.comicsbeat.com/batman-justice-year-preview-variants-dc-comics",
+      "image": "",
+      "alt": "Imagem publicada por www.comicsbeat.com",
+      "imageCredit": "Imagem: www.comicsbeat.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "DC reveals first look at BATMAN: JUSTICE YEAR interiors and variant covers",
+      "tags": [
+        "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-22fc2aca55618dc7",
+      "title": "Silver Palace – Onde Encontrar Todas as Fofocas de Rua no South Church Quarter",
+      "excerpt": "Para completar as fofocas de rua do South Church Quarter em Silver Palace, você precisa investigar 18 pontos espalhados pela área.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T17:10:51Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/dicas/silver-palace-onde-encontrar-todas-as-fofocas-de-rua-no-south-church-quarter",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/silver-palace-onde-encontrar-todas-as-fofocas-de-rua-no-south-church-quarter-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Silver Palace – Onde Encontrar Todas as Fofocas de Rua no South Church Quarter",
+      "tags": [],
+      "reviewReason": "external-walkthrough"
+    },
+    {
+      "id": "radar-33d0b76e494281a5",
+      "title": "Vingadores: o maior retorno do Juízo Final mostra que o MCU tem um grande problema",
+      "excerpt": "Imagem cortesia da Marvel Uma das primeiras coisas que se destaca em Vingadores: Apocalypse é quantos personagens do passado estão voltando.",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:08:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/movies/feature/avengers-doomsdays-biggest-return-shows-the-mcu-has-a-massive-problem",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/07/Chris-Evans-as-Steve-Rogers-in-Avengers-Doomsday-trailer.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday’s Biggest Return Shows The MCU Has a Massive Problem",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-3e00d6b80e515a63",
+      "title": "Talvez a segunda temporada de Ahsoka confirme a tendência de lançamento de Star Wars na Disney +",
+      "excerpt": "Enquanto a 2ª temporada de Ahsoka dá início a um grande ano para Star Wars em 2027, a Disney confirma uma data de lançamento que segue a tendência da série da franquia.",
+      "body": [
+        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T17:07:59Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Screen Rant",
+      "sourceUrl": "https://screenrant.com/ahsoka-season-2-two-episode-premiere-release-update-star-wars",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/rosario-dawson-as-ahsoka-tano-looking-down-in-season-2.jpg",
+      "alt": "Imagem publicada por Screen Rant",
+      "imageCredit": "Imagem: Screen Rant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Maybe Ahsoka Season 2 Confirms Star Wars Release Trend On Disney+",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-e79d0aa28e10b02f",
+      "title": "Kiss Kiss Bang Bang retorna aos cinemas antes do Dia do Juízo Final dos Vingadores",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Daily Beirut. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:06:14Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Daily Beirut",
+      "sourceUrl": "https://dailybeirut.com/en/miscellaneous/kiss-kiss-bang-bang-hits-theaters-today-avengers-doomsday",
+      "image": "",
+      "alt": "Imagem publicada por Daily Beirut",
+      "imageCredit": "Imagem: Daily Beirut",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Kiss Kiss Bang Bang Returns to Theaters Before Avengers Doomsday",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-97426e2408ab796a",
+      "title": "Três novos curtas de Natal MASSIVOS com estreia no Roku",
+      "excerpt": "Três novos curtas animados de Natal - Up on the Housetop, Feliz Navidad e Deck the Halls, estarão disponíveis gratuitamente no Roku VOD e na Fairground TV, a partir das 15h.",
+      "body": [
+        "Confira a cobertura completa em Animation Magazine. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T17:05:29Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Animation Magazine",
+      "sourceUrl": "https://www.animationmagazine.net/2026/12/three-new-massive-christmas-shorts-set-to-debut-on-roku",
+      "image": "",
+      "alt": "Imagem publicada por Animation Magazine",
+      "imageCredit": "Imagem: Animation Magazine",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Three New MASSIVE Christmas Shorts Set to Debut on Roku",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-ed60fddbc3bf9b89",
+      "title": "Centro de filmagem de ‘Duna: Parte Três’ Hungria tranquiliza Hollywood com promessa de incentivo fiscal",
+      "excerpt": "O segundo maior centro de produção cinematográfica e televisiva da Europa reservou 192 milhões de dólares em incentivos fiscais para 2027.",
+      "body": [
+        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T17:05:16Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "The Hollywood Reporter",
+      "sourceUrl": "https://www.hollywoodreporter.com/business/business-news/dune-film-hub-hungary-hollywood-tax-incentive-1236778285",
+      "image": "",
+      "alt": "Imagem publicada por The Hollywood Reporter",
+      "imageCredit": "Imagem: The Hollywood Reporter",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Dune: Part Three’ Filming Hub Hungary Reassures Hollywood With Tax Incentive Pledge",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-5652a081c62d9302",
+      "title": "A próxima história do Batman parece o substituto perfeito para Seven e Zodiac",
+      "excerpt": "As melhores histórias do Batman são thrillers policiais frios e difíceis.",
+      "body": [
+        "Confira a cobertura completa em CBR. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:04:25Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "CBR",
+      "sourceUrl": "https://www.cbr.com/upcoming-batman-story-sounds-like-the-perfect-replacement-for-seven-and-zodiac",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/07/robert-pattinson-in-the-cape-and-cowl-in-the-batman.jpg",
+      "alt": "Imagem publicada por CBR",
+      "imageCredit": "Imagem: CBR",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Upcoming Batman Story Sounds Like the Perfect Replacement For Seven and Zodiac",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d4fa902e1c81e968",
+      "title": "Os cineastas de 'O gato do chapéu' compartilham dicas de desenho no recurso bônus de lançamento doméstico, primeira análise",
+      "excerpt": "O primeiro longa-metragem da Warner Bros.",
+      "body": [
+        "Confira a cobertura completa em Animation Magazine. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T17:00:39Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Animation Magazine",
+      "sourceUrl": "https://www.animationmagazine.net/2026/12/the-cat-in-the-hat-filmmakers-share-drawing-tips-in-home-release-bonus-feature-first-look",
+      "image": "",
+      "alt": "Imagem publicada por Animation Magazine",
+      "imageCredit": "Imagem: Animation Magazine",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘The Cat in the Hat’ Filmmakers Share Drawing Tips in Home Release Bonus Feature First-Look",
+      "tags": [
+        "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-9bd1a8bb0449a0d0",
+      "title": "Esqueça 'Vingadores: Dia do Juízo Final' - Os filmes de quadrinhos atingiram o pico com 'Mulher-Gato'?",
+      "excerpt": "No último capítulo de \"A Opinião Correta\", olhamos para o injustamente difamado veículo Halle Berry de 2004 e perguntamos: não é melhor do que a maior parte do que veio desde então?",
+      "body": [
+        "Confira a cobertura completa em IndieWire. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T17:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IndieWire",
+      "sourceUrl": "https://www.indiewire.com/features/commentary/catwoman-halle-berry-better-than-avengers-doomsday-1235236655",
+      "image": "",
+      "alt": "Imagem publicada por IndieWire",
+      "imageCredit": "Imagem: IndieWire",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Forget ‘Avengers: Doomsday’ — Did Comic Book Movies Peak with ‘Catwoman’?",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-88bda2d4348d1808",
+      "title": "Estreia de ‘Harry Potter’ na HBO atrai manifestantes dos direitos trans contra J.K. Opiniões de Rowling: ‘Pare de financiar o ódio de Rowling’",
+      "excerpt": "A estreia mundial da nova série “Harry Potter” da HBO na noite de quarta-feira atraiu manifestantes pelos direitos trans da autora J.K.",
+      "body": [
+        "Confira a cobertura completa em Variety. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:59:43Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Variety",
+      "sourceUrl": "https://variety.com/2026/tv/global/harry-potter-premiere-trans-rights-protesters-jk-rowling-1236973737",
+      "image": "https://variety.com/wp-content/uploads/2026/12/IMG_6375-rotated.jpeg",
+      "alt": "Imagem publicada por Variety",
+      "imageCredit": "Imagem: Variety",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Harry Potter’ HBO Premiere Draws Trans Rights Protesters Over J.K. Rowling’s Views: ‘Stop Funding Rowling’s Hate’",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-27e263c477817a8c",
+      "title": "Scarlett Johansson diz que assinou contrato para a sequência de “Batman” de Robert Pattinson depois de tentar trabalhar com ele ‘por muito tempo’",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em AOL.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:49:03Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "AOL.com",
+      "sourceUrl": "https://www.aol.com/articles/scarlett-johansson-says-she-signed-164903000.html",
+      "image": "",
+      "alt": "Imagem publicada por AOL.com",
+      "imageCredit": "Imagem: AOL.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Scarlett Johansson Says She Signed on to Robert Pattinson’s “Batman” Sequel After Trying to Work with Him ‘for a Long Time’",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-90b9c6cd21e0b135",
+      "title": "‘Avengers: Doomsday’ toma conta de Hollywood enquanto El Capitan Theatre se prepara para estreia de grande sucesso",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em FOX 11 Los Angeles. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:48:17Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "FOX 11 Los Angeles",
+      "sourceUrl": "https://www.foxla.com/news/avengers-doomsday-takes-over-hollywood-el-capitan-theatre",
+      "image": "",
+      "alt": "Imagem publicada por FOX 11 Los Angeles",
+      "imageCredit": "Imagem: FOX 11 Los Angeles",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Avengers: Doomsday’ takes over Hollywood as El Capitan Theatre prepares for blockbuster opening",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-2fd49df1d55fcab4",
+      "title": "Alguém previu a morte mais triste de Vingadores: Dia do Juízo Final semanas atrás",
+      "excerpt": "Nick é um freelancer cujo trabalho pode ser encontrado em Screen Rant, The Digital Fix e Looper.",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:47:33Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/someone-predicted-avengers-doomsdays-saddest-death-weeks-ago",
+      "image": "https://cdn.mos.cms.futurecdn.net/MfUu3vz2T9Q6wuRAW7mKNS-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Someone predicted Avengers: Doomsday's saddest death weeks ago",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-5c1f522a7e291914",
+      "title": "South Park retorna ao nome OG; Temporada 30: 10 episódios primavera/outono de 2027",
+      "excerpt": "South Park de Trey Parker e Matt Stone retorna ao seu nome original, com a 30ª temporada de 10 episódios dividida entre a primavera e o outono de 2027.",
+      "body": [
+        "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:47:09Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Bleeding Cool",
+      "sourceUrl": "https://bleedingcool.com/tv/south-park-returns-to-og-name-season-30-10-episodes-spring-fall-2027",
+      "image": "",
+      "alt": "Imagem publicada por Bleeding Cool",
+      "imageCredit": "Imagem: Bleeding Cool",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "South Park Returns to OG Name; Season 30: 10 Episodes Spring/Fall 2027",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-04ab928c090d4cdf",
+      "title": "Antes de ‘Vingadores: Dia do Juízo Final’, Joopiter de Pharrell está apostando alto em recordações de quadrinhos",
+      "excerpt": "Desde uma história em quadrinhos que apresentou Doctor Doom até uma pintura de Frank Frazetta com um lance inicial de US$ 6 milhões, um trio de leilões testa o apetite dos colecionadores de arte pela cultura pop.",
+      "body": [
+        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T16:43:16Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "The Hollywood Reporter",
+      "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-pharrell-joopiter-comics-memorabilia-1236777211",
+      "image": "",
+      "alt": "Imagem publicada por The Hollywood Reporter",
+      "imageCredit": "Imagem: The Hollywood Reporter",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Ahead of ‘Avengers: Doomsday,’ Pharrell’s Joopiter Is Betting Big on Comics Memorabilia",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-25f7f081eb28eae5",
+      "title": "David Corenswet fala sobre seu futuro como super-homem após a saída de James Gunn na DC",
+      "excerpt": "O próprio Superman está finalmente quebrando o silêncio sobre o que vem a seguir após a controvérsia de James Gunn.",
+      "body": [
+        "Confira a cobertura completa em CBR. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:42:56Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "CBR",
+      "sourceUrl": "https://www.cbr.com/david-corenswet-addresses-superman-future-after-james-gunn-dc-exit",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/06/superman-poster-zoomed-in.jpg",
+      "alt": "Imagem publicada por CBR",
+      "imageCredit": "Imagem: CBR",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "David Corenswet Addresses His Superman Future After James Gunn's DC Exit",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-0ff6a1bdfe6da693",
+      "title": "Robert Downey Jr. envia a Timothée Chalamet um médico ameaçador, aviso de destruição antes do Dunesday",
+      "excerpt": "Robert Downey Jr.",
+      "body": [
+        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:39:17Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "SuperHeroHype",
+      "sourceUrl": "https://www.superherohype.com/news/716970-robert-downey-jr-timothee-chalamet-doctor-doom-warning-dunesday",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/11/robert-downey-jr-1.jpg?w=1024",
+      "alt": "Imagem publicada por SuperHeroHype",
+      "imageCredit": "Imagem: SuperHeroHype",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Robert Downey Jr. Sends Timothée Chalamet a Menacing Doctor Doom Warning Ahead of Dunesday",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d2ee1276fe89989d",
+      "title": "‘South Park’ reverte para o nome original e define o retorno de 2027 com uma sequência dividida de 10 episódios",
+      "excerpt": "Depois de mudar sua marca para América do Sul este ano em resposta à onda de renomeações do governo Trump, South Park do Comedy Central está voltando ao seu apelido original para 10 novos episódios em 2027, divididos entre a primavera e o outono.",
+      "body": [
+        "Confira a cobertura completa em Deadline. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:34:56Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Deadline",
+      "sourceUrl": "https://deadline.com/2026/12/south-park-season-30-2027-episode-count-title-change-back-1237252087",
+      "image": "https://deadline.com/wp-content/uploads/2026/09/south-park-comedy-central_a2b9b9.jpg",
+      "alt": "Imagem publicada por Deadline",
+      "imageCredit": "Imagem: Deadline",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘South Park’ Reverts To Original Name, Sets 2027 Return With Split 10-Episode Run",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-b9d11262f49ca9df",
+      "title": "Florence Pugh é sincera sobre Chris Hemsworth fazendo seu desmaio em Vingadores: Conjunto do Juízo Final",
+      "excerpt": "A estrela de Vingadores: Doomsday, Florence Pugh, relembrou uma interação inicial no set com Chris Hemsworth que a deixou sem palavras",
+      "body": [
+        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:33:22Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "SuperHeroHype",
+      "sourceUrl": "https://www.superherohype.com/movies/717015-florence-pugh-chris-hemsworth-avengers-doomsday",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Florence-Pugh-2.jpg?w=1024",
+      "alt": "Imagem publicada por SuperHeroHype",
+      "imageCredit": "Imagem: SuperHeroHype",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Florence Pugh Gets Candid About Chris Hemsworth Making Her Swoon on Avengers: Doomsday Set",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-6911b79c69c7671a",
+      "title": "Quando Vingadores: Doomsday será lançado na Disney +? Tudo o que sabemos",
+      "excerpt": "Avengers: Doomsday será lançado na Disney + como parte de seu lançamento em casa e em streaming.",
+      "body": [
+        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:30:19Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Screen Rant",
+      "sourceUrl": "https://screenrant.com/avengers-doomsday-streaming-disney-plus-home-release",
+      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/doctor-doom-looking-at-his-glowing-hand-in-avengers-doomsday.jpg",
+      "alt": "Imagem publicada por Screen Rant",
+      "imageCredit": "Imagem: Screen Rant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "When Will Avengers: Doomsday Be Released On Disney+? Everything We Know",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-4da8f6ba50eb83e1",
+      "title": "Midnight X-Men #3 complementa a tradição, mas não contém uma história real (revisão)",
+      "excerpt": "Imagem Cortesia da Marvel Comics Midnight X-Men foi o único livro da linha Midnight que sabíamos que seria um grande sucesso, não importa o que acontecesse.",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:27:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/comics/review/midnight-x-men-3-pads-the-lore-but-doesnt-contain-an-actual-story-review",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/Midnight-X-Men-3-review-image.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Midnight X-Men #3 Pads the Lore but Doesn’t Contain an Actual Story (Review)",
+      "tags": [
+        "analise",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-7f6c0a234323566a",
+      "title": "Vingadores: Dia do Juízo Final e Duna: Parte Três definida para quebrar um recorde de bilheteria de todos os tempos",
+      "excerpt": "Dunesday está prestes a alcançar algo que o mundo nunca viu antes nas bilheterias.",
+      "body": [
+        "Confira a cobertura completa em CBR. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:25:54Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "CBR",
+      "sourceUrl": "https://www.cbr.com/avengers-doomsday-dune-part-three-set-to-break-all-time-box-office-record",
+      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/12/doctor-doom-reaching-out-in-avengers-doomsday.jpg",
+      "alt": "Imagem publicada por CBR",
+      "imageCredit": "Imagem: CBR",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday & Dune: Part Three Set to Break an All-Time Box Office Record",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-2968455f5a3d9a4d",
+      "title": "4 obras-primas de filmes de anime melhores que o Homem-Aranha: No Aranhaverso",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Comic Book Resources. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:22:31Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Comic Book Resources",
+      "sourceUrl": "https://www.cbr.com/masterpiece-anime-movies-better-than-spider-man-into-the-spider-verse",
+      "image": "",
+      "alt": "Imagem publicada por Comic Book Resources",
+      "imageCredit": "Imagem: Comic Book Resources",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "4 Masterpiece Anime Movies Better Than Spider-Man: Into the Spider-Verse",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-8841f1e60629003f",
+      "title": "Alan Cumming revela com quais heróis da Marvel Nightcrawler compartilha cenas em Vingadores: Dia do Juízo Final",
+      "excerpt": "Alan Cumming falou sobre sua experiência filmando Avengers: Doomsday.",
+      "body": [
+        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:20:39Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "SuperHeroHype",
+      "sourceUrl": "https://www.superherohype.com/movies/716964-alan-cumming-nightcrawler-avengers-doomsday-marvel-heroes",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/1_8e647b.jpg?w=1024",
+      "alt": "Imagem publicada por SuperHeroHype",
+      "imageCredit": "Imagem: SuperHeroHype",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Alan Cumming Reveals Which Marvel Heroes Nightcrawler Shares Scenes With in Avengers: Doomsday",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-771d58499b0ec5b7",
+      "title": "continuou ligando para Kevin Feige para falar sobre acertos e erros do MCU, mesmo depois que ele saiu",
+      "excerpt": "e Kevin Feige no SXSW 2025.",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:19:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/movies/news/robert-downey-jr-mcu-fan-pro-kept-calling-kevin-feige-marvel",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/11/Robert-Downey-Jr-as-Tony-Stark.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Robert Downey Jr. Kept Calling Kevin Feige To Talk About MCU Hits & Misses, Even After He Left",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d539221d48b071a6",
+      "title": "Avengers: Secret Wars trava nas telas IMAX antes de 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Epicstream. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:18:40Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Epicstream",
+      "sourceUrl": "https://epicstream.com/article/avengers-secret-wars-has-locked-in-imax-screens-for-2027-theatrical-release",
+      "image": "",
+      "alt": "Imagem publicada por Epicstream",
+      "imageCredit": "Imagem: Epicstream",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Secret Wars Locks In IMAX Screens Ahead of 2027",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-a2c8a5d483064e6d",
+      "title": "Cada aparição e morte de Vingadores: Dia do Juízo Final enquanto o filme reintroduz um personagem icônico",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em LADbible. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:16:58Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "LADbible",
+      "sourceUrl": "https://www.ladbible.com/entertainment/film/avengers-doomsday-cameos-deaths-full-list-803780-20261216",
+      "image": "",
+      "alt": "Imagem publicada por LADbible",
+      "imageCredit": "Imagem: LADbible",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Every Avengers: Doomsday cameo and death as film reintroduces iconic character",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-a426c29426001cd2",
+      "title": "South Park confirma mudança de título para a histórica temporada 30 com maior contagem de episódios e muito mais",
+      "excerpt": "Imagem cortesia de South Park Studios South Park está prestes a retornar para sua histórica 30ª temporada no próximo ano, e os criadores por trás de tudo revelaram que grandes mudanças estão por vir.",
+      "body": [
+        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T16:15:57Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "ComicBook.com",
+      "sourceUrl": "https://comicbook.com/tv-shows/news/south-park-confirms-title-change-for-historic-season-30-with-bigger-episode-count-more",
+      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/South-Park-Season-30-Skydance.jpg?w=1056",
+      "alt": "Imagem publicada por ComicBook.com",
+      "imageCredit": "Imagem: ComicBook.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "South Park Confirms Title Change for Historic Season 30 With Bigger Episode Count & More",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-5919362298c21bf4",
+      "title": "O escritor de Vingadores: Doomsday prevê críticas dizendo que não é apenas um “festival de participação especial”",
+      "excerpt": "Nick é um freelancer cujo trabalho pode ser encontrado em Screen Rant, The Digital Fix e Looper.",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T16:07:48Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-writer-predicts-criticisms-by-saying-its-not-just-a-cameo-fest",
+      "image": "https://cdn.mos.cms.futurecdn.net/7rP4dfUBvDjBQcm3dzKcnD-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday writer predicts criticisms by saying it's not just a \"cameo fest\"",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-47792e743754da8c",
+      "title": "Resumo da DC: Finalmente! Os Absolute Metal Men estreiam em ABSOLUTE BATMAN: BEYOND ARK M #1",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Comics Beat. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T16:05:34Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Comics Beat",
+      "sourceUrl": "https://www.comicsbeat.com/absolute-batman-beyond-ark-m-1-review",
+      "image": "",
+      "alt": "Imagem publicada por Comics Beat",
+      "imageCredit": "Imagem: Comics Beat",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "DC Round-Up: Finally! The Absolute Metal Men debut in ABSOLUTE BATMAN: BEYOND ARK M #1",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-8d8b99d6f9f9a901",
+      "title": "Revisão do tour pelo palco",
+      "excerpt": "Stage Tour é um jogo de música tradicional refrescantemente livre de lixo FOMO, mas tem muitos bugs e poucas faixas icônicas para ser a vida da festa ainda.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/stage-tour-review",
+      "image": "https://assets-prd.ignimgs.com/2026/08/25/stagetourtrailer-ign-blogroll-1787687275388.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Stage Tour Review",
+      "tags": [
+        "analise",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-91fd32ce8dd69e69",
+      "title": "Coleção de moedas do 50º aniversário de Star Wars é lançada nas lojas e parques da Disney",
+      "excerpt": "A Disney Store e os Parques Disney estão lançando uma nova linha de itens colecionáveis ​​exclusivos em 2027 com a coleção de moedas do 50º aniversário de Star Wars.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T16:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/star-wars-50th-anniversary-coin-collection-launches-at-disney-store-and-parks",
+      "image": "https://assets-prd.ignimgs.com/2026/12/15/mixcollage-15-dec-2026-11-30-am-8753-1797352218192.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Star Wars 50th Anniversary Coin Collection Launches at Disney Store and Parks",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-a1ca6ad52c2d14be",
+      "title": "Revisão do bairro LEGO Venetian",
+      "excerpt": "Quando criança, eu sonhava com cidades LEGO movimentadas, com multidões agitadas e detalhes minuciosos que, mesmo quando não são visíveis, ainda sei que estão lá.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-16T15:34:53Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/lego-venetian-neighborhood-11388-review",
+      "image": "https://assets-prd.ignimgs.com/2026/12/10/lego-venetian-neighborhood-review-1796909801894.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "LEGO Venetian Neighborhood Review",
+      "tags": [
+        "analise",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d14cbdaaa620882f",
+      "title": "Onde encontrar os óculos virais de Lucia em GTA 6",
+      "excerpt": "Um par específico de óculos no GTA 6 se tornou viral graças à sua estética fofa.",
+      "body": [
+        "Confira o meme completo na publicação original de Game Rant."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T15:24:40Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Game Rant",
+      "sourceUrl": "https://gamerant.com/gta-6-lucia-viral-glasses-location",
+      "image": "https://static0.gamerantimages.com/wordpress/wp-content/uploads/wm/2026/12/how-to-get-lucia-s-viral-glasses-in-gta-6.jpg",
+      "alt": "Imagem publicada por Game Rant",
+      "imageCredit": "Imagem: Game Rant",
+      "syndicated": true,
+      "meme": true,
+      "translated": true,
+      "originalTitle": "Where to Find Lucia's Viral Glasses in GTA 6",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-adc31fc82e912186",
+      "title": "Jazwares traz nostalgia vintage de Kenner Star Wars com novo microconjunto",
+      "excerpt": "A Jazwares oferece a dois navios icônicos de Star Wars uma reforma vintage inspirada em Kenner com seu novo Micro Galaxy Squadron TIE Bomber e conjunto A-wing.",
+      "body": [
+        "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T15:22:08Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Bleeding Cool",
+      "sourceUrl": "https://bleedingcool.com/collectibles/jazwares-brings-vintage-kenner-star-wars-nostalgia-with-new-micro-set",
+      "image": "",
+      "alt": "Imagem publicada por Bleeding Cool",
+      "imageCredit": "Imagem: Bleeding Cool",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Jazwares Brings Vintage Kenner Star Wars Nostalgia With New Micro Set",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f43ac2ee66b66270",
+      "title": "Atrações de Batman e Mr. Freeze para obter novas identidades no antigo Six Flags St.",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em The Business Journals. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T15:19:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "The Business Journals",
+      "sourceUrl": "https://www.bizjournals.com/stlouis/news/2026/12/16/batman-mr-freeze-out-mid-america-adventure.html",
+      "image": "",
+      "alt": "Imagem publicada por The Business Journals",
+      "imageCredit": "Imagem: The Business Journals",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Batman, Mr. Freeze attractions to get new identities at former Six Flags St. Louis",
+      "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
     {
       "id": "radar-697695ddb4e8ca2d",
       "title": "5 melhores anime de 2026 que não são sequências",
@@ -53,7 +929,7 @@
     {
       "id": "radar-7a82609f076ff0c4",
       "title": "Star Trek: Alex Kurtzman em sua partida, o que a franquia significa para ele",
-      "excerpt": "O chefe da Star Trek TV, Alex Kurtzman, compartilhou algumas palavras de sabedoria sobre sua carreira e o que a franquia de Gene Roddenberry significa para ele.",
+      "excerpt": "O chefe de Star Trek TV, Alex Kurtzman, compartilhou algumas palavras de sabedoria sobre sua carreira e o que a franquia de Gene Roddenberry significa para ele.",
       "body": [
         "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
       ],
@@ -73,6 +949,29 @@
       "tags": [
         "furo"
       ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-c6febbe4888188d9",
+      "title": "A saída de James Gunn na DC é a melhor notícia para o universo Batman da HBO em anos",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Comic Book Resources. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T15:04:06Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Comic Book Resources",
+      "sourceUrl": "https://www.cbr.com/hbo-the-penguin-future",
+      "image": "",
+      "alt": "Imagem publicada por Comic Book Resources",
+      "imageCredit": "Imagem: Comic Book Resources",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "James Gunn’s DC Exit Is the Best News for HBO’s Batman Universe in Years",
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -101,29 +1000,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-c6febbe4888188d9",
-      "title": "A saída de James Gunn na DC é a melhor notícia para o universo Batman da HBO em anos",
-      "excerpt": "Embora os fãs tenham adorado a nova direção do DC Studios, a saída de James Gunn prepara o terreno para uma versão ainda melhor da franquia na TV.",
-      "body": [
-        "Confira a cobertura completa em CBR. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T15:00:12Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "CBR",
-      "sourceUrl": "https://www.cbr.com/hbo-the-penguin-future",
-      "image": "https://static0.cbrimages.com/wordpress/wp-content/uploads/2026/10/the-batman-robert-pattinson.jpg",
-      "alt": "Imagem publicada por CBR",
-      "imageCredit": "Imagem: CBR",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "James Gunn’s DC Exit Is the Best News for HBO’s Batman Universe in Years",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
       "id": "radar-2209e944c4197842",
       "title": "Os irmãos Russo perderam o sono por matar personagens da Marvel em VINGADORES: DOOMSDAY: “É como se amigos morressem”",
       "excerpt": "Se há uma coisa que os fãs da Marvel já deveriam saber é que ninguém está seguro quando Joe e Anthony Russo estão fazendo um filme dos Vingadores.",
@@ -144,6 +1020,31 @@
       "translated": true,
       "originalTitle": "The Russo Brothers Lost Sleep Over Killing Marvel Characters in AVENGERS: DOOMSDAY: “It’s Like Friends Dying”",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-06f3c3c649286e4c",
+      "title": "Estou obcecado pelas malas do GTA 6",
+      "excerpt": "O editor de jogos, Oscar Taylor-Kent, traz à tona seus anos de experiência na revista oficial PlayStation e no PLAY.",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T15:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/games/grand-theft-auto/im-obsessed-with-gta-6s-bags",
+      "image": "https://cdn.mos.cms.futurecdn.net/QsQyQXtMitiDd7U2PF29sQ-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "I'm obsessed with GTA 6's bags",
+      "tags": [
+        "furo"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -193,8 +1094,7 @@
       "translated": true,
       "originalTitle": "Report: Geoff Keighley Asked Saber To Pay To Keep The KOTOR Remake In The Game Awards After Leak",
       "tags": [
-        "evento",
-        "furo"
+        "evento"
       ],
       "reviewReason": "automatic-translation"
     },
@@ -289,6 +1189,29 @@
       "meme": false,
       "translated": true,
       "originalTitle": "‘Black Widow: Black, White & Red Room’ #1 offers a trio of stunning spy sequences",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-db118a1d62a42231",
+      "title": "'Ele não está morto' - Kit Harington acha que seu spinoff de Game of Thrones centrado em Jon Snow ainda tem uma chance",
+      "excerpt": "Kit Harington comentou mais uma vez sobre seu spin-off de Game of Thrones, dizendo que ainda espera repetir seu papel como Jon Snow.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T14:40:59Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/game-of-thrones-jon-snow-spin-off-could-still-happen",
+      "image": "https://assets-prd.ignimgs.com/2023/05/26/game-of-thrones-jon-snows-real-name-may-have-been-revealed-rwn3-1655436785370-1685125927009.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "'He's Not Dead' — Kit Harington Thinks His Game of Thrones Spinoff Centered Around Jon Snow Still Has a Chance",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -410,9 +1333,34 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-ceb13e52793a29fa",
+      "title": "Trailer de remake de Star Wars: Knights of the Old Republic supostamente quase pulou o Game Awards devido ao vazamento",
+      "excerpt": "Geoff Keighley supostamente disse aos desenvolvedores de Star Wars: Knights of the Old Republic Remake que estava retirando o trailer do The Game Awards porque havia vazado.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T14:24:29Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/the-star-wars-knights-of-the-old-republic-remake-trailer-allegedly-almost-skipped-the-game-awards-due-to-leak",
+      "image": "https://assets-prd.ignimgs.com/2026/12/11/kotor-1796961671311.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Star Wars: Knights of the Old Republic Remake Trailer Allegedly Almost Skipped The Game Awards Due to Leak",
+      "tags": [
+        "evento"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-3e3f8462a8a7a037",
       "title": "Batman veste novo traje EMP para DC Comics Premier Wave 4 da Mattel",
-      "excerpt": "O DC Premier Wave 4 da Mattel apresenta uma nova figura do EMP Suit Batman, trazendo o Cavaleiro das Trevas para o centro das atenções mais uma vez",
+      "excerpt": "DC Premier Wave 4 da Mattel apresenta uma nova figura EMP Suit Batman, trazendo o Cavaleiro das Trevas para o centro das atenções mais uma vez",
       "body": [
         "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
       ],
@@ -455,6 +1403,31 @@
       "translated": true,
       "originalTitle": "Next MonsterVerse Project After Godzilla x Kong Already Has Its Release Date Window",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-f0923900d8b16dc9",
+      "title": "A coleção Star Wars Cassian Andor já está no ar – e os tamanhos já estão esgotados",
+      "excerpt": "Conforme anunciado anteriormente, a coleção Star Wars Cassian Andor de jaquetas, camisas e outras roupas já está disponível na marca de roupas Columbia.",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T14:04:39Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/star-wars-cassian-andor-collection-columbia-live",
+      "image": "https://assets-prd.ignimgs.com/2026/12/10/cassian-andor-collection-1796912869170.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Star Wars Cassian Andor Collection Is Now Live – and Sizes Are Already Selling Out",
+      "tags": [
+        "furo"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -532,7 +1505,7 @@
     {
       "id": "radar-4dc5cf046e0c9f8a",
       "title": "‘Capitão América Vol. 2: Revisão da Sombra de Doom",
-      "excerpt": "Mesmo quando está vinculado a outros eventos da Marvel, Doom's Shadow é uma ótima continuação da excelente trajetória de Chip Zdarsky.",
+      "excerpt": "Mesmo quando está vinculado a outros eventos da Marvel, Doom’s Shadow é uma ótima continuação da excelente corrida de Chip Zdarsky.",
       "body": [
         "Confira a cobertura completa em AIPT. A matéria original reúne os detalhes desta atualização."
       ],
@@ -652,13 +1625,13 @@
     {
       "id": "radar-205f6614e2b1524b",
       "title": "Críticas de ‘Vingadores: Dia do Juízo Final’ levam analista de Wall Street a soar o alarme: “Tanto dinheiro e talento deveriam ter rendido” melhor",
-      "excerpt": "TD Cowen diz que “problemas de qualidade” podem “impactar negativamente” a exibição teatral e “diminuir ainda mais a marca Marvel”, enquanto o Morgan Stanley está “permanecendo otimista” quanto às perspectivas para ‘Dunesday’.",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T13:21:22Z",
+      "publishedAt": "2026-12-16T13:27:56Z",
       "displayDate": "16 dez. 2026",
       "sourceName": "The Hollywood Reporter",
       "sourceUrl": "https://www.hollywoodreporter.com/business/business-news/avengers-doomsday-marvel-quality-disney-analyst-alarm-bells-1236778134",
@@ -1078,6 +2051,29 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-6ea5aec6f586a016",
+      "title": "Tendência de Saajan Saajan Batman: como a música de Madhuri Dixit de 1999 se tornou a trilha sonora viral do Instagram",
+      "excerpt": "",
+      "body": [
+        "Confira o meme completo na publicação original de Dadasaheb Phalke International Film Festival | DPIFF."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T12:28:44Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Dadasaheb Phalke International Film Festival | DPIFF",
+      "sourceUrl": "https://dpiff.in/news/saajan-saajan-batman-trend-instagram-viral",
+      "image": "",
+      "alt": "Imagem publicada por Dadasaheb Phalke International Film Festival | DPIFF",
+      "imageCredit": "Imagem: Dadasaheb Phalke International Film Festival | DPIFF",
+      "syndicated": true,
+      "meme": true,
+      "translated": true,
+      "originalTitle": "Saajan Saajan Batman Trend: How Madhuri Dixit’s 1999 Song Became Instagram’s Viral Soundtrack",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-c55befc98798fd37",
       "title": "Ingressos reservados para Vingadores: Juízo Final? Você pode perder uma grande surpresa da Marvel após os créditos – aqui está o que a Disney confirmou",
       "excerpt": "",
@@ -1384,6 +2380,32 @@
       "translated": true,
       "originalTitle": "6 Great Survival Sci-Fi Movies That Everyone Needs To Watch",
       "tags": [
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-b78573770167e074",
+      "title": "Notícias do The Game Awards: 'Cyberpunk', 'Os Simpsons' e muito mais",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Cartoon Brew. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T11:06:43Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Cartoon Brew",
+      "sourceUrl": "https://www.cartoonbrew.com/videogames/game-awards-2026-animation-announcements-270454.html",
+      "image": "",
+      "alt": "Imagem publicada por Cartoon Brew",
+      "imageCredit": "Imagem: Cartoon Brew",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Game Awards News: 'Cyberpunk,' 'The Simpsons,' and More",
+      "tags": [
+        "evento",
         "furo"
       ],
       "reviewReason": "automatic-translation"
@@ -1724,6 +2746,57 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-584d4ede0762640e",
+      "title": "A startup Noida gasta ₹ 1,5 lakh na Delhi Comic Con, fatura ₹ 2,5 lakh em vendas e conquista 249 clientes; cof",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em The Times of India. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T10:35:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "The Times of India",
+      "sourceUrl": "https://timesofindia.indiatimes.com/life-style/people/noida-startup-spends-1-5-lakh-at-delhi-comic-con-makes-2-5-lakh-in-sales-and-gains-249-customers-co-founder-shares-one-pro-tip-every-indian-brand-should-know/articleshow/136751534.cms",
+      "image": "",
+      "alt": "Imagem publicada por The Times of India",
+      "imageCredit": "Imagem: The Times of India",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Noida startup spends ₹1.5 lakh at Delhi Comic Con, makes ₹2.5 lakh in sales and gains 249 customers; co-f",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-b8c82ea27bd602d8",
+      "title": "O anime do plano de aposentadoria do maior mestre mágico revela transmissão de abril de 2027 em novo trailer",
+      "excerpt": "A voz de Alice Tilake também foi confirmada",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T10:33:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Crunchyroll News",
+      "sourceUrl": "https://crunchyroll.com/news/latest/2026/12/16/the-greatest-magicmasters-retirement-plan-anime-april-2027-release-date-trailer-alice-cast-visual",
+      "image": "https://a.storyblok.com/f/178900/1460x821/fa4948591f/the-greatest-magicmasters-retirement-plan.jpg",
+      "alt": "Imagem publicada por Crunchyroll News",
+      "imageCredit": "Imagem: Crunchyroll News",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Greatest Magicmaster's Retirement Plan Anime Reveals April 2027 Broadcast in New Trailer",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-079d4f188538fd48",
       "title": "‘Harry Potter’: HBO pede aos fãs que fiquem longe da estreia mundial em Londres",
       "excerpt": "Os fãs – e detratores – de “Harry Potter” não poderão cumprimentar os novos residentes de Hogwarts na estreia mundial da série em Londres.",
@@ -1812,9 +2885,7 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Midori no Makibao Anime Announced for Spring 2027",
-      "tags": [
-        "furo"
-      ],
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -1929,9 +3000,7 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Manga 'Ochikobore Eishi Minarai no Shounen. (Jitsu wa) Saikyou Saiaku no Ansatsusha.' Gets Anime Adaptation",
-      "tags": [
-        "furo"
-      ],
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -3633,6 +4702,29 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-80d017ad7b00023d",
+      "title": "AVENGERS: DOOMSDAY pode destruir recordes de bilheteria com estreia de US$ 425 milhões como DUNE 3 Eyes com abertura de US$ 90 milhões",
+      "excerpt": "Chega de fadiga de super-herói!",
+      "body": [
+        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T02:34:45Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "GeekTyrant",
+      "sourceUrl": "https://geektyrant.com/news/avengers-doomsday-could-obliterate-box-office-records-with-425-million-debut-as-dune-3-eyes-90-million-opening",
+      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/9f13d88e-5bb2-49d6-879e-150242121458/AVENGERS-+DOOMSDAY+Could+Obliterate+Box+Office+Records+With+%24425+Million+Debut+as+DUNE+3+Eyes+%2490+Million+Opening.jpg?format=1000w",
+      "alt": "Imagem publicada por GeekTyrant",
+      "imageCredit": "Imagem: GeekTyrant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "AVENGERS: DOOMSDAY Could Obliterate Box Office Records With $425 Million Debut as DUNE 3 Eyes $90 Million Opening",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-863b9a8723c2a954",
       "title": "PRAGMATA sales top three million",
       "excerpt": "",
@@ -3802,7 +4894,7 @@
     },
     {
       "id": "radar-657a84489f8e4f98",
-      "title": "O que é Infinity Vision e você deve se preocupar em assistir Avengers: Doomsday On It?",
+      "title": "O que é Infinity Vision e você deve se preocupar em assistir Avengers: Doomsday on It?",
       "excerpt": "O que é Infinity Vision e você deve se preocupar em assistir Avengers: Doomsday nele?",
       "body": [
         "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
@@ -3819,7 +4911,30 @@
       "syndicated": true,
       "meme": false,
       "translated": true,
-      "originalTitle": "What is Infinity Vision and Should You Worry About Watching Avengers: Doomsday On It?",
+      "originalTitle": "What Is Infinity Vision and Should You Worry About Watching Avengers: Doomsday on It?",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-6a39086f28a82bc5",
+      "title": "Kevin Feige confirma programação das Guerras Secretas dos Vingadores 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em BeritaJejaring.co.id. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T01:11:26Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "BeritaJejaring.co.id",
+      "sourceUrl": "https://beritajejaring.co.id/en/kevin-feige-secret-wars-release",
+      "image": "",
+      "alt": "Imagem publicada por BeritaJejaring.co.id",
+      "imageCredit": "Imagem: BeritaJejaring.co.id",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Kevin Feige Confirms Avengers Secret Wars 2027 Schedule",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -4379,6 +5494,32 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-efeab40e86e45698",
+      "title": "Crítica: Robert Downey Jr. faz a desgraça ser importante em \"Vingadores: Dia do Juízo Final\"",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em LaughingPlace.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T23:02:26Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "LaughingPlace.com",
+      "sourceUrl": "https://www.laughingplace.com/disney-entertainment/avengers-doomsday-review",
+      "image": "",
+      "alt": "Imagem publicada por LaughingPlace.com",
+      "imageCredit": "Imagem: LaughingPlace.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Review: Robert Downey Jr. Makes Doom Matter in \"Avengers: Doomsday\"",
+      "tags": [
+        "escalacao",
+        "analise"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-79f07dceddfe90d8",
       "title": "Revisão de Vingadores: Doomsday: condenado a destruir a base de fãs da Marvel",
       "excerpt": "Avengers: Doomsday é um grande e emocionante filme épico de quadrinhos, mas sua campanha de marketing estragou grande parte da emoção.",
@@ -4673,6 +5814,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-29d278ae48b8528c",
+      "title": "Vingadores: Revisão do Juízo Final",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T23:00:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/avengers-doomsday-review",
+      "image": "",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday Review",
+      "tags": [
+        "analise"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-4a35a5fc7221bd22",
       "title": "Filme do Batman com classificação R faz um enorme ressurgimento do streaming antes do lançamento da próxima sequência",
       "excerpt": "Um filme do Batman classificado como R está desfrutando de um grande ressurgimento no streaming.",
@@ -4723,31 +5889,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-29d278ae48b8528c",
-      "title": "Vingadores: Revisão do Juízo Final",
-      "excerpt": "Crítica: Os sombrios Vingadores: Dia do Juízo Final podem ter um vilão convincente no retorno de Robert Downey Jr., mas ele cede sob seu próprio peso.",
-      "body": [
-        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T22:55:27Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IGN",
-      "sourceUrl": "https://www.ign.com/articles/avengers-doomsday-review",
-      "image": "https://assets-prd.ignimgs.com/2026/12/15/avengersdoomsday-blogroll-06-1797360227777.jpg",
-      "alt": "Imagem publicada por IGN",
-      "imageCredit": "Imagem: IGN",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Avengers: Doomsday Review",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
       "id": "radar-ddd3ee856e983ac4",
       "title": "A trilogia da sequência de Star Wars retorna como parte das comemorações do 50º aniversário do próximo ano",
       "excerpt": "Star Wars continua as comemorações do seu 50º aniversário com novas edições das sequências, dando aos leitores uma nova chance de mergulhar nessas aventuras.",
@@ -4792,6 +5933,29 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Channing Tatum’s Gambit Almost Didn’t Return in Avengers: Doomsday for a Good Reason",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-04d3474aa0d13329",
+      "title": "Surpresa, James Gunn realmente participou do filme de futebol do Superman David Corenswet",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Yahoo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T22:31:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Yahoo",
+      "sourceUrl": "https://www.yahoo.com/entertainment/movies/articles/surprise-james-gunn-actually-had-223100433.html",
+      "image": "",
+      "alt": "Imagem publicada por Yahoo",
+      "imageCredit": "Imagem: Yahoo",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Surprise, James Gunn Actually Had A Hand In Superman David Corenswet's Football Movie",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -5026,6 +6190,29 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Vanessa Kirby’s New Malice Comments Have Fans Begging for Evil Sue Storm’s Avengers Debut",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-0ff42c006135d0cd",
+      "title": "AVENGERS: DOOMSDAY homenageia Sir Patrick Stewart na estreia mundial",
+      "excerpt": "A estreia mundial de Vingadores: Dia do Juízo Final homenageou o falecido Sir Patrick Stewart com um vídeo de homenagem antes de sua reverência final como Charles Xavier.",
+      "body": [
+        "Confira a cobertura completa em Nerdist. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T21:41:28Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Nerdist",
+      "sourceUrl": "https://nerdist.com/article/avengers-doomsday-sir-patrick-stewart-tribute-video",
+      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/12/15115149/Florence-Pugh-and-Stewart.jpg",
+      "alt": "Imagem publicada por Nerdist",
+      "imageCredit": "Imagem: Nerdist",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "AVENGERS: DOOMSDAY Honors Sir Patrick Stewart at World Premiere",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -5608,6 +6795,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-e86a044ad5ecc3b3",
+      "title": "Crítica de ‘Vingadores: Dia do Juízo Final’: Robert Downey Jr. tenta destruir o universo cinematográfico da Marvel em um filme tão ruim que você desejará que os super-heróis o deixem",
+      "excerpt": "O MCU chega ao fundo do poço com um filme horrível e dramaticamente incoerente que inicia o difícil processo de tentativa de correção para a era do streaming da megafranquia.",
+      "body": [
+        "Confira a cobertura completa em IndieWire. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T20:12:35Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IndieWire",
+      "sourceUrl": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613",
+      "image": "",
+      "alt": "Imagem publicada por IndieWire",
+      "imageCredit": "Imagem: IndieWire",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
+      "tags": [
+        "analise"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-22aca51f13a91b29",
       "title": "Batman Knightfall Parte 2: Knightquest (2026)",
       "excerpt": "",
@@ -5805,7 +7017,7 @@
     },
     {
       "id": "radar-d13353e352eb7714",
-      "title": "O artista de mangá Gundam, Kazuhisa Kondo, falece aos 67 anos",
+      "title": "Kazuhisa Kondo, artista de mangá de Gundam, falece aos 67 anos",
       "excerpt": "Uma exposição sobre o trabalho de Kondo também foi inaugurada no Japão em 11 de dezembro.",
       "body": [
         "Confira a cobertura completa em Crunchyroll News. A matéria original reúne os detalhes desta atualização."
@@ -5826,6 +7038,29 @@
       "tags": [
         "luto"
       ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-52db397f3b08ef5e",
+      "title": "Joe Russo sabe que VINGADORES: DOOMSDAY provocará controvérsia, mas a reação dos fãs não mudará as GUERRAS SECRETAS",
+      "excerpt": "Os Russo Bros.",
+      "body": [
+        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T19:27:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "GeekTyrant",
+      "sourceUrl": "https://geektyrant.com/news/joe-russo-knows-avengers-doomsday-will-stir-up-controversy-but-fan-backlash-wont-change-secret-wars",
+      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/730255c9-e9f9-45a9-88e7-f5ccc6187007/Joe+Russo+Knows+AVENGERS-+DOOMSDAY+Will+Stir+Up+Controversy%2C+but+Fan+Backlash+Won%E2%80%99t+Change+SECRET+WARS.jpg?format=1000w",
+      "alt": "Imagem publicada por GeekTyrant",
+      "imageCredit": "Imagem: GeekTyrant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Joe Russo Knows AVENGERS: DOOMSDAY Will Stir Up Controversy, but Fan Backlash Won’t Change SECRET WARS",
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -5856,7 +7091,7 @@
     },
     {
       "id": "radar-0d728e75f8fe5090",
-      "title": "O comentário hilário de Robert Pattinson sobre 'The Batman' deixa Timothee Chalamet em crise",
+      "title": "O comentário hilariante de Robert Pattinson sobre 'The Batman' deixa Timothee Chalamet em crise",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em hungamaexpress.com. A matéria original reúne os detalhes desta atualização."
@@ -5947,6 +7182,32 @@
       "originalTitle": "Full Oscars Shortlists Unveiled: ‘Wildwood’ Makes Four Shortlists, Including Cinematography And VFX",
       "tags": [
         "escalacao",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-ad7b68158f835396",
+      "title": "Quais novos jogos ‘dominaram’ o The Game Awards em 2026?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em The GameDiscoverCo newsletter. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T19:18:15Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "The GameDiscoverCo newsletter",
+      "sourceUrl": "https://newsletter.gamediscover.co/p/which-new-games-ruled-the-game-awards",
+      "image": "",
+      "alt": "Imagem publicada por The GameDiscoverCo newsletter",
+      "imageCredit": "Imagem: The GameDiscoverCo newsletter",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Which new games ‘ruled’ The Game Awards in 2026?",
+      "tags": [
+        "evento",
         "furo"
       ],
       "reviewReason": "automatic-translation"
@@ -6262,6 +7523,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-8f210cdc0c35e278",
+      "title": "Kevin Feige está aberto ao retorno de James Gunn à Marvel",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Tbreak UAE. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T18:24:45Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Tbreak UAE",
+      "sourceUrl": "https://tbreak.com/kevin-feige-open-james-gunn-marvel-return",
+      "image": "",
+      "alt": "Imagem publicada por Tbreak UAE",
+      "imageCredit": "Imagem: Tbreak UAE",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Kevin Feige Is Open to a James Gunn Return to Marvel",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-d22b5af44ed1dbc2",
       "title": "Eu vi 'Avengers: Doomsday' - Estas são as 7 coisas que você precisa saber antes de começar (sem spoilers)",
       "excerpt": "",
@@ -6375,6 +7661,54 @@
       "meme": true,
       "translated": true,
       "originalTitle": "Did Chris Hemsworth announce Avengers: Doomsday his final film as Thor? Viral Instagram Story sparks speculation ahead of major release",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-9a1a4e374db3e6e1",
+      "title": "Vingadores: Explicação do final do Juízo Final – Como este filme sombrio da Marvel cria guerras secretas",
+      "excerpt": "Como termina Vingadores: Dia do Juízo Final e como ele configura o final da Saga do Multiverso em Guerras Secretas?",
+      "body": [
+        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T18:15:12Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IGN",
+      "sourceUrl": "https://www.ign.com/articles/avengers-doomsday-ending-explained-post-credits-scene-secret-wars",
+      "image": "https://assets-prd.ignimgs.com/2026/12/16/avengersdoomsday-endingexplained-blogroll-1797392974189.jpg",
+      "alt": "Imagem publicada por IGN",
+      "imageCredit": "Imagem: IGN",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday Ending Explained - How This Bleak Marvel Movie Sets Up Secret Wars",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-815c5d8e5951cd80",
+      "title": "O futuro do MCU de Kang recebe uma nova atualização importante de Kevin Feige",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T18:11:37Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IMDb",
+      "sourceUrl": "https://www.imdb.com/news/ni66155444?ref_=ttnw_art_perm",
+      "image": "",
+      "alt": "Imagem publicada por IMDb",
+      "imageCredit": "Imagem: IMDb",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Kang’s MCU Future Gets Major New Update From Kevin Feige",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -6547,6 +7881,52 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-b271bf2e95c2c835",
+      "title": "Estreia absoluta do Batman: Inside Ark-K… (Spoilers)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Bleeding Cool News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-15T17:57:12Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Bleeding Cool News",
+      "sourceUrl": "https://bleedingcool.com/comics/absolute-batman-debut-inside-ark-k-spoilers",
+      "image": "",
+      "alt": "Imagem publicada por Bleeding Cool News",
+      "imageCredit": "Imagem: Bleeding Cool News",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Absolute Batman Debut: Inside Ark-K… (Spoilers)",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-1774c3d7be2f0e07",
+      "title": "Assista ao comovente tributo da Marvel a Patrick Stewart comemorando seu legado X-MEN e sua performance final em AVENGERS: DOOMSDAY",
+      "excerpt": "A Marvel Studios lançou um tributo incrivelmente comovente ao falecido Sir Patrick Stewart, celebrando sua notável história como Professor Charles Xavier e levando os fãs para dentro de seu último dia de filmagem em Vingadores: Dia do Juízo Final.",
+      "body": [
+        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:55:00Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "GeekTyrant",
+      "sourceUrl": "https://geektyrant.com/news/watch-marvels-heartbreaking-patrick-stewart-tribute-celebrating-his-x-men-legacy-and-final-performance-in-avengers-doomsday",
+      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/7dfae914-56d7-4dde-b0d2-0c215612e6c0/Screenshot+2026-12-15+at+8.18.41%E2%80%AFAM.jpg?format=1000w",
+      "alt": "Imagem publicada por GeekTyrant",
+      "imageCredit": "Imagem: GeekTyrant",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Watch Marvel’s Heartbreaking Patrick Stewart Tribute Celebrating His X-MEN Legacy and Final Performance in AVENGERS: DOOMSDAY",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-3191ded8a0c7275b",
       "title": "Chiikawa, o filme: o segredo da ilha da sereia, será lançado na América do Norte em abril de 2027",
       "excerpt": "GKIDS adquiriu os direitos de distribuição na América do Norte de Chiikawa the Movie: The Secret of the Mermaid Island, com estreia marcada para 9 de abril de 2027.",
@@ -6567,6 +7947,31 @@
       "translated": true,
       "originalTitle": "Chiikawa the Movie: The Secret of the Mermaid Island Gets North American Release in April 2027",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-3bf2fabd777a3515",
+      "title": "Chris Evans está em Vingadores: Guerras Secretas? Ele diz que é, mas não quanto",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Nacionale. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:53:23Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Nacionale",
+      "sourceUrl": "https://www.nacionale.com/en/articles/is-chris-evans-in-avengers-secret-wars-steve-rogers-after-doomsday",
+      "image": "",
+      "alt": "Imagem publicada por Nacionale",
+      "imageCredit": "Imagem: Nacionale",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Is Chris Evans in Avengers: Secret Wars? He says he is, but not how much",
+      "tags": [
+        "escalacao"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -6662,6 +8067,54 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-3d7e885c951013b1",
+      "title": "As primeiras reações de Vingadores: Doomsday dividem os críticos e elogiam Doom",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:36:59Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IMDb",
+      "sourceUrl": "https://www.imdb.com/news/ni66155340?ref_=int_nwr_6",
+      "image": "",
+      "alt": "Imagem publicada por IMDb",
+      "imageCredit": "Imagem: IMDb",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday First Reactions Split Critics, Praise Doom",
+      "tags": [
+        "analise"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-6b54ec57e93c52c1",
+      "title": "Batman Knightfall Parte 2: Entrevista Knightquest: Jim Krieg fala sobre o novo regime da DC Studios e parte 3 (exclusivo)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:36:59Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "IMDb",
+      "sourceUrl": "https://www.imdb.com/news/ni66155436?ref_=int_nwr_4",
+      "image": "",
+      "alt": "Imagem publicada por IMDb",
+      "imageCredit": "Imagem: IMDb",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Batman Knightfall Part 2: Knightquest Interview: Jim Krieg Talks New DC Studios Regime And Part 3 (Exclusive)",
+      "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-f9c1b800ae4a3d08",
       "title": "O bromance de Robert Pattinson com Timothée Chalamet continua mesmo depois que sua co-estrela machuca seu ego por causa do filme 'Batman'",
       "excerpt": "",
@@ -6735,6 +8188,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-e8811b2371b5bd24",
+      "title": "A cena pós-créditos de Vingadores: Apocalypse não será mostrada para todos",
+      "excerpt": "Os espectadores de Vingadores: Dia do Juízo Final serão excluídos de algumas cenas pós-créditos se não assistirem ao tão aguardado filme nas exibições da Infinity Vision.",
+      "body": [
+        "Confira a cobertura completa em Dexerto. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:35:32Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Dexerto",
+      "sourceUrl": "https://www.dexerto.com/tv-movies/avengers-doomsday-post-credits-scene-wont-be-shown-to-everyone-3437112",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/16/doomsday-doom-screenings-post-credits.jpg?width=1080&quality=75&format=auto",
+      "alt": "Imagem publicada por Dexerto",
+      "imageCredit": "Imagem: Dexerto",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Avengers: Doomsday post-credits scene won’t be shown to everyone",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-dea3cb694817c7f1",
       "title": "I'm Rooting For Alan Ritchson To Play DC's New Batman (But Prediction Markets Have Another Take)",
       "excerpt": "One of the DCU's most prominent questions, still, is who will play the Caped Crusader in the main timeline.",
@@ -6783,6 +8261,29 @@
       "tags": [
         "furo"
       ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-d8c78dd2e00638be",
+      "title": "O chefe da Marvel abre oficialmente a porta para o retorno de James Gunn ao MCU após a saída da DC",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Polygon.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:29:22Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Polygon.com",
+      "sourceUrl": "https://www.polygon.com/marvel-james-gunn-reunion-dc-exit",
+      "image": "",
+      "alt": "Imagem publicada por Polygon.com",
+      "imageCredit": "Imagem: Polygon.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Marvel boss officially opens the door for James Gunn’s MCU return after DC exit",
+      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -6883,6 +8384,31 @@
       "reviewReason": "automatic-translation"
     },
     {
+      "id": "radar-e6bc896258815dd7",
+      "title": "Star Wars: Knights of the Old Republic Remake “será o maior remake de todos os tempos”, espera o estúdio",
+      "excerpt": "Sou editor adjunto de notícias do GamesRadar + e trabalho junto com o restante da equipe de notícias para entregar histórias legais de jogos que amamos.",
+      "body": [
+        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-15T17:23:52Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "GamesRadar",
+      "sourceUrl": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever-studio-hopes-even-though-its-ceo-didnt-initially-realize-what-a-big-deal-the-og-rpg-was",
+      "image": "https://cdn.mos.cms.futurecdn.net/3ausvqxv7YP9dgvDEYZseT-1920-80.jpg",
+      "alt": "Imagem publicada por GamesRadar",
+      "imageCredit": "Imagem: GamesRadar",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Star Wars: Knights of the Old Republic Remake \"will be the biggest remake ever,\" studio hopes",
+      "tags": [
+        "escalacao"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-6c6a4979c1df36f0",
       "title": "Vingadores: Pontuação do Rotten Tomatoes do Doomsday estabelece um recorde decepcionante na franquia",
       "excerpt": "As críticas estão chegando para Vingadores: Dia do Juízo Final e, bem, o filme da Marvel certamente está recebendo algumas respostas apaixonadas no Rotten Tomatoes.",
@@ -6903,6 +8429,7 @@
       "translated": true,
       "originalTitle": "Avengers: Doomsday's Rotten Tomatoes Score Sets A Disappointing Franchise Record",
       "tags": [
+        "escalacao",
         "analise"
       ],
       "reviewReason": "automatic-translation"
@@ -6933,6 +8460,32 @@
       "reviewReason": "international-or-unverified-source"
     },
     {
+      "id": "radar-0feecb186effc14a",
+      "title": "Prévia do The Game Awards 2026: os maiores anúncios para assistir",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em 25YearsLaterSite.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T17:20:33Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "25YearsLaterSite.com",
+      "sourceUrl": "https://25yearslatersite.com/gaming/news/the-game-awards-2026-preview-the-biggest-announcements-to-watch",
+      "image": "",
+      "alt": "Imagem publicada por 25YearsLaterSite.com",
+      "imageCredit": "Imagem: 25YearsLaterSite.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "The Game Awards 2026 Preview: The Biggest Announcements to Watch",
+      "tags": [
+        "evento",
+        "furo"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
       "id": "radar-ff6938cea7971166",
       "title": "Irmãos Russo explicam de onde vem o sotaque de ‘Vingadores: Dia do Juízo Final’ do Doutor Doom",
       "excerpt": "",
@@ -6953,6 +8506,57 @@
       "translated": true,
       "originalTitle": "Russo Brothers Explain Where Doctor Doom’s ‘Avengers: Doomsday’ Accent Comes From",
       "tags": [],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-189169c2eb9ece00",
+      "title": "Críticas de ‘Vingadores: Dia do Juízo Final’: aqui está o que os críticos estão dizendo",
+      "excerpt": "Os críticos estão divididos sobre o último filme da Marvel que será lançado nos cinemas na sexta-feira, que reúne os Vingadores, Quarteto Fantástico, X-Men e muito mais para enfrentar o Doutor Destino de Robert Downey Jr.",
+      "body": [
+        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T17:16:08Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "The Hollywood Reporter",
+      "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
+      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsdays-X-Mansion-Sentinel-Battle-Gets-Its-Best-Look-Yet-in-New-Marvel-Release.jpg.webp?w=1024",
+      "alt": "Imagem publicada por The Hollywood Reporter",
+      "imageCredit": "Imagem: The Hollywood Reporter",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
+      "tags": [
+        "escalacao",
+        "analise"
+      ],
+      "reviewReason": "automatic-translation"
+    },
+    {
+      "id": "radar-dc8a4492148befbf",
+      "title": "Nintendo Direct oficialmente confirmado para 7 de janeiro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em OpenCritic. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-15T17:13:29Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "OpenCritic",
+      "sourceUrl": "https://opencritic.com/news/41516/nintendo-direct-officially-confirmed-for-january-7",
+      "image": "",
+      "alt": "Imagem publicada por OpenCritic",
+      "imageCredit": "Imagem: OpenCritic",
+      "syndicated": true,
+      "meme": false,
+      "translated": true,
+      "originalTitle": "Nintendo Direct Officially Confirmed for January 7",
+      "tags": [
+        "evento"
+      ],
       "reviewReason": "automatic-translation"
     },
     {
@@ -7816,29 +9420,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-0ff42c006135d0cd",
-      "title": "AVENGERS: DOOMSDAY homenageia Sir Patrick Stewart na estreia mundial",
-      "excerpt": "A estreia mundial de Vingadores: Dia do Juízo Final homenageou o falecido Sir Patrick Stewart com um vídeo de homenagem antes de sua reverência final como Charles Xavier.",
-      "body": [
-        "Confira a cobertura completa em Nerdist. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T15:58:45Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Nerdist",
-      "sourceUrl": "https://nerdist.com/article/avengers-doomsday-sir-patrick-stewart-tribute-video",
-      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/12/15115149/Florence-Pugh-and-Stewart.jpg",
-      "alt": "Imagem publicada por Nerdist",
-      "imageCredit": "Imagem: Nerdist",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "AVENGERS: DOOMSDAY Honors Sir Patrick Stewart at World Premiere",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
       "id": "radar-75b69696fc32f80f",
       "title": "Por que as reações de Vingadores: Doomsday se misturam após a estreia mundial? Existem reclamações comuns",
       "excerpt": "",
@@ -7959,31 +9540,6 @@
       "tags": [
         "analise",
         "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e86a044ad5ecc3b3",
-      "title": "Crítica de ‘Vingadores: Dia do Juízo Final’: Robert Downey Jr. tenta destruir o universo cinematográfico da Marvel em um filme tão ruim que você desejará que os super-heróis o deixem",
-      "excerpt": "O MCU chega ao fundo do poço com um filme horrível e dramaticamente incoerente que inicia o difícil processo de tentativa de correção para a era do streaming da megafranquia.",
-      "body": [
-        "Confira a cobertura completa em IndieWire. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T15:43:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IndieWire",
-      "sourceUrl": "https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613",
-      "image": "",
-      "alt": "Imagem publicada por IndieWire",
-      "imageCredit": "Imagem: IndieWire",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ Review: Robert Downey Jr. Tries to Destroy the Marvel Cinematic Universe in a Movie So Bad You’ll Wish the Superheroes Let Him",
-      "tags": [
-        "analise"
       ],
       "reviewReason": "automatic-translation"
     },
@@ -8130,32 +9686,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-189169c2eb9ece00",
-      "title": "Críticas de ‘Vingadores: Dia do Juízo Final’: aqui está o que os críticos estão dizendo",
-      "excerpt": "Os críticos estão divididos sobre o último filme da Marvel que será lançado nos cinemas na sexta-feira, que reúne os Vingadores, Quarteto Fantástico, X-Men e muito mais para enfrentar o Doutor Destino de Robert Downey Jr.",
-      "body": [
-        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T15:33:28Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "The Hollywood Reporter",
-      "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-reviews-roundup-critics-1236777316",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsdays-X-Mansion-Sentinel-Battle-Gets-Its-Best-Look-Yet-in-New-Marvel-Release.jpg.webp?w=1024",
-      "alt": "Imagem publicada por The Hollywood Reporter",
-      "imageCredit": "Imagem: The Hollywood Reporter",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
-      "tags": [
-        "escalacao",
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
       "id": "radar-61454b75414e1a3b",
       "title": "Criador de Sakamoto Days atrai Ichigo, Deku, Asta e Yuji para o novo prêmio Shonen Jump Battle Manga",
       "excerpt": "Shueisha anunciou uma nova competição de mangá de batalha apresentando os criadores de BLEACH, My Hero Academia, Black Clover, JUJUTSU KAISEN e SAKAMOTO DAYS como jurados.",
@@ -8270,29 +9800,6 @@
       "tags": [
         "evento"
       ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-52db397f3b08ef5e",
-      "title": "Joe Russo sabe que VINGADORES: DOOMSDAY provocará controvérsia, mas a reação dos fãs não mudará as GUERRAS SECRETAS",
-      "excerpt": "Os Russo Bros.",
-      "body": [
-        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T15:18:28Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GeekTyrant",
-      "sourceUrl": "https://geektyrant.com/news/joe-russo-knows-avengers-doomsday-will-stir-up-controversy-but-fan-backlash-wont-change-secret-wars",
-      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/730255c9-e9f9-45a9-88e7-f5ccc6187007/Joe+Russo+Knows+AVENGERS-+DOOMSDAY+Will+Stir+Up+Controversy%2C+but+Fan+Backlash+Won%E2%80%99t+Change+SECRET+WARS.jpg?format=1000w",
-      "alt": "Imagem publicada por GeekTyrant",
-      "imageCredit": "Imagem: GeekTyrant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Joe Russo Knows AVENGERS: DOOMSDAY Will Stir Up Controversy, but Fan Backlash Won’t Change SECRET WARS",
-      "tags": [],
       "reviewReason": "automatic-translation"
     },
     {
@@ -8752,29 +10259,6 @@
       "meme": false,
       "translated": true,
       "originalTitle": "Black Clover: Why Licita Left Asta, Explained",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-1774c3d7be2f0e07",
-      "title": "Assista ao comovente tributo da Marvel a Patrick Stewart comemorando seu legado X-MEN e sua performance final em AVENGERS: DOOMSDAY",
-      "excerpt": "A Marvel Studios lançou um tributo incrivelmente comovente ao falecido Sir Patrick Stewart, celebrando sua notável história como Professor Charles Xavier e levando os fãs para dentro de seu último dia de filmagem em Vingadores: Dia do Juízo Final.",
-      "body": [
-        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T14:22:50Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GeekTyrant",
-      "sourceUrl": "https://geektyrant.com/news/watch-marvels-heartbreaking-patrick-stewart-tribute-celebrating-his-x-men-legacy-and-final-performance-in-avengers-doomsday",
-      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/7dfae914-56d7-4dde-b0d2-0c215612e6c0/Screenshot+2026-12-15+at+8.18.41%E2%80%AFAM.jpg?format=1000w",
-      "alt": "Imagem publicada por GeekTyrant",
-      "imageCredit": "Imagem: GeekTyrant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Watch Marvel’s Heartbreaking Patrick Stewart Tribute Celebrating His X-MEN Legacy and Final Performance in AVENGERS: DOOMSDAY",
       "tags": [],
       "reviewReason": "automatic-translation"
     },
@@ -9924,31 +11408,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-b271bf2e95c2c835",
-      "title": "Absolute Batman Debut: Inside Ark-K… (Spoilers)",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Bleeding Cool. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T12:00:12Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Bleeding Cool",
-      "sourceUrl": "https://bleedingcool.com/comics/absolute-batman-debut-inside-ark-k-spoilers",
-      "image": "",
-      "alt": "Imagem publicada por Bleeding Cool",
-      "imageCredit": "Imagem: Bleeding Cool",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Absolute Batman Debut: Inside Ark-K… (Spoilers)",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
       "id": "radar-2bada213234bc0c8",
       "title": "Estreia absoluta do Batman: Inside Ark-E (Spoilers)",
       "excerpt": "",
@@ -10434,29 +11893,6 @@
       "reviewReason": "automatic-translation"
     },
     {
-      "id": "radar-e6bc896258815dd7",
-      "title": "Star Wars: Knights of the Old Republic Remake “será o maior remake de todos os tempos”, espera o estúdio",
-      "excerpt": "Sou editor adjunto de notícias do GamesRadar + e trabalho junto com o restante da equipe de notícias para entregar histórias legais de jogos que amamos.",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T11:00:14Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/games/rpg/star-wars-knights-of-the-old-republic-remake-will-be-the-biggest-remake-ever-studio-hopes-even-though-its-ceo-didnt-initially-realize-what-a-big-deal-the-og-rpg-was",
-      "image": "https://cdn.mos.cms.futurecdn.net/3ausvqxv7YP9dgvDEYZseT-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Star Wars: Knights of the Old Republic Remake \"will be the biggest remake ever,\" studio hopes",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
       "id": "radar-2761a74de2b19d21",
       "title": "Os 10 melhores quadrinhos de The Far Side com vacas, classificados",
       "excerpt": "Desde o início até o painel final, The Far Side favoreceu lealmente as vacas em detrimento de todos os outros animais, criando momentos icônicos que valem a pena revisitar.",
@@ -10550,1454 +11986,6 @@
       "translated": true,
       "originalTitle": "Avengers: Doomsday Is Already Getting Hammered As ‘The Worst Movie In The MCU By A Considerable Margin’",
       "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e13a376f232eb7db",
-      "title": "Kevin Feige provoca um universo Marvel mais “simplificado” depois de Vingadores: Guerras Secretas",
-      "excerpt": "nulo",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T10:50:12Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-secret-wars-feels-like-the-end-of-the-current-mcu-as-kevin-feige-teases-a-more-streamlined-marvel-universe-arriving-in-2028",
-      "image": "https://cdn.mos.cms.futurecdn.net/C9wvjJD3zi5cNhigC2xu8L-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Kevin Feige teases a more \"streamlined\" Marvel universe after Avengers: Secret Wars",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-993545c94059bfc7",
-      "title": "Bittu Tabahi, Desi Batman: 10 índios que se tornaram virais em 2026 | Toque para saber mais | Calções",
-      "excerpt": "",
-      "body": [
-        "Confira o meme completo na publicação original de Inshorts."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T10:45:49Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Inshorts",
-      "sourceUrl": "https://inshorts.com/en/news/bittu-tabahi--desi-batman--10-indians-who-went-viral-in-2026-1797331549249",
-      "image": "",
-      "alt": "Imagem publicada por Inshorts",
-      "imageCredit": "Imagem: Inshorts",
-      "syndicated": true,
-      "meme": true,
-      "translated": true,
-      "originalTitle": "Bittu Tabahi, Desi Batman: 10 Indians who went viral in 2026 | Tap to know more | Inshorts",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-faa8cef227598343",
-      "title": "Mads Mikkelsen Mistook Japan's \"Gyaru Peace Sign\" for a Spider-Man Pose—and Learned Something New From Fans at Tokyo Comic Con",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em 玩具人 TOY PEOPLE. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T10:42:15Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "玩具人 TOY PEOPLE",
-      "sourceUrl": "https://www.toy-people.com/en?p=117684",
-      "image": "",
-      "alt": "Imagem publicada por 玩具人 TOY PEOPLE",
-      "imageCredit": "Imagem: 玩具人 TOY PEOPLE",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Mads Mikkelsen Mistook Japan's \"Gyaru Peace Sign\" for a Spider-Man Pose—and Learned Something New From Fans at Tokyo Comic Con",
-      "tags": [
-        "evento",
-        "furo"
-      ],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-c2e539a42c077c76",
-      "title": "Este especial de Natal esquecido dos anos 70 preparou o cenário para o especial de férias de Star Wars",
-      "excerpt": "O Natal trouxe todos os tipos de programas de televisão ao longo das décadas.",
-      "body": [
-        "Confira a cobertura completa em ComicBook.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T10:37:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "ComicBook.com",
-      "sourceUrl": "https://comicbook.com/tv-shows/feature/this-forgotten-70s-christmas-special-set-the-stage-for-the-star-wars-holiday-special",
-      "image": "https://comicbook.com/wp-content/uploads/sites/4/2026/12/cosmic-christmas.jpg?w=1056",
-      "alt": "Imagem publicada por ComicBook.com",
-      "imageCredit": "Imagem: ComicBook.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "This Forgotten ’70s Christmas Special Set the Stage for The Star Wars Holiday Special",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-612f1e5acf699921",
-      "title": "O chefe da Epic Games provoca críticas ao afirmar que a IA poderia fazer um jogo como GTA 6 em meses",
-      "excerpt": "A Epic Games está enfrentando uma nova reação contra sua postura em relação à IA generativa depois que o COO da empresa afirmou que a tecnologia poderia construir um jogo como GTA 6 em questão de meses.",
-      "body": [
-        "Confira a cobertura completa em Dexerto. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T10:34:40Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Dexerto",
-      "sourceUrl": "https://www.dexerto.com/fortnite/epic-games-boss-sparks-criticism-by-claiming-ai-could-make-a-game-like-gta-6-in-months-3436691",
-      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/15/Epic-Games-boss-says-none-of-GTAs-features-are-out-of-reach-of-AI.jpg?width=1080&quality=75&format=auto",
-      "alt": "Imagem publicada por Dexerto",
-      "imageCredit": "Imagem: Dexerto",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Epic Games boss sparks criticism by claiming AI could make a game like GTA 6 in months",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-702a530168101aa6",
-      "title": "Mais três jogos SNES chegam ao Switch Online, incluindo um jogo japonês que recebe seu primeiro lançamento ocidental",
-      "excerpt": "Dragon View, Mr Nutz e Umihara Kawase já estão disponíveis no Nintendo Classics",
-      "body": [
-        "Confira a cobertura completa em VGC. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T10:33:41Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "VGC",
-      "sourceUrl": "https://www.videogameschronicle.com/news/three-more-snes-games-arrive-on-switch-online-including-one-japanese-game-getting-its-first-western-release",
-      "image": "https://www.videogameschronicle.com/files/2026/12/mr-nutz.jpg",
-      "alt": "Imagem publicada por VGC",
-      "imageCredit": "Imagem: VGC",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Three more SNES games arrive on Switch Online, including one Japanese game getting its first Western release",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-a74a8a37479dabf5",
-      "title": "Assinantes extras do PlayStation Plus avisados ​​para não baixar novo jogo grátis",
-      "excerpt": "Verifique sua biblioteca antes de baixar Mass Effect através do PS Plus Extra.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T10:31:54Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/playstation-plus-extra-warning-mass-effect-trilogy",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/05/playstation-plus-40-free-downloads-days-of-play-may-2026.jpg",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "PlayStation Plus Extra Subscribers Warned Not To Download New Free Game",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-427998367781b032",
-      "title": "LEGO Lord Of The Rings com vazamento de conjunto de 8.000 peças é aquele que todos esperávamos",
-      "excerpt": "O Senhor dos Anéis viu alguns lançamentos incríveis de LEGO nos últimos anos, mas podemos estar prestes a obter o melhor do grupo.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-15T10:31:22Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/lego-lord-of-the-rings-leaked-helms-deep-set-2027",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/08/lotr-lego.png",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "LEGO Lord Of The Rings Leaked 8,000-Piece Set Is The One We’ve All Been Waiting For",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-16e7ce9baa2d4f53",
-      "title": "A franquia ‘Avatar’ de US$ 6,7 bilhões de James Cameron recebe uma grande atualização",
-      "excerpt": "O novo acordo de James Cameron com a Skydance levanta questões sobre o futuro de sua franquia bilionária Avatar.",
-      "body": [
-        "Confira a cobertura completa em Collider. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T10:30:12Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Collider",
-      "sourceUrl": "https://collider.com/james-cameron-avatar-update-skydance-deal",
-      "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/avatar_-fire-and-ash-2025-1.jpg",
-      "alt": "Imagem publicada por Collider",
-      "imageCredit": "Imagem: Collider",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "James Cameron’s $6.7 Billion ‘Avatar’ Franchise Gets a Major Update",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e63d7fa58ead9477",
-      "title": "Novo anime de TV 'Digimon' 'Digimon Ao no Akashi' revela elenco principal, equipe, promoção principal, estreia na primavera de 2027",
-      "excerpt": "A Toei Animation abriu um site oficial para uma nova adaptação em anime televisivo da franquia de anime Digimon, intitulada Digimon Ao no Akashii (Digimon Crest Azul) nesta terça-feira, revelando o elenco principal, equipe, o visual principal (foto) e vídeo promocional.",
-      "body": [
-        "Confira a cobertura completa em MyAnimeList. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T10:20:08Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "MyAnimeList",
-      "sourceUrl": "https://myanimelist.net/news/75058168?_location=rss",
-      "image": "",
-      "alt": "Imagem publicada por MyAnimeList",
-      "imageCredit": "Imagem: MyAnimeList",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "New 'Digimon' TV Anime 'Digimon Ao no Akashi' Reveals Main Cast, Staff, Main Promo, Spring 2027 Debut",
-      "tags": [
-        "escalacao",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-6f4872c15f6e9169",
-      "title": "LEGO Ideas Star Wars Marvel começa a votação dos fãs do crossover, com 15 conjuntos potenciais",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Brick Fanatics. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-15T10:17:09Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Brick Fanatics",
-      "sourceUrl": "https://www.brickfanatics.com/lego-ideas-star-wars-marvel-crossover-fan-vote",
-      "image": "",
-      "alt": "Imagem publicada por Brick Fanatics",
-      "imageCredit": "Imagem: Brick Fanatics",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "LEGO Ideas Star Wars Marvel crossover fan vote starts, with 15 potential sets",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-93ae472a0c585ecc",
-      "title": "receberá estrela da Calçada da Fama antes do lançamento de 'Vingadores: Dia do Juízo Final' - ABC News",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ABC News - Breaking News, Latest News and Videos. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T10:05:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "ABC News - Breaking News, Latest News and Videos",
-      "sourceUrl": "https://abcnews.com/amp/GMA/Culture/robert-downey-jr-receive-walk-fame-star-ahead/story?id=138904229",
-      "image": "",
-      "alt": "Imagem publicada por ABC News - Breaking News, Latest News and Videos",
-      "imageCredit": "Imagem: ABC News - Breaking News, Latest News and Videos",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Robert Downey Jr. to receive Walk of Fame Star ahead of 'Avengers: Doomsday' release - ABC News",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-b1220dfc929d7eb6",
-      "title": "‘Vingadores: Doomsday’ traz reencontros e reinvenções para a Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Reuters. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T10:00:37Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Reuters",
-      "sourceUrl": "https://www.reuters.com/lifestyle/avengers-doomsday-brings-reunions-reinvention-marvel-2026-12-15",
-      "image": "",
-      "alt": "Imagem publicada por Reuters",
-      "imageCredit": "Imagem: Reuters",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "'Avengers: Doomsday' brings reunions and reinvention to Marvel",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-1d10083e0f1d05f9",
-      "title": "LEGO Ideas Hope monta votação aberta dos fãs: mash-ups de Star Wars e universos Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Jedi News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-15T10:00:35Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Jedi News",
-      "sourceUrl": "https://www.jedinews.com/lego/articles/lego-ideas-hope-assembles-fan-vote-open-mash-ups-of-star-wars-and-marvel-universes",
-      "image": "",
-      "alt": "Imagem publicada por Jedi News",
-      "imageCredit": "Imagem: Jedi News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "LEGO Ideas Hope Assembles Fan Vote Open: Mash-ups of Star Wars and Marvel Universes",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-063c19d93835cbf7",
-      "title": "Percy Jackson retorna com dois novos livros em 2027",
-      "excerpt": "A franquia Percy Jackson continua a se expandir com 2 novos livros de Rick Riordan oficialmente confirmados para 2027, e um terceiro provavelmente também.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T10:00:17Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/percy-jackson-world-camp-half-blood-new-books-2027",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/11/walker-scobell-as-percy-jackson-in-percy-jackson-the-olympians-season-3.jpg",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Percy Jackson Returns With 2 New Books In 2027",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-5e802323b9464660",
-      "title": "Vingadores: Dia do Juízo Final ganha os melhores e os piores veredictos de filmes do MCU",
-      "excerpt": "Os críticos deram veredictos bastante diferentes sobre Vingadores: Dia do Juízo Final.",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:57:12Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/movies/716334-avengers-doomsday-best-worst-mcu-movie-reviews",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Avengers-Doomsday-Reviews.jpg?w=1024",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Avengers: Doomsday Earns Both Best & Worst MCU Movie Verdicts",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-df8f66e72ba6d8dd",
-      "title": "'Avengers: Doomsday' está dividindo os críticos. Alguém o chama de ‘o pior filme do MCU’.",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Yahoo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:57:12Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Yahoo",
-      "sourceUrl": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-is-dividing-critics-one-calls-it-the-worst-movie-in-the-mcu-104418645.html",
-      "image": "",
-      "alt": "Imagem publicada por Yahoo",
-      "imageCredit": "Imagem: Yahoo",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "'Avengers: Doomsday' is dividing critics. One calls it 'the worst movie in the MCU.'",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-3e54b0580861b2b1",
-      "title": "Timothée Chalamet critica o ‘Ego’ de Robert Pattinson depois de adivinhar incorretamente seu filme favorito do ‘Batman’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IMDb. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:56:05Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IMDb",
-      "sourceUrl": "https://www.imdb.com/news/ni66154423?ref_=nwc_art_perm",
-      "image": "",
-      "alt": "Imagem publicada por IMDb",
-      "imageCredit": "Imagem: IMDb",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Timothée Chalamet Ribs Robert Pattinson’s ‘Ego’ After Incorrectly Guessing His Favorite ‘Batman’ Movie",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-db0c67fedc05b809",
-      "title": "É aqui que Vingadores: revisão do Juízo Final levantam embargos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:35:25Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IGN",
-      "sourceUrl": "https://www.ign.com/articles/heres-when-avengers-doomsday-reviews-will-go-live",
-      "image": "",
-      "alt": "Imagem publicada por IGN",
-      "imageCredit": "Imagem: IGN",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Here's When Avengers: Doomsday Review Embargoes Lift",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-01a9d76e2eb2765a",
-      "title": "REVISÃO: ‘Duna: Parte Três’ é uma maravilha cinematográfica que fica aquém de uma conclusão satisfatória",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Arab News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:22:52Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Arab News",
-      "sourceUrl": "https://www.arabnews.com/entertainment/review-dune-part-three-is-a-cinematic-marvel-that-falls-short-of-a-satisfying-conclusion-3016514",
-      "image": "",
-      "alt": "Imagem publicada por Arab News",
-      "imageCredit": "Imagem: Arab News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "REVIEW: ‘Dune: Part Three’ is a cinematic marvel that falls short of a satisfying conclusion",
-      "tags": [
-        "analise",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-087ec10bb1a6b1f3",
-      "title": "Avengers: Doomsday Vs Dune 3: Marvel Studios President Kevin Feige Sees A 'Barbenheimer' Moment",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em NDTV. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:22:13Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "NDTV",
-      "sourceUrl": "https://www.ndtv.com/entertainment/avengers-doomsday-vs-dune-3-marvel-studios-president-kevin-feige-sees-a-barbenheimer-moment-12466578",
-      "image": "",
-      "alt": "Imagem publicada por NDTV",
-      "imageCredit": "Imagem: NDTV",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Avengers: Doomsday Vs Dune 3: Marvel Studios President Kevin Feige Sees A 'Barbenheimer' Moment",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-92d002d9fbad6ca0",
-      "title": "Kevin Feige revela por que a Marvel estragou o momento “To Me, My X-Men” do Ciclope em VINGADORES: DOOMSDAY",
-      "excerpt": "A Marvel Studios originalmente queria manter em segredo um dos momentos mais legais dos X-Men em Vingadores: Apocalypse, mas, aparentemente, até Kevin Feige não resistiu à emoção de ver aqueles mutantes juntos novamente.",
-      "body": [
-        "Confira a cobertura completa em GeekTyrant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:22:13Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GeekTyrant",
-      "sourceUrl": "https://geektyrant.com/news/kevin-feige-reveals-why-marvel-spoiled-cyclops-to-me-my-x-men-moment-in-avengers-doomsday",
-      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/96789a3e-98f0-4751-a0d7-cbb1f4f21fc7/Screenshot%2B2026-11-23%2Bat%2B8.54.21%E2%80%AFAM.webp?format=1000w",
-      "alt": "Imagem publicada por GeekTyrant",
-      "imageCredit": "Imagem: GeekTyrant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Kevin Feige Reveals Why Marvel Spoiled Cyclops’ “To Me, My X-Men” Moment in AVENGERS: DOOMSDAY",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-b81a8c5df5912ec1",
-      "title": "Robert Downey Jr. e irmãos Russo sobre como reunir a banda novamente para ‘Avengers: Doomsday’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Arab News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:15:10Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Arab News",
-      "sourceUrl": "https://www.arabnews.com/lifestyle/robert-downey-jr-russo-brothers-on-getting-the-band-back-together-for-avengers-doomsday-3016405",
-      "image": "",
-      "alt": "Imagem publicada por Arab News",
-      "imageCredit": "Imagem: Arab News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Robert Downey Jr., Russo brothers on getting the band back together for ‘Avengers: Doomsday’",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-83651ff4a2f2e5ea",
-      "title": "Novo Digimon: Crest Azul Anime revela primeiro trailer, visual, equipe e elenco antes da estreia em abril de 2027",
-      "excerpt": "A Toei Animation revelou oficialmente Digimon: Crest Azul, o 11º anime de TV da franquia Digimon, com data de estreia em 4 de abril de 2027.",
-      "body": [
-        "Confira a cobertura completa em Anime Corner. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T09:13:37Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Anime Corner",
-      "sourceUrl": "https://animecorner.me/new-digimon-anime-reveals-first-trailer-visual-staff-and-cast-ahead-of-april-2027-premiere",
-      "image": "https://a.storyblok.com/f/178900/1460x821/f6a3c568a3/digimon-crest-azul.jpg",
-      "alt": "Imagem publicada por Anime Corner",
-      "imageCredit": "Imagem: Anime Corner",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "New Digimon: Crest Azul Anime Reveals First Trailer, Visual, Staff, and Cast Ahead of April 2027 Premiere",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-02fc7cb00b248714",
-      "title": "Mago: Hyperdelicious Edition para PS5, Switch será lançado em 28 de janeiro de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Gematsu. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T09:05:10Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Gematsu",
-      "sourceUrl": "https://www.gematsu.com/2026/12/mago-hyperdelicious-edition-for-ps5-switch-launches-january-28-2027",
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Mago-PS5-Switch_12-15-26.jpg",
-      "alt": "Imagem publicada por Gematsu",
-      "imageCredit": "Imagem: Gematsu",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Mago: Hyperdelicious Edition for PS5, Switch launches January 28, 2027",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-4a7df5e893137a23",
-      "title": "Muramasa: Revenant Blades ‘The Tale of Momohime’ gameplay",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Gematsu. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T09:00:53Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Gematsu",
-      "sourceUrl": "https://www.gematsu.com/2026/12/muramasa-revenant-blades-the-tale-of-momohime-gameplay",
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/Muramasa-Momohime_12-15-26.jpg",
-      "alt": "Imagem publicada por Gematsu",
-      "imageCredit": "Imagem: Gematsu",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Muramasa: Revenant Blades ‘The Tale of Momohime’ gameplay",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-6bba398de1d9b0a4",
-      "title": "As primeiras reações de Vingadores: Doomsday dizem que não é o Endgame, mas Robert Downey Jr. oferece o “vilão mais icônico do filme da Marvel” até agora",
-      "excerpt": "nulo",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T09:00:21Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-reactions",
-      "image": "https://cdn.mos.cms.futurecdn.net/HE34HAxcWDtznQQz8y3NEb-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Avengers: Doomsday first reactions say it's no Endgame, but Robert Downey Jr. delivers the \"most iconic Marvel movie villain\" yet",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-78f9303e6d33236c",
-      "title": "9 anos depois, a citação mais poderosa do último Jedi ainda é a maior frase da história de Star Wars",
-      "excerpt": "Star Wars: Os Últimos Jedi é uma parcela ousada e brilhante da saga Skywalker, e uma citação de Yoda é sem dúvida a melhor frase da franquia.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-15T09:00:17Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/star-wars-the-last-jedi-movie-yoda-best-quote",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2025/12/mark-hamill-as-luke-skywalker-looking-fierce-in-star-wars-the-last-jedi.jpg",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "9 Years Later, The Last Jedi's Most Powerful Quote Is Still The Greatest Line In Star Wars History",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-b7d2d85b5197b5f4",
-      "title": "David Corenswet fica limpo, estimulando a conversa sobre refilmagem do Homem do Amanhã",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TechnoSports Media Group. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:23:43Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "TechnoSports Media Group",
-      "sourceUrl": "https://technosports.co.in/man-of-tomorrow-filming",
-      "image": "",
-      "alt": "Imagem publicada por TechnoSports Media Group",
-      "imageCredit": "Imagem: TechnoSports Media Group",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "David Corenswet Goes Clean-Cut, Sparking Man of Tomorrow Reshoot Talk",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-1fd5ba3bc22faaf4",
-      "title": "Irmãos Russo dão crédito a Steve Rogers pelo retorno do Juízo Final dos Vingadores",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em cwibc.co.id. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:22:19Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "cwibc.co.id",
-      "sourceUrl": "https://cwibc.co.id/en/russo-brothers-steve-rogers-doomsday",
-      "image": "",
-      "alt": "Imagem publicada por cwibc.co.id",
-      "imageCredit": "Imagem: cwibc.co.id",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Russo Brothers Credit Steve Rogers for Avengers Doomsday Return",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-fe9996a2c7a86309",
-      "title": "Primeira análise do Marvel Avengers Doomday: aqui está o que os críticos dizem",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em The Siasat Daily. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:21:07Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "The Siasat Daily",
-      "sourceUrl": "https://www.siasat.com/marvel-avengers-doomday-first-review-out-heres-what-critics-say-3601754",
-      "image": "",
-      "alt": "Imagem publicada por The Siasat Daily",
-      "imageCredit": "Imagem: The Siasat Daily",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Marvel Avengers Doomday first review out: Here’s what critics say",
-      "tags": [
-        "analise",
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-c2bb95e904f6111b",
-      "title": "Por que os jovens vingadores estão faltando no marketing de Vingadores: Dia do Juízo Final?",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TechnoSports Media Group. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:19:08Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "TechnoSports Media Group",
-      "sourceUrl": "https://technosports.co.in/avengers-doomsday-marketing",
-      "image": "",
-      "alt": "Imagem publicada por TechnoSports Media Group",
-      "imageCredit": "Imagem: TechnoSports Media Group",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Why Are the Young Avengers Missing From Avengers: Doomsday’s Marketing?",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-97c86c295d989fc8",
-      "title": "Novos lançamentos para 15 de dezembro incluem ‘Homem-Aranha: Brand New Day’, ‘Verity’ no disco",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Media Play News. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:15:39Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Media Play News",
-      "sourceUrl": "https://www.mediaplaynews.com/new-releases-for-dec-15-2026",
-      "image": "",
-      "alt": "Imagem publicada por Media Play News",
-      "imageCredit": "Imagem: Media Play News",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "New Releases for Dec. 15 Include ‘Spider-Man: Brand New Day,’ ‘Verity’ on Disc",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-49927983d2ce71d1",
-      "title": "'Jogos Vorazes' lidera bilheteria no Reino Unido como 'Vingadores' e 'Duna' Assemble",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Variety. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:11:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Variety",
-      "sourceUrl": "https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956",
-      "image": "",
-      "alt": "Imagem publicada por Variety",
-      "imageCredit": "Imagem: Variety",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "'Hunger Games' Tops U.K. Box Office as 'Avengers,' 'Dune' Assemble",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-60de8ff53557ff0e",
-      "title": "Kevin Feige diz que Kang, o Conquistador, poderia “é claro” retornar à Marvel “algum dia”",
-      "excerpt": "Sou redator sênior de entretenimento aqui no GamesRadar +, cobrindo tudo sobre cinema e TV para a seção Total Film do site.",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T08:07:24Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-says-kang-the-conqueror-could-of-course-return-to-marvel-someday",
-      "image": "https://cdn.mos.cms.futurecdn.net/7e6vLNRvMfwkRsoZeGTLnF-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Kevin Feige says Kang the Conqueror could \"of course\" return to Marvel \"someday\"",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-dc0a28e0970317a5",
-      "title": "Necromancer Isekai Anime Streams Teaser",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Anime News Network. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T08:02:15Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Anime News Network",
-      "sourceUrl": "https://www.animenewsnetwork.com/news/2026-12-15/necromancer-isekai-anime-streams-teaser/.244802",
-      "image": "",
-      "alt": "Imagem publicada por Anime News Network",
-      "imageCredit": "Imagem: Anime News Network",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Necromancer Isekai Anime Streams Teaser",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-b6cd3d0a1b3787d6",
-      "title": "PlayStation lança novo RPG de mundo aberto de graça, sem necessidade de PS Plus",
-      "excerpt": "A PlayStation acaba de lançar um novo RPG de mundo aberto gratuitamente, sem a necessidade de uma assinatura do PlayStation Plus ou compras de qualquer tipo.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T08:00:17Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/silver-palace-free-rpg-playstation-5",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/12/silver-palace-free-rpg-playstation-5.jpg",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "PlayStation Drops New Open-World RPG For Free, No PS Plus Required",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-42f94776947a1154",
-      "title": "A sequência do Batman com classificação R de Anson Mount finalmente chega às suas casas",
-      "excerpt": "A sequência do Batman de Anson Mount finalmente chegou ao digital, dando aos fãs a chance de assistir ao próximo capítulo do Cavaleiro das Trevas.",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:38:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/news/716237-batman-knightfall-part-2-knightquest-anson-mount-digital-release-date",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Anson-Mount.jpg?w=1024",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Anson Mount’s R-Rated Batman Sequel Finally Makes Its Way To Your Homes",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-0267024aab6acd88",
-      "title": "Diretores dos novos “Vingadores” estão prontos para a reação dos fãs da Marvel: “Sabemos onde estará a polêmica”",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Українські Національні Новини (УНН). A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:37:57Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Українські Національні Новини (УНН)",
-      "sourceUrl": "https://unn.ua/en/news/the-directors-of-the-new-avengers-are-ready-for-marvel-fans-reaction-they-know-what-will-spark-controversy",
-      "image": "",
-      "alt": "Imagem publicada por Українські Національні Новини (УНН)",
-      "imageCredit": "Imagem: Українські Національні Новини (УНН)",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Directors of the new \"Avengers\" are ready for Marvel fans’ reaction: “We know where the controversy will lie”",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e38119e322730343",
-      "title": "Kevin Feige diz “é claro” que está aberto ao retorno de James Gunn à Marvel, mas eles não tiveram nenhuma conversa “ainda”",
-      "excerpt": "Sou redator sênior de entretenimento aqui no GamesRadar +, cobrindo tudo sobre cinema e TV para a seção Total Film do site.",
-      "body": [
-        "Confira a cobertura completa em GamesRadar. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:37:43Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "GamesRadar",
-      "sourceUrl": "https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-says-of-course-hes-open-to-james-gunn-returning-to-marvel-but-they-havent-had-any-conversations-yet",
-      "image": "https://cdn.mos.cms.futurecdn.net/GZYjyGUTYnqzKNxPGYUHSL-1920-80.jpg",
-      "alt": "Imagem publicada por GamesRadar",
-      "imageCredit": "Imagem: GamesRadar",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Kevin Feige says \"of course\" he's open to James Gunn returning to Marvel, but they haven't had any conversations \"yet\"",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-ea7b90cf35b0ed4d",
-      "title": "Hygon revela especificações DCU-4G no HAIC 2026 enquanto Sugon lança supernode scaleX192",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Pandaily. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:18:29Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Pandaily",
-      "sourceUrl": "https://pandaily.com/hygon-dcu-4g-specifications-haic-2026-sugon-scalex192-supernode",
-      "image": "",
-      "alt": "Imagem publicada por Pandaily",
-      "imageCredit": "Imagem: Pandaily",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Hygon Unveils DCU-4G Specifications at HAIC 2026 as Sugon Launches scaleX192 Supernode",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-cee78a704e3cd210",
-      "title": "Chris Hemsworth no coração de Thor e estar em \"Vingadores: Dia do Juízo Final\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ABC7 New York. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:17:49Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "ABC7 New York",
-      "sourceUrl": "https://abc7ny.com/entertainment/chris-hemsworth-on-thors-heart-and-being-in-avengers-doomsday/20164308",
-      "image": "",
-      "alt": "Imagem publicada por ABC7 New York",
-      "imageCredit": "Imagem: ABC7 New York",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Chris Hemsworth on Thor's heart and being in \"Avengers: Doomsday\"",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-e74f90f12a2bd4b9",
-      "title": "As primeiras reações de Vingadores: Doomsday variam de \"triunfo único em uma geração\" a \"pior filme do MCU\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ComicBookMovie.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:15:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "ComicBookMovie.com",
-      "sourceUrl": "https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-first-reactions-range-from-once-in-a-generation-triumph-to-worst-movie-in-the-mcu-a231509",
-      "image": "",
-      "alt": "Imagem publicada por ComicBookMovie.com",
-      "imageCredit": "Imagem: ComicBookMovie.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Avengers: Doomsday First Reactions Range From \"Once-In-A-Generation Triumph\" To \"Worst Movie In The MCU\"",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-d997585019c4bcd9",
-      "title": "A estrela de \"Vingadores: Doomsday\" Florence Pugh sobre sua adesão ao universo Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ABC7 New York. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:11:34Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "ABC7 New York",
-      "sourceUrl": "https://abc7ny.com/videoClip/20164310",
-      "image": "",
-      "alt": "Imagem publicada por ABC7 New York",
-      "imageCredit": "Imagem: ABC7 New York",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "\"Avengers: Doomsday\" star Florence Pugh on joining the Marvel universe",
-      "tags": [
-        "escalacao"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-f200ef282cbd1852",
-      "title": "Críticas de Vingadores: Doomsday e pontuação do Rotten Tomatoes: Tempo de embargo e primeiras reações",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Around Prague. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:10:29Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Around Prague",
-      "sourceUrl": "https://aroundprague.cz/en/news/us/avengers-doomsday-reviews-and-rotten-tomatoes-score-embargo-time-and-first",
-      "image": "",
-      "alt": "Imagem publicada por Around Prague",
-      "imageCredit": "Imagem: Around Prague",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Avengers: Doomsday Reviews and Rotten Tomatoes Score: Embargo Time and First Reactions",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-dea08966318ffa0f",
-      "title": "Batman: Knightfall Parte 2: Knightquest - Revisão",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN Africa. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:07:42Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IGN Africa",
-      "sourceUrl": "https://za.ign.com/batman-knightfall-part-2-knightquest/247481/batman-knightfall-part-2-knightquest-review",
-      "image": "",
-      "alt": "Imagem publicada por IGN Africa",
-      "imageCredit": "Imagem: IGN Africa",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Batman: Knightfall Part 2: Knightquest - Review",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-5fe464559e8648ba",
-      "title": "Como o fundador do Batman: Arkham Shadow, desenvolvedor Camouflaj, recuperou seu estúdio depois que Meta o dispensou",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN Africa. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T07:07:34Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "IGN Africa",
-      "sourceUrl": "https://za.ign.com/batman-arkham-shadow/247482/how-the-founder-of-batman-arkham-shadow-developer-camouflaj-got-his-studio-back-after-meta-laid-him",
-      "image": "",
-      "alt": "Imagem publicada por IGN Africa",
-      "imageCredit": "Imagem: IGN Africa",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "How the Founder of Batman: Arkham Shadow Developer Camouflaj Got His Studio Back After Meta Laid Him Off",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-f05f347365a89b9c",
-      "title": "Os Prémios Quirino de Animação de Tenerife lançam a Quirino Industria, reunindo atividades empresariais e profissionais sob o mesmo teto",
-      "excerpt": "Os Prêmios Quirino criaram um novo braço industrial que engloba todos os negócios e programas de formação relacionados ao evento, com foco na animação ibero-americana.",
-      "body": [
-        "Confira a cobertura completa em Variety. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-15T07:00:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Variety",
-      "sourceUrl": "https://variety.com/2026/film/global/quirino-awards-animation-quirino-industria-tenerife-1236973725",
-      "image": "https://variety.com/wp-content/uploads/2026/12/IMG_4834.jpeg",
-      "alt": "Imagem publicada por Variety",
-      "imageCredit": "Imagem: Variety",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Tenerife’s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-05465c7f622fd8a3",
-      "title": "Robert Downey Jr. Gets His Own Doctor Doom Watch From Jacob & Co. Ahead Of Avengers: Doomsday",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Esquire India. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:56:31Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Esquire India",
-      "sourceUrl": "https://www.esquireindia.co.in/style/watches-and-jewellery/robert-downey-jrs-jacob-co-astronomia-doom-watch-price-design-and-features-of-the-unique-timepiece",
-      "image": "",
-      "alt": "Imagem publicada por Esquire India",
-      "imageCredit": "Imagem: Esquire India",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Downey Jr. Gets His Own Doctor Doom Watch From Jacob & Co. Ahead Of Avengers: Doomsday",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-9a192d39f106cfb1",
-      "title": "Robert Downey Jr. Brings Doctor Doom’s Cosmic Power to Life Ahead of Avengers: Doomsday",
-      "excerpt": "Robert Downey Jr.’s Victor von Doom has inspired a unique luxury creation",
-      "body": [
-        "Confira a cobertura completa em SuperHeroHype. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:56:31Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "SuperHeroHype",
-      "sourceUrl": "https://www.superherohype.com/movies/716308-robert-downey-jr-doctor-doom-cosmic-power-avengers-doomsday",
-      "image": "https://www.superherohype.com/wp-content/uploads/sites/4/2026/12/Robert-Downey-Jr-1.jpg?w=1024",
-      "alt": "Imagem publicada por SuperHeroHype",
-      "imageCredit": "Imagem: SuperHeroHype",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Downey Jr. Brings Doctor Doom’s Cosmic Power to Life Ahead of Avengers: Doomsday",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-3dc1e65c0d39e6d9",
-      "title": "Críticas iniciais de \"Vingadores: Dia do Juízo Final\": \"O pior filme do MCU\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Forbes. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:51:11Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Forbes",
-      "sourceUrl": "https://www.forbes.com/sites/erikkain/2026/12/15/avengers-doomsday-first-critic-reactions-reviews-mcu-disaster",
-      "image": "",
-      "alt": "Imagem publicada por Forbes",
-      "imageCredit": "Imagem: Forbes",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "'Avengers: Doomsday' Early Reviews: 'The Worst Movie In The MCU'",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-2174684ff80794e8",
-      "title": "O presidente da Marvel Studios, Kevin Feige, confirma que nenhuma IA generativa foi usada em Vingadores: Doomsday",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Hypefresh Magazine, Inc.. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:37:21Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Hypefresh Magazine, Inc.",
-      "sourceUrl": "https://www.hypefresh.com/marvel-studios-president-kevin-feige-confirms-no-generative-ai-used-in-avengers-doomsday",
-      "image": "",
-      "alt": "Imagem publicada por Hypefresh Magazine, Inc.",
-      "imageCredit": "Imagem: Hypefresh Magazine, Inc.",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "Marvel Studios President Kevin Feige Confirms No Generative AI Used in Avengers: Doomsday",
-      "tags": [],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-2cddae5a594d4316",
-      "title": "Primeiras reações de 'Vingadores: Dia do Juízo Final': Marvel oferece um espetáculo 'alimentado pela nostalgia' e 'cheio de ação' enquanto Robert Downey Jr.",
-      "excerpt": "“Avengers: Doomsday” finalmente estreou, e as primeiras reações ao mais recente sustentáculo da Marvel estão chamando-o de “perfeitamente divertido”, “espetáculo cheio de ação”, mesmo que consista principalmente em “fan service alimentado pela nostalgia”.",
-      "body": [
-        "Confira a cobertura completa em Variety. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:27:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Variety",
-      "sourceUrl": "https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793",
-      "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_5dbbd3.jpg",
-      "alt": "Imagem publicada por Variety",
-      "imageCredit": "Imagem: Variety",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ First Reactions: Marvel Delivers a ‘Nostalgia-Fueled,’ ‘Action-Packed Spectacle’ as Robert Downey Jr. Returns for a ‘Genuinely Terrifying’ Turn as Doctor Doom",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-4233ba0b46ac8636",
-      "title": "As primeiras reações de 'Vingadores: Dia do Juízo Final' elogiam Downey Jr. enquanto o novo filme da Marvel sofre 'grandes oscilações'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TheWrap. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:21:54Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "TheWrap",
-      "sourceUrl": "https://www.thewrap.com/culture-lifestyle/culture/avengers-doomsday-first-reactions",
-      "image": "",
-      "alt": "Imagem publicada por TheWrap",
-      "imageCredit": "Imagem: TheWrap",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes 'Big Swings'",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-93482d77ff239069",
-      "title": "As primeiras reações de 'Vingadores: Dia do Juízo Final' elogiam Downey Jr. enquanto o novo filme da Marvel sofre 'grandes oscilações'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em TheWrap. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:21:54Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "TheWrap",
-      "sourceUrl": "https://www.thewrap.com/creative-content/movies/avengers-doomsday-first-reactions",
-      "image": "",
-      "alt": "Imagem publicada por TheWrap",
-      "imageCredit": "Imagem: TheWrap",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes 'Big Swings'",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-768ca9f404234ee1",
-      "title": "As primeiras reações de 'Vingadores: Dia do Juízo Final' elogiam Downey Jr. enquanto o novo filme da Marvel sofre 'grandes oscilações'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Yahoo News Singapore. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T06:21:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Yahoo News Singapore",
-      "sourceUrl": "https://sg.news.yahoo.com/avengers-doomsday-first-reactions-praise-062154221.html",
-      "image": "",
-      "alt": "Imagem publicada por Yahoo News Singapore",
-      "imageCredit": "Imagem: Yahoo News Singapore",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’ First Reactions Praise Downey Jr. as New Marvel Movie Takes ‘Big Swings’",
-      "tags": [
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-2d79d03fd62ecf9b",
-      "title": "‘Vingadores: Dia do Juízo Final’: primeiras reações da estreia",
-      "excerpt": "A 39ª entrada do Universo Cinematográfico Marvel estreia nos cinemas em 18 de dezembro.",
-      "body": [
-        "Confira a cobertura completa em The Hollywood Reporter. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T06:00:59Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "The Hollywood Reporter",
-      "sourceUrl": "https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874",
-      "image": "https://cdn.nerdist.com/wp-content/uploads/2026/07/20064612/Avengers-Doomsday-trailer-Doctor-Doom-2.jpg",
-      "alt": "Imagem publicada por The Hollywood Reporter",
-      "imageCredit": "Imagem: The Hollywood Reporter",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "‘Avengers: Doomsday’: First Reactions From the Premiere",
-      "tags": [
-        "escalacao",
-        "analise"
-      ],
-      "reviewReason": "automatic-translation"
-    },
-    {
-      "id": "radar-79446e104dbcb94c",
-      "title": "Chris Evans and Chris Hemsworth Reveal Their Special 'Avengers: Doomsday' Privileges on Set",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Variety. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T05:35:00Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Variety",
-      "sourceUrl": "https://variety.com/2026/film/news/chris-evans-chris-hemsworth-avengers-doomsday-set-privileges-1236974896",
-      "image": "",
-      "alt": "Imagem publicada por Variety",
-      "imageCredit": "Imagem: Variety",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Chris Evans and Chris Hemsworth Reveal Their Special 'Avengers: Doomsday' Privileges on Set",
-      "tags": [],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-7d863b3d0723c7bd",
-      "title": "GTA 6 Paid DLC Officially Available Now On All Platforms",
-      "excerpt": "Grand Theft Auto 6 has finally gotten official premium DLC, and it is now officially available on every platform.",
-      "body": [
-        "Confira a cobertura completa em Screen Rant. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T05:30:17Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Screen Rant",
-      "sourceUrl": "https://screenrant.com/gta-6-paid-dlc-vintage-vice-city-pack",
-      "image": "https://static0.srcdn.com/wordpress/wp-content/uploads/2026/06/the-palm-tree-weapon-skin-preorder-bonus-for-gta-6.jpg",
-      "alt": "Imagem publicada por Screen Rant",
-      "imageCredit": "Imagem: Screen Rant",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6 Paid DLC Officially Available Now On All Platforms",
-      "tags": [
-        "furo"
-      ],
-      "reviewReason": "international-or-unverified-source"
-    },
-    {
-      "id": "radar-f6221b763994d64e",
-      "title": "The Batman 2: Por que o suposto vilão da DC de Scarlett Johansson seria melhor que a Hera Venenosa",
-      "excerpt": "O suposto personagem de Scarlett Johansson na DC é uma escolha ousada que pode ser melhor do que Poison Ivy.",
-      "body": [
-        "Confira a cobertura completa em The Direct. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T05:28:48Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "The Direct",
-      "sourceUrl": "https://thedirect.com/article/the-batman-2-scarlett-johansson-dc-villain-poison-ivy",
-      "image": "https://images.thedirect.com/media/article_full/scarlett-batman.jpg",
-      "alt": "Imagem publicada por The Direct",
-      "imageCredit": "Imagem: The Direct",
-      "syndicated": true,
-      "meme": false,
-      "translated": true,
-      "originalTitle": "The Batman 2: Why Scarlett Johansson's Rumored DC Villain Would Be Better Than Poison Ivy",
-      "tags": [
-        "escalacao",
-        "furo"
-      ],
       "reviewReason": "automatic-translation"
     }
   ]
