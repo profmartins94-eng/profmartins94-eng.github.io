@@ -142,6 +142,9 @@ Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o
   maior). Em carrossel, o banner vai no 1º slide e a marca nos outros. Quando a imagem precisa de
   espaço (meme, montagem), o banner fica fininho, com o título numa linha só, sem cortar rostos.
 - Nunca cortar cabeça ou rosto, e nunca quebrar um nome em duas linhas.
+- **A imagem ocupa a largura toda, sem faixa nem fundo desfocado nos lados.** Se ela não couber
+  embaixo do banner sem cortar o que importa (imagem em pé, de celular), não monte: avise o dono e
+  peça outra imagem (16/dez/2026: "fica horrível").
 - Texto em cima de imagem tem que aparecer bem (contorno ou fundo escuro).
 - Marca, contador, barra do celular e legenda de outra página saem da imagem; o crédito vai só na
   legenda do post. Desenho de outro artista (fan art) não leva a nossa marca, só o crédito.
