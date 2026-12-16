@@ -1,261 +1,573 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16T17:12:20.565821Z",
+  "updatedAt": "2026-12-16T19:17:36.055515Z",
   "articles": [
     {
-      "id": "radar-cfe86e7ffcb2aa66",
-      "title": "\"Vingadores: Doutor Destino\" e \"Duna: Parte 3\" disputam atenção do público",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T17:05:44Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "CNN Brasil",
-      "sourceUrl": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-e-duna-parte-3-disputam-atencao-do-publico",
-      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/VINGADORES-DUNA-3.jpg?w=1200&h=630&crop=1",
-      "alt": "Imagem publicada por CNN Brasil",
-      "imageCredit": "Imagem: CNN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "\"Vingadores: Doutor Destino\" e \"Duna: Parte 3\" disputam atenção do público",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bc87e774a19f6916",
-      "title": "Vingadores: Doutor Destino entretém, mas também expõe o maior problema da Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Notícias da TV. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Notícias da TV",
-      "sourceUrl": "https://noticiasdatv.uol.com.br/noticia/filmes-na-tv/vingadores-doutor-destino-entretem-mas-tambem-expoe-o-maior-problema-da-marvel-160948",
-      "image": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/marvel-vingadores-doutor-destino-robert-downey-jr.jpg",
-      "alt": "Imagem publicada por Notícias da TV",
-      "imageCredit": "Imagem: Notícias da TV",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino entretém, mas também expõe o maior problema da Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-448388668274077b",
-      "title": "The Duskbloods tem data no Switch 2 e traz console vermelho e edição de colecionador",
-      "excerpt": "O jogo multiplayer da FromSoftware, exclusivo do Nintendo Switch 2, sai em 18 de março de 2027 e já tem pré-venda nos Estados Unidos, com edição de colecionador e um console em edição limitada.",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-16T17:00:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/the-duskbloods-tem-data-no-switch-2-e-traz-console-vermelho-e-edicao-de-colecionador",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/the-duskbloods-bloodsworn-lua-vermelha-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Duskbloods tem data no Switch 2 e traz console vermelho e edição de colecionador",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-99b6b44c157130fb",
-      "title": "Vingadores: Doutor Destino quebra tradição da Marvel — e essa pode ter sido a decisão mais sensata possível",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:57:22Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "AdoroCinema",
-      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000237567",
-      "image": "https://br.web.img3.acsta.net/img/77/59/7759427007e50e68de2dc370cbf29920.jpg",
-      "alt": "Imagem publicada por AdoroCinema",
-      "imageCredit": "Imagem: AdoroCinema",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino quebra tradição da Marvel — e essa pode ter sido a decisão mais sensata possível",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-020978c7ec67d765",
-      "title": "Série de Quarta Asa avança com possíveis protagonistas definidos",
-      "excerpt": "A série de Quarta Asa, adaptação dos livros de Rebecca Yarros para o Prime Video, pode ter encontrado seus protagonistas: relatos apontam Emilio Sakraya como Xaden Riorson e Esther McGregor como Violet Sorrengail.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:55:23Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/serie-de-quarta-asa-avanca-com-possiveis-protagonistas-definidos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/serie-de-quarta-asa-avanca-com-possiveis-protagonistas-definidos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Série de Quarta Asa avança com possíveis protagonistas definidos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9640d3da881d0241",
-      "title": "Os 5 Melhores Animes de 2026 Que Não São Sequências",
-      "excerpt": "O calendário de 2026 também abriu espaço para histórias inéditas, longe das continuações de franquias conhecidas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T16:52:47Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-5-melhores-animes-de-2026-que-nao-sao-sequencias",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-melhores-animes-de-2026-que-nao-sao-sequencias-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 5 Melhores Animes de 2026 Que Não São Sequências",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2a33dfad54b25690",
-      "title": "Quiz | Monte sua equipe de Vingadores e descubra se ela conseguiria derrotar o Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:47:05Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/quiz/quiz-monte-sua-equipe-de-vingadores-e-descubra-se-ela-conseguiria-derrotar-o-doutor-destino.html",
-      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_qg6L2deV953G.jpg.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Quiz | Monte sua equipe de Vingadores e descubra se ela conseguiria derrotar o Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9b1475785c5a3a58",
-      "title": "Nippon Sangoku retorna com capítulo 52 após seis meses de hiato",
-      "excerpt": "Ikka Matsuki retomou Nippon Sangoku: A Guerra das Três Nações com a publicação do capítulo 52, após uma pausa de seis meses.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T16:45:01Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/nippon-sangoku-retorna-com-capitulo-52-apos-seis-meses-de-hiato",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nippon-sangoku-retorna-com-capitulo-52-apos-seis-meses-de-hiato-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Nippon Sangoku retorna com capítulo 52 após seis meses de hiato",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d6ab5201ef5b9e82",
-      "title": "South Park terá 10 episódios e voltará ao nome original em 2027",
-      "excerpt": "A temporada 30 de South Park chegará em 2027 com dez episódios e a volta ao nome original da série.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T16:43:12Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/south-park-tera-10-episodios-e-voltara-ao-nome-original-em-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/south-park-tera-10-episodios-e-voltara-ao-nome-original-em-2027-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "South Park terá 10 episódios e voltará ao nome original em 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1d58d1e8d1d94418",
-      "title": "Gothic 1 Remake vende 1 milhão de cópias e terá grandes atualizações",
-      "excerpt": "Gothic 1 Remake ultrapassou 1 milhão de cópias vendidas em seis meses, e a THQ Nordic e a Alkimia Interactive já trabalham em novos patches e grandes atualizações para o RPG.",
+      "id": "radar-86c5c6e27a94006a",
+      "title": "HQs de Dead by Daylight contam as origens dos assassinos do jogo",
+      "excerpt": "Dois dos assassinos mais marcantes de Dead by Daylight ganharam histórias de origem nos quadrinhos.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-16T16:38:59Z",
+      "publishedAt": "2026-12-16T19:11:16Z",
       "displayDate": "16 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/gothic-1-remake-vende-1-milhao-de-copias-e-tera-grandes-atualizacoes",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gothic-1-remake-vende-1-milhao-de-copias-e-tera-grandes-atualizacoes-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/games/hqs-de-dead-by-daylight-contam-as-origens-dos-assassinos-do-jogo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dead-by-daylight-lanca-quadrinhos-sobre-as-origens-de-seus-assassinos-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Gothic 1 Remake vende 1 milhão de cópias e terá grandes atualizações",
+      "originalTitle": "HQs de Dead by Daylight contam as origens dos assassinos do jogo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d53e16c5b3fdda66",
+      "title": "Charlie Cox Compara o Fim de Demolidor: Renascido na Disney+ com o Cancelamento da Netflix",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T19:09:04Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "popcollider.com.br",
+      "sourceUrl": "https://popcollider.com.br/materia/charlie-cox-compara-o-fim-de-demolidor-renascido-na-disney-com-o-cancelamento-da-netflix",
+      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/charlie-cox-compara-o-fim-de-demolidor-renascido-na-disney-com-o-cancelamento-da-netflix-5596d139b8.webp",
+      "alt": "Imagem publicada por popcollider.com.br",
+      "imageCredit": "Imagem: popcollider.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Charlie Cox Compara o Fim de Demolidor: Renascido na Disney+ com o Cancelamento da Netflix",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cb148e1a88be028c",
+      "title": "Burger King aproveita lançamento de Vingadores: Doutor Destino e convoca Hulk para nova campanha",
+      "excerpt": "Burger King convoca o Hulk para a campanha: homem caracterizado com fúria no balcão, diante de hambúrgueres e copo.",
+      "body": [
+        "Confira a cobertura completa em Geek Publicitário. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T19:02:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Geek Publicitário",
+      "sourceUrl": "https://gkpb.com.br/202542/burger-king-hulk",
+      "image": "https://gkpb.com.br/wp-content/uploads/2026/12/Furia-no-balcao-do-Burger-King-1024x576.jpg",
+      "alt": "Imagem publicada por Geek Publicitário",
+      "imageCredit": "Imagem: Geek Publicitário",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Burger King aproveita lançamento de Vingadores: Doutor Destino e convoca Hulk para nova campanha",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-931e4b9640e00ec2",
+      "title": "Negan deverá ganhar sério solo no universo de The Walking Dead",
+      "excerpt": "A trajetória de Negan pode continuar em uma produção liderada apenas por Jeffrey Dean Morga no universo de The Walking Dead.",
+      "body": [
+        "Confira a cobertura completa em Mix de Séries. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T19:00:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Mix de Séries",
+      "sourceUrl": "https://mixdeseries.com.br/negan-devera-ganhar-serie-the-walking-dead",
+      "image": "https://cdn.mixdeseries.com.br/wp-content/uploads/2026/05/The-Walking-Dead-Dead-City.webp",
+      "alt": "Imagem publicada por Mix de Séries",
+      "imageCredit": "Imagem: Mix de Séries",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Negan deverá ganhar sério solo no universo de The Walking Dead",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2463e9148f2866ce",
+      "title": "Landman volta em 2027 com prévia da terceira temporada",
+      "excerpt": "Landman volta em 2027, e a Paramount+ divulgou imagens inéditas e uma prévia da terceira temporada da série.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-16T18:55:57Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/landman-volta-em-2027-com-previa-da-terceira-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/landman-volta-em-2027-com-previa-da-terceira-temporada-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Landman volta em 2027 com prévia da terceira temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4ccac1c20983a0f2",
+      "title": "Duna x Vingadores: Downey Jr. provoca Chalamet em duelo de bilheteria: ‘Seus dias estão contados’",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:51:14Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/noticias/duna-vingadores-robert-downey-jr-provoca-timothee-chalamet-duelo-bilheteria",
+      "image": "https://ingresso-a.akamaihd.net/b2b/production/uploads/article/image/6738/2e4778e7f6b0c0fec0fabe2269892a17.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna x Vingadores: Downey Jr. provoca Chalamet em duelo de bilheteria: ‘Seus dias estão contados’",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-eaeb71fb2f49effe",
+      "title": "PITICAS PROMOVE RESSACA VINGADORES",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Lagoa Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:49:03Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Lagoa Nerd",
+      "sourceUrl": "https://www.lagoanerd.com.br/post/piticas-promove-ressaca-vingadores-com-destaque-para-a-super-loja-piticas-xp",
+      "image": "https://static.wixstatic.com/media/ee5d2f_11c12f7e60ac497a8f6dfe0286874bb2~mv2.jpg/v1/fill/w_648,h_809,al_c,q_85/ee5d2f_11c12f7e60ac497a8f6dfe0286874bb2~mv2.jpg",
+      "alt": "Imagem publicada por Lagoa Nerd",
+      "imageCredit": "Imagem: Lagoa Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "PITICAS PROMOVE RESSACA VINGADORES",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d99850b0f4e0bbd0",
+      "title": "Após faturar R$ 70 milhões como Homem-Aranha e em 'Vingadores', Tobey Maguire, de 51 anos, investe em mansão de luxo com 6 quartos e piscina",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Gazeta de São Paulo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:45:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Gazeta de São Paulo",
+      "sourceUrl": "https://www.gazetasp.com.br/entretenimento/apos-faturar-r-70-milhoes-como-homem-aranha-e-em-vingadores-tobey-maguire-de-51-anos-investe-em-mansao-de-luxo-com-6-quartos-e-piscina",
+      "image": "https://cdn.gazetasp.com.br/uploads/2026/12/tobey-maguire-mansao.png",
+      "alt": "Imagem publicada por Gazeta de São Paulo",
+      "imageCredit": "Imagem: Gazeta de São Paulo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Após faturar R$ 70 milhões como Homem-Aranha e em 'Vingadores', Tobey Maguire, de 51 anos, investe em mansão de luxo com 6 quartos e piscina",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-de926c521ad49fdf",
+      "title": "I Got a Cheat Skill terá 12 episódios na 2ª temporada",
+      "excerpt": "A segunda temporada de I Got a Cheat Skill in Another World and Became Unrivaled in The Real World, Too terá 12 episódios e estreia em 12 de janeiro de 2027.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T18:39:14Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/i-got-a-cheat-skill-tera-12-episodios-na-2a-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/i-got-a-cheat-skill-tera-12-episodios-na-2a-temporada-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "I Got a Cheat Skill terá 12 episódios na 2ª temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-691bc76e9c8a5955",
+      "title": "One Piece 1203 tem lançamento oficial previsto para 3 de janeiro",
+      "excerpt": "Após a pausa que veio depois do capítulo 1202, o capítulo 1203 de One Piece tem lançamento oficial previsto para domingo, 3 de janeiro, às 12h, no Manga Plus.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T18:38:21Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/one-piece-1203-tem-lancamento-oficial-previsto-para-3-de-janeiro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/one-piece-1203-tem-lancamento-oficial-previsto-para-3-de-janeiro-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "One Piece 1203 tem lançamento oficial previsto para 3 de janeiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2baff74debaf12a7",
+      "title": "Avengers: Doomsday traz Steve Rogers e revela problema do MCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:30:08Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/avengers-doomsday-traz-steve-rogers-e-revela-problema-do-mcu",
+      "image": "https://culpadolag.com.br/storage/posts/332cc229-4ce5-4a31-8487-91c2a3d43521.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Avengers: Doomsday traz Steve Rogers e revela problema do MCU",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d466b7ce5e3e549a",
+      "title": "Marvel Rivals recebe trajes e evento inspirado em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em PSX Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T18:26:32Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "PSX Brasil",
+      "sourceUrl": "https://psxbrasil.com.br/marvel-rivals-recebe-trajes-e-evento-inspirado-em-vingadores-doutor-destino",
+      "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZgu9Q-W8AEgE1X.jpg",
+      "alt": "Imagem publicada por PSX Brasil",
+      "imageCredit": "Imagem: PSX Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marvel Rivals recebe trajes e evento inspirado em Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-39678177333815d5",
+      "title": "5 motivos que explicam por que 'Vingadores' ainda importa",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em SBT News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:25:22Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "SBT News",
+      "sourceUrl": "https://sbtnews.sbt.com.br/noticia/mundo/5-motivos-que-explicam-por-que-vingadores-ainda-importa",
+      "image": "https://sbtnews.sbt.com.br/imagens/vingadores_doomsday_938e062830.png",
+      "alt": "Imagem publicada por SBT News",
+      "imageCredit": "Imagem: SBT News",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "5 motivos que explicam por que 'Vingadores' ainda importa",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4a656db6270e2a73",
+      "title": "Cacau Show lança sorvete inspirado no novo filme dos Vingadores",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Poltrona Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:14:17Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Poltrona Nerd",
+      "sourceUrl": "https://poltronanerd.com.br/produtos/cacau-show-lanca-sorvete-inspirado-no-novo-filme-dos-vingadores-217051",
+      "image": "https://poltronanerd.com.br/wp-content/uploads/2026/12/unnamed-2.png",
+      "alt": "Imagem publicada por Poltrona Nerd",
+      "imageCredit": "Imagem: Poltrona Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Cacau Show lança sorvete inspirado no novo filme dos Vingadores",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-852ab6463cf1ff2f",
+      "title": "Estreia de “Vingadores: Doutor Destino” reúne mais de 3 mil pessoas no Villa Romana Shopping durante a madrugada",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Deolhonailha. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:06:08Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Deolhonailha",
+      "sourceUrl": "https://www.deolhonailha.com.br/florianopolis/noticias/estreia-vingadores-doutor-destino-villa-romana-shopping-madrugada",
+      "image": "https://www.deolhonailha.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-estreia-villa-romana-shopping.jpg",
+      "alt": "Imagem publicada por Deolhonailha",
+      "imageCredit": "Imagem: Deolhonailha",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Estreia de “Vingadores: Doutor Destino” reúne mais de 3 mil pessoas no Villa Romana Shopping durante a madrugada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-86eed0a8d0d44caf",
+      "title": "David Corenswet diz que Superman 2 terá ritmo mais acelerado",
+      "excerpt": "David Corenswet acredita que Superman 2: Homem do Amanhã pode superar o primeiro filme porque James Gunn já não precisará apresentar todo o universo de personagens ao público.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T18:00:29Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/david-corenswet-diz-que-superman-2-tera-ritmo-mais-acelerado",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/david-corenswet-diz-que-superman-2-tera-ritmo-mais-acelerado-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet diz que Superman 2 terá ritmo mais acelerado",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2271771095271831",
+      "title": "As 5 Missões de Jinwoo em Solo Leveling Que Quase o Mataram",
+      "excerpt": "Ao longo de Solo Leveling, as missões de Jinwoo o colocaram à beira da morte em cinco momentos decisivos, desde a batalha contra Cerberus até o confronto com três Monarcas.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T17:52:48Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-5-missoes-de-jinwoo-em-solo-leveling-que-quase-o-mataram",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-5-missoes-de-jinwoo-em-solo-leveling-que-quase-o-mataram-4.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 5 Missões de Jinwoo em Solo Leveling Que Quase o Mataram",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-26c974cdce880f8e",
+      "title": "Kokushibo deve enfrentar os Hashira em Castelo Infinito 2",
+      "excerpt": "A segunda parte de Demon Slayer: Kimetsu no Yaiba – Castelo Infinito deve colocar Kokushibo em destaque, com o demônio enfrentando alguns dos Hashira.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T17:41:18Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/kokushibo-deve-enfrentar-os-hashira-em-castelo-infinito-2",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kokushibo-deve-enfrentar-os-hashira-em-castelo-infinito-2-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Kokushibo deve enfrentar os Hashira em Castelo Infinito 2",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-37f0feb9d1cd020d",
+      "title": "Fãs formam filas em cinema de Manaus para estreia de ‘Vingadores: Doutor Destino’",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Amazonas1. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:38:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Amazonas1",
+      "sourceUrl": "https://amazonas1.com.br/fas-formam-filas-em-cinema-de-manaus-para-estreia-de-vingadores-doutor-destino",
+      "image": "https://amazonas1.com.br/wp-content/uploads/2026/12/fas-formam-filas-em-cinema-de-manaus-para-estreia-de-vingadores-doutor-destino.jpg",
+      "alt": "Imagem publicada por Amazonas1",
+      "imageCredit": "Imagem: Amazonas1",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Fãs formam filas em cinema de Manaus para estreia de ‘Vingadores: Doutor Destino’",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0a94b3111e5ca2a4",
+      "title": "Jogo Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki ganha previsão de lançamento",
+      "excerpt": "O jogo será lançado para iOS e Android",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T17:27:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/16/demon-slayer-kimetsu-no-yaiba-mobile-kengeki-game-jogo-previsao-lancamento",
+      "image": "https://a.storyblok.com/f/178900/1280x720/ee7fe2d7d2/demon-slayer-mobile.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jogo Demon Slayer -Kimetsu no Yaiba- Mobile: Kengeki ganha previsão de lançamento",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-64d761339047065c",
+      "title": "Rocco lança edição de Harry Potter e a Pedra Filosofal inspirada na nova série da HBO",
+      "excerpt": "Edição da Rocco de “Harry Potter e a Pedra Filosofal”, com capa inspirada na nova série da HBO.",
+      "body": [
+        "Confira a cobertura completa em Geek Publicitário. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:27:00Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Geek Publicitário",
+      "sourceUrl": "https://gkpb.com.br/202534/editora-rocco-harry-potter-hbo",
+      "image": "https://gkpb.com.br/wp-content/uploads/2026/12/gkpb-rocco-harry-potter-pedra-filosofal-serie-hbo-1024x576.jpg",
+      "alt": "Imagem publicada por Geek Publicitário",
+      "imageCredit": "Imagem: Geek Publicitário",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Rocco lança edição de Harry Potter e a Pedra Filosofal inspirada na nova série da HBO",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8bee7104825356de",
+      "title": "David Corenswet quer seguir como Superman após mudanças na DC",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-16T17:15:57Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/david-corenswet-quer-seguir-como-superman-apos-mudancas-na-dc",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/david-corenswet-quer-seguir-como-superman-apos-mudancas-na-dc-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet quer seguir como Superman após mudanças na DC",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -282,32 +594,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "David Corenswet se pronuncia sobre Superman de Henry Cavill e Zack Snyder: “Muito arriscado”",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-feb8c816d596d4e4",
-      "title": "Robert Downey Jr. diz que máscara do Doutor Destino ajuda atuação",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:29:03Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/robert-downey-jr-diz-que-mascara-do-doutor-destino-ajuda-atuacao",
-      "image": "https://www.maquinanerd.com.br/media/a6afd7b3-2b88-4b42-a8b8-b80a3d60b95d/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Downey Jr. diz que máscara do Doutor Destino ajuda atuação",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -367,84 +653,6 @@
       }
     },
     {
-      "id": "radar-763bad3386052b90",
-      "title": "“Vingadores: Doutor Destino” promete encontro épico entre heróis da Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Portal A12. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:19:06Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Portal A12",
-      "sourceUrl": "https://a12.com/radio/cultura/vingadores-doutor-destino-promete-encontro-epico-entre-herois-da-marvel",
-      "image": "https://static.a12.com/uploads/2026/12/Cartaz-Vingadores-capa-16x9-1.webp",
-      "alt": "Imagem publicada por Portal A12",
-      "imageCredit": "Imagem: Portal A12",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "“Vingadores: Doutor Destino” promete encontro épico entre heróis da Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b65516752825a249",
-      "title": "Os 6 Animes de Ficção Científica que Terminaram nos Últimos 10 Anos",
-      "excerpt": "De histórias sobre a reconstrução da civilização a mistérios envolvendo robôs, estes seis animes de ficção científica chegaram ao fim nos últimos dez anos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T16:18:14Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-6-animes-de-ficcao-cientifica-que-terminaram-nos-ultimos-10-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-animes-de-ficcao-cientifica-que-terminaram-nos-ultimos-10-anos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 6 Animes de Ficção Científica que Terminaram nos Últimos 10 Anos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-45b6d35617a5ceb3",
-      "title": "Estreia de \"Vingadores: Doutor Destino\" impulsiona procura por produtos geek em Pelotas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em GZH. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-16T16:10:47Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "GZH",
-      "sourceUrl": "https://gauchazh.clicrbs.com.br/zona-sul/cultura-e-lazer/noticia/2026/12/estreia-de-vingadores-doutor-destino-impulsiona-procura-por-produtos-geek-em-pelotas-cmxqbqkvi00o001g981nygqkd.html",
-      "image": "https://www.rbsdirect.com.br/filestore/7/9/6/7/3/2/6_e2559f6614194a2/6237697_cad50d6030a3d52.jpg?w=1024&h=512&a=c&version=1575255600",
-      "alt": "Imagem publicada por GZH",
-      "imageCredit": "Imagem: GZH",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Estreia de \"Vingadores: Doutor Destino\" impulsiona procura por produtos geek em Pelotas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-b8e8ac48645e24a8",
       "title": "Como Frank Miller e Grant Morrison influenciaram o Batman nos quadrinhos e nos cinemas",
       "excerpt": "",
@@ -464,6 +672,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Como Frank Miller e Grant Morrison influenciaram o Batman nos quadrinhos e nos cinemas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-22d8ac30e8d691dc",
+      "title": "Nintendo lança retrospectiva de 2026 para Switch em janeiro",
+      "excerpt": "A retrospectiva de 2026 da Nintendo ficará disponível em janeiro de 2027 e reunirá dados sobre os jogos e gêneros que os usuários mais aproveitaram no Nintendo Switch e no Nintendo Switch 2.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-16T15:41:23Z",
+      "displayDate": "16 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/nintendo-lanca-retrospectiva-de-2026-para-switch-em-janeiro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/nintendo-lanca-retrospectiva-de-2026-para-switch-em-janeiro-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Nintendo lança retrospectiva de 2026 para Switch em janeiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -629,32 +863,6 @@
       }
     },
     {
-      "id": "radar-49f1b68a1dbc70dc",
-      "title": "Into the Dead: Our Darkest Days tem lançamento confirmado para 10 de março de 2027 para Switch 2",
-      "excerpt": "A desenvolvedora neozelandesa PikPok divulgou, nesta quarta-feira (16), um teaser de Into the Dead: Our Darkest Days para anunciar a data de lançamento para o Nintendo Switch 2.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-16T11:15:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/into-the-dead-our-darkest-days-lancamento-confirmado-10-marco-2027-switch2.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhuT_Mc-zCvZDMfQ_7fDyDoUrAqjdZ8YfWPBTCWArZFITYg8inKKrL4zzJ_1-8ro9DqbqAV9VKXQohASZcqoS4xHA4Tiye9PSa6NtquiYW3lAqsswQKEyqb9CtW6ro6-by55GxYADa62f1V-oJTV5DKbjaYFN9dkezGS8w-UQIj_92lDRVL_aiPV_9HWVE/s72-w640-h360-c/drs_1.0_keyart_X_1600x900_02.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Into the Dead: Our Darkest Days tem lançamento confirmado para 10 de março de 2027 para Switch 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-a1ec705f8a1b132c",
       "title": "Clima 'gelado' entre Chris Hemsworth e esposa em evento da Marvel viraliza e amplifica rumores de crise no casamento",
       "excerpt": "",
@@ -759,32 +967,6 @@
       }
     },
     {
-      "id": "radar-0d727bf6bb3cc648",
-      "title": "Ultimate Exorcist Kiyoshi – Mangá de Shoichi Usui ganhará adaptação em anime para a TV",
-      "excerpt": "A TOHO animation confirmou que Ultimate Exorcist Kiyoshi, mangá de Shoichi Usui publicado na Weekly Shonen Jump, ganhará uma adaptação em anime para a televisão.",
-      "body": [
-        "Confira a cobertura completa em Anime United. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-16T01:06:42Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Anime United",
-      "sourceUrl": "https://www.animeunited.com.br/sem-categoria/ultimate-exorcist-kiyoshi-manga-de-shoichi-usui-ganhara-adaptacao-em-anime-para-a-tv",
-      "image": "https://www.animeunited.com.br/wp-content/uploads/2026/12/image-63.jpg",
-      "alt": "Imagem publicada por Anime United",
-      "imageCredit": "Imagem: Anime United",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ultimate Exorcist Kiyoshi – Mangá de Shoichi Usui ganhará adaptação em anime para a TV",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-a310b87935edc0df",
       "title": "HBO Max: Sandra Bullock, Nicole Kidman e Batman estão entre as novidades",
       "excerpt": "",
@@ -805,6 +987,34 @@
       "translated": false,
       "originalTitle": "HBO Max: Sandra Bullock, Nicole Kidman e Batman estão entre as novidades",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-41fd8969c91f8528",
+      "title": "Digimon Crest Azul – Novo anime ganha título, elenco, equipe e estreia em 4 de abril",
+      "excerpt": "A franquia revelou Digimon Crest Azul com vídeo promocional, visual principal e ambientação inédita em uma escola de elite para tamers.",
+      "body": [
+        "Confira a cobertura completa em Anime United. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-16T01:02:28Z",
+      "displayDate": "15 dez. 2026",
+      "sourceName": "Anime United",
+      "sourceUrl": "https://www.animeunited.com.br/sem-categoria/digimon-crest-azul-novo-anime-ganha-titulo-elenco-equipe-e-estreia-em-4-de-abril",
+      "image": "https://www.animeunited.com.br/wp-content/uploads/2026/12/image-56-1024x576.png",
+      "alt": "Imagem publicada por Anime United",
+      "imageCredit": "Imagem: Anime United",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Digimon Crest Azul – Novo anime ganha título, elenco, equipe e estreia em 4 de abril",
+      "tags": [
+        "escalacao"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -899,7 +1109,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-15T18:00:00Z",
+      "publishedAt": "2026-12-15T19:42:36Z",
       "displayDate": "15 dez. 2026",
       "sourceName": "Legião dos Heróis",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/qual-e-a-duracao-de-vingadores-doutor-destino.html",
@@ -910,34 +1120,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Qual é a duração de Vingadores: Doutor Destino?",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-01a8483bc36e6bdb",
-      "title": "Monster Jam Mania será lançado para Nintendo Switch e Switch 2 em 18 de fevereiro",
-      "excerpt": "A Milestone anunciou oficialmente Monster Jam Mania para Nintendo Switch 2 e Nintendo Switch.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-15T17:31:59.817000Z",
-      "displayDate": "15 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/monster-jam-mania-sera-lancado-para-nintendo-switch-e-switch-2-em-18-de-fevereiro.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8GbaBaRQ-NPp74t7p5iZnP343Bczuo9nsdto-ZDIurAihBMh6iBI5P_sy3M2pbT7WtTIXe0C-fI1l9yzTk4WidmQL2oscLVPdSJU0DeFLBsx9OC4ee3TuilEsxDwzG7eeS0FysBo9ldRLM0DAc9Y1gpBx_rO16yWv4JBpiVGheTA4JZVZg6w9LAZgMI5i/s72-c/image.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Monster Jam Mania será lançado para Nintendo Switch e Switch 2 em 18 de fevereiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
