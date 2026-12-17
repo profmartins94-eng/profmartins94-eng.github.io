@@ -142,6 +142,9 @@ Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o
   maior). Em carrossel, o banner vai no 1º slide e a marca nos outros. Quando a imagem precisa de
   espaço (meme, montagem), o banner fica fininho, com o título numa linha só, sem cortar rostos.
 - Nunca cortar cabeça ou rosto, e nunca quebrar um nome em duas linhas.
+- **A imagem ocupa a largura toda, sem faixa nem fundo desfocado nos lados.** Se ela não couber
+  embaixo do banner sem cortar o que importa (imagem em pé, de celular), não monte: avise o dono e
+  peça outra imagem (16/dez/2026: "fica horrível").
 - Texto em cima de imagem tem que aparecer bem (contorno ou fundo escuro).
 - Marca, contador, barra do celular e legenda de outra página saem da imagem; o crédito vai só na
   legenda do post. Desenho de outro artista (fan art) não leva a nossa marca, só o crédito.
@@ -150,6 +153,11 @@ Quando o dono pede um post, banner, meme, montagem, lista ou comparação para o
   fontes e créditos, hashtags), no máximo 1 emoji e exatamente 5 hashtags, a última #geekemorbita.
   Meme tem legenda curta. A mensagem que entrega a legenda traz só a legenda e as hashtags, para o
   dono copiar e colar.
+- **Na resposta que entrega a legenda, não escreva nenhuma outra palavra, nem antes de usar
+  ferramentas.** O app do dono junta todo o texto da resposta numa mensagem só, e ele copia tudo direto
+  para o Instagram: um recado em cima da legenda já foi parar no post (14/dez/2026). Recado, aviso,
+  correção ou desculpa vão no texto do card do arquivo enviado ou no resumo da caixa de próximo passo,
+  nunca no texto da resposta junto com a legenda.
 - Saída em alta: 2160×2700 (o dobro de 1080×1350); 4K (3840×4800) quando as fotos aguentam.
 
 ## Privacidade e histórico (muito importante)
