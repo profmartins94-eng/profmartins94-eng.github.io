@@ -1,7 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T01:30:13.619319Z",
+  "updatedAt": "2026-12-18T03:34:56.065352Z",
   "articles": [
+    {
+      "id": "radar-d847f759abcd186d",
+      "title": "Reinaldo – Moro, “o Batman”, defende Deltan, “seu Robin”",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em band.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T02:44:08Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "band.com.br",
+      "sourceUrl": "https://www.band.com.br/nacional/brasil/reinaldo-moro-o-batman-defende-deltan-seu-robin",
+      "image": "https://assets.spalla.io/01a28709-060b-7b52-adbb-c33b5f9f332f/preview-25.png",
+      "alt": "Imagem publicada por band.com.br",
+      "imageCredit": "Imagem: band.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Reinaldo – Moro, “o Batman”, defende Deltan, “seu Robin”",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-67c7aef406a3d35c",
+      "title": "Vingadores: Doutor Destino registra pior avaliação da franquia e quebra recorde histórico de estreia no Brasil; veja vídeo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Diário da Manhã. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T02:32:00Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Diário da Manhã",
+      "sourceUrl": "https://www.dm.com.br/entretenimento/vingadores-doutor-destino-registra-pior-avaliacao-da-franquia-e-quebra-recorde-historico-de-estreia-no-brasil-veja-video",
+      "image": "https://www.dm.com.br/wp-content/uploads/2026/12/Copia-de-f1.-2026-12-17T232750.942.png",
+      "alt": "Imagem publicada por Diário da Manhã",
+      "imageCredit": "Imagem: Diário da Manhã",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino registra pior avaliação da franquia e quebra recorde histórico de estreia no Brasil; veja vídeo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-74e48d6982ebe3d7",
+      "title": "Avatar: O Último Mestre do Ar estreia temporada final em 2027",
+      "excerpt": "A temporada final de Avatar: O Último Mestre do Ar chega à Netflix em 2027.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-18T01:44:00Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/avatar-o-ultimo-mestre-do-ar-estreia-temporada-final-em-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/avatar-o-ultimo-mestre-do-ar-estreia-temporada-final-em-2027-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Avatar: O Último Mestre do Ar estreia temporada final em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1e0c24709cdc0d68",
+      "title": "Microsoft testa app do Xbox mais leve no PC",
+      "excerpt": "A Microsoft abriu para testes uma versão reescrita em Rust do app do Xbox para PC, que promete iniciar mais rápido e consumir menos memória.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-18T01:24:30Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/microsoft-testa-app-do-xbox-mais-leve-no-pc",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/microsoft-testa-app-do-xbox-mais-leve-no-pc-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Microsoft testa app do Xbox mais leve no PC",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-5b65411a6f63cdd6",
       "title": "Outlander ganhará adaptação musical com estreia na Espanha",
@@ -29,26 +133,28 @@
       }
     },
     {
-      "id": "radar-f3b0c6fdf62dc585",
-      "title": "Duna: Parte 3 bate novo Vingadores na aprovação do público",
-      "excerpt": "",
+      "id": "radar-2d87d7cddb0cb79e",
+      "title": "Robert Pattinson e Matt Reeves vão produzir remake de The Hidden",
+      "excerpt": "Robert Pattinson e Matt Reeves voltarão a trabalhar juntos como produtores em um remake de The Hidden, thriller de ficção científica lançado em 1987.",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T00:39:46Z",
+      "publishedAt": "2026-12-18T00:36:00Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/duna-parte-3-bate-novo-vingadores-na-aprovacao-do-publico",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-dune-part-three-avengers-doomsday.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-pattinson-e-matt-reeves-vao-produzir-remake-de-the-hidden",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-pattinson-e-matt-reeves-vao-produzir-remake-de-the-hidden-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Duna: Parte 3 bate novo Vingadores na aprovação do público",
-      "tags": [],
+      "originalTitle": "Robert Pattinson e Matt Reeves vão produzir remake de The Hidden",
+      "tags": [
+        "escalacao"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -100,32 +206,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Lox Pratt revela conselho de J.K. Rowling para interpretar Draco Malfoy",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c6350b47f035e8fc",
-      "title": "The Morning Show revela imagens da temporada final",
-      "excerpt": "As novas imagens da temporada final de The Morning Show antecipam o musical da Broadway que fará parte dos episódios.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T00:01:50Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-morning-show-revela-imagens-da-temporada-final",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-morning-show-revela-imagens-da-temporada-final-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Morning Show revela imagens da temporada final",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -211,60 +291,6 @@
       }
     },
     {
-      "id": "radar-62970c1bb34e24a4",
-      "title": "Attack on Titan retoma filme live-action com novo diretor e roteirista",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-17T20:41:35Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/attack-on-titan-retoma-filme-live-action-com-novo-diretor-e-roteirista",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/attack-on-titan-retoma-filme-live-action-com-novo-diretor-e-roteirista-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Attack on Titan retoma filme live-action com novo diretor e roteirista",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6a8808bc4ca24f77",
-      "title": "GTA VI receberá colecionáveis pela Sideshow",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-17T20:20:54Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/gta-vi-recebera-colecionaveis-pela-sideshow",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/11/20261130-ovicio-gta-launch.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA VI receberá colecionáveis pela Sideshow",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-33b803a9af60dc4b",
       "title": "David Corenswet vira 'Superman da vida real', interrompe autógrafos para checar envolvidos em acidente e viraliza",
       "excerpt": "",
@@ -310,32 +336,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Batmóvel vai estacionar em hospital de Vitória com 300 presentes por um motivo especial",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7abac6c44ea66869",
-      "title": "HOT WHEELS Infinite Rush recebe expansão dedicada à Ferrari",
-      "excerpt": "A Milestone e a Mattel anunciaram nesta quinta-feira, 17, que HOT WHEELS Infinite Rush recebeu o Ferrari Expansion Pack.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T19:42:01Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/hot-wheels-infinite-rush-expansao-ferrari",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hot-wheels-infinite-rush-ganha-expansao-da-ferrari-com-ilha-e-oito-carros-featured.webp",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "HOT WHEELS Infinite Rush recebe expansão dedicada à Ferrari",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -466,58 +466,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Fenzza lança linha de cuidados pessoais de Vingadores: Doutor Destino para o público masculino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-002a394285f0124c",
-      "title": "Xbox libera 13 jogos grátis para o fim de semana",
-      "excerpt": "Treze jogos poderão ser experimentados de graça nos consoles Xbox até segunda-feira, 21 de dezembro, às 3h59, no horário de Brasília.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T18:42:54Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/xbox-libera-13-jogos-gratis-para-o-fim-de-semana",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-libera-13-jogos-gratis-para-o-fim-de-semana-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Xbox libera 13 jogos grátis para o fim de semana",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1b3f3c518a7cad9b",
-      "title": "Sony não tem pressa para lançar o PlayStation 6, afirma CEO",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Insider Gaming. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T17:34:36Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Insider Gaming",
-      "sourceUrl": "https://insider-gaming.com/br/sony-nao-tem-pressa-para-lancar-o-playstation-6-afirma-ceo",
-      "image": "https://insider-gaming.com/br/wp-content/uploads/sites/2/2026/12/Design-sem-nome-1-13.jpg",
-      "alt": "Imagem publicada por Insider Gaming",
-      "imageCredit": "Imagem: Insider Gaming",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sony não tem pressa para lançar o PlayStation 6, afirma CEO",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -761,26 +709,28 @@
       }
     },
     {
-      "id": "radar-76075d0ee73a65c4",
-      "title": "GTA 6 bate recorde de maior lançamento de games nos EUA",
+      "id": "radar-7d588bd2ee811a3b",
+      "title": "\"Fiquem com raiva. Discutam\": Diretores de Vingadores - Doutor Destino se manifestam após críticas e a pior avaliação da Marvel no Rotten Tomatoes",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T14:10:59Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T14:23:33Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/gta-6-bate-recorde-de-maior-lancamento-de-games-nos-eua",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/gta-6-bate-recorde-de-maior-lancamento-de-games-nos-eua-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000237765",
+      "image": "https://br.web.img2.acsta.net/img/56/0f/560ff79c9f74feda6b869bc12a70d1f2.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "GTA 6 bate recorde de maior lançamento de games nos EUA",
-      "tags": [],
+      "originalTitle": "\"Fiquem com raiva. Discutam\": Diretores de Vingadores - Doutor Destino se manifestam após críticas e a pior avaliação da Marvel no Rotten Tomatoes",
+      "tags": [
+        "analise"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -839,25 +789,51 @@
       }
     },
     {
-      "id": "radar-e58e2d1c4a452d3e",
-      "title": "Quem morre em Vingadores: Doutor Destino?",
-      "excerpt": "Filme estreia hoje nos cinemas brasileiros Vingadores: Doutor Destino estreia oficialmente hoje nos cinemas brasileiros.",
+      "id": "radar-92b1512d312f23a0",
+      "title": "The Legend of Zelda: Ocarina of Time recebe nova leva de ícones no Nintendo Switch Online",
+      "excerpt": "A Nintendo disponibilizou, nesta quinta-feira (17), uma nova seleção de ícones de perfil inspirados no remake de The Legend of Zelda: Ocarina of Time para os assinantes do Nintendo Switch Online.",
       "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T11:45:07Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-17T11:31:50.909000Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158622/quem-morre-em-vingadores-doutor-destino",
-      "image": "https://sm.ign.com/ign_br/news/m/marvels-om/marvels-ominous-avengers-doomsday-poster-makes-doctor-dooms_bdux.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/the-legend-of-zelda-ocarina-of-time-recebe-icones-nintendo-switch-online.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCF4ftBEosRYPh2j64fXWTCb240VnnC7BZ5cTZwvS-RyetD7P37QAiudc0q-xR2ZY1BbgW_Ot40Wn7MBtK9YLVObCPPieXxF7NG1xBOJCrEAJJW57nCKXdz8YrqtNgZ1gCJMinLiVDM8STwB0uyQBjlXG2bMGs8QqfrZVWzmJ0lYYC9SJkN3MVcb8m1Wk/s72-w640-h360-c/zelda-ocarina-icons-switch-online-cover.png",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Quem morre em Vingadores: Doutor Destino?",
+      "originalTitle": "The Legend of Zelda: Ocarina of Time recebe nova leva de ícones no Nintendo Switch Online",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a36c425b7243f702",
+      "title": "'Vingadores: Doutor Destino' tem cena pós-crédito? Saiba o que acontece",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em CBN. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T11:21:11Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "CBN",
+      "sourceUrl": "https://cbn.globo.com/cultura/noticia/2026/12/17/vingadores-doutor-destino-tem-cena-pos-credito-saiba-o-que-acontece.ghtml",
+      "image": "https://s2-cbn.glbimg.com/2tKTQ7h2iQpmF4_P1T3Zbh_0pB8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_d975fad146a14bbfad9e763717b09688/internal_photos/bs/2026/F/c/72KJYlRWGla1mF0GS2cA/captura-de-tela-2026-12-17-080450.png",
+      "alt": "Imagem publicada por CBN",
+      "imageCredit": "Imagem: CBN",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "'Vingadores: Doutor Destino' tem cena pós-crédito? Saiba o que acontece",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -891,25 +867,25 @@
       }
     },
     {
-      "id": "radar-d428052853f412b4",
-      "title": "Quem morre em Vingadores: Doutor Destino? Lista completa",
+      "id": "radar-bef94193f8239c48",
+      "title": "\"Vingadores: Doutor Destino\" é o 39º filme da Marvel; veja lista completa",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-17T10:29:11Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/quem-morre-vingadores-doutor-destino",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/07/Destino-4-e1783449358639.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
+      "sourceName": "CNN Brasil",
+      "sourceUrl": "https://www.cnnbrasil.com.br/pop/cinema/vingadores-doutor-destino-e-o-39o-filme-da-marvel-veja-lista-completa",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/doutor-destino.png?w=870&h=440&crop=1",
+      "alt": "Imagem publicada por CNN Brasil",
+      "imageCredit": "Imagem: CNN Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Quem morre em Vingadores: Doutor Destino? Lista completa",
+      "originalTitle": "\"Vingadores: Doutor Destino\" é o 39º filme da Marvel; veja lista completa",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -943,77 +919,25 @@
       }
     },
     {
-      "id": "radar-d3d5c3518f25050b",
-      "title": "Cineasta usa IA para gerar filme alternativo do Batman em apenas 14 dias; assista",
+      "id": "radar-bdfdd7adcd49b79e",
+      "title": "Batman, O Retorno",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Estadão. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T06:36:47Z",
+      "publishedAt": "2026-12-17T08:59:13Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Estadão",
-      "sourceUrl": "https://www.estadao.com.br/em-alta/tecmundo/inteligencia-artificial/cineasta-usa-ia-para-gerar-filme-alternativo-do-batman-em-apenas-14-dias-assista",
-      "image": "https://www.estadao.com.br/resizer/v2/PH4AVZ35VRCGBIB6ORPSUGY7RQ.jpg?quality=80&auth=8852525ff0ce947d16db950cbfa90537eaf678899934cf7e0f43c7ab42568767&width=1200&height=630&smart=true",
-      "alt": "Imagem publicada por Estadão",
-      "imageCredit": "Imagem: Estadão",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro&partnership=login%3B%3B%3B&ing_source=api&ing_medium=link-filme&ing_campaign=login%3B%3B%3B&ing_content=billie-eilish-hit-me-hard-and-soft-the-tour-in-3d",
+      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Cineasta usa IA para gerar filme alternativo do Batman em apenas 14 dias; assista",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5982bf65c1fdd213",
-      "title": "MERCOSUR: Nova edição mostra o custo emocional de Robin ao lado do Batman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Prensa Mercosur. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T06:04:52Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Prensa Mercosur",
-      "sourceUrl": "https://prensamercosur.org/2026/12/17/mercosur-nova-edicao-mostra-o-custo-emocional-de-robin-ao-lado-do-batman",
-      "image": "https://nerdizmo.ig.com.br/wp-content/uploads/2026/12/Batman-e-Robin.jpg",
-      "alt": "Imagem publicada por Prensa Mercosur",
-      "imageCredit": "Imagem: Prensa Mercosur",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "MERCOSUR: Nova edição mostra o custo emocional de Robin ao lado do Batman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7e48a452267dc2c9",
-      "title": "Vingadores: Doutor Destino revela o que houve com Kang?",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T05:32:04Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-kang",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/kang-doomsday.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino revela o que houve com Kang?",
+      "originalTitle": "Batman, O Retorno",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1043,114 +967,6 @@
       "tags": [
         "analise"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e1ccde82ac772182",
-      "title": "Adam Scott dublará droide em ‘Star Wars: Starfighter’",
-      "excerpt": "De acordo com o Deadline, Adam Scott (‘Ruptura’) foi confirmado no elenco de ‘Star Wars: Starfighter‘.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T03:04:26Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/adam-scott-dublara-drone-em-star-wars-starfighter-779812",
-      "image": "https://images.squarespace-cdn.com/content/v1/51b3dc8ee4b051b96ceb10de/127f4d77-47e5-45aa-b585-8122617da204/adam+scott+severance.jpg?format=1000w",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Adam Scott dublará droide em ‘Star Wars: Starfighter’",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-126a6511bdd03fed",
-      "title": "Tem cena pós-créditos em Vingadores: Doutor Destino? Veja o que já sabemos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Quero Bolsa. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T02:53:57Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Quero Bolsa",
-      "sourceUrl": "https://querobolsa.com.br/revista/tem-cena-pos-creditos-vingadores-doutor-destino",
-      "image": "https://wordpress-cms-revista-prod-assets.quero.space/uploads/2026/12/vingadores-Doomsday-1.jpg",
-      "alt": "Imagem publicada por Quero Bolsa",
-      "imageCredit": "Imagem: Quero Bolsa",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Tem cena pós-créditos em Vingadores: Doutor Destino? Veja o que já sabemos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-54fa8432244ecffe",
-      "title": "Scarlett Johansson revela como conseguiu papel em ‘The Batman: Part II’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em OFuxico. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T02:00:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "OFuxico",
-      "sourceUrl": "https://ofuxico.com.br/arte-e-cultura/cinema-e-serie/scarlett-johansson-revela-como-conseguiu-papel-em-the-batman-part-ii",
-      "image": "https://ofuxico.com.br/wp-content/uploads/2026/12/scarlett-johansson-divulgacao-1200x630.jpg",
-      "alt": "Imagem publicada por OFuxico",
-      "imageCredit": "Imagem: OFuxico",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Scarlett Johansson revela como conseguiu papel em ‘The Batman: Part II’",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4e3b7ec4bb9545bd",
-      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T01:53:00Z",
-      "displayDate": "16 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-estreia-com-85-de-aprovacao-do-publico-featured.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
