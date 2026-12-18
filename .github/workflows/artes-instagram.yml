@@ -136,39 +136,57 @@ jobs:
 
       - name: Publicar
         run: |
+          shopt -s nullglob
+          # O GitHub aceita no máximo 1000 arquivos por release. Por isso a limpeza vem ANTES de subir as
+          # artes novas (dez/2026: a release encheu, o upload falhava antes de limpar e o robô parou 4 dias).
+          # Apaga só o que saiu do histórico (manter*.txt), as mais antigas primeiro, no máximo 150 por
+          # release em cada rodada para não passar do limite de pedidos por hora; o resto sai nas próximas.
+          limpar() {  # limpar <release> <lista do que fica>
+            gh release view "$1" --json assets -q '.assets[].name' | sort | grep -vxF -f "$2" | head -n 150 |
+            while read -r nome; do
+              if [ -n "$nome" ]; then gh release delete-asset "$1" "$nome" -y || echo "não apaguei $nome de $1"; fi
+            done
+          }
           if ! gh release view artes >/dev/null 2>&1; then
             gh release create artes --title "Artes para o Instagram" --notes-file saida/LEIA.md --latest=false
           fi
-          # 1) Sobe as artes novas. As das rodadas anteriores continuam na release.
-          shopt -s nullglob
-          novas=(saida/novas/*.jpg)
-          if [ ${#novas[@]} -gt 0 ]; then
-            gh release upload artes "${novas[@]}" --clobber
-          fi
-          gh release upload artes saida/legendas.txt --clobber
           # A versão de cada arte com o perfil da conta automática fica numa release separada.
           if ! gh release view artes-auto >/dev/null 2>&1; then
             printf 'Versão de cada arte com o perfil da conta das postagens automáticas.\nVeja e baixe pela página do criador (escolha o perfil no topo).\n' > saida/LEIA-auto.md
             gh release create artes-auto --title "Artes da conta automática" --notes-file saida/LEIA-auto.md --latest=false
           fi
-          novas_auto=(saida/novas-auto/*.jpg)
-          if [ ${#novas_auto[@]} -gt 0 ]; then
-            gh release upload artes-auto "${novas_auto[@]}" --clobber
-          fi
           # Páginas parceiras: uma release "artes-<id>" para cada (o gerador deixa saida/manter-<id>.txt).
+          parceiras=()
           for manter in saida/manter-*.txt; do
             id=$(basename "$manter" .txt); id=${id#manter-}
             case "$id" in auto|''|*[!a-z0-9]*) continue;; esac
+            parceiras+=("$id")
             if ! gh release view "artes-$id" >/dev/null 2>&1; then
               printf 'Versão de cada arte com o perfil da página parceira "%s".\nVeja e baixe pela página do criador (escolha a página no topo).\n' "$id" > "saida/LEIA-$id.md"
               gh release create "artes-$id" --title "Artes da página parceira $id" --notes-file "saida/LEIA-$id.md" --latest=false
             fi
+          done
+          # 1) Apaga das releases as artes que saíram do histórico (mais de 7 dias ou além do teto).
+          limpar artes saida/manter.txt
+          limpar artes-auto saida/manter-auto.txt
+          for id in "${parceiras[@]}"; do limpar "artes-$id" "saida/manter-$id.txt"; done
+          # 2) Sobe as artes novas. As das rodadas anteriores continuam na release.
+          novas=(saida/novas/*.jpg)
+          if [ ${#novas[@]} -gt 0 ]; then
+            gh release upload artes "${novas[@]}" --clobber
+          fi
+          gh release upload artes saida/legendas.txt --clobber
+          novas_auto=(saida/novas-auto/*.jpg)
+          if [ ${#novas_auto[@]} -gt 0 ]; then
+            gh release upload artes-auto "${novas_auto[@]}" --clobber
+          fi
+          for id in "${parceiras[@]}"; do
             novas_id=(saida/novas-"$id"/*.jpg)
             if [ ${#novas_id[@]} -gt 0 ]; then
               gh release upload "artes-$id" "${novas_id[@]}" --clobber
             fi
           done
-          # 2) Grava o histórico no branch artes-dados (a página do criador lê de lá).
+          # 3) Grava o histórico no branch artes-dados (a página do criador lê de lá).
           #    O branch guarda só a última versão, para não crescer: as artes já estão na release.
           git -C dados add -A
           if ! git -C dados diff --cached --quiet 2>/dev/null || ! git -C dados rev-parse -q --verify HEAD >/dev/null; then
@@ -177,29 +195,6 @@ jobs:
             commit=$(git -C dados commit-tree "$(git -C dados write-tree)" -m "Artes do Instagram: $(date -u +%Y-%m-%dT%H:%MZ)")
             git -C dados push -q --force origin "$commit:refs/heads/artes-dados"
           fi
-          # 3) Apaga da release só as artes que saíram do histórico (mais de 7 dias).
-          gh release view artes --json assets -q '.assets[].name' > saida/na-release.txt
-          while read -r nome; do
-            if [ -n "$nome" ] && ! grep -qxF "$nome" saida/manter.txt; then
-              gh release delete-asset artes "$nome" -y
-            fi
-          done < saida/na-release.txt
-          gh release view artes-auto --json assets -q '.assets[].name' > saida/na-release-auto.txt
-          while read -r nome; do
-            if [ -n "$nome" ] && ! grep -qxF "$nome" saida/manter-auto.txt; then
-              gh release delete-asset artes-auto "$nome" -y
-            fi
-          done < saida/na-release-auto.txt
-          for manter in saida/manter-*.txt; do
-            id=$(basename "$manter" .txt); id=${id#manter-}
-            case "$id" in auto|''|*[!a-z0-9]*) continue;; esac
-            gh release view "artes-$id" --json assets -q '.assets[].name' > "saida/na-release-$id.txt"
-            while read -r nome; do
-              if [ -n "$nome" ] && ! grep -qxF "$nome" "$manter"; then
-                gh release delete-asset "artes-$id" "$nome" -y
-              fi
-            done < "saida/na-release-$id.txt"
-          done
           gh release edit artes --notes-file saida/LEIA.md --latest=false
           echo "Pronto: https://github.com/$REPO/releases/tag/artes"
 

@@ -67,6 +67,10 @@ IDS_RESERVADOS = {"principal", "auto"}
 MAX_VERSOES_ANTIGAS = 150   # por página parceira e por rodada: as artes de antes ganham a versão aos poucos
 TOTAL_HASHTAGS = 5
 DIAS_GUARDADOS = 7
+# O GitHub aceita no máximo 1000 arquivos por release. Com ~170 artes por dia, 7 dias passam disso e o
+# upload falhava (dez/2026: o robô ficou parado de 14 a 18/dez). O histórico guarda até 7 dias, mas
+# nunca mais que isto (as mais novas ficam), com folga para o legendas.txt e as artes da rodada.
+MAX_ARTES_GUARDADAS = 950
 MAX_NOVAS_POR_RODADA = 30
 TENTATIVAS_FOTO = 3
 MAX_BYTES_FOTO = 15 * 1024 * 1024
@@ -1165,7 +1169,8 @@ def _salvar_logo(perfil: dict, padrao: dict, destino: Path) -> None:
 def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Path | None = None, repo: str = "",
           baixar=baixar_foto, ler=ler_materia, redator: Redator | None = None, agora: dt.datetime | None = None,
           max_novas: int = MAX_NOVAS_POR_RODADA, dias: int = DIAS_GUARDADOS, perfil_auto_dir: Path | None = None,
-          extras: list[dict] | None = None, max_antigas: int = MAX_VERSOES_ANTIGAS) -> dict:
+          extras: list[dict] | None = None, max_antigas: int = MAX_VERSOES_ANTIGAS,
+          max_artes: int = MAX_ARTES_GUARDADAS) -> dict:
     """Acrescenta ao histórico as artes das notícias novas e escreve os arquivos de publicação.
 
     saida/novas/*.jpg: artes novas (vão para a release "artes").
@@ -1173,7 +1178,8 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
     "artes-auto"), mais as que faltavam dessa versão nas artes do histórico.
     saida/novas-<id>/*.jpg: o mesmo para cada página parceira de `extras` (release "artes-<id>"),
     com até `max_antigas` artes do histórico por rodada.
-    historico (ou saida/artes.json): todas as artes dos últimos `dias`, que a página do criador lê.
+    historico (ou saida/artes.json): as artes dos últimos `dias` (no máximo `max_artes`, as mais novas),
+    que a página do criador lê.
     pasta do histórico/fotos/: a foto base de cada arte, para o editor do banner.
     saida/manter.txt: os arquivos que continuam na release (o resto pode ser apagado).
     saida/legendas.txt e saida/LEIA.md: legendas e texto da release.
@@ -1285,6 +1291,13 @@ def gerar(news: Path, saida: Path, historico: Path | None = None, perfil_dir: Pa
 
     todos = criados + itens
     todos.sort(key=lambda i: (str(i.get("criadoEm") or ""), i.get("pontos") or 0), reverse=True)
+    # Teto de arquivos por release: passando dele, saem as mais antigas (e o que foi desenhado para elas agora).
+    for saiu in todos[max(1, max_artes):]:
+        for nome, pasta in [(saiu["arquivo"], "novas"), (saiu.get("arquivoAuto"), "novas-auto"),
+                            *((v, f"novas-{k}") for k, v in (saiu.get("versoes") or {}).items())]:
+            if nome:
+                (Path(saida) / pasta / nome).unlink(missing_ok=True)
+    todos = todos[:max(1, max_artes)]
     arquivos = {i["arquivo"] for i in todos}
     fotos_usadas = {i.get("foto") for i in todos}
     for velha in (pasta_dados / "fotos").glob("*.jpg"):   # foto de arte que saiu do histórico

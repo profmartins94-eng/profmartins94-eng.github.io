@@ -578,6 +578,37 @@ class Desenho(unittest.TestCase):
             self.assertEqual([i["id"] for i in r["itens"]], [artigo(2)["id"]])
             self.assertEqual(len(list((Path(tmp) / "dados" / "fotos").glob("*.jpg"))), 1)
 
+    def test_historico_nao_passa_do_teto_de_arquivos_por_release(self):
+        # dez/2026: ~170 artes por dia em 7 dias passaram de 1000, o limite do GitHub por release, e o
+        # upload falhava. O histórico fica com as mais novas, e o que foi desenhado para as que saíram
+        # nesta rodada não sobe.
+        self.assertLess(g.MAX_ARTES_GUARDADAS + 1, 1000)                 # + legendas.txt
+        t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
+        t1 = t0 + dt.timedelta(hours=2)
+        extras = [{"id": "amigos", "nome": "Amigos", "arroba": "@amigos", "logo": g.PERFIL_PADRAO["logo"], "logoRepo": ""}]
+        with tempfile.TemporaryDirectory() as tmp:
+            self.rodar(tmp, [artigo(1), artigo(2)], t0, max_artes=3)
+            r = self.rodar(tmp, [artigo(3), artigo(4)], t1, max_artes=3, extras=extras)
+            self.assertEqual(len(r["itens"]), 3)
+            self.assertEqual({i["criadoEm"] for i in r["itens"][:2]}, {g._iso(t1)})   # as novas ficam
+            saida = Path(tmp) / f"saida-{t1:%d%H}"
+            manter = set((saida / "manter.txt").read_text().split())
+            self.assertEqual(manter, {i["arquivo"] for i in r["itens"]} | {"legendas.txt"})
+            sobe = {p.name for p in (saida / "novas").glob("*.jpg")}
+            self.assertLessEqual(sobe, manter)
+            for pasta, lista in (("novas-auto", "manter-auto.txt"), ("novas-amigos", "manter-amigos.txt")):
+                self.assertLessEqual({p.name for p in (saida / pasta).glob("*.jpg")}, set((saida / lista).read_text().split()))
+            dados = json.loads((Path(tmp) / "dados" / "artes.json").read_text(encoding="utf-8"))
+            self.assertEqual(len(dados["itens"]), 3)
+            self.assertEqual(len(list((Path(tmp) / "dados" / "fotos").glob("*.jpg"))), 3)
+
+    def test_workflow_limpa_a_release_antes_de_subir_as_artes_novas(self):
+        wf = (g.AQUI.parent / ".github" / "workflows" / "artes-instagram.yml").read_text(encoding="utf-8")
+        passo = wf[wf.index("- name: Publicar"):wf.index("- name: Postar na conta automática")]
+        self.assertLess(passo.index("limpar artes saida/manter.txt"), passo.index("gh release upload artes "))
+        self.assertLess(passo.index("limpar artes-auto"), passo.index("gh release upload artes-auto"))
+        self.assertLess(passo.index('limpar "artes-$id"'), passo.index('gh release upload "artes-$id"'))
+
     def test_foto_que_falha_tenta_de_novo_e_depois_desiste(self):
         t0 = dt.datetime(2026, 12, 9, 10, tzinfo=dt.timezone.utc)
         chamadas = []
