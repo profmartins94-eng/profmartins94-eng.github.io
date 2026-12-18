@@ -25,7 +25,8 @@ da faixa branca e refaz a arte na hora), e a caixa **Já postei**. A página mar
 **novas** desde a sua última visita.
 
 As artes **se acumulam**: cada rodada só acrescenta as notícias novas, e nada sai antes de
-7 dias. Se você ficar horas sem abrir, as artes continuam lá, separadas por dia.
+7 dias. Se você ficar horas sem abrir, as artes continuam lá, separadas por dia. O teto é de
+950 artes (as mais novas ficam), porque o GitHub aceita no máximo 1000 arquivos por release.
 
 ## O que o robô escolhe
 
@@ -124,7 +125,7 @@ para *Attach binaries*. Ao salvar, o robô roda de novo e as artes novas já sae
 
 | O quê | Onde |
 | --- | --- |
-| Artes prontas (`.jpg`) e `legendas.txt` | release `artes` (acumula 7 dias) |
+| Artes prontas (`.jpg`) e `legendas.txt` | release `artes` (acumula 7 dias, até 950 artes) |
 | Lista das artes, legendas e sugestões de banner (`artes.json`), foto base de cada arte e o logo | branch `artes-dados` (só a última versão) |
 | A mesma arte com o perfil da conta automática (`-auto.jpg`) | release `artes-auto` |
 | A mesma arte com o perfil de cada página parceira (`-<id>.jpg`) | release `artes-<id>` |

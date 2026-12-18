@@ -115,7 +115,11 @@ derruba as notícias dos dois sites. **Leia tudo abaixo antes de mudar qualquer 
   na mesma pasta. Cada arte também sai com o perfil de cada uma (release `artes-<id>`; nome, @ e logo
   trocam na release `perfil-<id>`) e aparecem no "Arte para" do criador. Elas **nunca** são
   postadas sozinhas: a postagem automática é só da @orbitanewsbr.
-- As artes se acumulam por 7 dias: uma rodada não pode apagar as artes das anteriores.
+- As artes se acumulam por 7 dias: uma rodada não pode apagar as artes das anteriores. O teto é
+  `MAX_ARTES_GUARDADAS` (950, as mais novas ficam), porque o GitHub aceita no máximo 1000 arquivos por
+  release: com ~170 artes por dia, a release `artes` encheu, o upload falhou e o robô (e a postagem
+  automática) ficou parado de 14 a 18/dez/2026. No passo Publicar, a limpeza das releases vem antes do
+  upload. Não inverta a ordem nem tire o teto.
 - Usa Pillow, a fonte Inter e o SDK `anthropic`, instalados só no workflow dele. Não leve
   nenhum deles para o radar.
 - Legenda sempre com exatamente 5 hashtags. Com o segredo `GEMINI_API_KEY` ou `ANTHROPIC_API_KEY`,
