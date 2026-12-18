@@ -1,7 +1,175 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T11:46:26.277241Z",
+  "updatedAt": "2026-12-18T13:51:55.821501Z",
   "articles": [
+    {
+      "id": "radar-0c1c24d7a1e21be9",
+      "publishedAt": "2026-12-18T13:45:00Z",
+      "title": "Avengers: Doomsday conseguiu algo que poucos esperavam: ser um dos filmes com piores avaliações da história da Marvel",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/avengers-doomsday-conseguiu-algo-que-poucos-esperavam-ser-um-dos-filmes-com-piores-avaliacoes-da-historia-da-marvel,9d0898df6ccf12cc3544a12d5f10ad8858l40t6j.html",
+      "originalTitle": "Avengers: Doomsday conseguiu algo que poucos esperavam: ser um dos filmes com piores avaliações da história da Marvel",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-83133f313d5cea0a",
+      "publishedAt": "2026-12-18T13:40:53Z",
+      "title": "The Traitors Brasil chega à Record, Disney+ e Universal+ em 2027",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-traitors-brasil-chega-a-record-disney-e-universal-em-2027",
+      "originalTitle": "The Traitors Brasil chega à Record, Disney+ e Universal+ em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6cd963709b8092c1",
+      "publishedAt": "2026-12-18T13:40:16Z",
+      "title": "Lucasfilm fecha acordo em processo ligado a The Acolyte",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/lucasfilm-fecha-acordo-em-processo-ligado-a-the-acolyte",
+      "originalTitle": "Lucasfilm fecha acordo em processo ligado a The Acolyte",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2de2d934881e7e68",
+      "publishedAt": "2026-12-18T13:29:12Z",
+      "title": "Efeito ‘Dunesday’: ‘Vingadores’ e ‘Duna’ levam Hollywood a maior estreia da história",
+      "sourceUrl": "https://www.bloomberglinea.com.br/estilo-de-vida/efeito-dunesday-vingadores-e-duna-levam-hollywood-a-maior-estreia-da-historia",
+      "originalTitle": "Efeito ‘Dunesday’: ‘Vingadores’ e ‘Duna’ levam Hollywood a maior estreia da história",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-28e424228051da0a",
+      "publishedAt": "2026-12-18T13:26:34Z",
+      "title": "Duna: Parte Três não tem cena pós-créditos, mas reserva um encerramento musical",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/duna-parte-tres-nao-tem-cena-pos-creditos-mas-reserva-um-encerramento-musical",
+      "originalTitle": "Duna: Parte Três não tem cena pós-créditos, mas reserva um encerramento musical",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2d5249a175b8df13",
+      "publishedAt": "2026-12-18T13:19:00Z",
+      "title": "Denis Villeneuve diz que Duna: Parte 3 não usou IA",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/denis-villeneuve-diz-que-duna-parte-3-nao-usou-ia",
+      "originalTitle": "Denis Villeneuve diz que Duna: Parte 3 não usou IA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5fd0b7c2af287946",
+      "publishedAt": "2026-12-18T13:17:40Z",
+      "title": "As 10 Formas Mais Fortes dos Cavaleiros Reais de Digimon",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-10-formas-mais-fortes-dos-cavaleiros-reais-de-digimon",
+      "originalTitle": "As 10 Formas Mais Fortes dos Cavaleiros Reais de Digimon",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cc283777532d8744",
+      "publishedAt": "2026-12-18T13:13:24Z",
+      "title": "Kit Harington mantém aberta a possibilidade de voltar como Jon Snow",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/kit-harington-mantem-aberta-a-possibilidade-de-voltar-como-jon-snow",
+      "originalTitle": "Kit Harington mantém aberta a possibilidade de voltar como Jon Snow",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0b63e437c8a160ac",
+      "publishedAt": "2026-12-18T13:04:42Z",
+      "title": "Nerd Experience realiza sessão exclusiva de Vingadores: Doutor Destino em Belo Horizonte",
+      "sourceUrl": "https://www.jwave.com.br/2026/12/nerd-experience-realiza-sessao-exclusiva-de-vingadores-doutor-destino-em-belo-horizonte",
+      "originalTitle": "Nerd Experience realiza sessão exclusiva de Vingadores: Doutor Destino em Belo Horizonte",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-053684f2910a47d8",
+      "publishedAt": "2026-12-18T12:53:33Z",
+      "title": "It Takes Another Two terá dublagem em português do Brasil",
+      "sourceUrl": "https://criticalhits.com.br/games/it-takes-another-two-tera-dublagem-em-portugues-do-brasil",
+      "originalTitle": "It Takes Another Two terá dublagem em português do Brasil",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4a11e053f0e3b82a",
+      "publishedAt": "2026-12-18T12:14:43Z",
+      "title": "Pokémon anuncia nova temporada do anime para outubro de 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/pokemon-anuncia-nova-temporada-do-anime-para-outubro-de-2027",
+      "originalTitle": "Pokémon anuncia nova temporada do anime para outubro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2eda2cd4502c1fd6",
+      "publishedAt": "2026-12-18T12:07:39Z",
+      "title": "Ahsoka revela Ezra em ação e revisita as Guerras Clônicas na 2ª temporada",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ahsoka-revela-ezra-em-acao-e-revisita-as-guerras-clonicas-na-2a-temporada",
+      "originalTitle": "Ahsoka revela Ezra em ação e revisita as Guerras Clônicas na 2ª temporada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c793fe2ee2e78368",
+      "publishedAt": "2026-12-18T12:00:31Z",
+      "title": "Há 21 anos, ele estreou em uma série de super-heróis; hoje, é uma das maiores estrelas do cinema de ação: você o reconhece?",
+      "sourceUrl": "https://br.ign.com/alan-ritchson/158640/ha-21-anos-ele-estreou-em-uma-serie-de-super-herois-hoje-e-uma-das-maiores-estrelas-do-cinema-de-aca",
+      "originalTitle": "Há 21 anos, ele estreou em uma série de super-heróis; hoje, é uma das maiores estrelas do cinema de ação: você o reconhece?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-baecd4c1339c952f",
+      "publishedAt": "2026-12-18T11:57:00Z",
+      "title": "Cinema de Porto Velho tem ‘Vingadores’, ‘Duna’ e ‘Os Farofeiros 3’ - Portal da Cidade",
+      "sourceUrl": "https://portovelho.portaldacidade.com/noticias/cidade/cinema-de-porto-velho-tem-vingadores-duna-e-os-farofeiros-3-1639",
+      "originalTitle": "Cinema de Porto Velho tem ‘Vingadores’, ‘Duna’ e ‘Os Farofeiros 3’ - Portal da Cidade",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-a06447d11d82459c",
       "publishedAt": "2026-12-18T11:43:45Z",
@@ -32,6 +200,18 @@
       "title": "Chainsaw Man: Devil Crush será lançado mundialmente em julho de 2027",
       "sourceUrl": "https://criticalhits.com.br/games/chainsaw-man-devil-crush-sera-lancado-mundialmente-em-julho-de-2027",
       "originalTitle": "Chainsaw Man: Devil Crush será lançado mundialmente em julho de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f46d5f79afed1a53",
+      "publishedAt": "2026-12-18T11:24:07Z",
+      "title": "Everholm será lançado em 7 de janeiro de 2027 para Nintendo Switch",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/ everholm-sera-lancado-7-janeiro-2027-nintendo-switch.html",
+      "originalTitle": "Everholm será lançado em 7 de janeiro de 2027 para Nintendo Switch",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -752,6 +932,18 @@
       "title": "Letitia Wright confirma cortes em cenas de luta de Vingadores: Doutor Destino",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/letitia-wright-confirma-cortes-em-cenas-de-luta-de-vingadores-doutor-destino",
       "originalTitle": "Letitia Wright confirma cortes em cenas de luta de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-39f6f79a6d39cb88",
+      "publishedAt": "2026-12-17T22:06:58Z",
+      "title": "Dispatch receberá versão sem censura no Nintendo Switch e no Switch 2",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/dispatch-recebera-versao-sem-censura-no-nintendo-switch-no-switch2.html",
+      "originalTitle": "Dispatch receberá versão sem censura no Nintendo Switch e no Switch 2",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1527,18 +1719,6 @@
       }
     },
     {
-      "id": "radar-7e48a452267dc2c9",
-      "publishedAt": "2026-12-17T16:14:36Z",
-      "title": "Vingadores: Doutor Destino revela o que houve com Kang?",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-kang",
-      "originalTitle": "Vingadores: Doutor Destino revela o que houve com Kang?",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-eac40a4200d87c43",
       "publishedAt": "2026-12-17T16:13:43Z",
       "title": "Dias para Jogar de Graça: Call of Duty Modern Warfare 4, Palworld, Mega Man Legacy Collection 2 e mais",
@@ -1664,6 +1844,30 @@
       "title": "Andrew Garfield volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
       "sourceUrl": "https://exame.com/pop/andrew-garfield-volta-como-homem-aranha-em-vingadores-doutor-destino",
       "originalTitle": "Andrew Garfield volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7e48a452267dc2c9",
+      "publishedAt": "2026-12-17T15:04:47Z",
+      "title": "Vingadores: Doutor Destino revela o que houve com Kang?",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-kang",
+      "originalTitle": "Vingadores: Doutor Destino revela o que houve com Kang?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-252a11acf9be1ecd",
+      "publishedAt": "2026-12-17T15:02:56Z",
+      "title": "'Vingadores: Doutor Destino' tem a pior nota da história da Marvel no Rotten Tomatoes",
+      "sourceUrl": "https://exame.com/pop/vingadores-doutor-destino-tem-a-pior-nota-da-historia-da-marvel-no-rotten-tomatoes",
+      "originalTitle": "'Vingadores: Doutor Destino' tem a pior nota da história da Marvel no Rotten Tomatoes",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1803,6 +2007,18 @@
       }
     },
     {
+      "id": "radar-7080cfa76cd012ce",
+      "publishedAt": "2026-12-17T14:45:00Z",
+      "title": "Mega Man: Dual Override ganha data de lançamento em novo trailer",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/mega-man-dual-override-trailer-data",
+      "originalTitle": "Mega Man: Dual Override ganha data de lançamento em novo trailer",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0e4fab48eb8f4773",
       "publishedAt": "2026-12-17T14:43:29Z",
       "title": "Indicada ao Oscar, quem é Sandra Hüller em 'Vingadores: Doutor Destino'?",
@@ -1887,6 +2103,18 @@
       }
     },
     {
+      "id": "radar-f96312ecab71ab34",
+      "publishedAt": "2026-12-17T14:20:23Z",
+      "title": "Vingadores: Doutor Destino abre com 44% de aprovação no Rotten Tomatoes e se torna o filme com a pior avaliação da história do MCU",
+      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000237732",
+      "originalTitle": "Vingadores: Doutor Destino abre com 44% de aprovação no Rotten Tomatoes e se torna o filme com a pior avaliação da história do MCU",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-562dedcc5b3d9634",
       "publishedAt": "2026-12-17T14:18:50Z",
       "title": "David Corenswet diz que ‘Man Of Tomorrow’ será melhor que ‘Superman’",
@@ -1904,6 +2132,18 @@
       "title": "GTA 6 bate recorde de maior lançamento de games nos EUA",
       "sourceUrl": "https://criticalhits.com.br/games/gta-6-bate-recorde-de-maior-lancamento-de-games-nos-eua",
       "originalTitle": "GTA 6 bate recorde de maior lançamento de games nos EUA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4e3b7ec4bb9545bd",
+      "publishedAt": "2026-12-17T14:00:31Z",
+      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
+      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -2180,18 +2420,6 @@
       "title": "2ª temporada de The Wrong Way to Use Healing Magic confirma mês de lançamento",
       "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/the-wrong-way-to-use-healing-magic-temporada-2-anime-mes-lancamento-teaser-trailer",
       "originalTitle": "2ª temporada de The Wrong Way to Use Healing Magic confirma mês de lançamento",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4e3b7ec4bb9545bd",
-      "publishedAt": "2026-12-17T11:47:16Z",
-      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
-      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
       "translated": false,
       "editorialReview": {
         "status": "native",
