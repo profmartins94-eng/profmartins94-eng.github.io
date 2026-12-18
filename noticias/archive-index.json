@@ -1,7 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T07:36:33.821535Z",
+  "updatedAt": "2026-12-18T09:41:59.539488Z",
   "articles": [
+    {
+      "id": "radar-8897f2d0a3bb46a7",
+      "publishedAt": "2026-12-18T09:17:35Z",
+      "title": "5 Filmes Clássicos do Studio Ghibli Que Continuam Imbatíveis",
+      "sourceUrl": "https://criticalhits.com.br/anime/5-filmes-classicos-do-studio-ghibli-que-continuam-imbativeis",
+      "originalTitle": "5 Filmes Clássicos do Studio Ghibli Que Continuam Imbatíveis",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-a2f240d50985c618",
       "publishedAt": "2026-12-18T07:17:29Z",
@@ -116,6 +128,18 @@
       "title": "Fãs de Marvel podem ganhar capacete do Doutor Destino em concurso gratuito de cosplay em SP",
       "sourceUrl": "https://www.burnbook.com.br/p/f-s-de-marvel-podem-ganhar-capacete-do-doutor-destino-em-concurso-gratuito-de-cosplay-em-sp-5469",
       "originalTitle": "Fãs de Marvel podem ganhar capacete do Doutor Destino em concurso gratuito de cosplay em SP",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5da7468846944c44",
+      "publishedAt": "2026-12-18T06:06:51Z",
+      "title": "Antes de Arrow: como Smallville abriu caminho para o Arrowverse",
+      "sourceUrl": "https://www.proibidoler.com/series/smallville-arrowverse",
+      "originalTitle": "Antes de Arrow: como Smallville abriu caminho para o Arrowverse",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -771,18 +795,6 @@
       }
     },
     {
-      "id": "radar-fd8e2bb792a0e5f1",
-      "publishedAt": "2026-12-17T20:20:00Z",
-      "title": "Vingadores: Doutor Destino tem abertura chocante revelada",
-      "sourceUrl": "https://www.einerd.com/abertura-vingadores-doutor-destino",
-      "originalTitle": "Vingadores: Doutor Destino tem abertura chocante revelada",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-33b803a9af60dc4b",
       "publishedAt": "2026-12-17T20:16:22Z",
       "title": "David Corenswet vira 'Superman da vida real', interrompe autógrafos para checar envolvidos em acidente e viraliza",
@@ -872,18 +884,6 @@
       "title": "Por que Hollywood evita gravar filmes em ordem cronológica? O caso de 'The Batman Part II'",
       "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/por-que-hollywood-evita-gravar-filmes-em-ordem-cronologica-o-caso-de-the-batman-part-ii,ed47bdd32ffd58d0da76d8448ae95ab244j4hokp.html",
       "originalTitle": "Por que Hollywood evita gravar filmes em ordem cronológica? O caso de 'The Batman Part II'",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4e3b7ec4bb9545bd",
-      "publishedAt": "2026-12-17T19:20:00Z",
-      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
-      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1203,6 +1203,18 @@
       }
     },
     {
+      "id": "radar-cf957ba4afc0f646",
+      "publishedAt": "2026-12-17T17:00:00Z",
+      "title": "Vingadores: Doutor Destino tem cenas pós-créditos? Final adianta caos de 2027",
+      "sourceUrl": "https://noticiasdatv.uol.com.br/noticia/filmes-na-tv/vingadores-doutor-destino-tem-cenas-pos-creditos-final-adianta-caos-de-2027-160985",
+      "originalTitle": "Vingadores: Doutor Destino tem cenas pós-créditos? Final adianta caos de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0cf8e551bc4b742e",
       "publishedAt": "2026-12-17T16:57:05Z",
       "title": "Jennifer Hale diz que remake de KOTOR será mais profundo e detalhado",
@@ -1280,6 +1292,18 @@
       "title": "Vingadores do UFC! Poatan, Charles, Prates e outros brasileiros poderiam formar um time de heróis do MMA",
       "sourceUrl": "https://www.superlutas.com.br/noticias/388234/vingadores-ufc-poatan-charles-prates-outros-brasileiros-poderiam-formar-time-herois-mma",
       "originalTitle": "Vingadores do UFC! Poatan, Charles, Prates e outros brasileiros poderiam formar um time de heróis do MMA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e2b510ce90d27a29",
+      "publishedAt": "2026-12-17T16:30:37Z",
+      "title": "Vingadores: Doutor Destino se torna a maior estreia da história no Brasil",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-se-torna-a-maior-estreia-da-historia-no-brasil",
+      "originalTitle": "Vingadores: Doutor Destino se torna a maior estreia da história no Brasil",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1947,6 +1971,18 @@
       }
     },
     {
+      "id": "radar-e58e2d1c4a452d3e",
+      "publishedAt": "2026-12-17T11:45:07Z",
+      "title": "Quem morre em Vingadores: Doutor Destino?",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158622/quem-morre-em-vingadores-doutor-destino",
+      "originalTitle": "Quem morre em Vingadores: Doutor Destino?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-9909e69ba41efa1c",
       "publishedAt": "2026-12-17T11:41:34Z",
       "title": "Shrek 5 terá salto temporal de 17 anos na nova aventura",
@@ -2084,6 +2120,18 @@
       "title": "Vingadores: Doutor Destino reúne diferentes gerações da Marvel antes de Guerras Secretas",
       "sourceUrl": "https://seriesemcena.com.br/noticias/vingadores-doutor-destino-elenco-multiverso-guerras-secretas",
       "originalTitle": "Vingadores: Doutor Destino reúne diferentes gerações da Marvel antes de Guerras Secretas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-31f944c8161d2728",
+      "publishedAt": "2026-12-17T11:10:00Z",
+      "title": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/makoto-shinkai-filme-window-between-us-imagem",
+      "originalTitle": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -2235,6 +2283,30 @@
       }
     },
     {
+      "id": "radar-4e3b7ec4bb9545bd",
+      "publishedAt": "2026-12-17T09:51:57Z",
+      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
+      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fd8e2bb792a0e5f1",
+      "publishedAt": "2026-12-17T09:48:42Z",
+      "title": "Vingadores: Doutor Destino tem abertura chocante revelada",
+      "sourceUrl": "https://www.einerd.com/abertura-vingadores-doutor-destino",
+      "originalTitle": "Vingadores: Doutor Destino tem abertura chocante revelada",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-9eb9c33c41723934",
       "publishedAt": "2026-12-17T09:22:19Z",
       "title": "'Vingadores: Doutor Destino' é ruim como cinema, mas diverte na marra",
@@ -2307,18 +2379,6 @@
       }
     },
     {
-      "id": "radar-e58e2d1c4a452d3e",
-      "publishedAt": "2026-12-17T08:08:06Z",
-      "title": "Quem morre em Vingadores: Doutor Destino?",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158622/quem-morre-em-vingadores-doutor-destino",
-      "originalTitle": "Quem morre em Vingadores: Doutor Destino?",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-edcad68a57abe586",
       "publishedAt": "2026-12-17T08:00:01Z",
       "title": "'Vingadores: Doutor Destino' estreia nesta quinta (17); relembre primeira aparição de Victor von Doom nas HQs",
@@ -2336,18 +2396,6 @@
       "title": "Renata Boldrini, colunista do Telecine, fala sobre 'Vingadores - Doutor Destino'",
       "sourceUrl": "https://gshow.globo.com/cultura-pop/filmes/video/renata-boldrini-colunista-do-telecine-fala-sobre-vingadores-doutor-destino-15338407.ghtml",
       "originalTitle": "Renata Boldrini, colunista do Telecine, fala sobre 'Vingadores - Doutor Destino'",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-31f944c8161d2728",
-      "publishedAt": "2026-12-17T07:40:15Z",
-      "title": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/makoto-shinkai-filme-window-between-us-imagem",
-      "originalTitle": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
       "translated": false,
       "editorialReview": {
         "status": "native",
