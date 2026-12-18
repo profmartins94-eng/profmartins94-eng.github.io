@@ -1,157 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T05:31:17.558834Z",
+  "updatedAt": "2026-12-18T07:36:33.821535Z",
   "articles": [
     {
-      "id": "radar-f37a37d703333016",
-      "title": "O que o final de Doutor Destino revela sobre Guerras Secretas",
-      "excerpt": "O retorno do Homem de Ferro“Vingadores: Doutor Destino” termina com uma novidade que está gerando gritaria nos cinemas.",
-      "body": [
-        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T05:21:59Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Pipoca Moderna",
-      "sourceUrl": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-pos-creditos-guerras-secretas",
-      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/Avengers-Doomsday-Robert-Downey-Jr-Iron-Man-800x507.jpg",
-      "alt": "Imagem publicada por Pipoca Moderna",
-      "imageCredit": "Imagem: Pipoca Moderna",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O que o final de Doutor Destino revela sobre Guerras Secretas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c175ea499fe16202",
-      "title": "Monogatari ganha prévia de novo episódio especial",
-      "excerpt": "O anime MONOGATARI Series: OFF & MONSTER Season divulgou um novo vídeo promocional do episódio especial Wazamonogatari: Karen Ogre, que estreia em 31 de dezembro no Japão.",
-      "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T04:55:09Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/monogatari-karen-ogre-novo-episodio",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Monogatari-ganha-previa-de-novo-episodio-especial.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Monogatari ganha prévia de novo episódio especial",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-dbfc5ed1f8ba3340",
-      "title": "The Greatest Magicmaster ganha trailer e estreia em 2027",
-      "excerpt": "O anime The Greatest Magicmaster’s Retirement Plan (Saikyō Mahōshi no Inton Keikaku) divulgou seu primeiro trailer, confirmou uma nova integrante do elenco e anunciou sua estreia para abril de 2027.",
-      "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T04:49:37Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/greatest-magicmaster-trailer-estreia-2027",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/The-Greatest-Magicmaster-ganha-trailer-e-estreia-em-2027.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Greatest Magicmaster ganha trailer e estreia em 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e69ce7fec5f99e07",
-      "title": "Vingadores: Doutor Destino arrecada R$ 40,92 milhões em estreia recorde no Brasil",
-      "excerpt": "Recorde de arrecadação“Vingadores: Doutor Destino” arrecadou R$ 40,92 milhões em seu primeiro dia nos cinemas brasileiros, na quarta-feira (16/12).",
-      "body": [
-        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T04:36:30Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Pipoca Moderna",
-      "sourceUrl": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-recorde-estreia-brasil",
-      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/09/avengers-doomsday-800x557.jpg",
-      "alt": "Imagem publicada por Pipoca Moderna",
-      "imageCredit": "Imagem: Pipoca Moderna",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino arrecada R$ 40,92 milhões em estreia recorde no Brasil",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d9ce0831167ac547",
-      "title": "Overwatch: os pacotaços Baralho da Realeza e Paraíso Congelado valem a pena?",
-      "excerpt": "A sexta temporada de Overwatch em 2026 trouxe uma variedade interessante de conteúdos cosméticos, contemplando diferentes propostas artísticas e preferências dos jogadores.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T03:04:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/artigos/overwatch-baralho-realeza-paraiso-congelado",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/overwatch-pacotaco-baralho-da-realeza-1024x576.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Overwatch: os pacotaços Baralho da Realeza e Paraíso Congelado valem a pena?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-eda040b49a8a325e",
-      "title": "Os 6 Poderes Mais Fortes dos Demônios de Black Clover",
-      "excerpt": "Entre os poderes dos demônios de Black Clover, a Anti Magia de Liebe se destaca por anular justamente a força que sustenta o universo da série: a magia.",
+      "id": "radar-a2f240d50985c618",
+      "title": "Os 7 Personagens Mais Fortes de Dragon Ball Que Ficaram Fora do Torneio do Poder",
+      "excerpt": "O Torneio do Poder reuniu alguns dos guerreiros mais fortes de Dragon Ball, mas o limite de dez integrantes deixou nomes importantes de fora da equipe do Universo 7.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-18T02:04:07Z",
-      "displayDate": "17 dez. 2026",
+      "publishedAt": "2026-12-18T07:17:29Z",
+      "displayDate": "18 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-6-poderes-mais-fortes-dos-demonios-de-black-clover",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-poderes-mais-fortes-dos-demonios-de-black-clover-4.png",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-7-personagens-mais-fortes-de-dragon-ball-que-ficaram-fora-do-torneio-do-poder",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-7-personagens-mais-fortes-de-dragon-ball-que-ficaram-fora-do-torneio-do-poder-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Os 6 Poderes Mais Fortes dos Demônios de Black Clover",
+      "originalTitle": "Os 7 Personagens Mais Fortes de Dragon Ball Que Ficaram Fora do Torneio do Poder",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -159,25 +29,311 @@
       }
     },
     {
-      "id": "radar-8dd43c3ba18df0b9",
-      "title": "Dragon Spira é lançado para Nintendo Switch 2",
-      "excerpt": "A KEMCO anunciou nesta quinta-feira, 17, o lançamento de Dragon Spira para Nintendo Switch 2.",
+      "id": "radar-c326f42a3069ca1e",
+      "title": "Mark Ruffalo, Halle Berry e Chris Evans: veja antes e depois de atores de sucesso no universo Marvel; fotos",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O GLOBO. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T01:51:53Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/dragon-spira-lancamento-switch-2",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2025/07/image-212.png",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T07:11:16Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "O GLOBO",
+      "sourceUrl": "https://oglobo.globo.com/cultura/filmes/noticia/2026/12/18/mark-ruffalo-halle-berry-e-chris-evans-veja-antes-e-depois-de-atores-de-sucesso-no-universo-marvel-fotos.ghtml",
+      "image": "https://s2-oglobo.glbimg.com/i06gKsY4bXRFYNgVImIi6znTfAI=/1400x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/2/k/6SbmtmTq2UfCMsJpraaA/montagem-1797555822326.jpg",
+      "alt": "Imagem publicada por O GLOBO",
+      "imageCredit": "Imagem: O GLOBO",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Dragon Spira é lançado para Nintendo Switch 2",
+      "originalTitle": "Mark Ruffalo, Halle Berry e Chris Evans: veja antes e depois de atores de sucesso no universo Marvel; fotos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-489f024b283f8b7a",
+      "title": "'Aquaman que se dane': Jason Momoa revela o que mais odiava no figurino do herói",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O GLOBO. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T07:10:35Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "O GLOBO",
+      "sourceUrl": "https://oglobo.globo.com/cultura/noticia/2026/12/18/aquaman-que-se-dane-jason-momoa-revela-o-que-mais-odiava-no-figurino-do-heroi.ghtml",
+      "image": "https://s2-oglobo.glbimg.com/AlPrxJqVfcraav5oLkv7aTV5Ww0=/888x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/W/F/JB405FRrq7HS8f59fH4A/arte-globo-5-.jpg",
+      "alt": "Imagem publicada por O GLOBO",
+      "imageCredit": "Imagem: O GLOBO",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "'Aquaman que se dane': Jason Momoa revela o que mais odiava no figurino do herói",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4df8087379c0f226",
+      "title": "Vingadores e Duna 3 estreiam nos cinemas de Rio Branco",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Correio do Povo Penedo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T06:57:04Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Correio do Povo Penedo",
+      "sourceUrl": "https://correiodopovo-al.com.br/noticia/2026/12/18/vingadores-e-duna-3-estreiam-nos-cinemas-de-rio-branco",
+      "image": "https://correiodopovoal-cms.nyc3.digitaloceanspaces.com/uploads/5c8e8b17da9c27ec9eaeabfb896e810b.jpg",
+      "alt": "Imagem publicada por Correio do Povo Penedo",
+      "imageCredit": "Imagem: Correio do Povo Penedo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores e Duna 3 estreiam nos cinemas de Rio Branco",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f47fd89f470c287b",
+      "title": "Homem do Amanhã pode ter Cara-de-Barro no filme",
+      "excerpt": "Cara-de-Barro pode aparecer em Homem do Amanhã, próximo filme do Universo DC.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T06:55:19Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/homem-do-amanha-pode-ter-cara-de-barro-no-filme",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/02/Cara-de-Barro-2.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem do Amanhã pode ter Cara-de-Barro no filme",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-302b4dc6ca03c947",
+      "title": "3ª temporada de Jujutsu Kaisen lidera audiência de animes no Japão em 2026",
+      "excerpt": "A 3ª temporada de Jujutsu Kaisen foi o anime mais assistido no Japão em 2026 em três plataformas: Netflix, Abema e U-NEXT.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-18T06:54:11Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/3a-temporada-de-jujutsu-kaisen-lidera-audiencia-de-animes-no-japao-em-2026",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/3a-temporada-de-jujutsu-kaisen-lidera-audiencia-de-animes-no-japao-em-2026-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "3ª temporada de Jujutsu Kaisen lidera audiência de animes no Japão em 2026",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-46294a5a30df664c",
+      "title": "Natsu Hyuga revela inspirações do filme de Diários de uma Apotecária",
+      "excerpt": "Natsu Hyuga revelou que o filme de Diários de uma Apotecária foi inspirado por obras como Doraemon, Conan, My Hero Academia, Crayon Shin-chan e produções do Studio Ghibli.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-18T06:53:14Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/natsu-hyuga-revela-inspiracoes-do-filme-de-diarios-de-uma-apotecaria",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/natsu-hyuga-revela-inspiracoes-do-filme-de-diarios-de-uma-apotecaria-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Natsu Hyuga revela inspirações do filme de Diários de uma Apotecária",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3307783b12f33769",
+      "title": "McDonald’s Japão prepara figuras de Demon Slayer para janeiro de 2027",
+      "excerpt": "Tanjiro, Zenitsu e Inosuke vão ganhar versões de funcionários do McDonald’s em um conjunto de figuras de Demon Slayer: Kimetsu no Yaiba.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-18T06:51:18Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/mcdonalds-japao-prepara-figuras-de-demon-slayer-para-janeiro-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/mcdonalds-japao-prepara-figuras-de-demon-slayer-para-janeiro-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "McDonald’s Japão prepara figuras de Demon Slayer para janeiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-34a9020dda0c6d62",
+      "title": "Cyberpunk: Edgerunners 2 lidera ranking de animes da Netflix pelo segundo mês",
+      "excerpt": "Cyberpunk: Edgerunners 2 ficou em primeiro lugar no ranking global de animes da Netflix em novembro de 2026, mantendo a liderança pelo segundo mês consecutivo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-18T06:21:47Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/cyberpunk-edgerunners-2-lidera-ranking-de-animes-da-netflix-pelo-segundo-mes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/11/cyberpunk-edgerunners-2-estreia-entre-os-maiores-sucessos-da-netflix-3.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Cyberpunk: Edgerunners 2 lidera ranking de animes da Netflix pelo segundo mês",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a0dd97aa821c939b",
+      "title": "Fãs de Marvel podem ganhar capacete do Doutor Destino em concurso gratuito de cosplay em SP",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Burn Book. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T06:06:53Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Burn Book",
+      "sourceUrl": "https://www.burnbook.com.br/p/f-s-de-marvel-podem-ganhar-capacete-do-doutor-destino-em-concurso-gratuito-de-cosplay-em-sp-5469",
+      "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,quality=80,width=1200,onerror=redirect/uploads/asset/file/0e9591fe-06f5-4c4f-a550-e41fe08eb8d9/20261216-vingadores-guerras-secretas-em-imax.webp?t=1797530444",
+      "alt": "Imagem publicada por Burn Book",
+      "imageCredit": "Imagem: Burn Book",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Fãs de Marvel podem ganhar capacete do Doutor Destino em concurso gratuito de cosplay em SP",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a7dcb19dab39622c",
+      "title": "Homem-Aranha e Palmeirense e Deadpool corinthiano?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em OneFootball. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T06:03:49Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "OneFootball",
+      "sourceUrl": "https://onefootball.com/pt-br/video/homem-aranha-e-palmeirense-e-deadpool-corinthiano-43981984",
+      "image": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fcms%2Fpt-br%2F43981984%3Fdate=2026-12-18",
+      "alt": "Imagem publicada por OneFootball",
+      "imageCredit": "Imagem: OneFootball",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem-Aranha e Palmeirense e Deadpool corinthiano?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b5974b44bf226c4c",
+      "title": "Homem do Amanhã: Suposto traje de John Stewart vaza; veja",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T03:00:06Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/homem-do-amanha-suposto-traje-de-john-stewart-vaza-veja",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-aaron-pierre-man-of-tomorrow-feature-image-1200x675-1.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem do Amanhã: Suposto traje de John Stewart vaza; veja",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a621b51853e9139d",
+      "title": "Logo de \"Man of Tomorrow\" é Revelado e Gera Expectativa",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Thunder Wave. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T02:05:03Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Thunder Wave",
+      "sourceUrl": "https://thunderwave.com.br/2026/12/17/logo-man-of-tomorrow-revelado",
+      "image": "https://thunderwave.com.br/wp-content/uploads/2026/12/thunderwave-1797559505.jpg",
+      "alt": "Imagem publicada por Thunder Wave",
+      "imageCredit": "Imagem: Thunder Wave",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Logo de \"Man of Tomorrow\" é Revelado e Gera Expectativa",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -211,347 +367,9 @@
       }
     },
     {
-      "id": "radar-1e0c24709cdc0d68",
-      "title": "Microsoft testa app do Xbox mais leve no PC",
-      "excerpt": "A Microsoft abriu para testes uma versão reescrita em Rust do app do Xbox para PC, que promete iniciar mais rápido e consumir menos memória.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T01:40:09Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/microsoft-testa-app-do-xbox-mais-leve-no-pc",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/microsoft-testa-app-do-xbox-mais-leve-no-pc-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Microsoft testa app do Xbox mais leve no PC",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b2f21ab604f3d238",
-      "title": "One Piece terá três estátuas de Nami com visual de Wano em 2027",
-      "excerpt": "A fabricante Jimei Palace prepara três estátuas de Nami inspiradas no visual da personagem no arco de Wano.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T01:10:46Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/one-piece-tera-tres-estatuas-de-nami-com-visual-de-wano-em-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/one-piece-tera-tres-estatuas-de-nami-com-visual-de-wano-em-2027-featured.png",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "One Piece terá três estátuas de Nami com visual de Wano em 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5b65411a6f63cdd6",
-      "title": "Outlander ganhará adaptação musical com estreia na Espanha",
-      "excerpt": "A adaptação musical de Outlander está em desenvolvimento e deve estrear na Espanha.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T00:59:06Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/outlander-ganhara-adaptacao-musical-com-estreia-na-espanha",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/outlander-ganhara-adaptacao-musical-com-estreia-na-espanha-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Outlander ganhará adaptação musical com estreia na Espanha",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5f541d816aa64c94",
-      "title": "Vingadores: Doutor Destino estreia com 85% de aprovação do público",
-      "excerpt": "Vingadores: Doutor Destino chegou ao Rotten Tomatoes com 85% de aprovação do público, uma nota que contrasta com a avaliação da crítica.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T00:58:07Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-estreia-com-85-de-aprovacao-do-publico",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-estreia-com-85-de-aprovacao-do-publico-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino estreia com 85% de aprovação do público",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-99e0174e618b23ec",
-      "title": "Gang of Frogs | Preview",
-      "excerpt": "Uma das mecânicas que mais me chamaram a atenção em Gang of Frogs simplesmente envolve… uma mosca.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T00:47:00Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/analises/gang-of-frogs-preview",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/gang-of-frogs-preview-6-1024x576.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Gang of Frogs | Preview",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2d87d7cddb0cb79e",
-      "title": "Robert Pattinson e Matt Reeves vão produzir remake de The Hidden",
-      "excerpt": "Robert Pattinson e Matt Reeves voltarão a trabalhar juntos como produtores em um remake de The Hidden, thriller de ficção científica lançado em 1987.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T00:41:13Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-pattinson-e-matt-reeves-vao-produzir-remake-de-the-hidden",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-pattinson-e-matt-reeves-vao-produzir-remake-de-the-hidden-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Pattinson e Matt Reeves vão produzir remake de The Hidden",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fbf43686cf0e70fd",
-      "title": "World of Warcraft: Forever aumenta dano de chefe após erro em ajuste",
-      "excerpt": "Um erro no ajuste de World of Warcraft: Forever aumentou o dano de uma habilidade de Nythus the Dreambound, chefe de Hyjal Summit, embora a Blizzard tivesse anunciado uma redução.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T00:39:44Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/world-of-warcraft-forever-aumenta-dano-de-chefe-apos-erro-em-ajuste",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/world-of-warcraft-forever-aumenta-dano-de-chefe-apos-erro-em-ajuste-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "World of Warcraft: Forever aumenta dano de chefe após erro em ajuste",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b86614b33e472ba5",
-      "title": "Curta APART entra na pré-lista do Oscar 2027 com roteiro de Spike Lee",
-      "excerpt": "APART, curta-metragem de animação coproduzido pelo estúdio brasileiro Colossal e escrito por Spike Lee, entrou na pré-lista do Oscar 2027 na categoria de Melhor Curta-Metragem de Animação.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T00:24:16Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/curta-apart-entra-na-pre-lista-do-oscar-2027-com-roteiro-de-spike-lee",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/curta-apart-entra-na-pre-lista-do-oscar-2027-com-roteiro-de-spike-lee-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Curta APART entra na pré-lista do Oscar 2027 com roteiro de Spike Lee",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c3784ce42906e56d",
-      "title": "Tom Hardy estaria atrasando MobLand por jogar GTA 6",
-      "excerpt": "Uma alegação não confirmada diz que GTA 6 estaria distraindo Tom Hardy durante as gravações de MobLand.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T00:23:37Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/tom-hardy-estaria-atrasando-mobland-por-jogar-gta-6",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/tom-hardy-estaria-atrasando-mobland-por-jogar-gta-6-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Tom Hardy estaria atrasando MobLand por jogar GTA 6",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-eca5e2baf48b61b1",
-      "title": "Lox Pratt revela conselho de J.K. Rowling para interpretar Draco Malfoy",
-      "excerpt": "Lox Pratt contou que J.K.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T00:10:39Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/lox-pratt-revela-conselho-de-j-k-rowling-para-interpretar-draco-malfoy",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/lox-pratt-revela-conselho-de-j-k-rowling-para-interpretar-draco-malfoy-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Lox Pratt revela conselho de J.K. Rowling para interpretar Draco Malfoy",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a6f33561b9dcc7bd",
-      "title": "Pokémon Estampas Ilustradas Pocket revela novo visual de Piplup",
-      "excerpt": "Pokémon Estampas Ilustradas Pocket ganhou uma nova expansão com um visual de Piplup que destaca o inicial de Sinnoh entre as criaturas de destaque da coleção.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T00:09:42Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/pokemon-estampas-ilustradas-pocket-revela-novo-visual-de-piplup",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/pokemon-estampas-ilustradas-pocket-revela-novo-visual-de-piplup-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pokémon Estampas Ilustradas Pocket revela novo visual de Piplup",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f4fd9015c7fe5442",
-      "title": "10 Filmes de Anime Nota 10 Que Merecem Ser Vistos",
-      "excerpt": "De dramas de guerra a aventuras fantásticas, estes filmes de anime mostram como a animação japonesa pode explorar estilos e emoções muito diferentes.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T00:03:56Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/10-filmes-de-anime-nota-10-que-merecem-ser-vistos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-filmes-de-anime-nota-10-que-merecem-ser-vistos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "10 Filmes de Anime Nota 10 Que Merecem Ser Vistos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c6350b47f035e8fc",
-      "title": "The Morning Show revela imagens da temporada final",
-      "excerpt": "As novas imagens da temporada final de The Morning Show antecipam o musical da Broadway que fará parte dos episódios.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T00:01:50Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/the-morning-show-revela-imagens-da-temporada-final",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-morning-show-revela-imagens-da-temporada-final-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Morning Show revela imagens da temporada final",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-9020a45d85a3aa29",
       "title": "Warner Bros. mostra o logo de Man of Tomorrow antes da estreia em 2027",
-      "excerpt": "A Warner Bros.",
+      "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
@@ -568,6 +386,136 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Warner Bros. mostra o logo de Man of Tomorrow antes da estreia em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a5a56cb598d66ab6",
+      "title": "'Attack on Titan' ganhará filme live-action dirigido por J.A. Bayona, de 'Jurassic World'; diz site",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O GLOBO. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-17T23:14:46Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "O GLOBO",
+      "sourceUrl": "https://oglobo.globo.com/cultura/noticia/2026/12/17/attack-on-titan-ganhara-filme-live-action-dirigido-por-ja-bayona-de-jurassic-world-diz-site.ghtml",
+      "image": "https://s2-oglobo.glbimg.com/GBgurUqPqMf2UrVsQHfjooZIw7w=/987x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/d/w/EhTaz2SS2364VkkGO8IQ/c4a482851a80ece7b6c052de1a9109a1.webp",
+      "alt": "Imagem publicada por O GLOBO",
+      "imageCredit": "Imagem: O GLOBO",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "'Attack on Titan' ganhará filme live-action dirigido por J.A. Bayona, de 'Jurassic World'; diz site",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-34f870ec19713912",
+      "title": "Injustice 3 terá Guilherme Briggs como Superman e Duda Ribeiro como Batman",
+      "excerpt": "Injustice 3 terá Guilherme Briggs como Superman e Duda Ribeiro como Batman na dublagem brasileira.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-17T22:18:32Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/injustice-3-tera-guilherme-briggs-como-superman-e-duda-ribeiro-como-batman",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/1797576739746.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Injustice 3 terá Guilherme Briggs como Superman e Duda Ribeiro como Batman",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-89c0de6cafbbfb20",
+      "title": "Irmãos Russo ainda desenvolvem Vingadores: Guerras Secretas antes das filmagens",
+      "excerpt": "Joe e Anthony Russo afirmam que Vingadores: Guerras Secretas continua tomando forma, mesmo com o início das filmagens previsto para janeiro.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T21:58:11Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-ainda-desenvolvem-vingadores-guerras-secretas-antes-das-filmagens",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/09/Vingadores-2.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Irmãos Russo ainda desenvolvem Vingadores: Guerras Secretas antes das filmagens",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9f1c78e7b00702e3",
+      "title": "Batman: A Queda do Morcego – Parte 3",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T21:57:56Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/filmes/filme-1000048111",
+      "image": "https://br.web.img3.acsta.net/img/3b/f6/3bf6516cde4e1bc676220ef2801603ed.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman: A Queda do Morcego – Parte 3",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-62970c1bb34e24a4",
+      "title": "Attack on Titan retoma filme live-action com novo diretor e roteirista",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-17T20:41:35Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/attack-on-titan-retoma-filme-live-action-com-novo-diretor-e-roteirista",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/attack-on-titan-retoma-filme-live-action-com-novo-diretor-e-roteirista-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Attack on Titan retoma filme live-action com novo diretor e roteirista",
       "tags": [
         "escalacao"
       ],
@@ -577,25 +525,25 @@
       }
     },
     {
-      "id": "radar-2c8939d5ade706b1",
-      "title": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
-      "excerpt": "A série Margô Está em Apuros terá Michael Gandolfini no elenco recorrente de sua 2ª temporada, mas ainda não revelou qual personagem o ator vai interpretar.",
+      "id": "radar-33b803a9af60dc4b",
+      "title": "David Corenswet vira 'Superman da vida real', interrompe autógrafos para checar envolvidos em acidente e viraliza",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira o meme completo na publicação original de Globo."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-17T23:16:18Z",
+      "publishedAt": "2026-12-17T20:16:22Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/michael-gandolfini-entra-na-2a-temporada-de-margo-esta-em-apuros-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Globo",
+      "sourceUrl": "https://revistamonet.globo.com/celebridades/noticia/2026/12/david-corenswet-vira-superman-da-vida-real-interrompe-autografos-para-checar-envolvidos-em-acidente-e-viraliza.ghtml",
+      "image": "https://s2-monet.glbimg.com/CX11oPi9YRScIPZAzI6b0ZIJ_o8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2026/3/C/GVTXevT5igZJfA0YSk9Q/abre-monet-1980-x-1080-2026-12-17t164256.864.png",
+      "alt": "Imagem publicada por Globo",
+      "imageCredit": "Imagem: Globo",
       "syndicated": true,
-      "meme": false,
+      "meme": true,
       "translated": false,
-      "originalTitle": "Michael Gandolfini entra na 2ª temporada de Margô Está em Apuros",
+      "originalTitle": "David Corenswet vira 'Superman da vida real', interrompe autógrafos para checar envolvidos em acidente e viraliza",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -603,53 +551,25 @@
       }
     },
     {
-      "id": "radar-d46e440fcae8b8ca",
-      "title": "Overwatch: vale a pena comprar os passes da 6ª Temporada de 2026?",
-      "excerpt": "A sexta temporada de Overwatch em 2026, Perseguindo Sombras , chegou em 8 de dezembro trazendo novidades interessantes para os jogadores.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T22:48:05Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/artigos/overwatch-vale-pena-passes-6a-temporada",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/overwatch-passe-de-batalha-6-temporada-1-1024x576.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Overwatch: vale a pena comprar os passes da 6ª Temporada de 2026?",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e0d4cb613ba3e309",
-      "title": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
+      "id": "radar-7e38491a814463e9",
+      "title": "Batmóvel vai estacionar em hospital de Vitória com 300 presentes por um motivo especial",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Folha Vitória. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T21:20:00Z",
+      "publishedAt": "2026-12-17T20:15:35Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/deadpool-wolverine-vingadores-doutor-destino",
-      "image": "https://www.einerd.com/wp-content/uploads/2025/07/X-Men-e1786454150749.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
+      "sourceName": "Folha Vitória",
+      "sourceUrl": "https://www.folhavitoria.com.br/cotidiano/batmovel-vai-estacionar-em-hospital-de-vitoria-com-300-presentes-por-um-motivo-especial",
+      "image": "https://uploads.folhavitoria.com.br/imagens/2026/12/Batman-Capixaba-entrega-300-brinquedos-a-criancas-com-cancer-em-Vitoria-2.jpg",
+      "alt": "Imagem publicada por Folha Vitória",
+      "imageCredit": "Imagem: Folha Vitória",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Deadpool e Wolverine estão em Vingadores: Doutor Destino?",
+      "originalTitle": "Batmóvel vai estacionar em hospital de Vitória com 300 presentes por um motivo especial",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -657,25 +577,25 @@
       }
     },
     {
-      "id": "radar-859cf66eafb19c2d",
-      "title": "Digimon Crest Azul revela trailer e estreia em abril",
-      "excerpt": "O novo anime da franquia Digimon ganhou título oficial, trailer, elenco principal e equipe de produção.",
+      "id": "radar-954a15af7ec41815",
+      "title": "Seis pacotes de DLC de jogos da Bethesda chegam ao XBOX Game Pass",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Xbox Wire Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-17T21:09:54Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-17T19:33:27Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/digimon-crest-azul-anime-estreia-abril-2027",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Digimon-Crest-Azul-revela-trailer-e-estreia-em-abril.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
+      "sourceName": "Xbox Wire Brasil",
+      "sourceUrl": "https://news.xbox.com/pt-br/2026/12/17/seis-pacotes-de-dlc-de-jogos-da-bethesda-chegam-ao-xbox-game-pass",
+      "image": "https://xboxwire.thesourcemediaassets.com/sites/8/2026/12/Starfield-Shattered-Space-Hero-9e0b7ed5175e67a52190-ce9d16bbef0ebbd85fb2.jpg",
+      "alt": "Imagem publicada por Xbox Wire Brasil",
+      "imageCredit": "Imagem: Xbox Wire Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Digimon Crest Azul revela trailer e estreia em abril",
+      "originalTitle": "Seis pacotes de DLC de jogos da Bethesda chegam ao XBOX Game Pass",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -683,103 +603,25 @@
       }
     },
     {
-      "id": "radar-013f29af50d2d661",
-      "title": "Marvel revela um Quarteto Fantástico com poderes do Hulk",
-      "excerpt": "Uma nova HQ põe o Quarteto Fantástico do outro lado da radiação gama",
+      "id": "radar-aa8b63769625d2ab",
+      "title": "Nem as estrelas da Marvel resistem a Chris Hemsworth: Florence Pugh disse o que todos pensamos",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-17T21:01:28Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/marvel-revela-um-quarteto-fantastico-com-poderes-do-hulk.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_k1o8UdBWhK34.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Marvel revela um Quarteto Fantástico com poderes do Hulk",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0f64826606fe6962",
-      "title": "The Simpsons: Hit & Run mostra Springfield refeita em trailer que tira sarro de teasers",
-      "excerpt": "A Beenox remasteriza o clássico de 2003 com visual e controles atualizados, e o primeiro trailer mistura animação no traço da série com uma amostra do jogo, previsto para 2027.",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-17T21:00:00Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/the-simpsons-hit-run-mostra-springfield-refeita-em-trailer-que-tira-sarro-de-teasers",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/the-simpsons-hit-and-run-homer-carro-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Simpsons: Hit & Run mostra Springfield refeita em trailer que tira sarro de teasers",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6e246f6b3b87c424",
-      "title": "O que aconteceu com a Terra no universo de Duna?",
-      "excerpt": "O berço da humanidade virou quase lenda no Império",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-17T20:45:45Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/o-que-aconteceu-com-a-terra-no-universo-de-duna.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_yS8N9OKi05DA.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O que aconteceu com a Terra no universo de Duna?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fd8e2bb792a0e5f1",
-      "title": "Vingadores: Doutor Destino tem abertura chocante revelada",
-      "excerpt": "Descrição detalhada dos primeiros minutos do novo filme da Marvel circula na imprensa internacional.",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T20:20:00Z",
+      "publishedAt": "2026-12-17T19:28:49Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/abertura-vingadores-doutor-destino",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-dooms-day-personagens.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
+      "sourceName": "AdoroCinema",
+      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000237826",
+      "image": "https://br.web.img3.acsta.net/img/f7/ff/f7ff7e1c57d4128eaa5b3a1b54415d9d.jpg",
+      "alt": "Imagem publicada por AdoroCinema",
+      "imageCredit": "Imagem: AdoroCinema",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino tem abertura chocante revelada",
+      "originalTitle": "Nem as estrelas da Marvel resistem a Chris Hemsworth: Florence Pugh disse o que todos pensamos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -787,51 +629,25 @@
       }
     },
     {
-      "id": "radar-7abac6c44ea66869",
-      "title": "HOT WHEELS Infinite Rush recebe expansão dedicada à Ferrari",
-      "excerpt": "A Milestone e a Mattel anunciaram nesta quinta-feira, 17, que HOT WHEELS Infinite Rush recebeu o Ferrari Expansion Pack.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T19:42:01Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/hot-wheels-infinite-rush-expansao-ferrari",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/hot-wheels-infinite-rush-ganha-expansao-da-ferrari-com-ilha-e-oito-carros-featured.webp",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "HOT WHEELS Infinite Rush recebe expansão dedicada à Ferrari",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-4e3b7ec4bb9545bd",
-      "title": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
+      "id": "radar-1b42064930ad8753",
+      "title": "Por que Hollywood evita gravar filmes em ordem cronológica? O caso de 'The Batman Part II'",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T19:20:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T19:23:00Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-cena-vazada",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/cena-vazada-vingadores.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/por-que-hollywood-evita-gravar-filmes-em-ordem-cronologica-o-caso-de-the-batman-part-ii,ed47bdd32ffd58d0da76d8448ae95ab244j4hokp.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/17/142771788-batman-parte-ii-e-adiado-novamente-e-estreia-fica-para-2028.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Cena vazada de Vingadores: Doutor Destino divide os fãs",
+      "originalTitle": "Por que Hollywood evita gravar filmes em ordem cronológica? O caso de 'The Batman Part II'",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -865,34 +681,6 @@
       }
     },
     {
-      "id": "radar-afb84779f068b0c7",
-      "title": "Análise Arkade: Stage Tour não é um Guitar Hero e isso é tão bom quanto é ruim",
-      "excerpt": "Que Guitar Hero foi uma franquia de enorme sucesso nos anos 2000 a maioria já sabe.",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T19:00:00Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/analise-arkade-stage-tour",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/2b2298f3a33b1f8827cd9b11317dd0383e408c75dcf05a61d2e374c021151fbb-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Análise Arkade: Stage Tour não é um Guitar Hero e isso é tão bom quanto é ruim",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-35194178f588d121",
       "title": "Fenzza lança linha de cuidados pessoais de Vingadores: Doutor Destino para o público masculino",
       "excerpt": "A Fenzza lança linha de cuidados pessoais masculina inspirada em Vingadores: Doutor Destino, com shampoo, sabonete, loção pós-barba e body splash em embalagens temáticas Marvel.",
@@ -901,7 +689,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T18:54:23Z",
+      "publishedAt": "2026-12-17T18:54:00Z",
       "displayDate": "17 dez. 2026",
       "sourceName": "Geek Publicitário",
       "sourceUrl": "https://gkpb.com.br/202625/fenzza-vingadores-doutor-destino",
@@ -919,25 +707,53 @@
       }
     },
     {
-      "id": "radar-7116438da7e0b4fa",
-      "title": "WoW Forever: como preparar seu grupo para as novas raids e evitar problemas durante os combates",
-      "excerpt": "Confira como preparar seu grupo para as raids de WoW Forever, desde equipamentos e organização até a estabilidade da conexão",
+      "id": "radar-f9362e8e69e1f144",
+      "title": "Maior surpresa de Vingadores: Doomsday pode retornar em Guerras Secretas mesmo após morte",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-17T18:54:17Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T17:25:32Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/descontos/158628/wow-forever-como-preparar-seu-grupo-para-as-novas-raids-e-evitar-problemas-durante-os-combates",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/bxprpcqr5j551793833689036_xeb3.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
+      "sourceName": "bra1.com.br",
+      "sourceUrl": "https://www.bra1.com.br/geral/id-751172/maior_surpresa_de_vingadores_doomsday_pode_retornar_em_guerras_secretas_mesmo_apos_morte",
+      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/751172.webp",
+      "alt": "Imagem publicada por bra1.com.br",
+      "imageCredit": "Imagem: bra1.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "WoW Forever: como preparar seu grupo para as novas raids e evitar problemas durante os combates",
+      "originalTitle": "Maior surpresa de Vingadores: Doomsday pode retornar em Guerras Secretas mesmo após morte",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b4913eae9764b379",
+      "title": "Midori no Makibao tem novo anime anunciado",
+      "excerpt": "Adaptação estreou há 30 anos.",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-17T16:47:00Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/midori-no-makibao-novo-anime-anuncio-2027",
+      "image": "https://a.storyblok.com/f/178900/1460x1033/415e28ffae/midori_no_makibao_30th_anniversary_art.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Midori no Makibao tem novo anime anunciado",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -945,25 +761,155 @@
       }
     },
     {
-      "id": "radar-950ff82b0d3c6246",
-      "title": "Falcom anuncia Trails beyond the Horizon II e remakes de Trails in the Sky the 3rd e Trails from Zero",
-      "excerpt": "A continuação vai ser lançada em 2027.",
+      "id": "radar-09f7eefe8fc3c505",
+      "title": "Quem é Nômade em Vingadores: Doutor Destino, e o que isso diz sobre Guerras Secretas?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T16:25:00Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-nomade-capitao-america-explicado",
+      "image": "https://cdn.ome.lt/w91mFn2o_tJ4caj2bvoQ35_K9sc=/1200x630/smart/filters:format(webp)/extras/conteudos/steve_lEVPjca.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quem é Nômade em Vingadores: Doutor Destino, e o que isso diz sobre Guerras Secretas?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-eb34f2374879efae",
+      "title": "Star Tripper tem anime anunciado para 2027",
+      "excerpt": "Um trailer de anúncio foi divulgado.",
       "body": [
         "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-17T18:07:00Z",
+      "publishedAt": "2026-12-17T15:47:00Z",
       "displayDate": "17 dez. 2026",
       "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/trails-beyond-the-horizon-trails-in-the-sky-3rd-trails-from-zero-remakes-anuncios",
-      "image": "https://a.storyblok.com/f/178900/1024x576/1e7b586fd5/trails-beyond-the-horizon-2-shizuna.jpg",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/star-tripper-anime-anuncio-2027",
+      "image": "https://a.storyblok.com/f/178900/1460x821/17b4b568bf/star-tripper.jpg",
       "alt": "Imagem publicada por Crunchyroll Brasil",
       "imageCredit": "Imagem: Crunchyroll Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Falcom anuncia Trails beyond the Horizon II e remakes de Trails in the Sky the 3rd e Trails from Zero",
+      "originalTitle": "Star Tripper tem anime anunciado para 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-00469a5401b37565",
+      "title": "David Corenswet ajuda envolvidos em acidente após sessão de filme",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T15:32:41Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/david-corenswet-ajuda-envolvidos-em-acidente-apos-sessao-de-filme",
+      "image": "https://www.maquinanerd.com.br/media/fbe7cf59-c3c7-4130-9460-f294ed9b9b52/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet ajuda envolvidos em acidente após sessão de filme",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8e7c30b56bcce9e1",
+      "title": "David Corenswet ajuda vítimas de acidente, vira Superman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T15:21:18Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/david-corenswet-ajuda-vitimas-de-acidente-vira-superman",
+      "image": "https://culpadolag.com.br/storage/posts/8bc8dc13-a915-45e6-bc0d-ef67fbfdcf59.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "David Corenswet ajuda vítimas de acidente, vira Superman",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b576d0fb02d1577f",
+      "title": "Andrew Garfield volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Exame. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T15:06:29Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Exame",
+      "sourceUrl": "https://exame.com/pop/andrew-garfield-volta-como-homem-aranha-em-vingadores-doutor-destino",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Andrew-Garfield-homem-aranha.jpg",
+      "alt": "Imagem publicada por Exame",
+      "imageCredit": "Imagem: Exame",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Andrew Garfield volta como Homem-Aranha em 'Vingadores: Doutor Destino'?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-10bbca58c50b95f7",
+      "title": "Florence Pugh revela que foi mais fácil trabalhar em Duna: Parte 3 do que em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-17T15:00:46Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/florence-pugh-duna-parte-3-vingadores-doutor-destino",
+      "image": "https://cdn.ome.lt/s9P_JLJkL8O43J1dfyBkrPDqvhs=/1200x630/smart/filters:format(webp)/extras/conteudos/yelena.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Florence Pugh revela que foi mais fácil trabalhar em Duna: Parte 3 do que em Vingadores: Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -979,7 +925,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T17:21:00Z",
+      "publishedAt": "2026-12-17T15:00:00Z",
       "displayDate": "17 dez. 2026",
       "sourceName": "Ei Nerd",
       "sourceUrl": "https://www.einerd.com/doutor-destino-variante-tony-stark",
@@ -997,25 +943,25 @@
       }
     },
     {
-      "id": "radar-1053bdebcc3d129f",
-      "title": "Nike Air Max 90 “Doctor Doom”: tênis não oficial chega em dezembro de 2026 com as cores do vilão da Marvel",
+      "id": "radar-562dedcc5b3d9634",
+      "title": "David Corenswet diz que ‘Man Of Tomorrow’ será melhor que ‘Superman’",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Rolling Stone Brasil. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T16:30:00Z",
+      "publishedAt": "2026-12-17T14:18:50Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/nike-air-max-90-doctor-doom-tenis-nao-oficial-chega-em-dezembro-de-2026-com-as-cores-do-vilao-da-marvel",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/IMG_6209-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
+      "sourceName": "Rolling Stone Brasil",
+      "sourceUrl": "https://rollingstone.com.br/cinema/david-corenswet-diz-que-man-of-tomorrow-sera-melhor-que-superman",
+      "image": "https://rollingstone.com.br/wp-content/uploads/2026/12/Man-of-Tomorrow-sequencia-de-Superman-passa-por-refilmagens-confirma-ator.jpg",
+      "alt": "Imagem publicada por Rolling Stone Brasil",
+      "imageCredit": "Imagem: Rolling Stone Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Nike Air Max 90 “Doctor Doom”: tênis não oficial chega em dezembro de 2026 com as cores do vilão da Marvel",
+      "originalTitle": "David Corenswet diz que ‘Man Of Tomorrow’ será melhor que ‘Superman’",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1023,78 +969,54 @@
       }
     },
     {
-      "id": "radar-7e48a452267dc2c9",
-      "title": "Vingadores: Doutor Destino revela o que houve com Kang?",
-      "excerpt": "",
+      "id": "radar-31077f2256bd1ef8",
+      "title": "Nintendo Switch e Switch 2 terão retrospectiva de 2026 em janeiro de 2027",
+      "excerpt": "A Nintendo anunciou que a retrospectiva de 2026 dos jogadores de Switch e Switch 2 será disponibilizada em janeiro de 2027.",
       "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-17T12:11:05.865000Z",
+      "displayDate": "17 dez. 2026",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/nintendo-switch-switch2-terao-retrospectiva-2026-janeiro-2027.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJvRCHSCKdFlVDQYuykJKULY0gX0o5p5_iNN1Y5BOJCppkWBqDUqhtyjwJHPaEiQq_VHR29n4SEtxD8ULVrpj4TGeaI1flGpvbtJMk4GWNdyqmEh26W_AhrvfXuquLZcii0w1TRaS79iB-OnNyBwQbnhV8pmMDKu8Zd3Ybspwvnaor85K8bT7mE8haMMA/s72-w640-h360-c/montagem-capa-retrospectiva-nintendo-2026.png",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Nintendo Switch e Switch 2 terão retrospectiva de 2026 em janeiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-31fcb8d6ee572618",
+      "title": "Com 44% no Rotten Tomatoes, Vingadores: Doutor Destino é o filme pior avaliado da Marvel",
+      "excerpt": "Recorde negativo da Marvel“Vingadores: Doutor Destino” se tornou oficialmente o filme pior avaliado do Universo Cinematográfico Marvel (MCU) no Rotten Tomatoes.",
+      "body": [
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T16:14:36Z",
+      "publishedAt": "2026-12-17T08:49:46Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-kang",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/kang-doomsday.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-pior-avaliado-mcu",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/07/Avengers-Doomsday-800x499.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino revela o que houve com Kang?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-18dfbde47b4bf357",
-      "title": "Por que uma cicatriz pequena bastava para o Doutor Destino?",
-      "excerpt": "Para Jack Kirby, Victor não suportava a ideia de ter um defeito",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      "originalTitle": "Com 44% no Rotten Tomatoes, Vingadores: Doutor Destino é o filme pior avaliado da Marvel",
+      "tags": [
+        "analise"
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T15:21:17Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-uma-cicatriz-pequena-bastava-para-o-doutor-destino.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_XKM7Ue9mkI8p.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Por que uma cicatriz pequena bastava para o Doutor Destino?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6f70f2728dccfa2a",
-      "title": "Reina de TEKKEN 8 chega a FATAL FURY: City of the Wolves como última personagem da Temporada 3",
-      "excerpt": "A SNK Corporation confirmou que Reina, personagem da franquia TEKKEN da Bandai Namco, já está disponível em FATAL FURY: City of the Wolves.",
-      "body": [
-        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T15:15:00Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Arkade",
-      "sourceUrl": "https://arkade.com.br/reina-de-tekken-8-chega-a-fatal-fury-city-of-the-wolves-como-ultima-personagem-da-temporada-3",
-      "image": "https://arkade.com.br/wp-content/uploads/2026/12/IMG_6206-1.webp",
-      "alt": "Imagem publicada por Arkade",
-      "imageCredit": "Imagem: Arkade",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Reina de TEKKEN 8 chega a FATAL FURY: City of the Wolves como última personagem da Temporada 3",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -1109,7 +1031,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T13:31:51Z",
+      "publishedAt": "2026-12-17T08:08:06Z",
       "displayDate": "17 dez. 2026",
       "sourceName": "IGN Brasil",
       "sourceUrl": "https://br.ign.com/avengers-doomsday/158622/quem-morre-em-vingadores-doutor-destino",
@@ -1127,157 +1049,25 @@
       }
     },
     {
-      "id": "radar-136d461ec04c5ae9",
-      "title": "Pesquisa para reembolso de ingressos de Vingadores: Doutor Destino aumentam no Google depois de fãs ficarem decepcionados com o novo filme da Marvel",
-      "excerpt": "",
+      "id": "radar-31f944c8161d2728",
+      "title": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
+      "excerpt": "O filme será lançado no Japão em 2027",
       "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T13:01:58Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-17T07:40:15Z",
       "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158620/pesquisa-para-reembolso-de-ingressos-de-vingadores-doutor-destino-aumentam-no-google-depois-de-fas-f",
-      "image": "https://sm.ign.com/ign_br/news/s/searches-f/searches-for-doomsday-refund-skyrocket-on-google-as-early-re_dwba.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/17/makoto-shinkai-filme-window-between-us-imagem",
+      "image": "https://a.storyblok.com/f/178900/1200x630/023e1fe09a/window-between-us.png",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Pesquisa para reembolso de ingressos de Vingadores: Doutor Destino aumentam no Google depois de fãs ficarem decepcionados com o novo filme da Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c2aed0f1b996aee8",
-      "title": "O filho do Capitão América em Vingadores: Doutor Destino já existia nos quadrinhos?",
-      "excerpt": "Steve Rogers já foi pai nas HQs, mas a família do filme é diferente",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-17T12:22:08Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/o-filho-do-capitao-america-em-vingadores-doutor-destino-ja-existia-nos-quadrinhos.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_DOs8YK0TNLiw.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O filho do Capitão América em Vingadores: Doutor Destino já existia nos quadrinhos?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-49a6729f8921b6f9",
-      "title": "Path of Exile 2 gamescom ONL 2026 Full Release Trailer - Screenshots",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-17T12:07:10Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/path-of-exile-2/158610/path-of-exile-2-gamescom-onl-2026-full-release-trailer-screenshots",
-      "image": "https://sm.ign.com/ign_br/gallery/p/path-of-ex/path-of-exile-2-gamescom-onl-2026-full-release-trailer-scree_v8tm.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Path of Exile 2 gamescom ONL 2026 Full Release Trailer - Screenshots",
-      "tags": [
-        "evento"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2c3a3940b7c35dd3",
-      "title": "Analista teme que recepção de Vingadores: Doutor Destino possa prejudicar desempenho de futuros projetos do MCU",
-      "excerpt": "A destruição de um universo",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T11:54:29Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158608/analista-teme-que-recepcao-de-vingadores-doutor-destino-possa-prejudicar-desempenho-de-futuros-proje",
-      "image": "https://sm.ign.com/ign_br/news/w/wall-stree/wall-street-analyst-fears-avengers-doomsdays-reception-may-d_4xht.png",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Analista teme que recepção de Vingadores: Doutor Destino possa prejudicar desempenho de futuros projetos do MCU",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-67f527e9cffcba06",
-      "title": "“Formem suas próprias opiniões. Fiquem irritados. Discutam”: Joe Russo divulga comunicado após Vingadores: Doutor Destino se tornar o filme do MCU com pior avaliação",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T11:37:53Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158607/formem-suas-proprias-opinioes-fiquem-irritados-discutam-joe-russo-divulga-comunicado-apos-vingadores",
-      "image": "https://sm.ign.com/ign_br/news/f/form-your-/form-your-own-opinions-get-angry-argue-take-ownership-joe-ru_92cq.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "“Formem suas próprias opiniões. Fiquem irritados. Discutam”: Joe Russo divulga comunicado após Vingadores: Doutor Destino se tornar o filme do MCU com pior avaliação",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d9f1b5accafbdb6d",
-      "title": "Dunesday: por que Vingadores e Duna vão disputar o mesmo fim de semana?",
-      "excerpt": "A dobradinha começou com um adiamento da Marvel",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-17T10:05:41Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/dunesday-por-que-vingadores-e-duna-vao-disputar-o-mesmo-fim-de-semana.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_8PCXBSMjiQDz.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dunesday: por que Vingadores e Duna vão disputar o mesmo fim de semana?",
+      "originalTitle": "Window between us, novo filme de Makoto Shinkai, ganha mais informações",
       "tags": [],
       "editorialReview": {
         "status": "native",
