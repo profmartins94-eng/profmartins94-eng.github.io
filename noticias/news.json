@@ -1,27 +1,131 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T17:43:00.396618Z",
+  "updatedAt": "2026-12-19T19:46:25.503189Z",
   "articles": [
     {
-      "id": "radar-e27f17b3d9d3f0ec",
-      "title": "Rayman: produtor da série entende o entusiasmo dos fãs em ver o personagem em Super Smash Bros.",
-      "excerpt": "A franquia Super Smash Bros.",
+      "id": "radar-9672de7aab28297b",
+      "title": "Notícia: Nerd Experience promove sessão exclusiva de \"Vingadores: Doutor Destino\" para integrantes do Next Level",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em BH Eventos. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T19:33:21Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "BH Eventos",
+      "sourceUrl": "https://www.bheventos.com.br/noticia/12-18-2026-nerd-experience-promove-sessao-exclusiva-de-vingadores-doutor-destino-para-integrantes-do-next-level",
+      "image": "http://bheventosimages.s3.amazonaws.com/system/news/images/000/094/334/interna/Cosplay-Vingadores-no-Nerd-Experience---Foto-Mobox-Producoes.jpg?1797708663",
+      "alt": "Imagem publicada por BH Eventos",
+      "imageCredit": "Imagem: BH Eventos",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Notícia: Nerd Experience promove sessão exclusiva de \"Vingadores: Doutor Destino\" para integrantes do Next Level",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6aa802456b5c0a61",
+      "title": "2ª temporada de Black Clover ganha arte de Yami e Nacht partindo para a batalha",
+      "excerpt": "Você pode conferir os destaques das lutas da temporada atual em um novo vídeo",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-19T19:25:00Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/anime-black-clover-temporada-2-arte-yami-nacht",
+      "image": "https://a.storyblok.com/f/178900/960x540/3fd3118ce4/black-clover-s2-pv.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "2ª temporada de Black Clover ganha arte de Yami e Nacht partindo para a batalha",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8ed7ee69fe008196",
+      "title": "GTA 6: glitch permite registrar barcos e tanques",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T19:22:53Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/gta-6-glitch-permite-registrar-barcos-e-tanques",
+      "image": "https://culpadolag.com.br/storage/posts/5d4f215b-ab1c-4248-a560-0f7d1c51ace1.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "GTA 6: glitch permite registrar barcos e tanques",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6913b5d9a787e5fe",
+      "title": "Controle da 8BitDo inspirado no GameCube já pode ser comprado por brasileiros",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em projectn.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T19:03:54Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "projectn.com.br",
+      "sourceUrl": "https://projectn.com.br/controle-da-8bitdo-inspirado-no-gamecube-ja-pode-ser-comprado-por-brasileiros",
+      "image": "https://projectn.com.br/wp-content/uploads/2026/11/8bitdo-gc-controller.jpg",
+      "alt": "Imagem publicada por projectn.com.br",
+      "imageCredit": "Imagem: projectn.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Controle da 8BitDo inspirado no GameCube já pode ser comprado por brasileiros",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a4b8b8596de56242",
+      "title": "The Legend of Zelda: Ocarina of Time — localização de todos os Pedaços de Coração (Parte 4)",
+      "excerpt": "Na semana passada, conquistamos vinte e sete Pedaços de Coração de The Legend of Zelda: Ocarina of Time .",
       "body": [
         "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:33:42.570000Z",
+      "publishedAt": "2026-12-19T19:00:00Z",
       "displayDate": "19 dez. 2026",
       "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/rayman-produtor-da-serie-entende-o-entusiasmo-dos-fas-em-ver-o-personagem-em-super-smash-bros.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhw6yZdD2Knc0P6FKGpzK6KtnZswP4l3XCvtbnp2B9SM8sqxpMOYgGnuDsr0ONy89DY-2wgLIaxsKU0YaxIJLyHLujXKc42j4MXcrw8e0yX3mjbWWWC5MnGFOqm4vYCtqV1c5O6vdYWkvMy1IPTyLCLAWUFhz_rwbybeWeVAyI2hWbbfpw8CRfpeFJkKZMj/s72-w640-h360-c/rayman-produtor-da-serie-entende-o-entusiasmo-dos-fas-em-ver-o-personagem-em-super-smash-bros.png",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/the-legend-of-zelda-ocarina-of-time-localizacao-todos-pedacos-de-coracao-parte4.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYLjL2DyyIZbOrngAjW6GMuAUu2W1WReYa1yKGZ4p7CnJ3WUwBDiRfQNGrjHV-eHyilG7cloUODepSXMVYfluG0nwQvPOIEs7Oec8RsFFTv5Y7KatqeFwHA-d6Ge7sc5AslbLIzRuT5A4-6XhJPmstFyJUp5Oa__pOc06899MVsah30Yx50GVpfjnBxovU/s72-w640-h360-c/capa.png",
       "alt": "Imagem publicada por Nintendo Blast",
       "imageCredit": "Imagem: Nintendo Blast",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Rayman: produtor da série entende o entusiasmo dos fãs em ver o personagem em Super Smash Bros.",
+      "originalTitle": "The Legend of Zelda: Ocarina of Time — localização de todos os Pedaços de Coração (Parte 4)",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,25 +133,25 @@
       }
     },
     {
-      "id": "radar-0335088446ee67c7",
-      "title": "Nintendo detalha em pedido de patente como usar IA para reduzir o espaço que jogos ocupam em cartuchos",
-      "excerpt": "",
+      "id": "radar-fd95c7ec34c2d0c2",
+      "title": "Dragon Acres leva dragões a um simulador de fazenda no PC",
+      "excerpt": "Dragon Acres combina plantio, exploração e criação de criaturas fantásticas em um simulador de fazenda para PC.",
       "body": [
-        "Confira a cobertura completa em Universo Nintendo. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:30:15Z",
+      "publishedAt": "2026-12-19T18:57:11Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "Universo Nintendo",
-      "sourceUrl": "https://universonintendo.com/nintendo-detalha-em-pedido-de-patente-como-usar-ia-para-reduzir-o-espaco-que-jogos-ocupam-em-cartuchos",
-      "image": "https://universonintendo.com/wp-content/uploads/2026/12/Nintendo-Planejamento-KEYART.png",
-      "alt": "Imagem publicada por Universo Nintendo",
-      "imageCredit": "Imagem: Universo Nintendo",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/dragon-acres-leva-dragoes-a-um-simulador-de-fazenda-no-pc",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-acres-leva-dragoes-a-um-simulador-de-fazenda-no-pc-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Nintendo detalha em pedido de patente como usar IA para reduzir o espaço que jogos ocupam em cartuchos",
+      "originalTitle": "Dragon Acres leva dragões a um simulador de fazenda no PC",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,25 +159,51 @@
       }
     },
     {
-      "id": "radar-916842d1e2f86604",
-      "title": "Melhores promoções de jogos no final do ano de 2026 para PC e consoles",
-      "excerpt": "Dezembro chegou e, juntamente com as festividades de Natal, as férias escolares e os preparativos para o Ano-Novo, temos um dos momentos mais aguardados pelos jogadores.",
+      "id": "radar-a0887e1a5c9a2d69",
+      "title": "The Witcher 4 quer levar escolhas e investigação mais longe nas missões secundárias",
+      "excerpt": "The Witcher 4 pretende dar mais peso às missões secundárias, com investigações em que a interpretação das pistas pode mudar o desfecho.",
       "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:29:52Z",
+      "publishedAt": "2026-12-19T18:56:48Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/artigos/melhores-promocoes-jogos-fim-ano-2026",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/Melhores-promocoes-de-jogos-no-final-do-ano-de-2026-para-PC-e-consoles-capa-1024x576.png",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/the-witcher-4-quer-levar-escolhas-e-investigacao-mais-longe-nas-missoes-secundarias",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-witcher-4-quer-levar-escolhas-e-investigacao-mais-longe-nas-missoes-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Melhores promoções de jogos no final do ano de 2026 para PC e consoles",
+      "originalTitle": "The Witcher 4 quer levar escolhas e investigação mais longe nas missões secundárias",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5d90c5fcd773b22c",
+      "title": "Duna: Parte 3 fatura US$ 40 milhões no primeiro dia e bate recorde da franquia nos EUA",
+      "excerpt": "Duna: Parte 3 somou US$ 40 milhões em seu primeiro dia de lançamento nos Estados Unidos e alcançou a maior abertura diária da trilogia dirigida por Denis Villeneuve.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-19T18:39:17Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/duna-parte-3-fatura-us-40-milhoes-no-primeiro-dia-e-bate-recorde-da-franquia-nos-eua",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/duna-parte-3-bate-recorde-de-estreia-da-franquia-nos-eua-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna: Parte 3 fatura US$ 40 milhões no primeiro dia e bate recorde da franquia nos EUA",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,136 +237,6 @@
       }
     },
     {
-      "id": "radar-ef6fc5bc038d6a03",
-      "title": "QuackShot completa 35 anos no Mega Drive",
-      "excerpt": "A aventura de QuackShot no Mega Drive chega aos 35 anos neste dezembro, celebrando uma das viagens mais curiosas do Pato Donald nos videogames.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:24:26Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/quackshot-completa-35-anos-no-mega-drive",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/quackshot-completa-35-anos-no-mega-drive-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "QuackShot completa 35 anos no Mega Drive",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-845b383da5c96bf0",
-      "title": "Pokémon Winds and Waves pode ganhar novidades no Pokémon Day 2027",
-      "excerpt": "A The Pokémon Company pode apresentar novidades de Pokémon Winds and Waves no Pokémon Day 2027, marcado para 27 de fevereiro.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:23:38Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/pokemon-winds-and-waves-pode-ganhar-novidades-no-pokemon-day-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/pokemon-winds-and-waves-pode-ganhar-novidades-no-pokemon-day-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pokémon Winds and Waves pode ganhar novidades no Pokémon Day 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-89a370fd31228391",
-      "title": "Veja os lançamentos da PlayStation Store entre 20 e 26 de dezembro de 2026",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em PSX Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T17:21:29Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "PSX Brasil",
-      "sourceUrl": "https://psxbrasil.com.br/veja-os-lancamentos-da-playstation-store-entre-20-e-26-de-dezembro-de-2026",
-      "image": "https://psxbrasil.com.br/wp-content/uploads/2026/12/PlayStation-Store-Lancamentos-Fim-Dezembro.jpg",
-      "alt": "Imagem publicada por PSX Brasil",
-      "imageCredit": "Imagem: PSX Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Veja os lançamentos da PlayStation Store entre 20 e 26 de dezembro de 2026",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8eb8b055a907f0e8",
-      "title": "Astro de 'Vingadores: Doutor Destino' diz que o problema dos filmes é o excesso de atores famosos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T17:05:53Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Globo",
-      "sourceUrl": "https://revistamonet.globo.com/filmes/noticia/2026/12/astro-de-vingadores-doutor-destino-diz-que-o-problema-dos-filmes-e-o-excesso-de-atores-famosos.ghtml",
-      "image": "https://s2-monet.glbimg.com/SlIF73R95KojI8gpDk4kfMwiimo=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_e7c91519bbbb4fadb4e509085746275d/internal_photos/bs/2026/9/j/mXY0fkTeSylsSctpZU4A/paul-rudd-marvel-abre.png",
-      "alt": "Imagem publicada por Globo",
-      "imageCredit": "Imagem: Globo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Astro de 'Vingadores: Doutor Destino' diz que o problema dos filmes é o excesso de atores famosos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a61f6dd1c8c25b34",
-      "title": "Vingadores: Doomsday, Bragança | Agenda Nordeste",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Jornal Nordeste. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T16:58:25Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Jornal Nordeste",
-      "sourceUrl": "https://jornalnordeste.com/agenda/vingadores-doomsday-2",
-      "image": "https://jornalnordeste.com/api/cms/api/agendaImage/file/agenda-9bf4a91c.webp",
-      "alt": "Imagem publicada por Jornal Nordeste",
-      "imageCredit": "Imagem: Jornal Nordeste",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doomsday, Bragança | Agenda Nordeste",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-45ffd0d8afbfc33e",
       "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
       "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
@@ -263,58 +263,6 @@
       }
     },
     {
-      "id": "radar-f0bd1097a98fb1d4",
-      "title": "Robert Eggers cogita adaptar Meridiano de Sangue para o cinema",
-      "excerpt": "Robert Eggers revelou que já pensou em adaptar Meridiano de Sangue para o cinema.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T16:54:27Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/robert-eggers-cogita-adaptar-meridiano-de-sangue-para-o-cinema",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/robert-eggers-cogita-adaptar-meridiano-de-sangue-para-o-cinema-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Eggers cogita adaptar Meridiano de Sangue para o cinema",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-338d72797c462f00",
-      "title": "Duna: Parte Três deve superar recorde de estreia da franquia",
-      "excerpt": "Duna: Parte Três caminha para estabelecer um novo recorde de estreia da franquia, com mais de US$ 40 milhões arrecadados no primeiro dia de exibição nos Estados Unidos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-19T16:44:11Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/duna-parte-tres-deve-superar-recorde-de-estreia-da-franquia",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/duna-parte-tres-deve-superar-recorde-de-estreia-da-franquia-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Duna: Parte Três deve superar recorde de estreia da franquia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-aa6dd6b6c9051942",
       "title": "Programa \"Entre Fãs\" visita acervo de Ivan Costa, um dos maiores colecionadores de Batman do mundo",
       "excerpt": "",
@@ -334,32 +282,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Programa \"Entre Fãs\" visita acervo de Ivan Costa, um dos maiores colecionadores de Batman do mundo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a44aea6c5df5f6b3",
-      "title": "The Witcher 3 ganha 18 missões extras com mod gratuito para PC",
-      "excerpt": "Um mod gratuito adiciona 18 missões extras a The Witcher 3: Wild Hunt, mas elas não trazem histórias e atividades inteiramente inéditas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-19T15:13:43Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/the-witcher-3-ganha-18-missoes-extras-com-mod-gratuito-para-pc",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-witcher-3-ganha-18-missoes-extras-com-mod-gratuito-para-pc-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Witcher 3 ganha 18 missões extras com mod gratuito para PC",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -497,6 +419,32 @@
       }
     },
     {
+      "id": "radar-d796b72cd2d1dfc2",
+      "title": "Jeep transforma cenas de ‘Vingadores: Doutor Destino’ em testes para o Avenger",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em A TARDE. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T13:06:13Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "A TARDE",
+      "sourceUrl": "https://atarde.com.br/autos/jeep-transforma-cenas-de-vingadores-doutor-destino-em-testes-para-o-avenger-1413196",
+      "image": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/jeep-transforma-cenas-de-vingadores-doutor-destino0141319600202612191006.webp?xid=7525336",
+      "alt": "Imagem publicada por A TARDE",
+      "imageCredit": "Imagem: A TARDE",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jeep transforma cenas de ‘Vingadores: Doutor Destino’ em testes para o Avenger",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-7507d8df1794007d",
       "title": "My Hero Academia tem novo filme anunciado",
       "excerpt": "O autor do mangá, Kohei Horikoshi, assume o cargo de “produtor executivo-chefe”",
@@ -516,32 +464,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "My Hero Academia tem novo filme anunciado",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-3c7fd22b2d586f81",
-      "title": "Batman, O Retorno",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T10:43:48Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro&partnership=timeshow%3Fing_source%3Dapi&ing_medium=link-cinema&ing_campaign=timeshow",
-      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Batman, O Retorno",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -757,6 +679,32 @@
       }
     },
     {
+      "id": "radar-d8d14e05364e47cc",
+      "title": "Robert Downey Jr. comenta cena final de Avengers: Doomsday",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T05:12:45Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/robert-downey-jr-comenta-cena-final-de-avengers-doomsday",
+      "image": "https://culpadolag.com.br/storage/posts/8f6c86e6-8e9a-4d0f-b109-9efb3b528ead.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. comenta cena final de Avengers: Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-4a7275e2ce5d5b0c",
       "title": "James Gunn desmente atrito com Matt Reeves e revela entrave em Superman 2",
       "excerpt": "",
@@ -863,32 +811,6 @@
       }
     },
     {
-      "id": "radar-8fae41a218db3f59",
-      "title": "Pokémon Horizontes ganha novo teaser da temporada que estreia em outubro de 2027",
-      "excerpt": "Enquanto isso, os fãs no Japão poderão acompanhar Pokémon Research!",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T01:35:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/pokemon-horizontes-novo-teaser-temporada-outubro-2027",
-      "image": "https://a.storyblok.com/f/178900/1919x1079/5a7d7068dd/pokemon-teaser-hero.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pokémon Horizontes ganha novo teaser da temporada que estreia em outubro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-b440a22181f0874e",
       "title": "A incerteza que cerca Ben Schwartz e o futuro do Plastic Man na DC pós-Gunn",
       "excerpt": "",
@@ -915,25 +837,51 @@
       }
     },
     {
-      "id": "radar-dcec88b8df26778a",
-      "title": "James Gunn desmente briga com Matt Reeves por causa do Batman de Robert Pattinson",
-      "excerpt": "",
+      "id": "radar-325ed153f0fb3943",
+      "title": "Vingadores: Doutor Destino afunda para 39% de aprovação na estreia",
+      "excerpt": "Rejeição aumenta na estreia“Vingadores: Doutor Destino” chegou aos cinemas dos Estados Unidos nesta sexta-feira (18/12) com apenas 39% de aprovação no Rotten Tomatoes.",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T01:05:49Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-aprovacao-reembolso",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/Doctor-Doom-Avengers-Doomsday-800x533.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino afunda para 39% de aprovação na estreia",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4eaa4309da1ef592",
+      "title": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
+      "excerpt": "Reportagem sobre os bastidores da DC Studios levantou rumores de atrito entre os dois cineastas.",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-18T20:59:00Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/james-gunn-desmente-briga-com-matt-reeves-por-causa-do-batman-de-robert-pattinson",
-      "image": "https://ovicio.com.br/wp-content/uploads/2025/07/20250718-image-8.png",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/10/Capa-Site-2026-10-29T214828.942.png",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "James Gunn desmente briga com Matt Reeves por causa do Batman de Robert Pattinson",
+      "originalTitle": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -941,25 +889,25 @@
       }
     },
     {
-      "id": "radar-e2627b1793e91617",
-      "title": "Superman 2 | Quando sai o trailer? James Gunn comenta",
+      "id": "radar-c2f3a3fc23d29c42",
+      "title": "Warner Bros. Pictures revela calendário de filmes para 2027 com Senhor dos Anéis, Superman, Minecraft e Godzilla",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Gamers & Games. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T20:53:00Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-18T19:56:35Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/superman-2-quando-sai-o-trailer-james-gunn-comenta",
-      "image": "https://cdn.ome.lt/qXZ8b5if1tG1HI2tcu9QOoHGXDM=/1200x630/smart/filters:format(webp)/extras/conteudos/its-official-superman-is-the-fir.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Gamers & Games",
+      "sourceUrl": "https://www.gamersegames.com.br/2026/12/18/warner-bros-pictures-revela-calendario-de-filmes-para-2027-com-senhor-dos-aneis-superman-minecraft-e-godzilla",
+      "image": "https://www.gamersegames.com.br/wp-content/uploads/2026/12/O-Senhor-dos-Aneis-A-Cacada-por-Gollum.webp",
+      "alt": "Imagem publicada por Gamers & Games",
+      "imageCredit": "Imagem: Gamers & Games",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Superman 2 | Quando sai o trailer? James Gunn comenta",
+      "originalTitle": "Warner Bros. Pictures revela calendário de filmes para 2027 com Senhor dos Anéis, Superman, Minecraft e Godzilla",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -967,190 +915,27 @@
       }
     },
     {
-      "id": "radar-ad38dfeb8123b8c4",
-      "title": "Mesmo diante de ameaças, juiz mantém prisões de “Batman” e Romão no caso Marcos Costalonga",
+      "id": "radar-8dcab198d5a2776f",
+      "title": "‘Vingadores: Doutor Destino’ estreia com recorde histórico",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Diário de São Paulo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T20:17:23Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Diário de São Paulo",
-      "sourceUrl": "https://spdiario.com.br/noticias/artigos/mesmo-diante-de-ameacas-juiz-mantem-prisoes-de-batman-e-romao-no-caso-marcos-costalonga.html",
-      "image": "https://spdiario.com.br/media/_versions/viana_1_3vwIWDZ_widelg.jpg",
-      "alt": "Imagem publicada por Diário de São Paulo",
-      "imageCredit": "Imagem: Diário de São Paulo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Mesmo diante de ameaças, juiz mantém prisões de “Batman” e Romão no caso Marcos Costalonga",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-920523ab0956ca7a",
-      "title": "Vingadores: Doutor Destino arrecada R$ 40,92 milhões em estreia recorde no Brasil",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Tribuna Hoje. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-18T19:54:00Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "Tribuna Hoje",
-      "sourceUrl": "https://tribunahoje.com/noticias/entretenimento/2026/12/18/201403-vingadores-doutor-destino-arrecada-r-4092-milhoes-em-estreia-recorde-no-brasil",
-      "image": "https://img.tribunahoje.com/bJzgmxhRWO3YE0xA_isPS8Yjtfw=/300x300/smart/s3.tribunahoje.com/uploads/imagens/bilheteria-de-vingadores-doutor-destino-ultrapassa-us-100-milhoes.jpg",
-      "alt": "Imagem publicada por Tribuna Hoje",
-      "imageCredit": "Imagem: Tribuna Hoje",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino arrecada R$ 40,92 milhões em estreia recorde no Brasil",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-29f2c0b0fb3e6363",
-      "title": "'Vingadores: Apocalipse' emociona fãs com homenagem especial a Patrick Stewart após morte do ator",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T19:38:33Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Globo",
-      "sourceUrl": "https://vogue.globo.com/cultura/filmes/noticia/2026/12/vingadores-apocalipse-emociona-fas-com-homenagem-especial-a-patrick-stewart-apos-morte-do-ator.ghtml",
-      "image": "https://s2-vogue.glbimg.com/--WbRHmC1loWVFBIVWhvdevZt8g=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/E/e/2PnbQIRjujhJN6i6WVsw/whatsapp-image-2026-10-29-at-17.19.10.jpeg",
-      "alt": "Imagem publicada por Globo",
-      "imageCredit": "Imagem: Globo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "'Vingadores: Apocalipse' emociona fãs com homenagem especial a Patrick Stewart após morte do ator",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ef5d6bdfe8f00c42",
-      "title": "Jujutsu Kaisen é o anime mais visto de 2026 no Japão",
-      "excerpt": "A terceira temporada liderou os rankings anuais de Netflix, ABEMA e U-NEXT no mercado japonês.",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T19:30:00Z",
-      "displayDate": "18 dez. 2026",
       "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/jujutsu-kaisen-anime-mais-visto-2026-japao",
-      "image": "https://a.storyblok.com/f/178900/1920x1076/a314d39477/jujutsu-kaisen-season-4-culling-game-part-2-sukuna.png",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-recorde-pre-estreia",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-bate-recorde-de-avaliacoes-no-letterboxd-featured.webp",
       "alt": "Imagem publicada por Ei Nerd",
       "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Jujutsu Kaisen é o anime mais visto de 2026 no Japão",
+      "originalTitle": "‘Vingadores: Doutor Destino’ estreia com recorde histórico",
       "tags": [
         "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1f0514ef6d6940b7",
-      "title": "Público dá 84% a Avengers: Doomsday no Rotten Tomatoes, enquanto crítica reprova o novo filme da Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em soulsgamer.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T18:25:44Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "soulsgamer.com.br",
-      "sourceUrl": "https://soulsgamer.com.br/noticias/publico-da-84-a-avengers-doomsday-no-rotten-tomatoes-enquanto-critica-reprova-o-novo-filme-da-marvel",
-      "image": "https://soulsgamer.com.br/imagens/img_6b257aa874f77.webp",
-      "alt": "Imagem publicada por soulsgamer.com.br",
-      "imageCredit": "Imagem: soulsgamer.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Público dá 84% a Avengers: Doomsday no Rotten Tomatoes, enquanto crítica reprova o novo filme da Marvel",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-3c599bf71fd7116d",
-      "title": "Vingadores: Doutor Destino quebra recorde de pré-estreia de Homem-Aranha: Um Novo Dia",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T18:04:05Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-quebra-recorde-de-pre-estreia-de-homem-aranha-um-novo-dia",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261215-doctor-doom.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino quebra recorde de pré-estreia de Homem-Aranha: Um Novo Dia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-454c9cf0e27b196a",
-      "title": "Fãs dobram nota da crítica em Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T17:45:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-nota-publico-rotten-tomatoes",
-      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/Doctor-Doom-Avengers-Doomsday-800x533.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Fãs dobram nota da crítica em Vingadores: Doutor Destino",
-      "tags": [
-        "escalacao",
-        "analise"
       ],
       "editorialReview": {
         "status": "native",
