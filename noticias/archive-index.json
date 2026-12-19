@@ -1,7 +1,115 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T07:38:50.654177Z",
+  "updatedAt": "2026-12-19T09:44:02.434050Z",
   "articles": [
+    {
+      "id": "radar-432388d32a02ea3f",
+      "publishedAt": "2026-12-19T09:35:22Z",
+      "title": "Jujutsu Kaisen: 4ª temporada ganha trailer e estreia em outubro de 2027",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/jujutsu-kaisen-4a-temporada-ganha-trailer-e-estreia-em-outubro-de-2027.html",
+      "originalTitle": "Jujutsu Kaisen: 4ª temporada ganha trailer e estreia em outubro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-957d3ee468841668",
+      "publishedAt": "2026-12-19T09:30:00Z",
+      "title": "‘Vingadores: Doutor Destino’ impulsiona audiência da Marvel no streaming, que supera 1 bilhão de horas assistidas",
+      "sourceUrl": "https://timesbrasil.com.br/entretenimento/cinema-e-tv/filmes-da-marvel-voltam-a-registrar-aumento-da-audiencia",
+      "originalTitle": "‘Vingadores: Doutor Destino’ impulsiona audiência da Marvel no streaming, que supera 1 bilhão de horas assistidas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6a61c6a3a724aa07",
+      "publishedAt": "2026-12-19T09:19:22Z",
+      "title": "Naruto: novo mangá mostra a última prova antes de virar Hokage",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/naruto-novo-manga-mostra-a-ultima-prova-antes-de-virar-hokage.html",
+      "originalTitle": "Naruto: novo mangá mostra a última prova antes de virar Hokage",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c0e3aedcd584a87c",
+      "publishedAt": "2026-12-19T08:57:05Z",
+      "title": "Os 8 Personagens de One Punch Man Que Venceram Heróis Classe S",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-8-personagens-de-one-punch-man-que-venceram-herois-classe-s",
+      "originalTitle": "Os 8 Personagens de One Punch Man Que Venceram Heróis Classe S",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1340f1ff61702035",
+      "publishedAt": "2026-12-19T08:33:58Z",
+      "title": "Avengers: Doomsday aponta para estreia recorde de US$ 380 milhões nas bilheterias",
+      "sourceUrl": "https://popcollider.com.br/materia/avengers-doomsday-aponta-para-estreia-recorde-de-us-380-milhoes-nas-bilheterias",
+      "originalTitle": "Avengers: Doomsday aponta para estreia recorde de US$ 380 milhões nas bilheterias",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e91d088f3c0c5fbe",
+      "publishedAt": "2026-12-19T08:28:51Z",
+      "title": "Trailer de Superman 2: Man of Tomorrow pode chegar antes do esperado e ativa especulações na DC",
+      "sourceUrl": "https://radiogeekbr.com.br/trailer-superman-2-man-of-tomorrow-pode-chegar-antes-do-esperado",
+      "originalTitle": "Trailer de Superman 2: Man of Tomorrow pode chegar antes do esperado e ativa especulações na DC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4a374d72b2dee439",
+      "publishedAt": "2026-12-19T07:57:02Z",
+      "title": "Diretores explicam por que Doutor Destino é mais perigoso do que Thanos em Avengers: Doomsday",
+      "sourceUrl": "https://popcollider.com.br/materia/diretores-explicam-por-que-doutor-destino-e-mais-perigoso-do-que-thanos-em-avengers-doomsday",
+      "originalTitle": "Diretores explicam por que Doutor Destino é mais perigoso do que Thanos em Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6fd9bbc1a6e0ebb1",
+      "publishedAt": "2026-12-19T07:43:53Z",
+      "title": "O fracasso crítico de Avengers: Doomsday expõe dilemas reais do MCU pós-Fase 4",
+      "sourceUrl": "https://radiogeekbr.com.br/fracasso-critico-avengers-doomsday-dilemas-mcu-pos-fase-4",
+      "originalTitle": "O fracasso crítico de Avengers: Doomsday expõe dilemas reais do MCU pós-Fase 4",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cfa3b02e657b652f",
+      "publishedAt": "2026-12-19T07:28:52Z",
+      "title": "DC Apresenta Novo Logo do Superman Maligno e Torna-se Alvo de Controvérsia Entre Fãs",
+      "sourceUrl": "https://radiogeekbr.com.br/dc-novo-logo-superman-maligno-controversia-fas",
+      "originalTitle": "DC Apresenta Novo Logo do Superman Maligno e Torna-se Alvo de Controvérsia Entre Fãs",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-6f4b62e83f50ae85",
       "publishedAt": "2026-12-19T06:57:04Z",
@@ -1395,6 +1503,18 @@
       }
     },
     {
+      "id": "radar-0d0fd09dc29de228",
+      "publishedAt": "2026-12-18T12:17:00Z",
+      "title": "Samsung leva GTA 6 às Smart TVs por meio do Xbox Cloud Gaming",
+      "sourceUrl": "https://www.notebookcheck.info/Samsung-leva-GTA-6-as-Smart-TVs-por-meio-do-Xbox-Cloud-Gaming.1482671.0.html",
+      "originalTitle": "Samsung leva GTA 6 às Smart TVs por meio do Xbox Cloud Gaming",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-4a11e053f0e3b82a",
       "publishedAt": "2026-12-18T12:14:43Z",
       "title": "Pokémon anuncia nova temporada do anime para outubro de 2027",
@@ -1460,6 +1580,18 @@
       "title": "Cinema de Porto Velho tem ‘Vingadores’, ‘Duna’ e ‘Os Farofeiros 3’ - Portal da Cidade",
       "sourceUrl": "https://portovelho.portaldacidade.com/noticias/cidade/cinema-de-porto-velho-tem-vingadores-duna-e-os-farofeiros-3-1639",
       "originalTitle": "Cinema de Porto Velho tem ‘Vingadores’, ‘Duna’ e ‘Os Farofeiros 3’ - Portal da Cidade",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ac10c44a9046ff2",
+      "publishedAt": "2026-12-18T11:50:41Z",
+      "title": "Vingadores: quem são as bruxas do Doutor Destino?",
+      "sourceUrl": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
+      "originalTitle": "Vingadores: quem são as bruxas do Doutor Destino?",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1700,18 +1832,6 @@
       "title": "Vingadores: Doutor Destino confirma o maior acerto da Marvel em anos",
       "sourceUrl": "https://tangerina.uol.com.br/filmes-series/vingadores-doutor-destino-confirma-o-maior-acerto-da-marvel-em-anos",
       "originalTitle": "Vingadores: Doutor Destino confirma o maior acerto da Marvel em anos",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7ac10c44a9046ff2",
-      "publishedAt": "2026-12-18T09:00:00Z",
-      "title": "Vingadores: quem são as bruxas do Doutor Destino?",
-      "sourceUrl": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
-      "originalTitle": "Vingadores: quem são as bruxas do Doutor Destino?",
       "translated": false,
       "editorialReview": {
         "status": "native",
