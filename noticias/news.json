@@ -1,27 +1,365 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-19T19:46:25.503189Z",
+  "updatedAt": "2026-12-19T21:42:42.642285Z",
   "articles": [
     {
-      "id": "radar-9672de7aab28297b",
-      "title": "Notícia: Nerd Experience promove sessão exclusiva de \"Vingadores: Doutor Destino\" para integrantes do Next Level",
+      "id": "radar-20972cd994ee5702",
+      "title": "Avengers: Doomsday bate record de abertura com $533 milhões",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em BH Eventos. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T19:33:21Z",
+      "publishedAt": "2026-12-19T21:20:50Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "BH Eventos",
-      "sourceUrl": "https://www.bheventos.com.br/noticia/12-18-2026-nerd-experience-promove-sessao-exclusiva-de-vingadores-doutor-destino-para-integrantes-do-next-level",
-      "image": "http://bheventosimages.s3.amazonaws.com/system/news/images/000/094/334/interna/Cosplay-Vingadores-no-Nerd-Experience---Foto-Mobox-Producoes.jpg?1797708663",
-      "alt": "Imagem publicada por BH Eventos",
-      "imageCredit": "Imagem: BH Eventos",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/avengers-doomsday-bate-record-de-abertura-com-533-milhoes",
+      "image": "https://culpadolag.com.br/storage/posts/77f4d6fa-9410-4605-910d-d1c48aa82107.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Notícia: Nerd Experience promove sessão exclusiva de \"Vingadores: Doutor Destino\" para integrantes do Next Level",
+      "originalTitle": "Avengers: Doomsday bate record de abertura com $533 milhões",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bf4775d498c7922e",
+      "title": "Batman: Parte II | Sebastian Stan diz que \"valerá a pena\"",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T21:19:58Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/batman-parte-ii-sebastian-stan-diz-que-valera-a-pena",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261219-20261113-sebastian-stan-de-batman-parte-ii.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman: Parte II | Sebastian Stan diz que \"valerá a pena\"",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4ca9499bbd773790",
+      "title": "Remake de KOTOR deixa exclusividade do PS5 e chega ao Xbox",
+      "excerpt": "O remake de Star Wars: Knights of the Old Republic (KOTOR) também está previsto para Xbox Series X|S, Nintendo Switch 2 e PC, além do PS5.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:13:36Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/remake-de-kotor-deixa-exclusividade-do-ps5-e-chega-ao-xbox",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/remake-de-kotor-deixa-exclusividade-do-ps5-e-chega-ao-xbox-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Remake de KOTOR deixa exclusividade do PS5 e chega ao Xbox",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-654a094b7cb6d54f",
+      "title": "Animal Crossing ganha quatro pelúcias com chaveiro em 2027",
+      "excerpt": "Animal Crossing terá quatro pelúcias com chaveiro lançadas em abril de 2027.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:11:00Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/animal-crossing-ganha-quatro-pelucias-com-chaveiro-em-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/animal-crossing-ganha-quatro-pelucias-com-chaveiro-em-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Animal Crossing ganha quatro pelúcias com chaveiro em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c0c14c4bdacac350",
+      "title": "SEGA lança coleção de roupas e acessórios inspirada em seu icônico logotipo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em jwave.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:10:10Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "jwave.com.br",
+      "sourceUrl": "https://www.jwave.com.br/2026/12/sega-lanca-colecao-de-roupas-e-acessorios-inspirada-em-seu-iconico-logotipo",
+      "image": "https://www.jwave.com.br/wp-content/uploads/2026/12/SEGA.png",
+      "alt": "Imagem publicada por jwave.com.br",
+      "imageCredit": "Imagem: jwave.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "SEGA lança coleção de roupas e acessórios inspirada em seu icônico logotipo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-27e69e5687bff8e0",
+      "title": "Evo Brazil 2027 lança jersey comemorativa limitada a 2 mil unidades; veja preços",
+      "excerpt": "A Evo Brazil 2027 terá uma jersey comemorativa exclusiva para celebrar a primeira edição do campeonato no país.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:00:27Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/evo-brazil-2027-lanca-jersey-comemorativa-limitada-a-2-mil-unidades-veja-precos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/images-36.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Evo Brazil 2027 lança jersey comemorativa limitada a 2 mil unidades; veja preços",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3459123f21bb41d2",
+      "title": "Trailer de Armored Core Prisoner’s Vigil traz piloto prisioneiro, co-op e cross-play",
+      "excerpt": "Nova entrada da série da FromSoftware e da Bandai Namco põe o jogador como prisioneiro em uma guerra civil e adiciona co-op online com cross-play, com lançamento previsto para 2027.",
+      "body": [
+        "Confira a cobertura completa em Arkade. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:00:00Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Arkade",
+      "sourceUrl": "https://arkade.com.br/trailer-de-armored-core-prisoners-vigil-traz-piloto-prisioneiro-co-op-e-cross-play",
+      "image": "https://arkade.com.br/wp-content/uploads/2026/12/armored-core-prisoners-vigil-meca-combate-1.webp",
+      "alt": "Imagem publicada por Arkade",
+      "imageCredit": "Imagem: Arkade",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailer de Armored Core Prisoner’s Vigil traz piloto prisioneiro, co-op e cross-play",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6f5360ec78a460f6",
+      "title": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Canaltech. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T21:00:00Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Canaltech",
+      "sourceUrl": "https://canaltech.com.br/games/jogos-que-colocam-switch-2-nivel-ps5-xbox",
+      "image": "https://tl.ctcdn.com.br/GysAVZoACp4Qw6XSBgPHzhOS8eE=/1200x675/smart/filters:format(webp):quality(85)/1c157f18-9de0-4271-a872-e2486defec85.jpg",
+      "alt": "Imagem publicada por Canaltech",
+      "imageCredit": "Imagem: Canaltech",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "10 jogos que provam que o Switch 2 está \"no nível\" do PS5 e XBOX",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fb1f148594f6b7f1",
+      "title": "Vídeo mostra confusão que interrompeu sessão de ‘Vingadores: Doutor Destino’ em cinema no litoral de SP",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T20:53:30Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/noticias/brasil/cidades/videos/video-mostra-confusao-que-interrompeu-sessao-de-vingadores-doutor-destino-em-cinema-no-litoral-de-sp,1ce42b9b3acd8e0dfd111280ff35ce80vnor16o3.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/950/534/images.terra.com/2026/12/19/confusao-sem-txt-1ibbivm4ldbuh.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vídeo mostra confusão que interrompeu sessão de ‘Vingadores: Doutor Destino’ em cinema no litoral de SP",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-abd627b9285ed388",
+      "title": "Salários dos astros da Marvel são revelados e Doomsday vira o filme pior avaliado da história do MCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T20:50:31Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "bra1.com.br",
+      "sourceUrl": "https://www.bra1.com.br/geral/id-754029/salarios_dos_astros_da_marvel_sao_revelados_e_doomsday_vira_o_filme_pior_avaliado_da_historia_do_mcu",
+      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/754029.webp",
+      "alt": "Imagem publicada por bra1.com.br",
+      "imageCredit": "Imagem: bra1.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Salários dos astros da Marvel são revelados e Doomsday vira o filme pior avaliado da história do MCU",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-597da2852d5af3dc",
+      "title": "8 chefes de videogame que ficam mais interessantes quando você entende quem eles são",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T20:49:35Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/8-chefes-de-videogame-que-ficam-mais-interessantes-quando-voce-entende-quem-eles-sao.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_El5fpS4wq_19.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "8 chefes de videogame que ficam mais interessantes quando você entende quem eles são",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4d18b376484951a5",
+      "title": "Invasão Secreta sugere ameaça maior que Doutor Destino no MCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T20:42:59Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/series-e-tv/invasao-secreta-sugere-ameaca-maior-que-doutor-destino-no-mcu",
+      "image": "https://www.maquinanerd.com.br/media/97e9b143-9680-4d13-9919-9119b097c602/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Invasão Secreta sugere ameaça maior que Doutor Destino no MCU",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4dff269dbbfa86f9",
+      "title": "Sebastian Stan exalta Capitão América: O Soldado Invernal",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T20:39:46Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/sebastian-stan-exalta-capitao-america-o-soldado-invernal",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261219-ws_ykzs.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Sebastian Stan exalta Capitão América: O Soldado Invernal",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b3158c910f4f723c",
+      "title": "World of Warcraft: Forever esconde missão secreta que transforma uma arma",
+      "excerpt": "Uma missão secreta de World of Warcraft: Forever transforma uma arma incomum de Barrow Deeps em Quel’Shalla, the Perfect Darkness, uma glaive com efeitos especiais e bônus de combate.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T20:23:10Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/world-of-warcraft-forever-esconde-missao-secreta-que-transforma-uma-arma",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/world-of-warcraft-forever-esconde-missao-secreta-que-transforma-uma-arma-featured-scaled.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "World of Warcraft: Forever esconde missão secreta que transforma uma arma",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,136 +393,6 @@
       }
     },
     {
-      "id": "radar-8ed7ee69fe008196",
-      "title": "GTA 6: glitch permite registrar barcos e tanques",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T19:22:53Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "culpadolag.com.br",
-      "sourceUrl": "https://culpadolag.com.br/gta-6-glitch-permite-registrar-barcos-e-tanques",
-      "image": "https://culpadolag.com.br/storage/posts/5d4f215b-ab1c-4248-a560-0f7d1c51ace1.webp",
-      "alt": "Imagem publicada por culpadolag.com.br",
-      "imageCredit": "Imagem: culpadolag.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "GTA 6: glitch permite registrar barcos e tanques",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6913b5d9a787e5fe",
-      "title": "Controle da 8BitDo inspirado no GameCube já pode ser comprado por brasileiros",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em projectn.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T19:03:54Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "projectn.com.br",
-      "sourceUrl": "https://projectn.com.br/controle-da-8bitdo-inspirado-no-gamecube-ja-pode-ser-comprado-por-brasileiros",
-      "image": "https://projectn.com.br/wp-content/uploads/2026/11/8bitdo-gc-controller.jpg",
-      "alt": "Imagem publicada por projectn.com.br",
-      "imageCredit": "Imagem: projectn.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Controle da 8BitDo inspirado no GameCube já pode ser comprado por brasileiros",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a4b8b8596de56242",
-      "title": "The Legend of Zelda: Ocarina of Time — localização de todos os Pedaços de Coração (Parte 4)",
-      "excerpt": "Na semana passada, conquistamos vinte e sete Pedaços de Coração de The Legend of Zelda: Ocarina of Time .",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T19:00:00Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/the-legend-of-zelda-ocarina-of-time-localizacao-todos-pedacos-de-coracao-parte4.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjYLjL2DyyIZbOrngAjW6GMuAUu2W1WReYa1yKGZ4p7CnJ3WUwBDiRfQNGrjHV-eHyilG7cloUODepSXMVYfluG0nwQvPOIEs7Oec8RsFFTv5Y7KatqeFwHA-d6Ge7sc5AslbLIzRuT5A4-6XhJPmstFyJUp5Oa__pOc06899MVsah30Yx50GVpfjnBxovU/s72-w640-h360-c/capa.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Legend of Zelda: Ocarina of Time — localização de todos os Pedaços de Coração (Parte 4)",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fd95c7ec34c2d0c2",
-      "title": "Dragon Acres leva dragões a um simulador de fazenda no PC",
-      "excerpt": "Dragon Acres combina plantio, exploração e criação de criaturas fantásticas em um simulador de fazenda para PC.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T18:57:11Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/dragon-acres-leva-dragoes-a-um-simulador-de-fazenda-no-pc",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/dragon-acres-leva-dragoes-a-um-simulador-de-fazenda-no-pc-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dragon Acres leva dragões a um simulador de fazenda no PC",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a0887e1a5c9a2d69",
-      "title": "The Witcher 4 quer levar escolhas e investigação mais longe nas missões secundárias",
-      "excerpt": "The Witcher 4 pretende dar mais peso às missões secundárias, com investigações em que a interpretação das pistas pode mudar o desfecho.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-19T18:56:48Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/the-witcher-4-quer-levar-escolhas-e-investigacao-mais-longe-nas-missoes-secundarias",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-witcher-4-quer-levar-escolhas-e-investigacao-mais-longe-nas-missoes-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Witcher 4 quer levar escolhas e investigação mais longe nas missões secundárias",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-5d90c5fcd773b22c",
       "title": "Duna: Parte 3 fatura US$ 40 milhões no primeiro dia e bate recorde da franquia nos EUA",
       "excerpt": "Duna: Parte 3 somou US$ 40 milhões em seu primeiro dia de lançamento nos Estados Unidos e alcançou a maior abertura diária da trilogia dirigida por Denis Villeneuve.",
@@ -211,51 +419,25 @@
       }
     },
     {
-      "id": "radar-3a15e3dab8bbbc08",
-      "title": "6 erros que você precisa evitar no competitivo 6v6 de Overwatch",
-      "excerpt": "Quer melhorar no competitivo 6v6 de Overwatch?",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-19T17:26:07Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/descontos/158675/6-erros-que-voce-precisa-evitar-no-competitivo-6v6-de-overwatch",
-      "image": "https://sm.ign.com/ign_br/blogroll/b/blizzcon-2/blizzcon-2017-new-overwatch-hero-moira-revealed_uv38.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "6 erros que você precisa evitar no competitivo 6v6 de Overwatch",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-45ffd0d8afbfc33e",
-      "title": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
-      "excerpt": "A animação Ray Gunn transforma o segredo de Venus Nova em peça central de um mistério que também envolve vigilância em massa e exploração comercial.",
+      "id": "radar-1101914d1435fff2",
+      "title": "Black Clover marca final da 2ª temporada para 26 de dezembro",
+      "excerpt": "Black Clover exibirá o final da 2ª temporada em 26 de dezembro, no Japão.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-19T16:57:13Z",
+      "publishedAt": "2026-12-19T18:23:10Z",
       "displayDate": "19 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/final-de-ray-gunn-explicado-o-segredo-de-venus-e-os-planos-de-vogel",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ray-gunn-revela-o-segredo-de-venus-e-expoe-os-planos-de-vogel-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/black-clover-marca-final-da-2a-temporada-para-26-de-dezembro-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Final de Ray Gunn explicado: o segredo de Venus e os planos de Vogel",
+      "originalTitle": "Black Clover marca final da 2ª temporada para 26 de dezembro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -393,32 +575,6 @@
       }
     },
     {
-      "id": "radar-737405229d79ebe8",
-      "title": "Anime de Magical Sisters Lulutto Lilly divulga clipe da abertura “Swingin’ Magic”",
-      "excerpt": "O anime sobre idols com poderes mágicos chega ao fim neste fim de semana",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-19T13:25:00Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/magical-sisters-lulutto-lilly-clipe-abertura-swingin-magic",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/eb09cf73fe/magical-sisters-lulutto-lilly-swingin-magic.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Anime de Magical Sisters Lulutto Lilly divulga clipe da abertura “Swingin’ Magic”",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-d796b72cd2d1dfc2",
       "title": "Jeep transforma cenas de ‘Vingadores: Doutor Destino’ em testes para o Avenger",
       "excerpt": "",
@@ -445,51 +601,25 @@
       }
     },
     {
-      "id": "radar-7507d8df1794007d",
-      "title": "My Hero Academia tem novo filme anunciado",
-      "excerpt": "O autor do mangá, Kohei Horikoshi, assume o cargo de “produtor executivo-chefe”",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-19T12:38:00Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/my-hero-academia-anime-filme-anunciado-jump-festa-2027",
-      "image": "https://a.storyblok.com/f/178900/1492x841/eb131d50bf/my-hero-academia-5th-movie-teaser.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "My Hero Academia tem novo filme anunciado",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-af4bc4c300d77a6c",
-      "title": "Scarlett Johansson pode mudar o jogo em The Batman 2 com vilã inédita da DC",
+      "id": "radar-3c7fd22b2d586f81",
+      "title": "Batman, O Retorno",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Rádio Geek. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T10:29:00Z",
+      "publishedAt": "2026-12-19T10:43:48Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "Rádio Geek",
-      "sourceUrl": "https://radiogeekbr.com.br/scarlett-johansson-vila-dc-the-batman-2-melhor-que-poison-ivy",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797676148.jpg",
-      "alt": "Imagem publicada por Rádio Geek",
-      "imageCredit": "Imagem: Rádio Geek",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro&partnership=timeshow%3Fing_source%3Dapi&ing_medium=link-cinema&ing_campaign=timeshow",
+      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Scarlett Johansson pode mudar o jogo em The Batman 2 com vilã inédita da DC",
+      "originalTitle": "Batman, O Retorno",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -523,25 +653,53 @@
       }
     },
     {
-      "id": "radar-95c3550a4a6f2d15",
-      "title": "Torcida por Alan Ritchson como o novo Batman cresce, mas o mercado aposta em outra escolha na DC",
+      "id": "radar-182834c42e0a8929",
+      "title": "Vingadores: Doutor Destino tem nota no CinemaScore revelada",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T09:29:06Z",
+      "publishedAt": "2026-12-19T09:32:40Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/torcida-alan-ritchson-batman-mercado-aposta-outro",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797672561.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-tem-nota-no-cinemascore-revelada",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-chris-hemsworth-e-thor-em-vingadores-doutor-destino.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Torcida por Alan Ritchson como o novo Batman cresce, mas o mercado aposta em outra escolha na DC",
+      "originalTitle": "Vingadores: Doutor Destino tem nota no CinemaScore revelada",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dba400d409a7e4c1",
+      "title": "O que é o misterioso mundo no final de Vingadores: Doutor Destino?",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T08:00:00Z",
+      "displayDate": "19 dez. 2026",
+      "sourceName": "UOL",
+      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/o-misterioso-mundo-no-final-de-vingadores-doutor-destino",
+      "image": "https://feira.tangerina.news/wp-content/uploads/2026/12/robert-downey-jr-vingadores-doutor-destino-mcu.jpg",
+      "alt": "Imagem publicada por UOL",
+      "imageCredit": "Imagem: UOL",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "O que é o misterioso mundo no final de Vingadores: Doutor Destino?",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -549,103 +707,25 @@
       }
     },
     {
-      "id": "radar-e91d088f3c0c5fbe",
-      "title": "Trailer de Superman 2: Man of Tomorrow pode chegar antes do esperado e ativa especulações na DC",
-      "excerpt": "",
+      "id": "radar-4eaa4309da1ef592",
+      "title": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
+      "excerpt": "Reportagem sobre os bastidores da DC Studios levantou rumores de atrito entre os dois cineastas.",
       "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T08:28:51Z",
+      "publishedAt": "2026-12-19T06:17:44Z",
       "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/trailer-superman-2-man-of-tomorrow-pode-chegar-antes-do-esperado",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797668936.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/10/Capa-Site-2026-10-29T214828.942.png",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Trailer de Superman 2: Man of Tomorrow pode chegar antes do esperado e ativa especulações na DC",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-cfa3b02e657b652f",
-      "title": "DC Apresenta Novo Logo do Superman Maligno e Torna-se Alvo de Controvérsia Entre Fãs",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T07:28:52Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/dc-novo-logo-superman-maligno-controversia-fas",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797665338.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "DC Apresenta Novo Logo do Superman Maligno e Torna-se Alvo de Controvérsia Entre Fãs",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-194c3d37e7444579",
-      "title": "DC confirma lançamento de Batman: Knightfall Part 3 e Jim Krieg antecipa final “emocionante” da saga",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T06:29:36Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/dc-confirma-lancamento-batman-knightfall-part-3-jim-krieg-final",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797661791.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "DC confirma lançamento de Batman: Knightfall Part 3 e Jim Krieg antecipa final “emocionante” da saga",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9044c8894a9448eb",
-      "title": "David Corenswet garante que sequência do Superman mantém visão original de James Gunn apesar da sua saída da DC Studios",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T05:28:50Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/david-corenswet-sequencia-superman-mantem-visao-james-gunn-saida-dc-studios",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797658133.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "David Corenswet garante que sequência do Superman mantém visão original de James Gunn apesar da sua saída da DC Studios",
+      "originalTitle": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -705,58 +785,6 @@
       }
     },
     {
-      "id": "radar-4a7275e2ce5d5b0c",
-      "title": "James Gunn desmente atrito com Matt Reeves e revela entrave em Superman 2",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T04:28:51Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/james-gunn-desmente-atrio-matt-reeves-e-revela-entrave-superman-2",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797654538.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "James Gunn desmente atrito com Matt Reeves e revela entrave em Superman 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-16fb8bd07e15d639",
-      "title": "Superman 2: Man of Tomorrow amplia universo com Planeta Salvação e prende Peacemaker em nova trama",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T03:28:57Z",
-      "displayDate": "19 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/superman-2-man-of-tomorrow-planeta-salvacao-peacemaker-nova-trama",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797650944.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Superman 2: Man of Tomorrow amplia universo com Planeta Salvação e prende Peacemaker em nova trama",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-83a05cd3f07352b8",
       "title": "Anime de Kagurabachi estreia em 3 de abril de 2027",
       "excerpt": "O primeiro trailer oficial e uma nova ilustração promocional foram revelados no Jump Festa 2027",
@@ -776,6 +804,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Anime de Kagurabachi estreia em 3 de abril de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-818405736cbf2413",
+      "title": "Warner Bros. Pictures revela calendário de 2027 com novos filmes de Superman, Minecraft e O Senhor dos Anéis",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Universo da TV. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T02:44:00Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "O Universo da TV",
+      "sourceUrl": "https://www.ouniversodatv.com/2026/12/warner-bros-revela-calendario-de-2027.html",
+      "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_swPc9KhKUDYs2MeLLSm7kyqVWf92_mKUawKIc0POxqQ62oaa8efM0KcvbhcGUDFvl16npwPMYyuG3iy0LDo6s5ksb11AZ4g_xlpkMKc2xTVsQlBQ=w1600",
+      "alt": "Imagem publicada por O Universo da TV",
+      "imageCredit": "Imagem: O Universo da TV",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Warner Bros. Pictures revela calendário de 2027 com novos filmes de Superman, Minecraft e O Senhor dos Anéis",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -811,32 +865,6 @@
       }
     },
     {
-      "id": "radar-b440a22181f0874e",
-      "title": "A incerteza que cerca Ben Schwartz e o futuro do Plastic Man na DC pós-Gunn",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em radiogeekbr.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-19T01:30:10Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "radiogeekbr.com.br",
-      "sourceUrl": "https://radiogeekbr.com.br/incerteza-ben-schwartz-plastic-man-dc-pos-james-gunn",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1797643817.jpg",
-      "alt": "Imagem publicada por radiogeekbr.com.br",
-      "imageCredit": "Imagem: radiogeekbr.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "A incerteza que cerca Ben Schwartz e o futuro do Plastic Man na DC pós-Gunn",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-325ed153f0fb3943",
       "title": "Vingadores: Doutor Destino afunda para 39% de aprovação na estreia",
       "excerpt": "Rejeição aumenta na estreia“Vingadores: Doutor Destino” chegou aos cinemas dos Estados Unidos nesta sexta-feira (18/12) com apenas 39% de aprovação no Rotten Tomatoes.",
@@ -863,58 +891,6 @@
       }
     },
     {
-      "id": "radar-4eaa4309da1ef592",
-      "title": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
-      "excerpt": "Reportagem sobre os bastidores da DC Studios levantou rumores de atrito entre os dois cineastas.",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T20:59:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/james-gunn-nega-treta-matt-reeves",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/10/Capa-Site-2026-10-29T214828.942.png",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "James Gunn nega treta com Matt Reeves: “Eu amo o Matt”",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c2f3a3fc23d29c42",
-      "title": "Warner Bros. Pictures revela calendário de filmes para 2027 com Senhor dos Anéis, Superman, Minecraft e Godzilla",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Gamers & Games. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T19:56:35Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Gamers & Games",
-      "sourceUrl": "https://www.gamersegames.com.br/2026/12/18/warner-bros-pictures-revela-calendario-de-filmes-para-2027-com-senhor-dos-aneis-superman-minecraft-e-godzilla",
-      "image": "https://www.gamersegames.com.br/wp-content/uploads/2026/12/O-Senhor-dos-Aneis-A-Cacada-por-Gollum.webp",
-      "alt": "Imagem publicada por Gamers & Games",
-      "imageCredit": "Imagem: Gamers & Games",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Warner Bros. Pictures revela calendário de filmes para 2027 com Senhor dos Anéis, Superman, Minecraft e Godzilla",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-8dcab198d5a2776f",
       "title": "‘Vingadores: Doutor Destino’ estreia com recorde histórico",
       "excerpt": "",
@@ -923,20 +899,72 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T19:54:00Z",
+      "publishedAt": "2026-12-18T23:30:00Z",
       "displayDate": "18 dez. 2026",
       "sourceName": "Ei Nerd",
       "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-recorde-pre-estreia",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-bate-recorde-de-avaliacoes-no-letterboxd-featured.webp",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/vingadores-recorde.png",
       "alt": "Imagem publicada por Ei Nerd",
       "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
       "originalTitle": "‘Vingadores: Doutor Destino’ estreia com recorde histórico",
-      "tags": [
-        "escalacao"
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-26980bec4a523fdb",
+      "title": "Samuel L. Jackson critica ausência de Nick Fury em Doomsday",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
       ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T23:17:53Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/samuel-l-jackson-critica-ausencia-de-nick-fury-em-doomsday",
+      "image": "https://culpadolag.com.br/storage/posts/a6e6bf9c-0e16-40b5-8bd3-40fc82a12f4d.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Samuel L. Jackson critica ausência de Nick Fury em Doomsday",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ed3b67a48f52dd53",
+      "title": "Caos na produção de Vingadores: Doutor Destino é exposto",
+      "excerpt": "Relatório aponta roteiro inacabado, filmagens pausadas e gastos milionários para esconder atores.",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T22:13:47Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-producao-caotica",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/08/Doutor-Destino-poster.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Caos na produção de Vingadores: Doutor Destino é exposto",
+      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
