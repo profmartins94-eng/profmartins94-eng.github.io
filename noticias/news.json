@@ -1,27 +1,79 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T23:36:18.507495Z",
+  "updatedAt": "2026-12-19T01:41:35.964550Z",
   "articles": [
     {
-      "id": "radar-aef4588c677dc584",
-      "title": "Marvel tranca comentários em conta no Instagram do Brasil",
+      "id": "radar-8fae41a218db3f59",
+      "title": "Pokémon Horizontes ganha novo teaser da temporada que estreia em outubro de 2027",
+      "excerpt": "Enquanto isso, os fãs no Japão poderão acompanhar Pokémon Research!",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-19T01:35:00Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/19/pokemon-horizontes-novo-teaser-temporada-outubro-2027",
+      "image": "https://a.storyblok.com/f/178900/1919x1079/5a7d7068dd/pokemon-teaser-hero.png",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Pokémon Horizontes ganha novo teaser da temporada que estreia em outubro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7b85a1233eab20a1",
+      "title": "Jeep Avenger ganha edição Marvel com visual dos Vingadores e teto solar; 400 unidades custam R$ 10 mil a mais que a Limited",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Notícias Automotivas. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T01:29:11Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Notícias Automotivas",
+      "sourceUrl": "https://www.noticiasautomotivas.com.br/jeep-avenger-ganha-edicao-marvel-com-visual-dos-vingadores-e-teto-solar-400-unidades-custam-r-10-mil-a-mais-que-a-limited",
+      "image": "https://images.noticiasautomotivas.com.br/img/f/2026/12/jeep-avenger-marvel-1-1600x900-ef1a0f489ba3.jpg",
+      "alt": "Imagem publicada por Notícias Automotivas",
+      "imageCredit": "Imagem: Notícias Automotivas",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jeep Avenger ganha edição Marvel com visual dos Vingadores e teto solar; 400 unidades custam R$ 10 mil a mais que a Limited",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a549e35c3006fc30",
+      "title": "Roteiristas do reboot de X-Men entregaram segunda versão do roteiro",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T23:17:45Z",
+      "publishedAt": "2026-12-19T01:22:33Z",
       "displayDate": "18 dez. 2026",
       "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/marvel-tranca-comentarios-em-conta-no-instagram-do-brasil",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261216-1353982-avengers-doomsday-sort-aujourd-hui-au-cinema-avec-robert-downey-jr-en-fatalis-notre-critique.webp",
+      "sourceUrl": "https://ovicio.com.br/roteiristas-do-reboot-de-x-men-entregaram-segunda-versao-do-roteiro",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/09/20260904-sadie-sink-e-os-x-men-do-mcu.jpg",
       "alt": "Imagem publicada por O Vício",
       "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Marvel tranca comentários em conta no Instagram do Brasil",
+      "originalTitle": "Roteiristas do reboot de X-Men entregaram segunda versão do roteiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,79 +81,25 @@
       }
     },
     {
-      "id": "radar-c74d22e16e0237f9",
-      "title": "Netflix libera dublagem em português de Ray Gunn",
-      "excerpt": "A dublagem em português de Ray Gunn já aparece entre as opções de áudio do filme na Netflix.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T22:09:10Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-libera-dublagem-em-portugues-de-ray-gunn",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-libera-dublagem-em-portugues-de-ray-gunn-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix libera dublagem em português de Ray Gunn",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-77a4f69134a07b15",
-      "title": "Geneviève Bujold, indicada ao Oscar por Ana dos Mil Dias, morre aos 84 anos",
-      "excerpt": "A atriz canadense Geneviève Bujold, indicada ao Oscar por Ana dos Mil Dias, morreu na sexta-feira, em Los Angeles, aos 84 anos.",
+      "id": "radar-8fccdceef9fa0d98",
+      "title": "Vox Machina marca estreia da temporada final para 14 de abril de 2027",
+      "excerpt": "A temporada final de The Legend of Vox Machina estreia em 14 de abril de 2027 no Prime Video e vai concluir a história do grupo.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-18T21:47:00Z",
+      "publishedAt": "2026-12-19T01:09:05Z",
       "displayDate": "18 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/genevieve-bujold-indicada-ao-oscar-por-ana-dos-mil-dias-morre-aos-84-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/genevieve-bujold-indicada-ao-oscar-por-ana-dos-mil-dias-morre-aos-84-anos-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vox-machina-marca-estreia-da-temporada-final-para-14-de-abril-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vox-machina-marca-estreia-da-temporada-final-para-14-de-abril-de-2027-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Geneviève Bujold, indicada ao Oscar por Ana dos Mil Dias, morre aos 84 anos",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-edc86a3134adf62d",
-      "title": "Superman, Minecraft e Senhor dos Anéis estão entre as estreias de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Hoje. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T21:25:15Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "O Hoje",
-      "sourceUrl": "https://ohoje.com/2026/12/18/superman-minecraft-e-senhor-dos-aneis-estao-entre-as-estreias-de-2027",
-      "image": "https://ohoje.com/wp-content/uploads/2026/12/cinema_1200_horizontal.webp",
-      "alt": "Imagem publicada por O Hoje",
-      "imageCredit": "Imagem: O Hoje",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Superman, Minecraft e Senhor dos Anéis estão entre as estreias de 2027",
+      "originalTitle": "Vox Machina marca estreia da temporada final para 14 de abril de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -109,51 +107,77 @@
       }
     },
     {
-      "id": "radar-58fabace4a483afc",
-      "title": "Jogo de Chainsaw Man abre pré-registro e ganha primeiro trailer",
-      "excerpt": "Chainsaw Man Devil Crush abriu pré-registro para Android e iPhone.",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-18T21:11:38Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/jogo-de-chainsaw-man-abre-pre-registro-e-ganha-primeiro-trailer.html",
-      "image": "https://devilcrush.com/assets/jp/GameSystem/screenshot_02.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Jogo de Chainsaw Man abre pré-registro e ganha primeiro trailer",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-dcec88b8df26778a",
-      "title": "James Gunn desmente briga com Matt Reeves por causa do Batman de Robert Pattinson",
+      "id": "radar-778b4c9062565205",
+      "title": "Avengers: Doomsday Ultrapassa US$ 100 Milhões Internacionalmente no Primeiro Dia e Mira Recorde",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T20:59:00Z",
+      "publishedAt": "2026-12-19T00:57:15Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/james-gunn-desmente-briga-com-matt-reeves-por-causa-do-batman-de-robert-pattinson",
-      "image": "https://ovicio.com.br/wp-content/uploads/2025/07/20250718-image-8.png",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "popcollider.com.br",
+      "sourceUrl": "https://popcollider.com.br/materia/avengers-doomsday-ultrapassa-us-100-milhoes-internacionalmente-no-primeiro-dia-e-mira-recorde",
+      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/avengers-doomsday-ultrapassa-us-100-milhoes-internacionalmente-no-primeiro-dia-e-mira-recorde-b03e7342cf-1024x523.webp",
+      "alt": "Imagem publicada por popcollider.com.br",
+      "imageCredit": "Imagem: popcollider.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "James Gunn desmente briga com Matt Reeves por causa do Batman de Robert Pattinson",
+      "originalTitle": "Avengers: Doomsday Ultrapassa US$ 100 Milhões Internacionalmente no Primeiro Dia e Mira Recorde",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3078dbf0d720d835",
+      "title": "Daniel Radcliffe conhece Dominic McLaughlin, novo Harry Potter da HBO",
+      "excerpt": "Daniel Radcliffe conheceu Dominic McLaughlin, o novo intérprete de Harry Potter na série da HBO, durante uma visita à casa do jovem ator em Londres.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-19T00:54:55Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/daniel-radcliffe-conhece-dominic-mclaughlin-novo-harry-potter-da-hbo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/daniel-radcliffe-conhece-dominic-mclaughlin-novo-harry-potter-da-hbo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Daniel Radcliffe conhece Dominic McLaughlin, novo Harry Potter da HBO",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b0b1f45f3edaa9c1",
+      "title": "Powerhouse Animation revela primeiro teaser de Hamlet animado",
+      "excerpt": "O primeiro teaser de Hamlet animado apresenta uma versão sombria da tragédia de William Shakespeare, produzida pelo estúdio responsável por Castlevania.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-18T23:43:53Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/powerhouse-animation-revela-primeiro-teaser-de-hamlet-animado-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Powerhouse Animation revela primeiro teaser de Hamlet animado",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -235,60 +259,6 @@
       "tags": [
         "luto"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c920828f5a6194fa",
-      "title": "Diretores defendem \"Vingadores: Doutor Destino\" após críticas negativas: \"foi feito para os fãs\"",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Tenho Mais Discos Que Amigos. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T19:35:45Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Tenho Mais Discos Que Amigos",
-      "sourceUrl": "https://www.tenhomaisdiscosqueamigos.com/2026/12/18/diretores-defendem-vingadores-doutor-destino",
-      "image": "https://uploads.tenhomaisdiscosqueamigos.com/2026/08/Vingadores-Doutor-Destino.jpg",
-      "alt": "Imagem publicada por Tenho Mais Discos Que Amigos",
-      "imageCredit": "Imagem: Tenho Mais Discos Que Amigos",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Diretores defendem \"Vingadores: Doutor Destino\" após críticas negativas: \"foi feito para os fãs\"",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a7255207c3162b07",
-      "title": "Sony não tem pressa para lançar PS6 após PlayStation 5 superar 100 milhões de unidades",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Olhar Digital. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T18:00:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Olhar Digital",
-      "sourceUrl": "https://olhardigital.com.br/2026/12/18/games-e-consoles/sony-playstation-6-lancamento-ps5-100-milhoes-unidades",
-      "image": "https://img.odcdn.com.br/wp-content/uploads/2026/12/Playstation-Playstation-5-1.jpg",
-      "alt": "Imagem publicada por Olhar Digital",
-      "imageCredit": "Imagem: Olhar Digital",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sony não tem pressa para lançar PS6 após PlayStation 5 superar 100 milhões de unidades",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -555,6 +525,32 @@
       }
     },
     {
+      "id": "radar-537f80905df88786",
+      "title": "Em meio a renovações de Neymar e 'Vingadores', Santos atrasa salários e 13º de jogadores",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Tribuna do Sertão. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T14:38:00Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Tribuna do Sertão",
+      "sourceUrl": "https://www.tribunadosertao.com.br/esportes/2026/12/18/1048521-em-meio-a-renovacoes-de-neymar-e-vingadores-santos-atrasa-salarios-e-13o-de-jogadores",
+      "image": "https://img.dhost.cloud/LWhKeyUPcV54kHTpz10YCfLJGLY=/1280x720/smart/https://tdan.nyc3.digitaloceanspaces.com/images/f4d25/ac7d4fda7a3e97a03995f2d4990832913bf.jpeg",
+      "alt": "Imagem publicada por Tribuna do Sertão",
+      "imageCredit": "Imagem: Tribuna do Sertão",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Em meio a renovações de Neymar e 'Vingadores', Santos atrasa salários e 13º de jogadores",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-4191fcc26225ecc6",
       "title": "Samsung libera GTA 6 para jogar em Smart TVs sem console",
       "excerpt": "A Samsung libera GTA 6 para jogar em Smart TVs via Xbox Cloud Gaming, com acesso pelo Samsung Gaming Hub e progresso sincronizado com Xbox.",
@@ -574,32 +570,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Samsung libera GTA 6 para jogar em Smart TVs sem console",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1e28e92957eefb50",
-      "title": "Com GTA VI no topo, GOTY do PS Blog tem vencedores divulgados",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em MeuPlayStation. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T14:19:23Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "MeuPlayStation",
-      "sourceUrl": "https://meups.com.br/noticias/gta-vi-goty-ps-blog-tem-vencedores-divulgados",
-      "image": "https://meups.com.br/wp-content/uploads/2026/12/GOTY-do-PS-Blog-1.jpg",
-      "alt": "Imagem publicada por MeuPlayStation",
-      "imageCredit": "Imagem: MeuPlayStation",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Com GTA VI no topo, GOTY do PS Blog tem vencedores divulgados",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -635,25 +605,77 @@
       }
     },
     {
-      "id": "radar-56493d12778fcc6d",
-      "title": "Empresário vira réu por atentado com explosivo em loja de videogame",
-      "excerpt": "",
+      "id": "radar-8ce04964566a5cfe",
+      "title": "ACE COMBAT 8: WINGS OF THEVE recebe demo gratuita no PC e consoles",
+      "excerpt": "A Bandai Namco anunciou nesta sexta-feira, 18, que a demo gratuita de ACE COMBAT 8: WINGS OF THEVE já está disponível para PlayStation 5, Xbox Series X|S e PC, via Steam .",
       "body": [
-        "Confira a cobertura completa em Folha de S.Paulo. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-18T13:58:00Z",
+      "publishedAt": "2026-12-18T13:52:45Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "Folha de S.Paulo",
-      "sourceUrl": "https://www1.folha.uol.com.br/cotidiano/2026/12/empresario-vira-reu-por-atentado-com-explosivo-em-loja-de-videogame.shtml",
-      "image": "https://f.i.uol.com.br/fotografia/2026/11/16/17948362226afb06fe07468_1794836222_3x2_xl.jpg",
-      "alt": "Imagem publicada por Folha de S.Paulo",
-      "imageCredit": "Imagem: Folha de S.Paulo",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/ace-combat-8-wings-of-theve-demo",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/03/ACE-COMBAT-8.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Empresário vira réu por atentado com explosivo em loja de videogame",
+      "originalTitle": "ACE COMBAT 8: WINGS OF THEVE recebe demo gratuita no PC e consoles",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3692758be14dc5c8",
+      "title": "Man of Tomorrow | Logo de Superman 2 é revelado em evento da Warner",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T13:47:30Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/man-of-tomorro-logo-de-superman-2-revelado-evento-da-warner",
+      "image": "https://cdn.ome.lt/t5N_-6lshffLHHkidHimujD4has=/1200x630/smart/filters:format(webp)/extras/conteudos/superman-2025-1-1130x590_w1VajxA.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Man of Tomorrow | Logo de Superman 2 é revelado em evento da Warner",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-87f225be85f49c30",
+      "title": "Man of Tomorrow: o plano de Corenswet para superar Superman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T13:32:27Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Alternativa Nerd",
+      "sourceUrl": "https://alternativanerd.com.br/filmes/man-of-tomorrow",
+      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2025/01/AN_Superman.jpg",
+      "alt": "Imagem publicada por Alternativa Nerd",
+      "imageCredit": "Imagem: Alternativa Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Man of Tomorrow: o plano de Corenswet para superar Superman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -687,6 +709,62 @@
       }
     },
     {
+      "id": "radar-2706d5024394ee89",
+      "title": "Vingadores: Doutor Destino despenca no Rotten Tomatoes e registra a pior nota do MCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Portal Márcia Piovesan. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T13:21:59Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Portal Márcia Piovesan",
+      "sourceUrl": "https://www.marciapiovesan.com.br/cinema/vingadores-doutor-destino-despenca-no-rotten-tomatoes-e-registra-a-pior-nota-do-mcu.phtml",
+      "image": "https://www.marciapiovesan.com.br/wp-content/uploads/2026/12/vingadores-4-1.jpg",
+      "alt": "Imagem publicada por Portal Márcia Piovesan",
+      "imageCredit": "Imagem: Portal Márcia Piovesan",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino despenca no Rotten Tomatoes e registra a pior nota do MCU",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6215e66ec196222c",
+      "title": "Vingadores: buscas por reembolso de ingressos disparam em meio a críticas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T13:20:00Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Metrópoles",
+      "sourceUrl": "https://www.metropoles.com/entretenimento/vingadores-buscas-por-reembolso-de-ingressos-disparam-em-meio-a-criticas",
+      "image": "https://i.metroimg.com/dNgKwiU8AFPXPX1U-Lnqy3H575uXJZj-t8S0rGpsMDw/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/vingadores-2.jpg",
+      "alt": "Imagem publicada por Metrópoles",
+      "imageCredit": "Imagem: Metrópoles",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: buscas por reembolso de ingressos disparam em meio a críticas",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-2f1122e556ecb3a2",
       "title": "‘Vingadores: Doutor Destino’ diverte, mas subestima seus próprios fãs",
       "excerpt": "",
@@ -713,51 +791,25 @@
       }
     },
     {
-      "id": "radar-39f6f79a6d39cb88",
-      "title": "Dispatch receberá versão sem censura no Nintendo Switch e no Switch 2",
-      "excerpt": "Após uma controvérsia anterior, Dispatch receberá uma versão totalmente sem censura tanto no Nintendo Switch 2 quanto no Nintendo Switch.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T12:29:05.207000Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/dispatch-recebera-versao-sem-censura-no-nintendo-switch-no-switch2.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhprkViViH1i-_PuAZh9jiaVT6_4PNOWVaav4TdioEuqRWafnY1YbQXJjxcWn5CS5IoXNhLr96K9TlV0UtBTY4ItzZnUEYIT_ZflDnAEbCaEKLpkEKGDkgOZi57w6mH6lu8iPQTYcpbAjF3CEkW7HxRtE-e14LGiVH0RVg2jEdD850heqk8ejeuhJR7sbS6/s72-w640-h360-c/IMG_0995.png",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Dispatch receberá versão sem censura no Nintendo Switch e no Switch 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7fa98cbf07bf6738",
-      "title": "Pokémon: Nova temporada do anime ganha teaser e confirma previsão para outubro de 2027",
+      "id": "radar-0969c76055bc2165",
+      "title": "Batman, O Retorno",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T12:14:43Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T12:49:15Z",
       "displayDate": "18 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/pokemon-nova-temporada-do-anime-ganha-teaser-e-confirma-previsao-para-outubro-de-2027",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261218-pokemon-capitao-pikachu-ovicio.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro&partnership=home%3B%3B&ing_source=api&ing_medium=link-filme&ing_campaign=home%3B%3B&ing_content=caro-diario",
+      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Pokémon: Nova temporada do anime ganha teaser e confirma previsão para outubro de 2027",
+      "originalTitle": "Batman, O Retorno",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -785,60 +837,6 @@
       "translated": false,
       "originalTitle": "Há 21 anos, ele estreou em uma série de super-heróis; hoje, é uma das maiores estrelas do cinema de ação: você o reconhece?",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2d329e6b0b7cf72c",
-      "title": "Jogador remove o oceano de GTA 6. Veja como ficou",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-18T11:49:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Metrópoles",
-      "sourceUrl": "https://www.metropoles.com/colunas/metropoles-games/jogador-remove-o-oceano-de-gta-6-veja",
-      "image": "https://i.metroimg.com/aZNp_k_xxpRB3umtMA6ep4i0ugt3EETXoC4zHtrLIf0/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/gta-6-lucia-e-jason.jpg",
-      "alt": "Imagem publicada por Metrópoles",
-      "imageCredit": "Imagem: Metrópoles",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Jogador remove o oceano de GTA 6. Veja como ficou",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9372cd8201589f67",
-      "title": "Em meio a críticas, pesquisas por reembolso de ingressos para 'Vingadores: Doutor Destino' aumentam 790%",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T10:55:00Z",
-      "displayDate": "18 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/em-meio-a-criticas-pesquisas-por-reembolso-de-ingressos-para-vingadores-doutor-destino-aumentam-790,1885032787063c411137847d7adbb94102cauich.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/18/611664680-em-meio-a-criticas-pesquisas-por-reembolso-de-ingressos-para-vingadores-doutor-destino-aumentam-790-divulgacaomarvel-studios.jpg",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Em meio a críticas, pesquisas por reembolso de ingressos para 'Vingadores: Doutor Destino' aumentam 790%",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -975,6 +973,58 @@
       }
     },
     {
+      "id": "radar-7c78d30a8acf3db7",
+      "title": "Vingadores: Doutor Destino apresenta novos personagens?",
+      "excerpt": "Saiba se o novo filme de Vingadores apresenta algumas surpresas Vingadores: Doutor Destino estreia hoje nos cinemas brasileiros.",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T03:05:48Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158632/vingadores-doutor-destino-apresenta-novos-personagens",
+      "image": "https://sm.ign.com/ign_br/photo/default/xlb1350-comp-ilm-v0009-1007-resized-1797361034462_y73f.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino apresenta novos personagens?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ac10c44a9046ff2",
+      "title": "Vingadores: quem são as bruxas do Doutor Destino?",
+      "excerpt": "O mistério que alimentou teorias desde a San Diego Comic-Con finalmente ganhou resposta nos cinemas.",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-18T03:05:00Z",
+      "displayDate": "18 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/bruxas-latverianas-doutor-destino",
+      "image": "https://disneyparksblog.com/app/uploads/2026/12/Doomsday-Witches.png",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: quem são as bruxas do Doutor Destino?",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-679703b946b95ea4",
       "title": "Attack on Titan ganhará filme live-action com produção de Hollywood",
       "excerpt": "A Warner Bros.",
@@ -1001,34 +1051,6 @@
       }
     },
     {
-      "id": "radar-7c78d30a8acf3db7",
-      "title": "Vingadores: Doutor Destino apresenta novos personagens?",
-      "excerpt": "Saiba se o novo filme de Vingadores apresenta algumas surpresas Vingadores: Doutor Destino estreia hoje nos cinemas brasileiros.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-18T00:51:00Z",
-      "displayDate": "17 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158632/vingadores-doutor-destino-apresenta-novos-personagens",
-      "image": "https://sm.ign.com/ign_br/photo/default/xlb1350-comp-ilm-v0009-1007-resized-1797361034462_y73f.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino apresenta novos personagens?",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-972cfa5c507abf8e",
       "title": "Filme live-action de Attack on Titan está em produção pela Warner Bros.",
       "excerpt": "Sasageyo",
@@ -1037,7 +1059,7 @@
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-17T23:56:16Z",
+      "publishedAt": "2026-12-18T01:47:59Z",
       "displayDate": "17 dez. 2026",
       "sourceName": "IGN Brasil",
       "sourceUrl": "https://br.ign.com/attack-on-titan/158650/filme-live-action-de-attack-on-titan-esta-em-producao-pela-warner-bros",
