@@ -1,13 +1,133 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T06:15:27.529049Z",
+  "updatedAt": "2026-12-22T08:19:51.734051Z",
   "articles": [
+    {
+      "id": "radar-0f3beb0dcf494987",
+      "publishedAt": "2026-12-22T07:43:57Z",
+      "title": "James Gunn fechou portas para Jim Lee e virou pivô da crise na DC Studios",
+      "sourceUrl": "https://radiogeekbr.com.br/james-gunn-fechou-portas-jim-lee-crise-dc-studios",
+      "originalTitle": "James Gunn fechou portas para Jim Lee e virou pivô da crise na DC Studios",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c60a37ccaa172f43",
+      "publishedAt": "2026-12-22T07:14:50Z",
+      "title": "Avatar Legends libera DLC de Tagah grátis até 27 de dezembro",
+      "sourceUrl": "https://criticalhits.com.br/games/avatar-legends-libera-dlc-de-tagah-gratis-ate-27-de-dezembro",
+      "originalTitle": "Avatar Legends libera DLC de Tagah grátis até 27 de dezembro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dbcc535c3e018bf1",
+      "publishedAt": "2026-12-22T07:12:43Z",
+      "title": "Demon Slayer terá anúncio especial em 3 de janeiro de 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/demon-slayer-tera-anuncio-especial-em-3-de-janeiro-de-2027",
+      "originalTitle": "Demon Slayer terá anúncio especial em 3 de janeiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4ec27684012135a3",
+      "publishedAt": "2026-12-22T07:11:33Z",
+      "title": "Enter the Matrix ganha versão remasterizada feita por fãs no PC",
+      "sourceUrl": "https://criticalhits.com.br/games/enter-the-matrix-ganha-versao-remasterizada-feita-por-fas-no-pc",
+      "originalTitle": "Enter the Matrix ganha versão remasterizada feita por fãs no PC",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3bd45aee3361526d",
+      "publishedAt": "2026-12-22T07:10:30Z",
+      "title": "Solo Leveling: Ragnarok inicia resgate de Arsha no capítulo 78",
+      "sourceUrl": "https://criticalhits.com.br/anime/solo-leveling-ragnarok-inicia-resgate-de-arsha-no-capitulo-78",
+      "originalTitle": "Solo Leveling: Ragnarok inicia resgate de Arsha no capítulo 78",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3688d6a0225de493",
+      "publishedAt": "2026-12-22T07:08:01Z",
+      "title": "Richard Kelly já escreveu material para várias continuações de Donnie Darko",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/richard-kelly-ja-escreveu-material-para-varias-continuacoes-de-donnie-darko",
+      "originalTitle": "Richard Kelly já escreveu material para várias continuações de Donnie Darko",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1db06f1d41af97e5",
+      "publishedAt": "2026-12-22T07:07:26Z",
+      "title": "Dragon Ball revela esboços descartados de Cell por Akira Toriyama",
+      "sourceUrl": "https://criticalhits.com.br/anime/dragon-ball-revela-esbocos-descartados-de-cell-por-akira-toriyama",
+      "originalTitle": "Dragon Ball revela esboços descartados de Cell por Akira Toriyama",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2d059f480b9d3313",
+      "publishedAt": "2026-12-22T06:37:45Z",
+      "title": "Os 10 Animes Mais Aguardados de 2027 pelos Fãs Brasileiros",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-10-animes-mais-aguardados-de-2027-pelos-fas-brasileiros",
+      "originalTitle": "Os 10 Animes Mais Aguardados de 2027 pelos Fãs Brasileiros",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ecffc52444c40035",
+      "publishedAt": "2026-12-22T06:23:09Z",
+      "title": "Ray Gunn entra no top 10 da Netflix em mais de 75 países",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ray-gunn-entra-no-top-10-da-netflix-em-mais-de-75-paises",
+      "originalTitle": "Ray Gunn entra no top 10 da Netflix em mais de 75 países",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-84c15fd3806fdb7f",
       "publishedAt": "2026-12-22T05:33:10Z",
       "title": "David Corenswet aposta que sequência de Superman traz roteiro superior e aprofunda Lex Luthor",
       "sourceUrl": "https://popcollider.com.br/materia/david-corenswet-aposta-que-sequencia-de-superman-traz-roteiro-superior-e-aprofunda-lex-luthor",
       "originalTitle": "David Corenswet aposta que sequência de Superman traz roteiro superior e aprofunda Lex Luthor",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9e1a1f4c8b57d4c7",
+      "publishedAt": "2026-12-22T04:56:05Z",
+      "title": "The Adventures of Batman & Robin ganha port nativo para PC com widescreen 16:9 e cooperativo online",
+      "sourceUrl": "https://soulsgamer.com.br/noticias/the-adventures-of-batman-robin-ganha-port-nativo-para-pc-com-widescreen-16-9-e-cooperativo-online",
+      "originalTitle": "The Adventures of Batman & Robin ganha port nativo para PC com widescreen 16:9 e cooperativo online",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -99,11 +219,11 @@
       }
     },
     {
-      "id": "radar-36acce59dc3ef459",
-      "publishedAt": "2026-12-22T00:40:00Z",
-      "title": "Daniel Radcliffe descarta de vez retorno como Harry Potter",
-      "sourceUrl": "https://www.einerd.com/daniel-radcliffe-descarta-retorno-harry-potter",
-      "originalTitle": "Daniel Radcliffe descarta de vez retorno como Harry Potter",
+      "id": "radar-43c1761db1855a23",
+      "publishedAt": "2026-12-22T00:44:12Z",
+      "title": "Ryan Gosling pode estrear como Motoqueiro Fantasma em Vingadores: Guerras Secretas",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ryan-gosling-pode-estrear-como-motoqueiro-fantasma-em-vingadores-guerras-secretas",
+      "originalTitle": "Ryan Gosling pode estrear como Motoqueiro Fantasma em Vingadores: Guerras Secretas",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -260,6 +380,18 @@
       "title": "Os 10 Mangás Mais Vendidos na BookWalker em 2026",
       "sourceUrl": "https://criticalhits.com.br/anime/os-10-mangas-mais-vendidos-na-bookwalker-em-2026",
       "originalTitle": "Os 10 Mangás Mais Vendidos na BookWalker em 2026",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-36acce59dc3ef459",
+      "publishedAt": "2026-12-21T22:48:11Z",
+      "title": "Daniel Radcliffe descarta de vez retorno como Harry Potter",
+      "sourceUrl": "https://www.einerd.com/daniel-radcliffe-descarta-retorno-harry-potter",
+      "originalTitle": "Daniel Radcliffe descarta de vez retorno como Harry Potter",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -440,6 +572,18 @@
       "title": "Dublador Tasuku Hatanaka divulga vídeo pelos 10 anos de sua estreia musical",
       "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/21/tasuku-hatanaka-video-10-anos-estreia-musical",
       "originalTitle": "Dublador Tasuku Hatanaka divulga vídeo pelos 10 anos de sua estreia musical",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-40a17baf85042065",
+      "publishedAt": "2026-12-21T19:34:40Z",
+      "title": "Mackie diz que Robert Downey Jr. parava as gravações de Ultimato para ajustar o roteiro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/mackie-diz-que-robert-downey-jr-parava-as-gravacoes-de-ultimato-para-ajustar-o-roteiro",
+      "originalTitle": "Mackie diz que Robert Downey Jr. parava as gravações de Ultimato para ajustar o roteiro",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1239,6 +1383,18 @@
       }
     },
     {
+      "id": "radar-96cce03a14dcc8f0",
+      "publishedAt": "2026-12-21T11:58:00Z",
+      "title": "Novo Vingadores tem estreia recorde no Brasil",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/novo-vingadores-estreia-recorde-brasil",
+      "originalTitle": "Novo Vingadores tem estreia recorde no Brasil",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-cbbdde48d9481297",
       "publishedAt": "2026-12-21T11:57:38.448000Z",
       "title": "Nihon Falcom anuncia que os remakes de Trails in the Sky the 3rd e Trails From Zero estão em desenvolvimento",
@@ -1316,6 +1472,18 @@
       "title": "7 HQs para conhecer a amizade entre o Demolidor e o Homem-Aranha",
       "sourceUrl": "https://www.legiaodosherois.com.br/lista/7-hqs-para-conhecer-a-amizade-entre-o-demolidor-e-o-homem-aranha.html",
       "originalTitle": "7 HQs para conhecer a amizade entre o Demolidor e o Homem-Aranha",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ddc442f0040ed85",
+      "publishedAt": "2026-12-21T11:36:43Z",
+      "title": "'Vingadores: Doutor Destino' se torna a segunda maior estreia da história do cinema",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/vingadores-doutor-destino-se-torna-a-segunda-maior-estreia-da-historia-do-cinema,ea664a11d4b27ef7924e87acf697a94egcv5qvx1.html",
+      "originalTitle": "'Vingadores: Doutor Destino' se torna a segunda maior estreia da história do cinema",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1587,6 +1755,18 @@
       }
     },
     {
+      "id": "radar-361128503c81849f",
+      "publishedAt": "2026-12-21T08:27:25Z",
+      "title": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
+      "sourceUrl": "https://cinepop.com.br/the-batman-2-scarlett-johansson-revela-que-entrou-para-o-filme-por-causa-de-robert-pattinson-780132",
+      "originalTitle": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-61565427fbdcb936",
       "publishedAt": "2026-12-21T08:25:30Z",
       "title": "Estados Unidos: “Avengers: Doomsday” bate recordes apesar das críticas",
@@ -1748,18 +1928,6 @@
       "title": "Scarlett Johansson aceitou participar de \"Batman 2\" porque queria trabalhar com Robert Pattinson.",
       "sourceUrl": "https://www.vietnam.vn/pt/scarlett-johansson-tham-gia-batman-2-vi-muon-lam-viec-cung-robert-pattinson",
       "originalTitle": "Scarlett Johansson aceitou participar de \"Batman 2\" porque queria trabalhar com Robert Pattinson.",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-361128503c81849f",
-      "publishedAt": "2026-12-21T06:50:43Z",
-      "title": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
-      "sourceUrl": "https://cinepop.com.br/the-batman-2-scarlett-johansson-revela-que-entrou-para-o-filme-por-causa-de-robert-pattinson-780132",
-      "originalTitle": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
       "translated": false,
       "editorialReview": {
         "status": "native",
