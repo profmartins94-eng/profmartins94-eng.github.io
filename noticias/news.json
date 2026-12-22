@@ -1,28 +1,56 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-22T02:07:04.801710Z",
+  "updatedAt": "2026-12-22T04:12:16.029400Z",
   "articles": [
     {
-      "id": "radar-700238df0346c220",
-      "title": "Vingadores: Doutor Destino – Por que o vilão tem o mesmo rosto do Homem de Ferro?",
-      "excerpt": "Novo filme da Marvel reconhece a semelhança entre os personagens de Robert Downey Jr.",
+      "id": "radar-67b3e22f16becc63",
+      "title": "Novo vídeo promocional de ‘Harry Potter e a Pedra Filosofal’ dá destaque aos PROFESSORES de Hogwarts",
+      "excerpt": "A HBO divulgou o novo vídeo promocional da 1ª temporada de ‘Harry Potter’, adaptação da saga de romances best-seller de J.K.",
       "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T01:51:42Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-por-que-o-vilao-tem-o-mesmo-rosto-do-homem-de-ferro.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_5O0UnCdgLEa2.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-22T03:31:55Z",
+      "displayDate": "22 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/novo-video-promocional-de-harry-potter-e-a-pedra-filosofal-da-destaque-aos-professores-de-hogwarts-780294",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/03/harry-potter-9.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino – Por que o vilão tem o mesmo rosto do Homem de Ferro?",
+      "originalTitle": "Novo vídeo promocional de ‘Harry Potter e a Pedra Filosofal’ dá destaque aos PROFESSORES de Hogwarts",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-01adcff086c7cb9b",
+      "title": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
+      "excerpt": "Correndo com força por uma vaguinha na próxima edição do Oscar, na categoria de melhor animação, o empolgante longa-metragem de ficção científica Ray Gunn, que utiliza técnicas de animação 3D, nos convida para uma viagem super divertida e repleta de mistérios.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-22T02:58:45Z",
+      "displayDate": "21 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/critica-ray-gunn-empolgante-animacao-na-netflix-da-um-salto-imaginativo-em-uma-piscina-de-possibilidades-780288",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/raygunn5.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
+      "tags": [
+        "analise"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -107,6 +135,34 @@
       }
     },
     {
+      "id": "radar-3fbc80a7df802233",
+      "title": "Morre Richard Portnow, ator de Família Soprano, aos 79 anos",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-22T00:47:00Z",
+      "displayDate": "21 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/morre-richard-portnow-ator-de-familia-soprano-aos-79-anos",
+      "image": "https://cdn.ome.lt/iiJWB92kmih5UoY9jBAwxR1TMkA=/1200x630/smart/filters:format(webp)/extras/conteudos/richard-portnow1797894845-0.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Morre Richard Portnow, ator de Família Soprano, aos 79 anos",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-36acce59dc3ef459",
       "title": "Daniel Radcliffe descarta de vez retorno como Harry Potter",
       "excerpt": "",
@@ -185,134 +241,28 @@
       }
     },
     {
-      "id": "radar-cec8e42f1063d1bf",
-      "title": "HBO Max usa Batman para fazer piada com críticas negativas de Vingadores: Doutor Destino",
-      "excerpt": "",
+      "id": "radar-b1d416949b939349",
+      "title": "Guerras Secretas: o papel do Doutor Destino nas HQs",
+      "excerpt": "Vilão de Robert Downey Jr.",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T23:57:24Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/hbo-max-usa-batman-para-fazer-piada-com-criticas-negativas-de-vingadores-doutor-destino",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/06/20260623-image-3.png",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "HBO Max usa Batman para fazer piada com críticas negativas de Vingadores: Doutor Destino",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-90913b881c1e3dfd",
-      "title": "Richard Portnow, ator de Família Soprano, morre aos 79 anos",
-      "excerpt": "O ator Richard Portnow, conhecido por interpretar o advogado Harold “Mel” Melvoin em Família Soprano, morreu aos 79 anos.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
-      "publishedAt": "2026-12-21T23:54:29Z",
+      "publishedAt": "2026-12-22T00:00:00Z",
       "displayDate": "21 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/richard-portnow-ator-de-familia-soprano-morre-aos-79-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/richard-portnow-ator-de-familia-soprano-morre-aos-79-anos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/doutor-destino-guerras-secretas-hqs",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/dr-destino.png",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Richard Portnow, ator de Família Soprano, morre aos 79 anos",
+      "originalTitle": "Guerras Secretas: o papel do Doutor Destino nas HQs",
       "tags": [
-        "luto"
+        "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f66da7e489978bee",
-      "title": "Anime já representa mais de 10% da receita da Netflix, estima consultoria",
-      "excerpt": "O anime teria gerado US$ 5,04 bilhões para a Netflix em 2025, o equivalente a mais de 10% da receita da plataforma no ano.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-21T23:41:51Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/anime-ja-representa-mais-de-10-da-receita-da-netflix-estima-consultoria",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-ja-representa-mais-de-10-da-receita-da-netflix-estima-consultoria-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Anime já representa mais de 10% da receita da Netflix, estima consultoria",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fc589f2d7d14f544",
-      "title": "Kadokawa testa tradução por IA em mais de 60 mil páginas de mangá",
-      "excerpt": "A Kadokawa começou a oferecer tradução por IA em mais de 60 mil páginas de mangá no KadoComi, sua plataforma digital.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-21T23:39:43Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/kadokawa-testa-traducao-por-ia-em-mais-de-60-mil-paginas-de-manga",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kadokawa-testa-traducao-por-ia-em-mais-de-60-mil-paginas-de-manga-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Kadokawa testa tradução por IA em mais de 60 mil páginas de mangá",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a0eb8a323718d2a8",
-      "title": "Os 7 Animes Que Mais Decepcionaram em 2026",
-      "excerpt": "Entre estreias aguardadas e novas temporadas, alguns animes que mais decepcionaram em 2026 ficaram abaixo das expectativas por problemas de animação, ritmo ou falta de originalidade.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-21T23:28:40Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-7-animes-que-mais-decepcionaram-em-2026",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-7-animes-que-mais-decepcionaram-em-2026-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 7 Animes Que Mais Decepcionaram em 2026",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -527,25 +477,25 @@
       }
     },
     {
-      "id": "radar-8bb6cb375766ec1c",
-      "title": "Homem-Aranha salva carroça em meio a temporal e vídeo viraliza; assista",
+      "id": "radar-2f00d2b2f9ad1724",
+      "title": "7 Lanternas da DC que já trocaram de tropa",
       "excerpt": "",
       "body": [
-        "Confira o meme completo na publicação original de TNH1."
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-21T17:28:37Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-21T18:43:49Z",
       "displayDate": "21 dez. 2026",
-      "sourceName": "TNH1",
-      "sourceUrl": "https://www.tnh1.com.br/noticia/nid/homem-aranha-salva-carroca-em-meio-a-temporal-e-video-viraliza-assista",
-      "image": "https://www.tnh1.com.br/media/_versions/2026/12/1_homem-aranha-salva-carrocinha-chuva-madureira-video-1000x600-68474187_widelg.jpg",
-      "alt": "Imagem publicada por TNH1",
-      "imageCredit": "Imagem: TNH1",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/7-lanternas-da-dc-que-ja-trocaram-de-tropa.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_GmLdKp5y102r.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
       "syndicated": true,
-      "meme": true,
+      "meme": false,
       "translated": false,
-      "originalTitle": "Homem-Aranha salva carroça em meio a temporal e vídeo viraliza; assista",
+      "originalTitle": "7 Lanternas da DC que já trocaram de tropa",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -685,32 +635,6 @@
       }
     },
     {
-      "id": "radar-5aca7370c58c11f3",
-      "title": "‘Vingadores: Doutor Destino’ domina bilheteria na Coreia do Sul com 75% de participação e supera ‘Duna: Parte Três’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T13:37:12Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-domina-bilheteria-na-coreia-do-sul-com-75-de-participacao-e-supera-duna-parte-tres-780152",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/11/vingadoresdoutordestino_8.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ domina bilheteria na Coreia do Sul com 75% de participação e supera ‘Duna: Parte Três’",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-a64076e9dbe141f1",
       "title": "Irmãos Russo davam orientações conflitantes no set de 'Vingadores: Doutor Destino', revelam atores",
       "excerpt": "",
@@ -763,25 +687,53 @@
       }
     },
     {
-      "id": "radar-dbf03d3218387ae0",
-      "title": "'Vingadores: Doutor Destino' conquista estreia mais lucrativa dos Estados Unidos",
+      "id": "radar-28f8fdcda9da89d3",
+      "title": "Morre aos 86 anos astro de 'O Exterminador do Futuro'",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Santa Portal. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em TNH1. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T13:13:46Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-21T13:15:00Z",
       "displayDate": "21 dez. 2026",
-      "sourceName": "Santa Portal",
-      "sourceUrl": "https://santaportal.com.br/1077-fm/vingadores-doutor-destino-conquista-estreia-mais-lucrativa-dos-estados-unidos",
-      "image": "https://santaportal.com.br/wp-content/uploads/2026/12/Design-sem-nome-75-1.jpg",
-      "alt": "Imagem publicada por Santa Portal",
-      "imageCredit": "Imagem: Santa Portal",
+      "sourceName": "TNH1",
+      "sourceUrl": "https://www.tnh1.com.br/noticia/nid/morre-aos-86-anos-astro-de-o-exterminador-do-futuro",
+      "image": "https://www.tnh1.com.br/media/_versions/2026/12/lance-henriksen-foto-divulgacao_widelg.png",
+      "alt": "Imagem publicada por TNH1",
+      "imageCredit": "Imagem: TNH1",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "'Vingadores: Doutor Destino' conquista estreia mais lucrativa dos Estados Unidos",
+      "originalTitle": "Morre aos 86 anos astro de 'O Exterminador do Futuro'",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d94dd30243b77a52",
+      "title": "‘Vingadores: Doutor Destino’ quebra recorde de bilheteria e já chega perto do bilhão",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em VEJA. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-21T12:56:00Z",
+      "displayDate": "21 dez. 2026",
+      "sourceName": "VEJA",
+      "sourceUrl": "https://veja.abril.com.br/cultura/vingadores-doutor-destino-quebra-recorde-de-bilheteria-e-ja-chega-perto-do-bilhao",
+      "image": "https://veja.abril.com.br/wp-content/uploads/2026/09/vingadores-doutor-destino-capa-1.jpg?quality=70&strip=info&resize=1200,630&crop=1",
+      "alt": "Imagem publicada por VEJA",
+      "imageCredit": "Imagem: VEJA",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "‘Vingadores: Doutor Destino’ quebra recorde de bilheteria e já chega perto do bilhão",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -860,32 +812,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Robert Downey Jr., em 1989, sobre seu pai, Robert Downey Sr.: 'Fico feliz por não ser como nenhum outro ator, assim como não acho que meu pai seja como qualquer outro diretor'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fbf8e5057dd19689",
-      "title": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
-      "excerpt": "Mais detalhes de Shadow Rising foram revelados Masashi Kishimoto revelou os primeiros detalhes da trama do novo mangá de Naruto , ao mesmo tempo em que prometeu um plano de lançamento para 2027.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-21T12:11:22Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/naruto-2/158694/masashi-kishimoto-revela-mais-informacoes-da-historia-do-novo-manga-de-naruto-e-promete-janela-de-la",
-      "image": "https://sm.ign.com/ign_br/news/n/naruto-cre/naruto-creator-reveals-story-details-for-new-manga-promises_cmef.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Masashi Kishimoto revela mais informações da história do novo mangá de Naruto e promete janela de lançamento para 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1051,32 +977,6 @@
       }
     },
     {
-      "id": "radar-95981eb28a5b7bdc",
-      "title": "Disney muda exibição da cena pós-créditos de Vingadores: Doutor Destino",
-      "excerpt": "A Disney mudou a política de exibição da cena pós-créditos de Vingadores: Doutor Destino, segundo o Deadline.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T10:58:08Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/disney-muda-exibicao-da-cena-pos-creditos-de-vingadores-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/disney-muda-exibicao-da-cena-pos-creditos-de-vingadores-doutor-destino-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Disney muda exibição da cena pós-créditos de Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-6fe55364bf8acee3",
       "title": "Batman, O Retorno",
       "excerpt": "",
@@ -1129,58 +1029,6 @@
       }
     },
     {
-      "id": "radar-ef937ed965e7428d",
-      "title": "Scarlett Johansson aceitou participar de \"Batman 2\" porque queria trabalhar com Robert Pattinson.",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Vietnam.vn. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T06:50:43Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Vietnam.vn",
-      "sourceUrl": "https://www.vietnam.vn/pt/scarlett-johansson-tham-gia-batman-2-vi-muon-lam-viec-cung-robert-pattinson",
-      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/21/1797832617900_package-media-53537021101472537109481-95206459347496309746908.webp",
-      "alt": "Imagem publicada por Vietnam.vn",
-      "imageCredit": "Imagem: Vietnam.vn",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Scarlett Johansson aceitou participar de \"Batman 2\" porque queria trabalhar com Robert Pattinson.",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9131eddbf84f52ea",
-      "title": "Monster Hunter Stories: série spin-off da franquia ultrapassa 5 milhões de cópias vendidas",
-      "excerpt": "A série spin-off Monster Hunter Stories , de RPG por turnos, ultrapassou a marca de 5 milhões de cópias vendidas.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-21T03:27:31Z",
-      "displayDate": "21 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/monster-hunter-stories-serie-spin-off-da-franquia-ultrapassa-5-milhoes-de-copias-vendidas.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpYLe3if5n1KIhohs2bBSTErZ6lx3FQwNqoDYLz4kUM7wfgrJzsw2T6hrg087Vgn1FtYDNIgzLQnHyPGUFxX7v5-VYrZYmIIiBqKVx_Cx-ryck4WejFh4mQRqHB1KznPnWe6KtsNgy1GBTM-gcBTybpojZynpZTqLAtGyqcZW5UGin_5B0F6MP-kukP0li/s72-w640-h336-c/mh-stories-trilogia.webp",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Monster Hunter Stories: série spin-off da franquia ultrapassa 5 milhões de cópias vendidas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-361128503c81849f",
       "title": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
       "excerpt": "Embora venha mantendo sigilo absoluto sobre os detalhes de sua personagem em ‘Batman: Parte II’, Scarlett Johansson finalmente revelou o principal motivo que a levou a aceitar o papel na aguardada sequência da DC: a vontade antiga de contracenar com Robert Pattinson.",
@@ -1189,7 +1037,7 @@
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-21T03:00:38Z",
+      "publishedAt": "2026-12-21T06:50:43Z",
       "displayDate": "21 dez. 2026",
       "sourceName": "Cinepop",
       "sourceUrl": "https://cinepop.com.br/the-batman-2-scarlett-johansson-revela-que-entrou-para-o-filme-por-causa-de-robert-pattinson-780132",
