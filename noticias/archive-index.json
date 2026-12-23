@@ -1,7 +1,67 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T00:29:23.486194Z",
+  "updatedAt": "2026-12-23T02:25:30.760484Z",
   "articles": [
+    {
+      "id": "radar-033a0567302c48c4",
+      "publishedAt": "2026-12-23T01:55:52Z",
+      "title": "John Lithgow descarta deixar a série de Harry Potter após críticas",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/john-lithgow-descarta-deixar-a-serie-de-harry-potter-apos-criticas",
+      "originalTitle": "John Lithgow descarta deixar a série de Harry Potter após críticas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-420bf11f7194cdd1",
+      "publishedAt": "2026-12-23T01:52:00Z",
+      "title": "Clint Eastwood morre aos 96 anos",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/clint-eastwood-morre-aos-96-anos",
+      "originalTitle": "Clint Eastwood morre aos 96 anos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a88f4a1eaa3d5e66",
+      "publishedAt": "2026-12-23T01:51:09Z",
+      "title": "10 Jogos Para Quem Gostou de Avengers: Doomsday",
+      "sourceUrl": "https://criticalhits.com.br/games/10-jogos-para-quem-gostou-de-avengers-doomsday",
+      "originalTitle": "10 Jogos Para Quem Gostou de Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7131fdd04e87b0c7",
+      "publishedAt": "2026-12-23T01:29:00Z",
+      "title": "Titã Astral: brinquedo de Supernova revela SpaceGodzilla",
+      "sourceUrl": "https://www.einerd.com/godzilla-kong-supernova-brinquedo-spacegodzilla",
+      "originalTitle": "Titã Astral: brinquedo de Supernova revela SpaceGodzilla",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ddb25d04c3b0f795",
+      "publishedAt": "2026-12-23T00:53:00Z",
+      "title": "Asterix: O Reino da Núbia estreia nos cinemas brasileiros em 4 de fevereiro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/asterix-o-reino-da-nubia-estreia-nos-cinemas-brasileiros-em-4-de-fevereiro",
+      "originalTitle": "Asterix: O Reino da Núbia estreia nos cinemas brasileiros em 4 de fevereiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-91a92593901c7dcd",
       "publishedAt": "2026-12-23T00:05:00Z",
@@ -1239,6 +1299,18 @@
       }
     },
     {
+      "id": "radar-630eeaa016922299",
+      "publishedAt": "2026-12-22T13:20:33Z",
+      "title": "Após Vingadores: Doutor Destino, Chris Hemsworth celebra legado como Thor: “Ponto alto da minha carreira”",
+      "sourceUrl": "https://ovicio.com.br/apos-vingadores-doutor-destino-chris-hemsworth-celebra-legado-como-thor-ponto-alto-da-minha-carreira",
+      "originalTitle": "Após Vingadores: Doutor Destino, Chris Hemsworth celebra legado como Thor: “Ponto alto da minha carreira”",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-4e5b79995cccbdfa",
       "publishedAt": "2026-12-22T13:16:00Z",
       "title": "O Batman já foi aluno do Papai Noel nos quadrinhos",
@@ -1779,6 +1851,30 @@
       }
     },
     {
+      "id": "radar-0d8e88bf872023b3",
+      "publishedAt": "2026-12-22T04:15:04Z",
+      "title": "Disney esconde orçamento de Vingadores: Doutor Destino",
+      "sourceUrl": "https://www.einerd.com/disney-oculta-orcamento-vingadores-doutor-destino",
+      "originalTitle": "Disney esconde orçamento de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2de2284649fb2fe5",
+      "publishedAt": "2026-12-22T03:42:59Z",
+      "title": "Marvel libera cena pós-créditos de Vingadores em todas as salas",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/marvel-libera-cena-pos-creditos-de-vingadores-em-todas-as-salas",
+      "originalTitle": "Marvel libera cena pós-créditos de Vingadores em todas as salas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-67b3e22f16becc63",
       "publishedAt": "2026-12-22T03:31:55Z",
       "title": "Novo vídeo promocional de ‘Harry Potter e a Pedra Filosofal’ dá destaque aos PROFESSORES de Hogwarts",
@@ -1808,18 +1904,6 @@
       "title": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
       "sourceUrl": "https://cinepop.com.br/critica-ray-gunn-empolgante-animacao-na-netflix-da-um-salto-imaginativo-em-uma-piscina-de-possibilidades-780288",
       "originalTitle": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0d8e88bf872023b3",
-      "publishedAt": "2026-12-22T02:43:16Z",
-      "title": "Disney esconde orçamento de Vingadores: Doutor Destino",
-      "sourceUrl": "https://www.einerd.com/disney-oculta-orcamento-vingadores-doutor-destino",
-      "originalTitle": "Disney esconde orçamento de Vingadores: Doutor Destino",
       "translated": false,
       "editorialReview": {
         "status": "native",
