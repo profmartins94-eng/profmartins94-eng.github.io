@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T04:30:49.661398Z",
+  "updatedAt": "2026-12-23T06:36:05.451153Z",
   "articles": [
+    {
+      "id": "radar-c86b745f9aa39745",
+      "publishedAt": "2026-12-23T06:09:04Z",
+      "title": "Tom Cruise entra na onda das bilheterias e declara apoio ao lançamento duplo de Vingadores: Doomsday e Duna: Parte Três",
+      "sourceUrl": "https://popcollider.com.br/materia/tom-cruise-entra-na-onda-das-bilheterias-e-declara-apoio-ao-lancamento-duplo-de-vingadores-doomsday-e-duna-parte-tres",
+      "originalTitle": "Tom Cruise entra na onda das bilheterias e declara apoio ao lançamento duplo de Vingadores: Doomsday e Duna: Parte Três",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-391ba4422e690508",
+      "publishedAt": "2026-12-23T05:32:54Z",
+      "title": "Vingadores: Doomsday bate recorde histórico em campanha promocional com mais de US$ 355 milhões",
+      "sourceUrl": "https://popcollider.com.br/materia/vingadores-doomsday-bate-recorde-historico-em-campanha-promocional-com-mais-de-us-355-milhoes",
+      "originalTitle": "Vingadores: Doomsday bate recorde histórico em campanha promocional com mais de US$ 355 milhões",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-23fc16eac0573ad9",
+      "publishedAt": "2026-12-23T04:36:26Z",
+      "title": "Novo vídeo promocional de ‘Harry Potter e a Pedra Filosofal’ dá destaque aos ALUNOS de Hogwarts",
+      "sourceUrl": "https://cinepop.com.br/novo-video-promocional-de-harry-potter-e-a-pedra-filosofal-da-destaque-aos-alunos-de-hogwarts-780444",
+      "originalTitle": "Novo vídeo promocional de ‘Harry Potter e a Pedra Filosofal’ dá destaque aos ALUNOS de Hogwarts",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-72c1a1e7652cfbec",
+      "publishedAt": "2026-12-23T03:32:44Z",
+      "title": "Ikki Tousen: Novo anime de estreia em 2027",
+      "sourceUrl": "https://animenew.com.br/novo-anime-de-ikki-tousen-estreia-em-2027",
+      "originalTitle": "Ikki Tousen: Novo anime de estreia em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-033a0567302c48c4",
       "publishedAt": "2026-12-23T01:55:52Z",
@@ -68,6 +116,18 @@
       "title": "Pokémon Pokopia recebe atualização 3.0.1 com correções de bugs",
       "sourceUrl": "https://www.nintendoblast.com.br/2026/12/pokemon-pokopia-recebe-atualizacao-3-0-1-com-correcoes-de-bugs.html",
       "originalTitle": "Pokémon Pokopia recebe atualização 3.0.1 com correções de bugs",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-80c629543abd410b",
+      "publishedAt": "2026-12-23T01:08:44Z",
+      "title": "Marvel’s Spider-Man: Miles Morales pode ter vendido 18,2 milhões de cópias",
+      "sourceUrl": "https://criticalhits.com.br/games/marvels-spider-man-miles-morales-pode-ter-vendido-182-milhoes-de-copias",
+      "originalTitle": "Marvel’s Spider-Man: Miles Morales pode ter vendido 18,2 milhões de cópias",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -320,6 +380,18 @@
       "title": "James Marsden revela seus animes favoritos e tradição com a filha",
       "sourceUrl": "https://criticalhits.com.br/anime/james-marsden-revela-seus-animes-favoritos-e-tradicao-com-a-filha",
       "originalTitle": "James Marsden revela seus animes favoritos e tradição com a filha",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d849dc3e93f12eb8",
+      "publishedAt": "2026-12-22T21:41:14Z",
+      "title": "James Marsden vira fã de animes e revela seus favoritos",
+      "sourceUrl": "https://ovicio.com.br/james-marsden-vira-fa-de-animes-e-revela-seus-favoritos",
+      "originalTitle": "James Marsden vira fã de animes e revela seus favoritos",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1611,6 +1683,18 @@
       }
     },
     {
+      "id": "radar-0d09b2e741fe50e9",
+      "publishedAt": "2026-12-22T10:39:27Z",
+      "title": "Vingadores: Doutor Destino supera US$ 1 bilhão em seis dias com novo recorde",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/vingadores-doutor-destino-bilheteria-bilhao",
+      "originalTitle": "Vingadores: Doutor Destino supera US$ 1 bilhão em seis dias com novo recorde",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-ba1a41839d5504a6",
       "publishedAt": "2026-12-22T10:27:00Z",
       "title": "Robert Downey Jr. aponta reinício do MCU em Vingadores: Guerras Secretas",
@@ -1695,6 +1779,18 @@
       }
     },
     {
+      "id": "radar-0d8e88bf872023b3",
+      "publishedAt": "2026-12-22T09:42:50Z",
+      "title": "Disney esconde orçamento de Vingadores: Doutor Destino",
+      "sourceUrl": "https://www.einerd.com/disney-oculta-orcamento-vingadores-doutor-destino",
+      "originalTitle": "Disney esconde orçamento de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-35f12598a5e89037",
       "publishedAt": "2026-12-22T09:31:06Z",
       "title": "Sobre o filme Batman, O Retorno",
@@ -1724,18 +1820,6 @@
       "title": "A LEGO tinha dois insetos na impressora; agora as pessoas estão encontrando contornos de moscas nos manuais de instrução",
       "sourceUrl": "https://br.ign.com/lego/158713/a-lego-tinha-dois-insetos-na-impressora-agora-as-pessoas-estao-encontrando-contornos-de-moscas-nos-m",
       "originalTitle": "A LEGO tinha dois insetos na impressora; agora as pessoas estão encontrando contornos de moscas nos manuais de instrução",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0d8e88bf872023b3",
-      "publishedAt": "2026-12-22T08:30:29Z",
-      "title": "Disney esconde orçamento de Vingadores: Doutor Destino",
-      "sourceUrl": "https://www.einerd.com/disney-oculta-orcamento-vingadores-doutor-destino",
-      "originalTitle": "Disney esconde orçamento de Vingadores: Doutor Destino",
       "translated": false,
       "editorialReview": {
         "status": "native",
