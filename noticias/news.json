@@ -1,27 +1,159 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T00:37:33.237769Z",
+  "updatedAt": "2026-12-24T02:33:53.762701Z",
   "articles": [
     {
-      "id": "radar-fd8041a4279b4cbd",
-      "title": "Frisco King estreia com 4,8 milhões de espectadores e vira 4ª maior série da Paramount+",
-      "excerpt": "",
+      "id": "radar-faa59b4fd81d3739",
+      "title": "4 Atores que Interpretaram Severus Snape em Harry Potter",
+      "excerpt": "Severus Snape em Harry Potter foi vivido por três atores nos filmes, e Paapa Essiedu assumirá o papel na série da HBO.",
       "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T00:30:00Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-24T02:05:40Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/series-tv/frisco-king-estreia-com-48-milhoes-de-espectadores-e-vira-4a-maior-serie-da-paramount",
-      "image": "https://cdn.ome.lt/MiEWffy0n2ltyZJVyyYTbixMgfg=/1200x630/smart/filters:format(webp)/extras/conteudos/FriscoKing_102_EM_0429_00038_RT-1.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/4-atores-que-interpretaram-severus-snape-em-harry-potter",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/4-atores-que-interpretaram-severus-snape-em-harry-potter-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Frisco King estreia com 4,8 milhões de espectadores e vira 4ª maior série da Paramount+",
+      "originalTitle": "4 Atores que Interpretaram Severus Snape em Harry Potter",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-74425d505bb72c8a",
+      "title": "Vingadores: Doutor Destino iguala aprovação de público de The Flash no Rotten Tomatoes",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T02:04:58Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-aprovacao-the-flash",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-mixcollage-23-dec-2026-10-55-pm-6292.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino iguala aprovação de público de The Flash no Rotten Tomatoes",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-172c91d8920a05e9",
+      "title": "Jurassic Park: Survival avança após longa fase de testes, diz CEO",
+      "excerpt": "Jurassic Park: Survival passou por uma longa etapa de prototipagem e experimentação, segundo Matt Karch, CEO da Saber Interactive.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-24T01:38:19Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/jurassic-park-survival-avanca-apos-longa-fase-de-testes-diz-ceo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/jurassic-park-survival-avanca-apos-longa-fase-de-testes-diz-ceo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Jurassic Park: Survival avança após longa fase de testes, diz CEO",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f0ddb0c11a71e3a8",
+      "title": "Gremlins: o filme de Natal que ajudou a mudar a classificação em Hollywood",
+      "excerpt": "Gizmo dividiu a polêmica com Indiana Jones em 1984",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T01:30:39Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/gremlins-o-filme-de-natal-que-ajudou-a-mudar-a-classificacao-em-hollywood.html",
+      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_6qPkcb3REZS7.jpg",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Gremlins: o filme de Natal que ajudou a mudar a classificação em Hollywood",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0e1dd5aba3d34f64",
+      "title": "Troque seu celular antes de acabar o ano! Samsung Galaxy S25 5G surge 41% mais barato no Mercado Livre",
+      "excerpt": "Compacto premium da Samsung une Galaxy AI, Snapdragon 8 Elite, 256GB e zoom óptico de 3x com desconto no Mercado Livre.",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-24T01:07:28Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/descontos/158805/troque-seu-celular-antes-de-acabar-o-ano-samsung-galaxy-s25-5g-surge-41-mais-barato-no-mercado-livre",
+      "image": "https://sm.ign.com/ign_br/screenshot/default/s25_vfqz.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Troque seu celular antes de acabar o ano! Samsung Galaxy S25 5G surge 41% mais barato no Mercado Livre",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-35fb5dcc8bd2bc6b",
+      "title": "Vingadores: Doutor Destino | Skydance alfineta má recepção com filme de David Corenswet",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T00:28:25Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-skydance-alfineta-recepcao",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-20261223-mcdavdo_wd057-scaled-1.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Skydance alfineta má recepção com filme de David Corenswet",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -81,32 +213,6 @@
       }
     },
     {
-      "id": "radar-c6fc9623292e09db",
-      "title": "Novo terror do diretor de Obsessão ganha primeiro trailer",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T23:17:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/anything-but-ghosts-trailer",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/anything-but-ghosts-trailer-reveals-first-look-at-obsession-director-curry-barkers-horror-comedy.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Novo terror do diretor de Obsessão ganha primeiro trailer",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-d251cbc820cf2264",
       "title": "David Corenswet revela conversas com a Lucasfilm sobre Star Wars",
       "excerpt": "David Corenswet já conversou com pessoas da Lucasfilm sobre Star Wars, mas não está tentando garantir um papel na franquia.",
@@ -133,53 +239,25 @@
       }
     },
     {
-      "id": "radar-9528ea5c2cb761b0",
-      "title": "Chris Carter conclui roteiro do revival de Millennium após morte de Lance Henriksen",
-      "excerpt": "Chris Carter terminou o roteiro do revival de Millennium, que prevê uma participação de Lance Henriksen para passar a história de Frank Black à filha adulta, Jordan.",
+      "id": "radar-31063943fe7e080f",
+      "title": "Port de GTA 6 para PC chega a 52,8 FPS em 4K com DLSS na RTX 4090",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-23T22:37:46Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/chris-carter-conclui-roteiro-do-revival-de-millennium-apos-morte-de-lance-henriksen",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/chris-carter-conclui-roteiro-do-revival-de-millennium-apos-morte-de-lance-featured-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Chris Carter conclui roteiro do revival de Millennium após morte de Lance Henriksen",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d471cfe593d0067e",
-      "title": "Port não oficial de GTA 6 chega a 52,8 FPS em 4K na RTX 4090",
-      "excerpt": "O port não oficial de GTA 6 para PC alcançou 52,8 FPS em 4K com uma RTX 4090.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em GameVicio. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
       "publishedAt": "2026-12-23T22:27:46Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/port-nao-oficial-de-gta-6-chega-a-528-fps-em-4k-na-rtx-4090",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/port-nao-oficial-de-gta-6-chega-a-528-fps-em-4k-na-rtx-4090-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "GameVicio",
+      "sourceUrl": "https://www.gamevicio.com/noticias/2026/12/gta-6-pc-ports-lmb-vodka-victory-suspect-rtx-4090",
+      "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/modders-ia-port-gta-6-pc-rockstar.webp",
+      "alt": "Imagem publicada por GameVicio",
+      "imageCredit": "Imagem: GameVicio",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Port não oficial de GTA 6 chega a 52,8 FPS em 4K na RTX 4090",
+      "originalTitle": "Port de GTA 6 para PC chega a 52,8 FPS em 4K com DLSS na RTX 4090",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -213,25 +291,25 @@
       }
     },
     {
-      "id": "radar-74c19d6ee4970fbd",
-      "title": "Warner Bros. agenda novo filme de M. Night Shyamalan para 2028",
-      "excerpt": "A Warner Bros.",
+      "id": "radar-f46f0777ac65acb3",
+      "title": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Hypando. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T22:07:00Z",
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-23T21:30:00Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/warner-bros-agenda-novo-filme-de-m-night-shyamalan-para-2028",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/warner-bros-agenda-novo-filme-de-m-night-shyamalan-para-2028-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Hypando",
+      "sourceUrl": "https://hypando.com.br/injustice-3-edicao-colecionador-skin-batman-arkham-knight",
+      "image": "https://i0.wp.com/hypando.com.br/wp-content/uploads/2026/12/IMG_1602-scaled.jpeg?fit=2560%2C1440&ssl=1",
+      "alt": "Imagem publicada por Hypando",
+      "imageCredit": "Imagem: Hypando",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Warner Bros. agenda novo filme de M. Night Shyamalan para 2028",
+      "originalTitle": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -291,51 +369,25 @@
       }
     },
     {
-      "id": "radar-46d10a9cc605ed19",
-      "title": "Sobre o filme LEGO Batman: O Filme (Relançamento)",
+      "id": "radar-93ec47f86a1cce85",
+      "title": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-23T20:54:57Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/lego-batman-o-filme-relancamento/sobre?city=sao-paulo&partnership=rieu%3Fing_source%3Dapi",
-      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/18855-cartaz.jpg",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sobre o filme LEGO Batman: O Filme (Relançamento)",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-95e41251119a53f5",
-      "title": "Os diretores de 'Vingadores: Doomsday' afirmam que não é um filme convencional e foi feito \"para os fãs\". Acho que isso não serve de desculpa para entregar qualquer coisa",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Xataka Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Auto Gear. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T20:30:32Z",
+      "publishedAt": "2026-12-23T20:51:00Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Xataka Brasil",
-      "sourceUrl": "https://www.xataka.com.br/filmes-e-series/os-diretores-vingadores-doomsday-afirmam-que-nao-e-um-filme-convencional-e-foi-feito-para-os-fas-acho-que-isso-nao-serve-desculpa-para-entregar-qualquer-coisa",
-      "image": "https://i.blogs.es/178f10/doomsday/1366_2000.png",
-      "alt": "Imagem publicada por Xataka Brasil",
-      "imageCredit": "Imagem: Xataka Brasil",
+      "sourceName": "Auto Gear",
+      "sourceUrl": "https://autogear.pt/zeekr-001-batman-edition-serie-limitada",
+      "image": "https://autogear.pt/wp-content/uploads/2026/12/zeekr-001-batman-edition-serie-limitada.jpg",
+      "alt": "Imagem publicada por Auto Gear",
+      "imageCredit": "Imagem: Auto Gear",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Os diretores de 'Vingadores: Doomsday' afirmam que não é um filme convencional e foi feito \"para os fãs\". Acho que isso não serve de desculpa para entregar qualquer coisa",
+      "originalTitle": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -492,32 +544,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8af28be1c1a0e1d1",
-      "title": "Hollow Knight: Silksong receberá atualização no início de 2027",
-      "excerpt": "A Team Cherry anunciou uma nova atualização para Hollow Knight: Silksong no Nintendo Switch e Switch 2.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-23T17:43:23.454000Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/hollow-knight-silksong-recebera-atualizacao-inicio-2027.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhS92l9x_W_aQk9W4q7MDpo4vGB9Ra1fwAbLqQSIO2Gu9al4Xn_xVupIlkbqMQFYc1qC8uVPPFTjlytGHWK1M6ZES-lnd9Cib6kXsJ7C_mZ-a4neXG9yXWNVAnNMb986fogE4oeTZiOhv-qNZSELktu4Rg5uC8KAXi0Hd4FJm37p7jwJdGM6kDXJb5OlbA/s72-w640-h366-c/Hollow-Knight-Silksong-1.1.33502-update.jpg",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Hollow Knight: Silksong receberá atualização no início de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -735,84 +761,6 @@
       }
     },
     {
-      "id": "radar-5324ebfb8716f3f8",
-      "title": "Vingadores: Doutor Destino ultrapassa US$ 1 bilhão em bilheteria mundial em apenas 6 dias",
-      "excerpt": "\"As pessoas compareceram para apoiar umas às outras e para apoiar os personagens que amam\"",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T15:02:44Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158786/vingadores-doutor-destino-ultrapassa-us-1-bilhao-em-bilheteria-mundial-em-apenas-6-dias",
-      "image": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsday-passes-1-billion-at-global-box-office-in-s_uazk.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino ultrapassa US$ 1 bilhão em bilheteria mundial em apenas 6 dias",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0ff213a02fa335b1",
-      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
-      "excerpt": "‘Vingadores: Doutor Destino’, filme que dá início à conclusão da Saga do Multiverso do MCU, prometia resgatar as gloriosas raízes do Universo Cinemático Marvel – e, apesar das expectativas, o longa falhou em conquistar a crítica internacional.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T15:00:18Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-1024x538.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-53baec833db7a717",
-      "title": "VINGADORES: DOUTOR DESTINO BATE RECORDE DE PRÉ-ESTREIA",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em 89 A Rádio Rock. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T15:00:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "89 A Rádio Rock",
-      "sourceUrl": "https://www.radiorock.com.br/noticias/vingadores-doutor-destino-bate-recorde-pre",
-      "image": "https://www.radiorock.com.br/api/media/file/Avengers_Doomsday_Trailer_Still_6-1600x900.jpg",
-      "alt": "Imagem publicada por 89 A Rádio Rock",
-      "imageCredit": "Imagem: 89 A Rádio Rock",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "VINGADORES: DOUTOR DESTINO BATE RECORDE DE PRÉ-ESTREIA",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-804df0206e9026fe",
       "title": "Joe Russo diz que versão dos cinemas de Vingadores: Doutor Destino é o corte dos diretores",
       "excerpt": "",
@@ -832,6 +780,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Joe Russo diz que versão dos cinemas de Vingadores: Doutor Destino é o corte dos diretores",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-67de2c66111125a0",
+      "title": "Vingadores: Doutor Destino | Possível versão estendida recebe resposta de Joe Russo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T14:40:20Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-possivel-versao-estendida-recebe-resposta-de-joe-russo",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-versao-estendida-de-vingadores-doutor-destino.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Possível versão estendida recebe resposta de Joe Russo",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -919,6 +893,32 @@
       }
     },
     {
+      "id": "radar-2a95a22ff7505739",
+      "title": "Mass Effect interessa ao estúdio do remake de Star Wars: Knights of the Old Republic",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Bastidores. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-23T13:42:19Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Bastidores",
+      "sourceUrl": "https://nosbastidores.com.br/mass-effect-interessa-ao-estudio-do-remake-de-star-wars-knights-of-the-old-republic",
+      "image": "https://nosbastidores.com.br/wp-content/uploads/2024/02/me3.webp",
+      "alt": "Imagem publicada por Bastidores",
+      "imageCredit": "Imagem: Bastidores",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mass Effect interessa ao estúdio do remake de Star Wars: Knights of the Old Republic",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-472dfc8b5accdcb5",
       "title": "Cara Delevingne levou PS5 até São Paulo para jogar GTA 6",
       "excerpt": "",
@@ -938,6 +938,84 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Cara Delevingne levou PS5 até São Paulo para jogar GTA 6",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f00b6d6ed60ce6ad",
+      "title": "Com The Flash, Tela Quente registra pior audiência em 38 anos na Globo",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Portal Márcia Piovesan. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T13:04:38Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Portal Márcia Piovesan",
+      "sourceUrl": "https://www.marciapiovesan.com.br/tv/com-the-flash-tela-quente-registra-pior-audiencia-em-38-anos-na-globo.phtml",
+      "image": "https://www.marciapiovesan.com.br/wp-content/uploads/2026/12/the-flash.jpg",
+      "alt": "Imagem publicada por Portal Márcia Piovesan",
+      "imageCredit": "Imagem: Portal Márcia Piovesan",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Com The Flash, Tela Quente registra pior audiência em 38 anos na Globo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-aec900398cacafff",
+      "title": "AfterZero: The Last Drive recebe primeiro trailer de gameplay",
+      "excerpt": "A 3DClouds divulgou nesta quarta-feira, 23, o primeiro trailer de gameplay de AfterZero: The Last Drive , jogo de sobrevivência e condução de veículos.",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-23T13:00:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/afterzero-the-last-drive-trailer-gameplay",
+      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AfterZero-The-Last-Drive_2026_12-23-26_005.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "AfterZero: The Last Drive recebe primeiro trailer de gameplay",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-107a91d978d901b4",
+      "title": "Trailers do filme Superman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T11:48:50Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/superman/trailers?partnership=kinoplex%3B",
+      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/superman/a396d4f6-5dc4-4eca-a40e-18bcc52abe05.webp",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailers do filme Superman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -971,6 +1049,32 @@
       }
     },
     {
+      "id": "radar-0a8b91aeacda6e29",
+      "title": "Em fim de semana de estreia, Vingadores: Doutor Destino arrecada mais de 5 vezes a bilheteria de Duna 3",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Cinebuzz. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T11:00:59Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Cinebuzz",
+      "sourceUrl": "https://cinebuzz.com.br/noticias/cinema/em-fim-de-semana-de-estreia-vingadores-doutor-destino-arrecada-mais-de-5-vezes-a-bilheteria-de-duna-3.phtml",
+      "image": "https://cinebuzz.com.br/wp-content/uploads/2026/12/Em-fim-de-semana-de-estreia-Vingadores-Doutor-Destino-arrecada-mais-de-5-vezes-a-bilheteria-de-Duna-3-DivulgacaoMarvel-StudiosWarner-Bros.-Pictures.jpg",
+      "alt": "Imagem publicada por Cinebuzz",
+      "imageCredit": "Imagem: Cinebuzz",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Em fim de semana de estreia, Vingadores: Doutor Destino arrecada mais de 5 vezes a bilheteria de Duna 3",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-f8f5a1ae6d43cfdf",
       "title": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
       "excerpt": "Fim do multiversoO presidente da Marvel Studios, Kevin Feige, confirmou que “Vingadores: Guerras Secretas” encerrará as narrativas de realidades paralelas que dominaram os últimos anos do Universo Cinematográfico da Marvel (MCU).",
@@ -990,6 +1094,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-28f7268187841434",
+      "title": "Trailers do filme LEGO Batman: O Filme (Relançamento)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-23T10:42:11Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/lego-batman-o-filme-relancamento/trailers?city=rio-de-janeiro&partnership=email_dito&ing_source=api&ing_medium=link-filme&ing_campaign=email_dito&ing_content=lego-batman-o-filme-relancamento",
+      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/18855-cartaz.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailers do filme LEGO Batman: O Filme (Relançamento)",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1049,6 +1179,58 @@
       }
     },
     {
+      "id": "radar-ed9c528b5c5b86ce",
+      "title": "Suikoden anime: parte 2 estreia em 5 de janeiro de 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em FuransuJapon. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-23T05:40:27Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "FuransuJapon",
+      "sourceUrl": "https://furansujapon.com/pt/suikoden-anime-parte-2-data-estreia",
+      "image": "https://furansujapon.com/wp-content/uploads/2026/12/suikoden-anime-riliu-jowy-rocher.jpg",
+      "alt": "Imagem publicada por FuransuJapon",
+      "imageCredit": "Imagem: FuransuJapon",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Suikoden anime: parte 2 estreia em 5 de janeiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0ff213a02fa335b1",
+      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "excerpt": "‘Vingadores: Doutor Destino’, filme que dá início à conclusão da Saga do Multiverso do MCU, prometia resgatar as gloriosas raízes do Universo Cinemático Marvel – e, apesar das expectativas, o longa falhou em conquistar a crítica internacional.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T04:28:47Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-1024x538.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-a12d7a051229a093",
       "title": "Vingadores: Guerras Secretas será o “fim da saga do Multiverso”, afirma Kevin Feige, presidente da Marvel Studios",
       "excerpt": "“Você verá outros motivos relacionados à história para essa escolha” Aviso: Este artigo contém spoilers de Vingadores: Doutor Destino.",
@@ -1095,88 +1277,6 @@
       "translated": false,
       "originalTitle": "Nintendo Switch Sports Resort recebe atualização para corrigir problemas no tênis e partidas online",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-753a816a755712d8",
-      "title": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T01:55:05Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/clint-eastwood-astro-e-diretor-de-cinema-morre-aos-96-anos",
-      "image": "https://cdn.ome.lt/pSwkY0FTE2XSvX6VoVHM3Um78sM=/1200x630/smart/filters:format(webp)/extras/conteudos/clint-macho-pb.jpg",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
-      "tags": [
-        "luto"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-323f3acb1ae1f301",
-      "title": "Remake de Star Wars: Knights of the Old Republic 2 é 'provável', diz CEO da Saber",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em gamepad.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-23T01:10:02Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "gamepad.com.br",
-      "sourceUrl": "https://gamepad.com.br/p/zdclmt",
-      "image": "https://images.gamepad.com.br/og/973f278d-dbe5-491b-8288-fcfe396edbac.jpg",
-      "alt": "Imagem publicada por gamepad.com.br",
-      "imageCredit": "Imagem: gamepad.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Remake de Star Wars: Knights of the Old Republic 2 é 'provável', diz CEO da Saber",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-87e91dafcacf4cfe",
-      "title": "Vingadores: Doutor Destino não terá versão estendida",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T01:00:09Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-versao-estendida",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-1-1024x576.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino não terá versão estendida",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
