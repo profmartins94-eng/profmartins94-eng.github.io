@@ -1,27 +1,183 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T16:49:48.992643Z",
+  "updatedAt": "2026-12-24T18:53:09.631522Z",
   "articles": [
     {
-      "id": "radar-acbca7f8da84570c",
-      "title": "Andrew Garfield exalta Homem-Aranha: Um Novo Dia",
+      "id": "radar-8402916e36acf87d",
+      "title": "FX cancela The Beauty: Lindos de Morrer após uma temporada",
+      "excerpt": "FX encerrou The Beauty: Lindos de Morrer após apenas uma temporada.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-24T18:23:21Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/fx-cancela-the-beauty-lindos-de-morrer-apos-uma-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/fx-cancela-the-beauty-lindos-de-morrer-apos-uma-temporada-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "FX cancela The Beauty: Lindos de Morrer após uma temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-af3d2ae036d3d3cb",
+      "title": "Lanterns segue sem data de 2ª temporada após troca na DC Studios",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T18:14:33Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/series-e-tv/lanterns-segue-sem-data-de-2-temporada-apos-troca-na-dc-studios",
+      "image": "https://www.maquinanerd.com.br/media/0c41e2ef-44f4-44aa-bcaf-7a0da2bd5bfd/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Lanterns segue sem data de 2ª temporada após troca na DC Studios",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8d6c46cafc5fc398",
+      "title": "Netflix cancela Homem em Chamas após uma temporada",
+      "excerpt": "A série Homem em Chamas foi cancelada pela Netflix após apenas uma temporada, apesar de ter alcançado posições de destaque entre os títulos mais assistidos da plataforma.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T18:09:13Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-cancela-homem-em-chamas-apos-uma-temporada",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-cancela-homem-em-chamas-apos-uma-temporada-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Netflix cancela Homem em Chamas após uma temporada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2533022214512b0c",
+      "title": "Joe Russo chama filmes da Marvel de infantis e irrita fãs",
+      "excerpt": "Joe Russo respondeu às críticas de Vingadores: Doutor Destino e incendiou as redes.",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T18:09:00Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/joe-russo-filmes-infantis-marvel",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-co-director-joe-russo-put-on-blast-for-these-are-kids-movies-excuse-ab231685.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Joe Russo chama filmes da Marvel de infantis e irrita fãs",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-137192581d6913a9",
+      "title": "Citadel é cancelada após duas temporadas no Prime Video",
+      "excerpt": "A série Citadel no Prime Video chegou ao fim após duas temporadas.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T18:08:22Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/citadel-e-cancelada-apos-duas-temporadas-no-prime-video",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/citadel-e-cancelada-apos-duas-temporadas-no-prime-video-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Citadel é cancelada após duas temporadas no Prime Video",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cf5fe909f902fc63",
+      "title": "Diretor diz que filmes da Marvel são infantis e defende 'Doutor Destino'",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em SBT News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T18:06:36Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "SBT News",
+      "sourceUrl": "https://sbtnews.sbt.com.br/noticia/cultura/diretor-diz-que-filmes-da-marvel-sao-infantis-e-defende-doutor-destino",
+      "image": "https://sbtnews.sbt.com.br/imagens/vingadores_doomsday_52106c56c8.webp",
+      "alt": "Imagem publicada por SBT News",
+      "imageCredit": "Imagem: SBT News",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Diretor diz que filmes da Marvel são infantis e defende 'Doutor Destino'",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-724221b460c1efd3",
+      "title": "Joe Russo diz que Doutor Destino teria salvado a humanidade se seu experimento não tivesse falhado",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T16:25:02Z",
+      "publishedAt": "2026-12-24T18:05:47Z",
       "displayDate": "24 dez. 2026",
       "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/andrew-garfield-exalta-homem-aranha-um-novo-dia",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/04/20260401-andrew-garfield-e-tom-holland-de-homem-aranha-4.jpg",
+      "sourceUrl": "https://ovicio.com.br/joe-russo-diz-que-doutor-destino-teria-salvado-a-humanidade-se-seu-experimento-nao-tivesse-falhado",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-vingadores-doutor-destino-steve-rogers.jpg",
       "alt": "Imagem publicada por O Vício",
       "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Andrew Garfield exalta Homem-Aranha: Um Novo Dia",
+      "originalTitle": "Joe Russo diz que Doutor Destino teria salvado a humanidade se seu experimento não tivesse falhado",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,25 +185,25 @@
       }
     },
     {
-      "id": "radar-606e567b5adfaf51",
-      "title": "Kevin Feige explica por que Miles Morales não estará em Vingadores: Guerras Secretas",
-      "excerpt": "Miles Morales não estará em Vingadores: Guerras Secretas, e Kevin Feige explicou que o herói ainda não faz parte da continuidade live-action do MCU.",
+      "id": "radar-4c2a7abd5b8aa4e5",
+      "title": "Netflix cancela Com Carinho, Kitty após três temporadas",
+      "excerpt": "Com Carinho, Kitty não terá uma quarta temporada na Netflix.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-24T16:24:19Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T17:59:00Z",
       "displayDate": "24 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/kevin-feige-explica-por-que-miles-morales-nao-estara-em-vingadores-guerras-secretas",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kevin-feige-explica-por-que-miles-morales-nao-estara-em-vingadores-guerras-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-cancela-com-carinho-kitty-apos-tres-temporadas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-cancela-com-carinho-kitty-apos-tres-temporadas-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Kevin Feige explica por que Miles Morales não estará em Vingadores: Guerras Secretas",
+      "originalTitle": "Netflix cancela Com Carinho, Kitty após três temporadas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,25 +211,155 @@
       }
     },
     {
-      "id": "radar-2227011acffe6713",
-      "title": "Robert Downey Jr. explica por que aceitou voltar à Marvel como Doutor Destino",
-      "excerpt": "",
+      "id": "radar-c909954f9dddd06a",
+      "title": "Apple TV cancela quatro séries ao reorganizar catálogo para 2027",
+      "excerpt": "A Apple TV cancela quatro séries em meio a uma reorganização de seu calendário para 2027: Matéria Escura, Sugar, Irmãos e Star City não ganharão novas temporadas.",
       "body": [
-        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T16:06:00Z",
+      "publishedAt": "2026-12-24T17:47:51Z",
       "displayDate": "24 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/robert-downey-jr-explica-por-que-aceitou-voltar-a-marvel-como-doutor-destino,a788ceff4648de0bc3810692984de561mpigbgwm.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/24/1015305126-robert-downey-jr-surge-como-doutor-destino-em-novo-trailer-de-vingadores-5-foto-jesse-grantgetty-images-for-disney-2163996760.jpg",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/apple-tv-cancela-quatro-series-ao-reorganizar-catalogo-para-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/apple-tv-cancela-quatro-series-ao-reorganizar-catalogo-para-2027-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Robert Downey Jr. explica por que aceitou voltar à Marvel como Doutor Destino",
+      "originalTitle": "Apple TV cancela quatro séries ao reorganizar catálogo para 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6b30182f03bccd97",
+      "title": "Trailer de A Lenda de Zelda mostra cenário de O Senhor dos Anéis",
+      "excerpt": "O trailer de A Lenda de Zelda chamou atenção por mostrar paisagens da Nova Zelândia que também aparecem na trilogia O Senhor dos Anéis.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-24T17:42:16Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/trailer-de-a-lenda-de-zelda-mostra-cenario-de-o-senhor-dos-aneis",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/trailer-de-a-lenda-de-zelda-mostra-cenario-de-o-senhor-dos-aneis-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailer de A Lenda de Zelda mostra cenário de O Senhor dos Anéis",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fc7c5b3fe349948c",
+      "title": "O filme que trouxe de volta o Batman de Michael Keaton após três décadas retorna ao Top 10 da HBO Max no Brasil",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Site GLP4. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T17:35:34Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Site GLP4",
+      "sourceUrl": "https://glp4.com/noticia/o-filme-que-trouxe-de-volta-o-batman-de-michael-keaton-apos-tres-decadas-retorna-ao-top-10-da-hbo-ma",
+      "image": "https://glp4.com/imagem-social/posts/2026/12/16712_o-filme-que-trouxe-de-volta-o-batman-de-michael-keaton-apos-tres-decadas-retorna-ao-top-10-da-hbo-ma-98bdb471.jpg.jpg?v=og5-1798133736-l0",
+      "alt": "Imagem publicada por Site GLP4",
+      "imageCredit": "Imagem: Site GLP4",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "O filme que trouxe de volta o Batman de Michael Keaton após três décadas retorna ao Top 10 da HBO Max no Brasil",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b137086b712ed03f",
+      "title": "Duna: Parte 3 arrecada US$ 109,7 milhões em seis dias nos EUA",
+      "excerpt": "Duna: Parte 3 alcançou US$ 109,7 milhões nas bilheterias dos Estados Unidos após seis dias em cartaz, superando toda a arrecadação doméstica do primeiro filme.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-24T17:20:49Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/duna-parte-3-arrecada-us-1097-milhoes-em-seis-dias-nos-eua",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/duna-parte-3-arrecada-us-1097-milhoes-em-seis-dias-nos-eua-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Duna: Parte 3 arrecada US$ 109,7 milhões em seis dias nos EUA",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-06aa09efc4d939e1",
+      "title": "Saber diz que remake de KOTOR era grande demais para a Aspyr",
+      "excerpt": "O remake de KOTOR era grande demais para as capacidades internas da Aspyr, afirmou Matt Karch, CEO da Saber Interactive, atual responsável pelo jogo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-24T17:19:49Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/saber-diz-que-remake-de-kotor-era-grande-demais-para-a-aspyr",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/saber-diz-que-remake-de-kotor-era-grande-demais-para-a-aspyr-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Saber diz que remake de KOTOR era grande demais para a Aspyr",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-36a9a2ec7ddc81e7",
+      "title": "Guildlands, MMORPG gratuito, chega ao Acesso Antecipado no Steam em 14 de janeiro",
+      "excerpt": "O desenvolvedor solo argentino Dalmiro Wallace anunciou nesta quinta-feira , 24, que Guildlands chegará ao Acesso Antecipado para PC, via Steam, em 14 de janeiro de 2027.",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-24T16:34:38Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/news/guildlands-acesso-antecipado-steam",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/12/guildlands-acesso-antecipado-steam-1024x576.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Guildlands, MMORPG gratuito, chega ao Acesso Antecipado no Steam em 14 de janeiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -100,58 +386,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Batman volta aos anos 90 em adaptação de um dos arcos mais marcantes dos quadrinhos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-485c7ea3b6b506c6",
-      "title": "Trono do Doutor Destino em Battleworld era real; veja fotos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:55:46Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/trono-doutor-destino-battleworld",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-bts-photo-reveals-first-look-at-god-emperor-dooms-throne-on-battleworld-ab231686.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Trono do Doutor Destino em Battleworld era real; veja fotos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2f82c0a04036b596",
-      "title": "Vingadores: Doutor Destino - Assista às 2 cenas com o Homem de Ferro em 'Doomsday'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Legado da Marvel. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:39:57Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Legado da Marvel",
-      "sourceUrl": "https://legadodamarvel.com.br/vingadores-doutor-destino-assista-as-2-cenas-com-o-homem-de-ferro-em-doomsday",
-      "image": "https://legadodamarvel.com.br/wp-content/uploads/2026/12/Vingadores-Doutor-Destino-Assista-as-2-cenas-com-o-Homem-de-Ferro-em-Doomsday-legadodamarvel.webp",
-      "alt": "Imagem publicada por Legado da Marvel",
-      "imageCredit": "Imagem: Legado da Marvel",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino - Assista às 2 cenas com o Homem de Ferro em 'Doomsday'",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -187,129 +421,103 @@
       }
     },
     {
-      "id": "radar-c9a5acefe5a9c750",
-      "title": "7 maiores vilões da Marvel no cinema antes da chegada de Doutor Destino",
+      "id": "radar-d453b7656b0a3d33",
+      "title": "Fim do VODKA: criador de um dos ports não oficiais de GTA 6 para PC encerra projeto após pressão da Take-Two",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Rolling Stone Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:35:45Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Rolling Stone Brasil",
-      "sourceUrl": "https://rollingstone.com.br/cinema/7-maiores-viloes-da-marvel-no-cinema-antes-da-chegada-de-doutor-destino",
-      "image": "https://rollingstone.com.br/wp-content/uploads/2026/12/Entenda-a-historia-de-Vingadores-Doutor-Destino-novo-filme-da-Marvel-Divulgacao-2.jpg",
-      "alt": "Imagem publicada por Rolling Stone Brasil",
-      "imageCredit": "Imagem: Rolling Stone Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "7 maiores vilões da Marvel no cinema antes da chegada de Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9cd76d32fe1a7fcd",
-      "title": "X-Men são destaque em Vingadores: Doutor Destino e abrem caminho para nova fase",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Vivente Andante. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:16:42Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Vivente Andante",
-      "sourceUrl": "https://viventeandante.com/x-men-destaque-em-vingadores-doutor-destino",
-      "image": "https://viventeandante.com/wp-content/uploads/2026/12/vingadores-doutor-destino-x-men.webp",
-      "alt": "Imagem publicada por Vivente Andante",
-      "imageCredit": "Imagem: Vivente Andante",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "X-Men são destaque em Vingadores: Doutor Destino e abrem caminho para nova fase",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b1ff457a4ebf3897",
-      "title": "Vingadores: Guerras Secretas | Joe Russo comenta importância de Wanda após participação curta em Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:04:00Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-joe-russo-wanda-maximoff",
-      "image": "https://cdn.ome.lt/Uqpnpa0EVkuQXgjORrAgDGtTJxM=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-24T120054.959.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Guerras Secretas | Joe Russo comenta importância de Wanda após participação curta em Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-706926cc3e4a547d",
-      "title": "Teclado mecânico Logitech G PRO por menos de R$ 450 na Amazon",
-      "excerpt": "Modelo compacto traz switches GX Blue com clique audível e iluminação RGB",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-24T14:41:14Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/descontos/158807/teclado-mecanico-logitech-g-pro-por-menos-de-r-450-na-amazon",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/logitech-g-pro-capa-1280x720_7r8m.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Teclado mecânico Logitech G PRO por menos de R$ 450 na Amazon",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-13bad79ed2a6c267",
-      "title": "Nintendo compra PUX e vira dona de 70% da empresa de reconhecimento de imagem",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em NintendoBoy. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Hardware.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-24T12:08:25Z",
+      "publishedAt": "2026-12-24T14:19:11Z",
       "displayDate": "24 dez. 2026",
-      "sourceName": "NintendoBoy",
-      "sourceUrl": "https://nintendoboy.com.br/2026/12/nintendo-compra-pux-e-vira-dona-de-70-da-empresa-de-reconhecimento-de-imagem",
-      "image": "https://nintendoboy.com.br/wp-content/uploads/2026/12/Nintendo.webp",
-      "alt": "Imagem publicada por NintendoBoy",
-      "imageCredit": "Imagem: NintendoBoy",
+      "sourceName": "Hardware.com.br",
+      "sourceUrl": "https://www.hardware.com.br/noticias/gta-6-pc-vodka-descontinuado",
+      "image": "https://www.hardware.com.br/wp-content/uploads/2026/12/vodka.jpg",
+      "alt": "Imagem publicada por Hardware.com.br",
+      "imageCredit": "Imagem: Hardware.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Nintendo compra PUX e vira dona de 70% da empresa de reconhecimento de imagem",
+      "originalTitle": "Fim do VODKA: criador de um dos ports não oficiais de GTA 6 para PC encerra projeto após pressão da Take-Two",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-18aafe0d19e884a1",
+      "title": "Desenvolvedor VODKA anuncia encerramento do port de GTA 6 para PC",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em mobidevices.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-24T13:11:22Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "mobidevices.com",
+      "sourceUrl": "https://mobidevices.com/pt/gta-6-vodka-has-closed",
+      "image": "https://mobidevices.com/images/2026/12/gta-6-lucia.jpeg",
+      "alt": "Imagem publicada por mobidevices.com",
+      "imageCredit": "Imagem: mobidevices.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Desenvolvedor VODKA anuncia encerramento do port de GTA 6 para PC",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-05b0417ba413c8d0",
+      "title": "Downey Jr. vive variante de Stark em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T12:03:42Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/downey-jr-vive-variante-de-stark-em-vingadores-doutor-destino",
+      "image": "https://www.maquinanerd.com.br/media/e1efb01d-7418-4026-a56c-b36b70e3abda/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Downey Jr. vive variante de Stark em Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ab1ecdcbe9dac92",
+      "title": "Batman leva alegria a crianças e pacientes hospitalizados com ações sociais e visitas em hospitais",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Rádio Araranguá FM 95.5. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T11:59:00Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Rádio Araranguá FM 95.5",
+      "sourceUrl": "https://radioararangua.com.br/batman-leva-alegria-a-criancas-e-pacientes-hospitalizados-com-acoes-sociais-e-visitas-em-hospitais",
+      "image": "https://radioararangua.com.br/wp-content/uploads/2026/12/96c199c8-b58c-4139-8c87-bfa82a24081e.jpg",
+      "alt": "Imagem publicada por Rádio Araranguá FM 95.5",
+      "imageCredit": "Imagem: Rádio Araranguá FM 95.5",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman leva alegria a crianças e pacientes hospitalizados com ações sociais e visitas em hospitais",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -343,58 +551,6 @@
       }
     },
     {
-      "id": "radar-fba71ed73cdf8b11",
-      "title": "Ghibli Park terá área de Nausicaä a partir de 2030",
-      "excerpt": "O Ghibli Park terá uma área dedicada a Nausicaä of the Valley of the Wind, obra de Hayao Miyazaki.",
-      "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-24T11:18:06Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/ghibli-park-area-nausicaa-2030",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/ghibli-park-nausicaa-god-warrior.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ghibli Park terá área de Nausicaä a partir de 2030",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-b418d0431c778714",
-      "title": "Storyboards de Vingadores: Doutor Destino revelam batalha final diferente",
-      "excerpt": "Uma batalha final mais extensa, com Capitão América e Soldado Invernal enfrentando o exército de Victor Von Doom, aparece nos storyboards de Vingadores: Doutor Destino.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T10:44:42Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/storyboards-de-vingadores-doutor-destino-revelam-batalha-final-diferente",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-explicam-mortes-de-thor-e-homem-formiga-em-vingadores-doutor-2.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Storyboards de Vingadores: Doutor Destino revelam batalha final diferente",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-93d47d4b6a5dc603",
       "title": "Nintendo Switch Online terá retorno de ícones de oito jogos lançados em 2026",
       "excerpt": "A Nintendo anunciou o retorno de uma série de ícones de perfil disponibilizados ao longo de 2026 para os assinantes do Nintendo Switch Online .",
@@ -414,32 +570,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Nintendo Switch Online terá retorno de ícones de oito jogos lançados em 2026",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e14ef6ce136e4fff",
-      "title": "7 vezes em que o Homem-Aranha teve de escolher quem salvar",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T10:21:36Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/lista/7-vezes-em-que-o-homem-aranha-teve-de-escolher-quem-salvar.html",
-      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_oK1nm5Gi2Frf.jpg.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "7 vezes em que o Homem-Aranha teve de escolher quem salvar",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -499,32 +629,6 @@
       }
     },
     {
-      "id": "radar-d3ab4b3caadf561c",
-      "title": "Bandai Namco Filmworks revela céus estrelados hipnóticos no novo teaser de 'ghost - end of night'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Hypebeast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-24T06:05:49Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Hypebeast",
-      "sourceUrl": "https://hypebeast.com/pt/2026/12/ghost-end-of-night-anime-film-teaser-video-release-info",
-      "image": "https://image-cdn.hypb.st/https%3A%2F%2Fbr.hypebeast.com%2Ffiles%2F2026%2F12%2Fghost-end-of-night-anime-film-teaser-video-release-info-tw.jpg?cbr=1&q=90&w=1200&h=630&fit=crop",
-      "alt": "Imagem publicada por Hypebeast",
-      "imageCredit": "Imagem: Hypebeast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Bandai Namco Filmworks revela céus estrelados hipnóticos no novo teaser de 'ghost - end of night'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-34f838560668b9de",
       "title": "De Batman a 007! Robert Pattinson vive ano de ouro em Hollywood e assume posto de novo James Bond",
       "excerpt": "",
@@ -551,32 +655,6 @@
       }
     },
     {
-      "id": "radar-35fb5dcc8bd2bc6b",
-      "title": "Vingadores: Doutor Destino | Skydance alfineta má recepção com filme de David Corenswet",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T00:28:25Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/vingadores-doutor-destino-skydance-alfineta-recepcao",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-20261223-mcdavdo_wd057-scaled-1.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino | Skydance alfineta má recepção com filme de David Corenswet",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-44bae79064e573f9",
       "title": "Corenswet diz que Superman e Lex não são tão diferentes",
       "excerpt": "David Corenswet abriu o jogo sobre Superman: Homem do Amanhã (Man of Tomorrow, no original).",
@@ -596,32 +674,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Corenswet diz que Superman e Lex não são tão diferentes",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fe0c1ad981dff12f",
-      "title": "Homem do Amanhã: James Gunn inaugurou novo departamento de câmera, revela David Corenswet",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T23:48:54Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/homem-amanha-novo-departamento-james-gunn",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-man-of-tomorrow-set-image-reveals-first-look-at-lex-luthor-i_awwj.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Homem do Amanhã: James Gunn inaugurou novo departamento de câmera, revela David Corenswet",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -709,25 +761,25 @@
       }
     },
     {
-      "id": "radar-43c934ca7e14b1bd",
-      "title": "Trailers do filme The Batman Part II",
+      "id": "radar-c4ea7a07fe62d056",
+      "title": "'Vingadores: Doutor Destino' vai ter versão estendida? Diretores respondem",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T22:09:03Z",
+      "publishedAt": "2026-12-23T21:19:00Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/the-batman-part-ii/trailers?city=nova-friburgo&partnership=home&ing_medium=link-cinema&ing_campaign=meusingressos",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/the-batman-part-ii/fe80822b-5688-4db8-b1f5-e97c2a9cb346.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/vingadores-doutor-destino-vai-ter-versao-estendida-diretores-respondem,50468e67f475dfcb6c4611c8e438ae503ks536kl.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/23/1843856988-vingadores-doutor-destino-vai-ter-versao-estendida-diretores-respondem-divulgacaomarvel-studios.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Trailers do filme The Batman Part II",
+      "originalTitle": "'Vingadores: Doutor Destino' vai ter versão estendida? Diretores respondem",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -735,25 +787,25 @@
       }
     },
     {
-      "id": "radar-c9cd06759dffd761",
-      "title": "Batman, O Retorno",
-      "excerpt": "",
+      "id": "radar-de887f9ced3f4732",
+      "title": "Anime de Isshiki-san Wants to Know Love ganha prévia do seu tema de encerramento em novo trailer",
+      "excerpt": "A série de comédia romântica de temática policial será transmitida aqui na Crunchyroll",
       "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T21:37:34Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-23T20:27:00Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno?city=rio-de-janeiro&partnership=estacao&ing_source=api&ing_medium=link-filme&ing_campaign=estacao&ing_content=anjo-do-mal",
-      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/23/anime-isshiki-san-wants-to-know-love-trailer-tema-encerramento",
+      "image": "https://a.storyblok.com/f/178900/960x540/5739ab4973/isshiki-san-wants-to-know-love.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Batman, O Retorno",
+      "originalTitle": "Anime de Isshiki-san Wants to Know Love ganha prévia do seu tema de encerramento em novo trailer",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -761,77 +813,25 @@
       }
     },
     {
-      "id": "radar-f46f0777ac65acb3",
-      "title": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
-      "excerpt": "",
+      "id": "radar-9c25b14c291e528e",
+      "title": "Atriz de GTA 6 revive Lucia em clipe de Travis Scott",
+      "excerpt": "Dos games para o videoclipeA atriz Manni L.",
       "body": [
-        "Confira a cobertura completa em Hypando. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-23T21:30:00Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-23T20:20:49Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Hypando",
-      "sourceUrl": "https://hypando.com.br/injustice-3-edicao-colecionador-skin-batman-arkham-knight",
-      "image": "https://i0.wp.com/hypando.com.br/wp-content/uploads/2026/12/IMG_1602-scaled.jpeg?fit=2560%2C1440&ssl=1",
-      "alt": "Imagem publicada por Hypando",
-      "imageCredit": "Imagem: Hypando",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/gta-6-lucia-travis-scott",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/12/VS-YouTube-TravisScott-BurnThisShitDownfromGTAVITheAlbum-YouTube-220.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-10d8244e5fc5402e",
-      "title": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em SAPO. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T20:51:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "SAPO",
-      "sourceUrl": "https://sapo.pt/artigo/a-zeekr-juntou-se-a-dc-para-um-001-batman-edition-de-serie-limitada-6b2c42bc425707e5ab82bb35",
-      "image": "https://autogear.pt/wp-content/uploads/2026/12/zeekr-001-batman-edition-serie-limitada.jpg",
-      "alt": "Imagem publicada por SAPO",
-      "imageCredit": "Imagem: SAPO",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a48984622bbfe21c",
-      "title": "Irmãos Russo explicam prazo de Vingadores: Guerras Secretas e preveem filme de 3 horas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T19:59:54Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/irmaos-russo-explicam-prazo-de-vingadores-guerras-secretas-e-preveem-filme-de-3-horas",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/09/20260915-guerras-secretas-vingadores-jonathan-hickman.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Irmãos Russo explicam prazo de Vingadores: Guerras Secretas e preveem filme de 3 horas",
+      "originalTitle": "Atriz de GTA 6 revive Lucia em clipe de Travis Scott",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -865,6 +865,35 @@
       }
     },
     {
+      "id": "radar-3b982d878115cb08",
+      "title": "Diretor rebate críticas NEGATIVAS de ‘Vingadores: Doutor Destino’: “É um filme para crianças”",
+      "excerpt": "Em entrevista ao New York Times, o codiretor Joe Russo quebrou o silêncio sobre as reações negativas do filme ‘Vingadores: Doutor Destino‘.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T19:17:41Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/diretor-rebate-criticas-negativas-de-vingadores-doutor-destino-e-um-filme-para-criancas-780542",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-1-1024x576.webp",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Diretor rebate críticas NEGATIVAS de ‘Vingadores: Doutor Destino’: “É um filme para crianças”",
+      "tags": [
+        "escalacao",
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-c754887d7487d07c",
       "title": "SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated e The Cosmic Shake chegarão ao Switch 2",
       "excerpt": "A produtora THQ anunciou na data de hoje que SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated e SpongeBob SquarePants: The Cosmic Shake receberão versão dedicadas para o Nintendo Switch 2.",
@@ -884,84 +913,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated e The Cosmic Shake chegarão ao Switch 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8417531086d209b0",
-      "title": "Irmãos Russo explicam escolha por Gambit em vez de Jean Grey e Tempestade em Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T19:02:53Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/irmaos-russo-explicam-escolha-por-gambit-em-vez-de-jean-grey-e-tempestade-em-vingadores-doutor-destino",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-gambit-tempestade-jean-grey-vingadores-doutor-destino.webp",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Irmãos Russo explicam escolha por Gambit em vez de Jean Grey e Tempestade em Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-87e91dafcacf4cfe",
-      "title": "Vingadores: Doutor Destino não terá versão estendida",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T17:18:57Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-versao-estendida",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-1-1024x576.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino não terá versão estendida",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-70614c1a74dc5e0e",
-      "title": "Segundo relatos, Homem-Aranha de Tom Holland deve retornar em Vingadores: Guerras Secretas",
-      "excerpt": "Uma questão que ficou em aberto no final de Doutor Destino gira em torno do destino de um certo Peter Parker",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T17:17:54Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-secret-wars/158803/segundo-relatos-homem-aranha-de-tom-holland-deve-retornar-em-vingadores-guerras-secretas",
-      "image": "https://sm.ign.com/ign_br/news/t/tom-hollan/tom-hollands-spider-man-will-reportedly-return-in-avengers-s_hqww.png",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Segundo relatos, Homem-Aranha de Tom Holland deve retornar em Vingadores: Guerras Secretas",
       "tags": [],
       "editorialReview": {
         "status": "native",
