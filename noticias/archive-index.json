@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T04:30:01.524416Z",
+  "updatedAt": "2026-12-24T06:34:30.187209Z",
   "articles": [
     {
       "id": "radar-34f838560668b9de",
@@ -260,6 +260,18 @@
       "title": "O Estranho Mundo de Jack é filme de Natal ou de Halloween?",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/o-estranho-mundo-de-jack-e-filme-de-natal-ou-de-halloween.html",
       "originalTitle": "O Estranho Mundo de Jack é filme de Natal ou de Halloween?",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e5a07ee90331714d",
+      "publishedAt": "2026-12-23T21:45:18Z",
+      "title": "Jonathan Majors diz que apoia Vingadores: Doutor Destino apesar de demissão",
+      "sourceUrl": "https://ovicio.com.br/jonathan-majors-apoia-vingadores-doutor-destino",
+      "originalTitle": "Jonathan Majors diz que apoia Vingadores: Doutor Destino apesar de demissão",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -687,6 +699,18 @@
       }
     },
     {
+      "id": "radar-ce3e17e195237c94",
+      "publishedAt": "2026-12-23T15:47:33Z",
+      "title": "Irmãos Russo devem começar a filmar Vingadores: Guerras Secretas em janeiro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-devem-comecar-a-filmar-vingadores-guerras-secretas-em-janeiro",
+      "originalTitle": "Irmãos Russo devem começar a filmar Vingadores: Guerras Secretas em janeiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-6c7369def8835ef7",
       "publishedAt": "2026-12-23T15:41:47Z",
       "title": "O Problema dos 3 Corpos ganha trailer da 2ª temporada, que estreia em 14 de janeiro",
@@ -800,18 +824,6 @@
       "title": "Robert Eggers mostra sua face mais perturbadora e desesperançosa em Lobis-Homem",
       "sourceUrl": "https://br.ign.com/lobis-homem/158673/robert-eggers-mostra-sua-face-mais-perturbadora-e-desesperancosa-em-lobis-homem",
       "originalTitle": "Robert Eggers mostra sua face mais perturbadora e desesperançosa em Lobis-Homem",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0ff213a02fa335b1",
-      "publishedAt": "2026-12-23T15:00:18Z",
-      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
-      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
-      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1083,6 +1095,18 @@
       }
     },
     {
+      "id": "radar-9d2b5e9d5bf2c303",
+      "publishedAt": "2026-12-23T13:00:26Z",
+      "title": "Trailers do filme Superman",
+      "sourceUrl": "https://www.ingresso.com/filme/superman/trailers?city=maringa&partnership=home&target=em-breve&_ga=2.8023287.45675149.1696852992-439633536.1668027055",
+      "originalTitle": "Trailers do filme Superman",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-aec900398cacafff",
       "publishedAt": "2026-12-23T13:00:00Z",
       "title": "AfterZero: The Last Drive recebe primeiro trailer de gameplay",
@@ -1239,6 +1263,18 @@
       }
     },
     {
+      "id": "radar-0ff213a02fa335b1",
+      "publishedAt": "2026-12-23T11:06:40Z",
+      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
+      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0a92101dbe3e2e31",
       "publishedAt": "2026-12-23T11:04:08.229000Z",
       "title": "Story of Seasons: Grand Bazaar supera a marca de 1 milhão de unidades vendidas",
@@ -1347,6 +1383,18 @@
       }
     },
     {
+      "id": "radar-772e36e4471e9173",
+      "publishedAt": "2026-12-23T09:58:56Z",
+      "title": "Rumores sobre Iron Man 4 ganham força após retorno surpresa de Robert Downey Jr. ao MCU",
+      "sourceUrl": "https://radiogeekbr.com.br/rumores-iron-man-4-retorno-robert-downey-jr-mcu",
+      "originalTitle": "Rumores sobre Iron Man 4 ganham força após retorno surpresa de Robert Downey Jr. ao MCU",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-44df5dba9233b1af",
       "publishedAt": "2026-12-23T09:57:05Z",
       "title": "Vingadores: Doutor Destino precisa fazer mais de 2.5 bilhões pra se pagar",
@@ -1359,11 +1407,35 @@
       }
     },
     {
+      "id": "radar-642a75a03c7e4d48",
+      "publishedAt": "2026-12-23T09:22:34Z",
+      "title": "Nintendo anuncia Direct exclusivo para revelar primeiro trailer do live-action de The Legend of Zelda",
+      "sourceUrl": "https://br.ign.com/the-legend-of-zelda-movie-live-action/158669/nintendo-anuncia-direct-exclusivo-para-revelar-primeiro-trailer-do-live-action-de-the-legend-of-zeld",
+      "originalTitle": "Nintendo anuncia Direct exclusivo para revelar primeiro trailer do live-action de The Legend of Zelda",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-9860c541d40f44c6",
       "publishedAt": "2026-12-23T09:19:51Z",
       "title": "Arcade Archives Gaiapolis será lançado em 24 de dezembro para Switch e Switch 2",
       "sourceUrl": "https://www.nintendoblast.com.br/2026/12/arcade-archives-gaiapolis-lancamento-24-dezembro-switch-switch2.html",
       "originalTitle": "Arcade Archives Gaiapolis será lançado em 24 de dezembro para Switch e Switch 2",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-67e25608e4e40a1e",
+      "publishedAt": "2026-12-23T08:54:43Z",
+      "title": "Hollow Knight: Silksong receberá nova expansão gratuita ‘Steelslayer’ em 2027",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/Hollow-night-silksong-recebera-nova-expansao-gratuita-steelslayer-em-2027.html",
+      "originalTitle": "Hollow Knight: Silksong receberá nova expansão gratuita ‘Steelslayer’ em 2027",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1400,6 +1472,18 @@
       "title": "Vingadores: Doomsday, a Crítica: O grande e nostálgico retorno de Robert Downey Jr. e Chris Evans à MCU",
       "sourceUrl": "https://www.magazine-hd.com/apps/wp/vingadores-doomsday-critica-grande-nostalgico-retorno-robert-downey-jr-chris-evans-mcu",
       "originalTitle": "Vingadores: Doomsday, a Crítica: O grande e nostálgico retorno de Robert Downey Jr. e Chris Evans à MCU",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-61258aefaeccf8c7",
+      "publishedAt": "2026-12-23T06:35:10Z",
+      "title": "Lenda de Hollywood e ícone dos filmes faroeste, Clint Eastwood morre aos 96 anos",
+      "sourceUrl": "https://br.ign.com/million-dollar-baby/158769/lenda-de-hollywood-e-icone-dos-filmes-faroeste-clint-eastwood-morre-aos-96-anos",
+      "originalTitle": "Lenda de Hollywood e ícone dos filmes faroeste, Clint Eastwood morre aos 96 anos",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1460,18 +1544,6 @@
       "title": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
       "sourceUrl": "https://animenew.com.br/kuru-hi-mo-nekomewaku-anime-2027",
       "originalTitle": "Kuru Hi mo Nekome Waku ganha adaptação para anime",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-61258aefaeccf8c7",
-      "publishedAt": "2026-12-23T04:47:00Z",
-      "title": "Lenda de Hollywood e ícone dos filmes faroeste, Clint Eastwood morre aos 96 anos",
-      "sourceUrl": "https://br.ign.com/million-dollar-baby/158769/lenda-de-hollywood-e-icone-dos-filmes-faroeste-clint-eastwood-morre-aos-96-anos",
-      "originalTitle": "Lenda de Hollywood e ícone dos filmes faroeste, Clint Eastwood morre aos 96 anos",
       "translated": false,
       "editorialReview": {
         "status": "native",
