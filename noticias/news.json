@@ -1,27 +1,185 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-23T22:41:18.689033Z",
+  "updatedAt": "2026-12-24T00:37:33.237769Z",
   "articles": [
     {
-      "id": "radar-e8f4625538edfb66",
-      "title": "Christopher Eccleston volta a Doctor Who em especial de Natal gratuito",
-      "excerpt": "Christopher Eccleston voltou a interpretar o Nono Doutor em um especial de Natal de Doctor Who, lançado gratuitamente no YouTube.",
+      "id": "radar-fd8041a4279b4cbd",
+      "title": "Frisco King estreia com 4,8 milhões de espectadores e vira 4ª maior série da Paramount+",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T00:30:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/frisco-king-estreia-com-48-milhoes-de-espectadores-e-vira-4a-maior-serie-da-paramount",
+      "image": "https://cdn.ome.lt/MiEWffy0n2ltyZJVyyYTbixMgfg=/1200x630/smart/filters:format(webp)/extras/conteudos/FriscoKing_102_EM_0429_00038_RT-1.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Frisco King estreia com 4,8 milhões de espectadores e vira 4ª maior série da Paramount+",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-44bae79064e573f9",
+      "title": "Corenswet diz que Superman e Lex não são tão diferentes",
+      "excerpt": "David Corenswet abriu o jogo sobre Superman: Homem do Amanhã (Man of Tomorrow, no original).",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T00:21:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/corenswet-superman-lex-nao-tao-diferentes",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/superman-e-lex-luthor.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Corenswet diz que Superman e Lex não são tão diferentes",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fe0c1ad981dff12f",
+      "title": "Homem do Amanhã: James Gunn inaugurou novo departamento de câmera, revela David Corenswet",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T23:48:54Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/homem-amanha-novo-departamento-james-gunn",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-man-of-tomorrow-set-image-reveals-first-look-at-lex-luthor-i_awwj.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem do Amanhã: James Gunn inaugurou novo departamento de câmera, revela David Corenswet",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c6fc9623292e09db",
+      "title": "Novo terror do diretor de Obsessão ganha primeiro trailer",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T23:17:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/anything-but-ghosts-trailer",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/anything-but-ghosts-trailer-reveals-first-look-at-obsession-director-curry-barkers-horror-comedy.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Novo terror do diretor de Obsessão ganha primeiro trailer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d251cbc820cf2264",
+      "title": "David Corenswet revela conversas com a Lucasfilm sobre Star Wars",
+      "excerpt": "David Corenswet já conversou com pessoas da Lucasfilm sobre Star Wars, mas não está tentando garantir um papel na franquia.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-23T22:23:56Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T23:12:51Z",
       "displayDate": "23 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/christopher-eccleston-volta-a-doctor-who-em-especial-de-natal-gratuito",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/christopher-eccleston-volta-a-doctor-who-em-especial-de-natal-gratuito-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/david-corenswet-revela-conversas-com-a-lucasfilm-sobre-star-wars",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/david-corenswet-revela-conversas-com-a-lucasfilm-sobre-star-wars-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Christopher Eccleston volta a Doctor Who em especial de Natal gratuito",
+      "originalTitle": "David Corenswet revela conversas com a Lucasfilm sobre Star Wars",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9528ea5c2cb761b0",
+      "title": "Chris Carter conclui roteiro do revival de Millennium após morte de Lance Henriksen",
+      "excerpt": "Chris Carter terminou o roteiro do revival de Millennium, que prevê uma participação de Lance Henriksen para passar a história de Frank Black à filha adulta, Jordan.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-23T22:37:46Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/chris-carter-conclui-roteiro-do-revival-de-millennium-apos-morte-de-lance-henriksen",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/chris-carter-conclui-roteiro-do-revival-de-millennium-apos-morte-de-lance-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Chris Carter conclui roteiro do revival de Millennium após morte de Lance Henriksen",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d471cfe593d0067e",
+      "title": "Port não oficial de GTA 6 chega a 52,8 FPS em 4K na RTX 4090",
+      "excerpt": "O port não oficial de GTA 6 para PC alcançou 52,8 FPS em 4K com uma RTX 4090.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-23T22:27:46Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/port-nao-oficial-de-gta-6-chega-a-528-fps-em-4k-na-rtx-4090",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/port-nao-oficial-de-gta-6-chega-a-528-fps-em-4k-na-rtx-4090-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Port não oficial de GTA 6 chega a 52,8 FPS em 4K na RTX 4090",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -55,86 +213,6 @@
       }
     },
     {
-      "id": "radar-cc1b17ed383b8dfb",
-      "title": "“Vingadores: Doutor Destino”: diretores rebatem críticas e dão spoiler",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em ACidade ON. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T22:17:59Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "ACidade ON",
-      "sourceUrl": "https://www.acidadeon.com/tudoep/tudo-cult/viu-essa/vingadores-doutor-destino-diretores-rebatem-criticas-e-dao-spoiler",
-      "image": "https://www.acidadeon.com/tudoep/wp-content/uploads/sites/10/2026/12/vingadores.webp",
-      "alt": "Imagem publicada por ACidade ON",
-      "imageCredit": "Imagem: ACidade ON",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "“Vingadores: Doutor Destino”: diretores rebatem críticas e dão spoiler",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a28f8de9d65722e2",
-      "title": "Judgment Day estreia no Prime Video em 12 de março de 2027",
-      "excerpt": "A comédia Judgment Day, estrelada por Will Ferrell e Zac Efron, chegará ao Prime Video em 12 de março de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-23T22:13:25Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/judgment-day-estreia-no-prime-video-em-12-de-marco-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/judgment-day-estreia-no-prime-video-em-12-de-marco-de-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Judgment Day estreia no Prime Video em 12 de março de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-88f926879a42f01f",
-      "title": "Netflix altera cena de Cliff Booth após polêmica sobre IA",
-      "excerpt": "A Netflix alterou a cena de Cliff Booth que gerou debate sobre o uso de inteligência artificial em As Novas Desventuras de Cliff Booth, filme de 2026 dirigido por David Fincher e escrito por Quentin Tarantino.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T22:10:59Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-altera-cena-de-cliff-booth-apos-polemica-sobre-ia",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-altera-cena-de-cliff-booth-apos-polemica-sobre-ia-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Netflix altera cena de Cliff Booth após polêmica sobre IA",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-74c19d6ee4970fbd",
       "title": "Warner Bros. agenda novo filme de M. Night Shyamalan para 2028",
       "excerpt": "A Warner Bros.",
@@ -154,58 +232,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Warner Bros. agenda novo filme de M. Night Shyamalan para 2028",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-74372b0dfffd8aa8",
-      "title": "O Estranho Mundo de Jack é filme de Natal ou de Halloween?",
-      "excerpt": "O diretor tem um bom motivo para escolher as duas festas",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T22:00:11Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/o-estranho-mundo-de-jack-e-filme-de-natal-ou-de-halloween.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/11/legiao_2j3MpQCReNcx.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "O Estranho Mundo de Jack é filme de Natal ou de Halloween?",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f46f0777ac65acb3",
-      "title": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Hypando. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-23T21:30:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Hypando",
-      "sourceUrl": "https://hypando.com.br/injustice-3-edicao-colecionador-skin-batman-arkham-knight",
-      "image": "https://i0.wp.com/hypando.com.br/wp-content/uploads/2026/12/IMG_1602-scaled.jpeg?fit=2560%2C1440&ssl=1",
-      "alt": "Imagem publicada por Hypando",
-      "imageCredit": "Imagem: Hypando",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Injustice 3: edição de colecionador inclui skin de Batman de Arkham Knight",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -239,25 +265,51 @@
       }
     },
     {
-      "id": "radar-93ec47f86a1cce85",
-      "title": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
+      "id": "radar-f453e805dcb3a8e8",
+      "title": "Anime de That Time I Got Reincarnated as a Slime 4 já tem calendário até 2028",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Auto Gear. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em OtakuPT. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T20:51:00Z",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-23T21:00:19Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Auto Gear",
-      "sourceUrl": "https://autogear.pt/zeekr-001-batman-edition-serie-limitada",
-      "image": "https://autogear.pt/wp-content/uploads/2026/12/zeekr-001-batman-edition-serie-limitada.jpg",
-      "alt": "Imagem publicada por Auto Gear",
-      "imageCredit": "Imagem: Auto Gear",
+      "sourceName": "OtakuPT",
+      "sourceUrl": "https://www.otakupt.com/anime/anime-de-that-time-i-got-reincarnated-as-a-slime-4-ja-tem-calendario-ate-2028",
+      "image": "https://www.otakupt.com/wp-content/uploads/2026/12/TenSura-4-cour-3-poster-2.jpg",
+      "alt": "Imagem publicada por OtakuPT",
+      "imageCredit": "Imagem: OtakuPT",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "A Zeekr juntou-se à DC para um 001 Batman Edition de série limitada",
+      "originalTitle": "Anime de That Time I Got Reincarnated as a Slime 4 já tem calendário até 2028",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-46d10a9cc605ed19",
+      "title": "Sobre o filme LEGO Batman: O Filme (Relançamento)",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-23T20:54:57Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/lego-batman-o-filme-relancamento/sobre?city=sao-paulo&partnership=rieu%3Fing_source%3Dapi",
+      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/18855-cartaz.jpg",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Sobre o filme LEGO Batman: O Filme (Relançamento)",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -291,32 +343,6 @@
       }
     },
     {
-      "id": "radar-4d7fbeef60f5a4f9",
-      "title": "China cancela novas pré-estreias de Duna: Parte Três",
-      "excerpt": "As pré-estreias de Duna: Parte Três marcadas para 26 e 27 de dezembro na China foram canceladas, reembolsadas e removidas do sistema de vendas na manhã de quarta-feira (23).",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-23T20:29:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/china-cancela-novas-pre-estreias-de-duna-parte-tres",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/china-cancela-novas-pre-estreias-de-duna-parte-tres-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "China cancela novas pré-estreias de Duna: Parte Três",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-de887f9ced3f4732",
       "title": "Anime de Isshiki-san Wants to Know Love ganha prévia do seu tema de encerramento em novo trailer",
       "excerpt": "A série de comédia romântica de temática policial será transmitida aqui na Crunchyroll",
@@ -343,25 +369,51 @@
       }
     },
     {
-      "id": "radar-89a3c53c87120c62",
-      "title": "Irmãos Russo dizem que Vingadores: Guerras Secretas pode durar 3 horas",
-      "excerpt": "Vingadores: Guerras Secretas pode chegar a cerca de três horas, enquanto os Irmãos Russo afirmam que terão tempo suficiente para concluir o filme dentro do cronograma.",
+      "id": "radar-a48984622bbfe21c",
+      "title": "Irmãos Russo explicam prazo de Vingadores: Guerras Secretas e preveem filme de 3 horas",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-23T19:59:54Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-dizem-que-vingadores-guerras-secretas-pode-durar-3-horas",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-dizem-que-vingadores-guerras-secretas-pode-durar-3-horas-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/irmaos-russo-explicam-prazo-de-vingadores-guerras-secretas-e-preveem-filme-de-3-horas",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/09/20260915-guerras-secretas-vingadores-jonathan-hickman.jpg",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Irmãos Russo dizem que Vingadores: Guerras Secretas pode durar 3 horas",
+      "originalTitle": "Irmãos Russo explicam prazo de Vingadores: Guerras Secretas e preveem filme de 3 horas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dbcfb403b371d5aa",
+      "title": "My Bias is Obsessed with Me ganha adaptação em anime para abril de 2027",
+      "excerpt": "A obra estreou na plataforma LINE Manga em setembro de 2024",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-23T19:45:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/23/my-bias-is-obsessed-with-me-anime-estreia-abril-2027",
+      "image": "https://a.storyblok.com/f/178900/1948x1040/1683db1840/my-bias-is-obsessed-with-me.png",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "My Bias is Obsessed with Me ganha adaptação em anime para abril de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -421,25 +473,25 @@
       }
     },
     {
-      "id": "radar-3fbac323eca1a364",
-      "title": "Novo trailer de Suikoden: The Anime revela músicas de abertura e encerramento do 2º cour",
-      "excerpt": "O próximo cour começa com o episódio 13 em 5 de janeiro",
+      "id": "radar-fea52160dde4303e",
+      "title": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-23T18:25:00Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-23T18:35:30Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/23/suikoden-the-anime-trailer-2-cour-abertura-encerramento",
-      "image": "https://a.storyblok.com/f/178900/960x540/e95e9a05d1/suikoden-the-anime-trailer-4.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/rockstar-explica-por-que-gta-6-nao-tera-pos-jogo-tradicional",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/homem-e-preso-sob-suspeita-de-roubar-xbox-e-tenis-durante-partida-de-gta-6-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Novo trailer de Suikoden: The Anime revela músicas de abertura e encerramento do 2º cour",
+      "originalTitle": "Rockstar explica por que GTA 6 não terá pós-jogo tradicional",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -499,32 +551,6 @@
       }
     },
     {
-      "id": "radar-e66b259b97509a99",
-      "title": "Sobre o filme Batman, O Retorno",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T17:24:09Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/batman-o-retorno/sobre?partnership=adw-filmes&gad_source=1&gad_campaignid=21585372235&gbraid=0AAAAAD6mqB9WcMS9azmtFOpjuA5USvVAK&gclid=Cj0KCQjw3YvXBhCDARIsAKB-ox90GDGFdBA1K6pW-jxHZ8OrjepZkjgvruBXI3pQ-lHrU2WQkgJ-O0waAsJLEALw_wcB&city=rio-de-janeiro",
-      "image": "https://ingresso-a.akamaihd.net/img/cinema/cartaz/20415-cartaz.jpg",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sobre o filme Batman, O Retorno",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-c44ef80419a1f7a8",
       "title": "Homem de Ferro 4 com Robert Downey Jr.? Rumor agita o MCU",
       "excerpt": "",
@@ -544,32 +570,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Homem de Ferro 4 com Robert Downey Jr.? Rumor agita o MCU",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-814c63986c107531",
-      "title": "Trailers do filme Superman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T16:37:06Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/superman/trailers?city=rio-de-janeiro&partnership=wrap-timer&ing_source=api&ing_medium=link-filme&ing_campaign=wrap-timer&ing_content=fahrenheit-451",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/superman/a396d4f6-5dc4-4eca-a40e-18bcc52abe05.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Trailers do filme Superman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -707,25 +707,105 @@
       }
     },
     {
-      "id": "radar-b8110303ea37c8fe",
-      "title": "Mason Thames se declarou para Mckenna Grace durante ‘Lego Batman: O Filme’",
+      "id": "radar-17943403f5bfd5fe",
+      "title": "Clint Eastwood | Serviço Secreto dos EUA homenageia ator e relembra atuação em Na Linha de Fogo",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Capricho. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
+      "category": "geek",
+      "categoryName": "Universo geek",
       "publishedAt": "2026-12-23T15:08:00Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Capricho",
-      "sourceUrl": "https://capricho.abril.com.br/entretenimento/mason-thames-se-declarou-para-mckenna-grace-durante-lego-batman-o-filme",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2026/12/mckenna-grace-e-mason-thames.jpg?quality=85&strip=info&resize=1200,630&crop=1",
-      "alt": "Imagem publicada por Capricho",
-      "imageCredit": "Imagem: Capricho",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/clint-eastwood-servico-secreto-homenagem-na-linha-de-fogo",
+      "image": "https://cdn.ome.lt/sNheokWGIFEVSFqxDF_rZgqG6HU=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-23T120222.330.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Mason Thames se declarou para Mckenna Grace durante ‘Lego Batman: O Filme’",
+      "originalTitle": "Clint Eastwood | Serviço Secreto dos EUA homenageia ator e relembra atuação em Na Linha de Fogo",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5324ebfb8716f3f8",
+      "title": "Vingadores: Doutor Destino ultrapassa US$ 1 bilhão em bilheteria mundial em apenas 6 dias",
+      "excerpt": "\"As pessoas compareceram para apoiar umas às outras e para apoiar os personagens que amam\"",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T15:02:44Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/avengers-doomsday/158786/vingadores-doutor-destino-ultrapassa-us-1-bilhao-em-bilheteria-mundial-em-apenas-6-dias",
+      "image": "https://sm.ign.com/ign_br/news/a/avengers-d/avengers-doomsday-passes-1-billion-at-global-box-office-in-s_uazk.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino ultrapassa US$ 1 bilhão em bilheteria mundial em apenas 6 dias",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0ff213a02fa335b1",
+      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "excerpt": "‘Vingadores: Doutor Destino’, filme que dá início à conclusão da Saga do Multiverso do MCU, prometia resgatar as gloriosas raízes do Universo Cinemático Marvel – e, apesar das expectativas, o longa falhou em conquistar a crítica internacional.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T15:00:18Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-1024x538.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-53baec833db7a717",
+      "title": "VINGADORES: DOUTOR DESTINO BATE RECORDE DE PRÉ-ESTREIA",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em 89 A Rádio Rock. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T15:00:00Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "89 A Rádio Rock",
+      "sourceUrl": "https://www.radiorock.com.br/noticias/vingadores-doutor-destino-bate-recorde-pre",
+      "image": "https://www.radiorock.com.br/api/media/file/Avengers_Doomsday_Trailer_Still_6-1600x900.jpg",
+      "alt": "Imagem publicada por 89 A Rádio Rock",
+      "imageCredit": "Imagem: 89 A Rádio Rock",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "VINGADORES: DOUTOR DESTINO BATE RECORDE DE PRÉ-ESTREIA",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -811,6 +891,34 @@
       }
     },
     {
+      "id": "radar-af6931ab26edade4",
+      "title": "Robert Downey Jr. estaria em negociação com a Marvel para Homem de Ferro 4",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em CNN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-23T14:03:04Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "CNN Brasil",
+      "sourceUrl": "https://www.cnnbrasil.com.br/pop/cinema/robert-downey-jr-estaria-em-negociacao-com-a-marvel-para-homem-de-ferro-4",
+      "image": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/Home-de-Ferro.png?w=1200&h=630&crop=1",
+      "alt": "Imagem publicada por CNN Brasil",
+      "imageCredit": "Imagem: CNN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Downey Jr. estaria em negociação com a Marvel para Homem de Ferro 4",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-472dfc8b5accdcb5",
       "title": "Cara Delevingne levou PS5 até São Paulo para jogar GTA 6",
       "excerpt": "",
@@ -830,58 +938,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Cara Delevingne levou PS5 até São Paulo para jogar GTA 6",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-aec900398cacafff",
-      "title": "AfterZero: The Last Drive recebe primeiro trailer de gameplay",
-      "excerpt": "A 3DClouds divulgou nesta quarta-feira, 23, o primeiro trailer de gameplay de AfterZero: The Last Drive , jogo de sobrevivência e condução de veículos.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-23T13:00:00Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/afterzero-the-last-drive-trailer-gameplay",
-      "image": "https://www.gematsu.com/wp-content/uploads/2026/12/AfterZero-The-Last-Drive_2026_12-23-26_005.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "AfterZero: The Last Drive recebe primeiro trailer de gameplay",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d5cf52663f33f593",
-      "title": "Vingadores: Doutor Destino resgata uma fase do Homem de Ferro dos anos 90",
-      "excerpt": "Um detalhe da cena final vem dos quadrinhos Quem saiu do cinema pensando nos últimos segundos de Vingadores: Doutor Destino talvez tenha deixado passar um detalhe que nos leva de volta aos quadrinhos dos anos 90.",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T12:12:19Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/vingadores-doutor-destino-resgata-uma-fase-do-homem-de-ferro-dos-anos-90.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_dcsEB924revl.png",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino resgata uma fase do Homem de Ferro dos anos 90",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -915,25 +971,51 @@
       }
     },
     {
-      "id": "radar-0a8b91aeacda6e29",
-      "title": "Em fim de semana de estreia, Vingadores: Doutor Destino arrecada mais de 5 vezes a bilheteria de Duna 3",
-      "excerpt": "",
+      "id": "radar-f8f5a1ae6d43cfdf",
+      "title": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
+      "excerpt": "Fim do multiversoO presidente da Marvel Studios, Kevin Feige, confirmou que “Vingadores: Guerras Secretas” encerrará as narrativas de realidades paralelas que dominaram os últimos anos do Universo Cinematográfico da Marvel (MCU).",
       "body": [
-        "Confira a cobertura completa em Cinebuzz. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-23T11:00:59Z",
+      "publishedAt": "2026-12-23T10:55:51Z",
       "displayDate": "23 dez. 2026",
-      "sourceName": "Cinebuzz",
-      "sourceUrl": "https://cinebuzz.com.br/noticias/cinema/em-fim-de-semana-de-estreia-vingadores-doutor-destino-arrecada-mais-de-5-vezes-a-bilheteria-de-duna-3.phtml",
-      "image": "https://cinebuzz.com.br/wp-content/uploads/2026/12/Em-fim-de-semana-de-estreia-Vingadores-Doutor-Destino-arrecada-mais-de-5-vezes-a-bilheteria-de-Duna-3-DivulgacaoMarvel-StudiosWarner-Bros.-Pictures.jpg",
-      "alt": "Imagem publicada por Cinebuzz",
-      "imageCredit": "Imagem: Cinebuzz",
+      "sourceName": "Pipoca Moderna",
+      "sourceUrl": "https://pipocamoderna.com.br/2026/12/marvel-fim-multiverso-guerras-secretas",
+      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/11/AvengersDoomsday-800x510.jpg",
+      "alt": "Imagem publicada por Pipoca Moderna",
+      "imageCredit": "Imagem: Pipoca Moderna",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Em fim de semana de estreia, Vingadores: Doutor Destino arrecada mais de 5 vezes a bilheteria de Duna 3",
+      "originalTitle": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-25feaaf69b678cfd",
+      "title": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ será lançado em 13 de janeiro",
+      "excerpt": "A SEGA anunciou que o conteúdo adicional “EVANGELION Pack” de Sonic Racing: CrossWorlds será lançado em 13 de janeiro de 2027.",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-23T10:23:53.692000Z",
+      "displayDate": "23 dez. 2026",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/sonic-racing-crossworlds-dlc-evangelion-pack-sera-lancado-em-13-de-janeiro.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhEumE0xNk1bz3t38w9nhD4OXndfpLYx_HJZVj09GCKLIv-px90BQmqMUoWmJ9CK5CUdDMQdM04ew9KNv5XPYblV7raOIWNrH2BLiZxG2TSgby7s68FbbLk1yc2C4CAsDHRYCa-XOKyZAjY4e4NCCr_rCB4nqdjgxIaQVSbKy373RuWadIMISX58U7vLIyi/s72-w640-h360-c/image.jpeg",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Sonic Racing: CrossWorlds DLC ‘EVANGELION Pack’ será lançado em 13 de janeiro",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -960,58 +1042,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Batman Returns: a frase de Natal que ainda assombra",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e404bdbcd461c280",
-      "title": "Trailers do filme Homem-Aranha: Além Do Aranhaverso",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-23T07:33:30Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/homem-aranha-alem-do-aranhaverso/trailers?city=valparaiso&partnership=home&_ga=2.211112405.1510155677.1692447416-717843022.1668689734",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/homem-aranha-alem-do-aranhaverso/767e68b9-147a-4cb1-a8d1-3a1fb7c5a533.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Trailers do filme Homem-Aranha: Além Do Aranhaverso",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ed9c528b5c5b86ce",
-      "title": "Suikoden anime: parte 2 estreia em 5 de janeiro de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em FuransuJapon. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-23T05:40:27Z",
-      "displayDate": "23 dez. 2026",
-      "sourceName": "FuransuJapon",
-      "sourceUrl": "https://furansujapon.com/pt/suikoden-anime-parte-2-data-estreia",
-      "image": "https://furansujapon.com/wp-content/uploads/2026/12/suikoden-anime-riliu-jowy-rocher.jpg",
-      "alt": "Imagem publicada por FuransuJapon",
-      "imageCredit": "Imagem: FuransuJapon",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Suikoden anime: parte 2 estreia em 5 de janeiro de 2027",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1071,25 +1101,53 @@
       }
     },
     {
-      "id": "radar-7908b8f68483702b",
-      "title": "‘Vingadores: Doutor Destino’ ultrapassa US$ 1 bilhão em apenas 6 dias e bate recorde de ‘Homem-Aranha: Um Novo Dia’",
-      "excerpt": "‘Vingadores: Doutor Destino’ segue acumulando marcos históricos nas bilheterias.",
+      "id": "radar-753a816a755712d8",
+      "title": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T23:48:54Z",
+      "publishedAt": "2026-12-23T01:55:05Z",
       "displayDate": "22 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-ultrapassa-us-1-bilhao-em-apenas-6-dias-e-bate-recorde-de-homem-aranha-um-novo-dia-780419",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-1024x538.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/clint-eastwood-astro-e-diretor-de-cinema-morre-aos-96-anos",
+      "image": "https://cdn.ome.lt/pSwkY0FTE2XSvX6VoVHM3Um78sM=/1200x630/smart/filters:format(webp)/extras/conteudos/clint-macho-pb.jpg",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ ultrapassa US$ 1 bilhão em apenas 6 dias e bate recorde de ‘Homem-Aranha: Um Novo Dia’",
+      "originalTitle": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-323f3acb1ae1f301",
+      "title": "Remake de Star Wars: Knights of the Old Republic 2 é 'provável', diz CEO da Saber",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em gamepad.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-23T01:10:02Z",
+      "displayDate": "22 dez. 2026",
+      "sourceName": "gamepad.com.br",
+      "sourceUrl": "https://gamepad.com.br/p/zdclmt",
+      "image": "https://images.gamepad.com.br/og/973f278d-dbe5-491b-8288-fcfe396edbac.jpg",
+      "alt": "Imagem publicada por gamepad.com.br",
+      "imageCredit": "Imagem: gamepad.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Remake de Star Wars: Knights of the Old Republic 2 é 'provável', diz CEO da Saber",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1097,134 +1155,28 @@
       }
     },
     {
-      "id": "radar-c16873b0624b7bf9",
-      "title": "Marvel pode desenvolver Homem de Ferro 4 com Robert Downey Jr., diz rumor",
+      "id": "radar-87e91dafcacf4cfe",
+      "title": "Vingadores: Doutor Destino não terá versão estendida",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T23:40:44Z",
+      "publishedAt": "2026-12-23T01:00:09Z",
       "displayDate": "22 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/marvel-pode-desenvolver-homem-de-ferro-4-com-robert-downey-jr-diz-rumor-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-versao-estendida",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-1-1024x576.webp",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Marvel pode desenvolver Homem de Ferro 4 com Robert Downey Jr., diz rumor",
+      "originalTitle": "Vingadores: Doutor Destino não terá versão estendida",
       "tags": [
         "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f8f5a1ae6d43cfdf",
-      "title": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
-      "excerpt": "Fim do multiversoO presidente da Marvel Studios, Kevin Feige, confirmou que “Vingadores: Guerras Secretas” encerrará as narrativas de realidades paralelas que dominaram os últimos anos do Universo Cinematográfico da Marvel (MCU).",
-      "body": [
-        "Confira a cobertura completa em Pipoca Moderna. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T23:34:49Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "Pipoca Moderna",
-      "sourceUrl": "https://pipocamoderna.com.br/2026/12/marvel-fim-multiverso-guerras-secretas",
-      "image": "https://cdn.pipocamoderna.com.br/wp-content/uploads/2026/11/AvengersDoomsday-800x510.jpg",
-      "alt": "Imagem publicada por Pipoca Moderna",
-      "imageCredit": "Imagem: Pipoca Moderna",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Marvel terá apenas um universo após Vingadores: Guerras Secretas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-57ef67ed26b1c37c",
-      "title": "The Flash leva Tela Quente à pior audiência em 38 anos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T23:24:02Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/the-flash-leva-tela-quente-a-pior-audiencia-em-38-anos",
-      "image": "https://ovicio.com.br/wp-content/uploads/2023/08/20230816-f3pg5lrwmaancot.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "The Flash leva Tela Quente à pior audiência em 38 anos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0ff213a02fa335b1",
-      "title": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
-      "excerpt": "‘Vingadores: Doutor Destino’, filme que dá início à conclusão da Saga do Multiverso do MCU, prometia resgatar as gloriosas raízes do Universo Cinemático Marvel – e, apesar das expectativas, o longa falhou em conquistar a crítica internacional.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-22T23:00:49Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/aprovacao-de-vingadores-doutor-destino-despenca-no-rt-confira-780469",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-1024x538.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Aprovação de ‘Vingadores: Doutor Destino’ DESPENCA no RT; Confira!",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2e9eddf6b789c1df",
-      "title": "CEO da Saber confirma que Star Wars: KOTOR Remake não estreiará no Game Pass",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em GameVicio. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-22T22:45:08Z",
-      "displayDate": "22 dez. 2026",
-      "sourceName": "GameVicio",
-      "sourceUrl": "https://www.gamevicio.com/noticias/2026/12/star-wars-kotor-remake-game-pass",
-      "image": "https://www.gamevicio.com/wp-content/uploads/2026/11/bioware-crunch-kotor-jornadas-12-horas.jpg",
-      "alt": "Imagem publicada por GameVicio",
-      "imageCredit": "Imagem: GameVicio",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "CEO da Saber confirma que Star Wars: KOTOR Remake não estreiará no Game Pass",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
