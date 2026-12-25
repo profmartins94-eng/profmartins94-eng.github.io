@@ -1,7 +1,295 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T17:56:18.708772Z",
+  "updatedAt": "2026-12-25T19:57:25.454488Z",
   "articles": [
+    {
+      "id": "radar-0b8094f29f7bf350",
+      "publishedAt": "2026-12-25T19:54:34Z",
+      "title": "Stranger Things acumula 5,5 bilhões de horas assistidas na Netflix",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/stranger-things-acumula-55-bilhoes-de-horas-assistidas-na-netflix",
+      "originalTitle": "Stranger Things acumula 5,5 bilhões de horas assistidas na Netflix",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5d44058754f4b078",
+      "publishedAt": "2026-12-25T19:53:23Z",
+      "title": "Yellowjackets revela que símbolo da floresta representa um ciclo sem saída",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/yellowjackets-revela-que-simbolo-da-floresta-representa-um-ciclo-sem-saida",
+      "originalTitle": "Yellowjackets revela que símbolo da floresta representa um ciclo sem saída",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f604851f9bd7dd85",
+      "publishedAt": "2026-12-25T19:43:44Z",
+      "title": "Mesmo com críticas negativas, Vingadores: Doutor Destino se aproxima de marca histórica nas bilheterias",
+      "sourceUrl": "https://veja.abril.com.br/cultura/mesmo-com-criticas-negativas-vingadores-doutor-destino-se-aproxima-de-marca-historica-nas-bilheterias",
+      "originalTitle": "Mesmo com críticas negativas, Vingadores: Doutor Destino se aproxima de marca histórica nas bilheterias",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3c0df66b793217cf",
+      "publishedAt": "2026-12-25T19:40:00Z",
+      "title": "3ª Temporada de Wandinha confirma previsão de estreia na Netflix",
+      "sourceUrl": "https://mixdeseries.com.br/3a-temporada-de-wandinha-previsao-de-estreia",
+      "originalTitle": "3ª Temporada de Wandinha confirma previsão de estreia na Netflix",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-380bed81e29fd606",
+      "publishedAt": "2026-12-25T19:37:05Z",
+      "title": "Fãs veem semelhanças entre Vingadores: Doutor Destino e Super Smash Bros. Brawl",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/fas-veem-semelhancas-entre-vingadores-doutor-destino-e-super-smash-bros-brawl",
+      "originalTitle": "Fãs veem semelhanças entre Vingadores: Doutor Destino e Super Smash Bros. Brawl",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-149fd8b59e726dbd",
+      "publishedAt": "2026-12-25T19:36:37Z",
+      "title": "Os 6 Momentos Mais Esperados da 4ª Temporada de Jujutsu Kaisen",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-momentos-mais-esperados-da-4a-temporada-de-jujutsu-kaisen",
+      "originalTitle": "Os 6 Momentos Mais Esperados da 4ª Temporada de Jujutsu Kaisen",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7a772efc798f88b1",
+      "publishedAt": "2026-12-25T19:36:33Z",
+      "title": "Pocket Bits combina Tamagotchi e Animal Crossing em simulador para Steam",
+      "sourceUrl": "https://criticalhits.com.br/games/pocket-bits-combina-tamagotchi-e-animal-crossing-em-simulador-para-steam",
+      "originalTitle": "Pocket Bits combina Tamagotchi e Animal Crossing em simulador para Steam",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3598f14a4fd57f97",
+      "publishedAt": "2026-12-25T19:35:31Z",
+      "title": "Trailer do filme de Zelda dá força a rumor de jogo com Ganondorf",
+      "sourceUrl": "https://criticalhits.com.br/games/trailer-do-filme-de-zelda-da-forca-a-rumor-de-jogo-com-ganondorf",
+      "originalTitle": "Trailer do filme de Zelda dá força a rumor de jogo com Ganondorf",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c85f57ea38cbc098",
+      "publishedAt": "2026-12-25T19:35:21Z",
+      "title": "Netmarble pede desculpas por falhas em Solo Leveling: Arise e promete reforçar testes",
+      "sourceUrl": "https://criticalhits.com.br/games/netmarble-pede-desculpas-por-falhas-em-solo-leveling-arise-e-promete-reforcar-testes",
+      "originalTitle": "Netmarble pede desculpas por falhas em Solo Leveling: Arise e promete reforçar testes",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-46e81ace6f040f60",
+      "publishedAt": "2026-12-25T19:34:52Z",
+      "title": "Naruto: Shadow Rising coloca Naruto diante de um obstáculo que ele não supera de início",
+      "sourceUrl": "https://criticalhits.com.br/anime/naruto-shadow-rising-coloca-naruto-diante-de-um-obstaculo-que-ele-nao-supera-de-inicio",
+      "originalTitle": "Naruto: Shadow Rising coloca Naruto diante de um obstáculo que ele não supera de início",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d5eea3e5bc55e15c",
+      "publishedAt": "2026-12-25T19:33:43Z",
+      "title": "Seis jogos do PS Plus saem do catálogo em 19 de janeiro de 2027",
+      "sourceUrl": "https://criticalhits.com.br/games/seis-jogos-do-ps-plus-saem-do-catalogo-em-19-de-janeiro-de-2027",
+      "originalTitle": "Seis jogos do PS Plus saem do catálogo em 19 de janeiro de 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-57b584df52f8b5ad",
+      "publishedAt": "2026-12-25T19:32:58Z",
+      "title": "Avengers: Doomsday Domina Bilheteria de Natal com US$ 24 Milhões e Bate Recordes",
+      "sourceUrl": "https://popcollider.com.br/materia/avengers-doomsday-domina-bilheteria-de-natal-com-us-24-milhoes-e-bate-recordes",
+      "originalTitle": "Avengers: Doomsday Domina Bilheteria de Natal com US$ 24 Milhões e Bate Recordes",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a459528f4bd661e8",
+      "publishedAt": "2026-12-25T19:30:00Z",
+      "title": "Vingadores: 8 diretores que poderiam substituir os Irmãos Russo em Guerras Secretas",
+      "sourceUrl": "https://ovicio.com.br/vingadores-8-diretores-que-poderiam-substituir-os-irmaos-russo-em-guerras-secretas",
+      "originalTitle": "Vingadores: 8 diretores que poderiam substituir os Irmãos Russo em Guerras Secretas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-395eaac69ac76c06",
+      "publishedAt": "2026-12-25T19:21:00Z",
+      "title": "Série de Harry Potter pode custar mais de US$ 2 bilhões à Skydance",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/serie-de-harry-potter-pode-custar-mais-de-us-2-bilhoes-a-skydance",
+      "originalTitle": "Série de Harry Potter pode custar mais de US$ 2 bilhões à Skydance",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ae62a159241e44aa",
+      "publishedAt": "2026-12-25T19:20:52Z",
+      "title": "Solo Leveling: Ragnarok leva Caçadores de Nível Nacional ao novo arco",
+      "sourceUrl": "https://criticalhits.com.br/anime/solo-leveling-ragnarok-leva-cacadores-de-nivel-nacional-ao-novo-arco",
+      "originalTitle": "Solo Leveling: Ragnarok leva Caçadores de Nível Nacional ao novo arco",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-07d0f035fef2a534",
+      "publishedAt": "2026-12-25T19:13:12Z",
+      "title": "Vingadores: Doutor Destino revela lista de Natal com heróis surpresa",
+      "sourceUrl": "https://alternativanerd.com.br/filmes/vingadores-doutor-destino-revela-lista-de-natal-com-herois-surpresa",
+      "originalTitle": "Vingadores: Doutor Destino revela lista de Natal com heróis surpresa",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0284c5bec1220536",
+      "publishedAt": "2026-12-25T19:09:40Z",
+      "title": "Remake de Star Wars: Knights of the Old Republic evitará mudanças sem propósito",
+      "sourceUrl": "https://criticalhits.com.br/games/remake-de-star-wars-knights-of-the-old-republic-evitara-mudancas-sem-proposito",
+      "originalTitle": "Remake de Star Wars: Knights of the Old Republic evitará mudanças sem propósito",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fe9f1d6d7fe161b2",
+      "publishedAt": "2026-12-25T18:44:00Z",
+      "title": "Vingadores: Doutor Destino iguala recorde de Homem-Aranha em uma semana nas bilheterias dos EUA",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-iguala-recorde-de-homem-aranha-em-uma-semana-nas-bilheterias-dos-eua",
+      "originalTitle": "Vingadores: Doutor Destino iguala recorde de Homem-Aranha em uma semana nas bilheterias dos EUA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2e0c6bd70723f232",
+      "publishedAt": "2026-12-25T18:33:27Z",
+      "title": "Feige explica ausência de Miles Morales em Guerras Secretas",
+      "sourceUrl": "https://alternativanerd.com.br/hqs-livros/feige-explica-ausencia-de-miles-morales-em-guerras-secretas",
+      "originalTitle": "Feige explica ausência de Miles Morales em Guerras Secretas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1c75bd3db8124496",
+      "publishedAt": "2026-12-25T18:30:31Z",
+      "title": "Aos 31 anos, Post Malone, astro mundial da música, cria o videogame dos seus sonhos com recursos desmedidos para uma pessoa só",
+      "sourceUrl": "https://www.xataka.com.br/diversos/aos-31-anos-post-malone-astro-mundial-da-musica-cria-videogame-dos-seus-sonhos-com-recursos-desmedidos-para-uma-pessoa",
+      "originalTitle": "Aos 31 anos, Post Malone, astro mundial da música, cria o videogame dos seus sonhos com recursos desmedidos para uma pessoa só",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5e16880a56b246f7",
+      "publishedAt": "2026-12-25T18:19:48Z",
+      "title": "Avengers: Doomsday esconde referência a Star Wars",
+      "sourceUrl": "https://culpadolag.com.br/avengers-doomsday-esconde-referencia-a-star-wars",
+      "originalTitle": "Avengers: Doomsday esconde referência a Star Wars",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5c632066d4227108",
+      "publishedAt": "2026-12-25T18:16:57Z",
+      "title": "Andrew Garfield não foi considerado para Avengers: Doomsday",
+      "sourceUrl": "https://culpadolag.com.br/andrew-garfield-nao-foi-considerado-para-avengers-doomsday",
+      "originalTitle": "Andrew Garfield não foi considerado para Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-627a856416b7643d",
+      "publishedAt": "2026-12-25T18:15:00Z",
+      "title": "Robert Downey Jr., astro de Homem de Ferro e Vingadores, ergue mansão futurista de quase 600 m² com concreto e tecnologia inflável em propriedade de US$ 13,4 milhões",
+      "sourceUrl": "https://www.gazetasp.com.br/entretenimento/robert-downey-jr-astro-de-vingadores-constroi-mansao-futurista-com-concreto-e-tecnologia-inflavel-em-propriedade-de-us-134-milhoes-e-quase-600-m2",
+      "originalTitle": "Robert Downey Jr., astro de Homem de Ferro e Vingadores, ergue mansão futurista de quase 600 m² com concreto e tecnologia inflável em propriedade de US$ 13,4 milhões",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ab614f38af282c45",
+      "publishedAt": "2026-12-25T18:03:20Z",
+      "title": "Série clássica de ficção científica chega à Netflix com quatro filmes disponíveis",
+      "sourceUrl": "https://br.ign.com/netflix/158764/serie-classica-de-ficcao-cientifica-chega-a-netflix-com-quatro-filmes-disponiveis",
+      "originalTitle": "Série clássica de ficção científica chega à Netflix com quatro filmes disponíveis",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-243be8ae054cc03b",
       "publishedAt": "2026-12-25T17:43:55Z",
@@ -116,6 +404,18 @@
       "title": "Harry Potter muda origem de Hermione e revela o que os livros não mostraram",
       "sourceUrl": "https://mixdeseries.com.br/harry-potter-muda-origem-de-hermione",
       "originalTitle": "Harry Potter muda origem de Hermione e revela o que os livros não mostraram",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-945964bdbfb11d23",
+      "publishedAt": "2026-12-25T16:26:00Z",
+      "title": "A moto Ducati de MotoGP de Marc Márquez recriada no GTA 6",
+      "sourceUrl": "https://sapo.pt/artigo/a-moto-ducati-de-motogp-de-marc-marquez-recriada-no-gta-6-6b2eaad84ecad1b7e573825a",
+      "originalTitle": "A moto Ducati de MotoGP de Marc Márquez recriada no GTA 6",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -440,6 +740,18 @@
       "title": "Stage Tour recebe novo pedido de desculpas por atrasos nas encomendas",
       "sourceUrl": "https://criticalhits.com.br/games/stage-tour-recebe-novo-pedido-de-desculpas-por-atrasos-nas-encomendas",
       "originalTitle": "Stage Tour recebe novo pedido de desculpas por atrasos nas encomendas",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ce91f9c47c287391",
+      "publishedAt": "2026-12-25T14:44:00Z",
+      "title": "Vingadores: Doutor Destino | Diretor explica cena pós-créditos",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-diretor-explica-cena-pos-creditos",
+      "originalTitle": "Vingadores: Doutor Destino | Diretor explica cena pós-créditos",
       "translated": false,
       "editorialReview": {
         "status": "native",
