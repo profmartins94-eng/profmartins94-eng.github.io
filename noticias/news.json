@@ -1,27 +1,105 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:23:00.914162Z",
+  "updatedAt": "2026-12-25T09:19:13.567286Z",
   "articles": [
     {
-      "id": "radar-0b4f09acf0384ba9",
-      "title": "Irmãos Russo Detalham a Mistura de Gêneros e o Desafio do Battleworld em Vingadores: Guerras Secretas",
+      "id": "radar-c19f40091717c72e",
+      "title": "Este jogo no estilo GTA merece uma segunda chance: uma retrospectiva de uma joia cult de 2009 ambientada na França",
+      "excerpt": "Que tal escalar a Torre Eiffel para explodir um zepelim nazista enquanto explora Paris?",
+      "body": [
+        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-25T09:03:20Z",
+      "displayDate": "25 dez. 2026",
+      "sourceName": "IGN Brasil",
+      "sourceUrl": "https://br.ign.com/the-saboteur/158765/este-jogo-no-estilo-gta-merece-uma-segunda-chance-uma-retrospectiva-de-uma-joia-cult-de-2009-ambient",
+      "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_1acm.jpg",
+      "alt": "Imagem publicada por IGN Brasil",
+      "imageCredit": "Imagem: IGN Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Este jogo no estilo GTA merece uma segunda chance: uma retrospectiva de uma joia cult de 2009 ambientada na França",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7a2bf14a9fdc6292",
+      "title": "Diretores de Vingadores: Doomsday Comentam Mistério das Bruxas de Latvéria",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-25T05:56:54Z",
+      "publishedAt": "2026-12-25T08:33:12Z",
       "displayDate": "25 dez. 2026",
       "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/irmaos-russo-detalham-a-mistura-de-generos-e-o-desafio-do-battleworld-em-vingadores-guerras-secretas",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/irmaos-russo-detalham-a-mistura-de-generos-e-o-desafio-do-battleworld-em-vingadores-guerras-secretas-5d772bb23d.jpg",
+      "sourceUrl": "https://popcollider.com.br/materia/diretores-de-vingadores-doomsday-comentam-misterio-das-bruxas-de-latveria",
+      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/diretores-de-vingadores-doomsday-comentam-misterio-das-bruxas-de-latveria-8865872361.jpg",
       "alt": "Imagem publicada por popcollider.com.br",
       "imageCredit": "Imagem: popcollider.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Irmãos Russo Detalham a Mistura de Gêneros e o Desafio do Battleworld em Vingadores: Guerras Secretas",
+      "originalTitle": "Diretores de Vingadores: Doomsday Comentam Mistério das Bruxas de Latvéria",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9204a20320c7a0cb",
+      "title": "Irmãos Russo Comentam Se Deadpool É Considerado Membro Oficial dos X-Men em Vingadores: Doomsday",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-25T08:21:06Z",
+      "displayDate": "25 dez. 2026",
+      "sourceName": "popcollider.com.br",
+      "sourceUrl": "https://popcollider.com.br/materia/irmaos-russo-comentam-se-deadpool-e-considerado-membro-oficial-dos-x-men-em-vingadores-doomsday",
+      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/irmaos-russo-comentam-se-deadpool-e-considerado-membro-oficial-dos-x-men-em-vingadores-doomsday-625f89d89a.jpg",
+      "alt": "Imagem publicada por popcollider.com.br",
+      "imageCredit": "Imagem: popcollider.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Irmãos Russo Comentam Se Deadpool É Considerado Membro Oficial dos X-Men em Vingadores: Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1c44cf7d8fc6289b",
+      "title": "Filmes anunciados para 2027: Shrek 5, novo Vingadores e produções nacionais",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-25T08:00:00Z",
+      "displayDate": "25 dez. 2026",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/filmes/filmes-anunciados-para-2027-shrek-5-novo-vingadores-e-producoes-nacionais,39bf98f41604b166e8dd5803fc88220fbs495565.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/03/imagem_2026-12-03_181310145-1h7fvnq79gfvq.png",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Filmes anunciados para 2027: Shrek 5, novo Vingadores e produções nacionais",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -268,6 +346,32 @@
       }
     },
     {
+      "id": "radar-12cc43cbffc6bcc2",
+      "title": "Trailers do filme Superman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T22:00:44Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/superman/trailers?city=cuiaba&partnership=obomdanoticia%3Fing_source%3Dapi&ing_medium=link-filme&ing_campaign=obomdanoticia",
+      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/superman/a396d4f6-5dc4-4eca-a40e-18bcc52abe05.webp",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailers do filme Superman",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-2eb22d9d3bc3eb1e",
       "title": "Lanterns 2 segue em suspenso após saída de James Gunn, diz showrunner da HBO",
       "excerpt": "",
@@ -339,32 +443,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Pokémon: anime ganha teaser e só volta em outubro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2452abe9342acd41",
-      "title": "Trailers do filme Superman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T21:19:19Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/superman/trailers?city=rio-de-janeiro&partnership=sao-pa&ing_source=api&ing_medium=link-filme&ing_campaign=sao-pa&ing_content=o-sol-e-para-todos",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/superman/a396d4f6-5dc4-4eca-a40e-18bcc52abe05.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Trailers do filme Superman",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -528,6 +606,32 @@
       }
     },
     {
+      "id": "radar-670a48b030ea6181",
+      "title": "Temperatura Máxima: Batman",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Globo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T17:29:40Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Globo",
+      "sourceUrl": "https://redeglobo.globo.com/video/temperatura-maxima-batman-15361716.ghtml",
+      "image": "https://s01.video.glbimg.com/x720/15361716.jpg",
+      "alt": "Imagem publicada por Globo",
+      "imageCredit": "Imagem: Globo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Temperatura Máxima: Batman",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-1f08854d4aff3ba6",
       "title": "Russos revelam o que era o experimento do Doutor Destino",
       "excerpt": "",
@@ -606,84 +710,6 @@
       }
     },
     {
-      "id": "radar-c9a5acefe5a9c750",
-      "title": "7 maiores vilões da Marvel no cinema antes da chegada de Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Rolling Stone Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T15:35:45Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Rolling Stone Brasil",
-      "sourceUrl": "https://rollingstone.com.br/cinema/7-maiores-viloes-da-marvel-no-cinema-antes-da-chegada-de-doutor-destino",
-      "image": "https://rollingstone.com.br/wp-content/uploads/2026/12/Entenda-a-historia-de-Vingadores-Doutor-Destino-novo-filme-da-Marvel-Divulgacao-2.jpg",
-      "alt": "Imagem publicada por Rolling Stone Brasil",
-      "imageCredit": "Imagem: Rolling Stone Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "7 maiores vilões da Marvel no cinema antes da chegada de Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-6b1ff5aeffd77984",
-      "title": "Kevin Feige confirma fim do multiverso da Marvel em Guerras Secretas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T14:19:44Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Alternativa Nerd",
-      "sourceUrl": "https://alternativanerd.com.br/filmes/kevin-feige-confirma-fim-do-multiverso-da-marvel-em-guerras-secretas",
-      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2023/11/AN_Kevin-Feige.webp",
-      "alt": "Imagem publicada por Alternativa Nerd",
-      "imageCredit": "Imagem: Alternativa Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Kevin Feige confirma fim do multiverso da Marvel em Guerras Secretas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8fc47c5482830e1c",
-      "title": "Disney libera cena pós-créditos de Vingadores Doutor Destino para todos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T13:49:05Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Alternativa Nerd",
-      "sourceUrl": "https://alternativanerd.com.br/filmes/disney-libera-cena-pos-creditos-de-vingadores-doutor-destino-para-todos",
-      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2026/11/AN_Vingadores-Doutor-Destino.webp",
-      "alt": "Imagem publicada por Alternativa Nerd",
-      "imageCredit": "Imagem: Alternativa Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Disney libera cena pós-créditos de Vingadores Doutor Destino para todos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-68e416ec76fe7f4c",
       "title": "Fall in Love, You False Angels ganha previsão de estreia",
       "excerpt": "Fall in Love, You False Angels vai estrear em abril de 2027 na TV japonesa.",
@@ -703,32 +729,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Fall in Love, You False Angels ganha previsão de estreia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fda53eabb525ebf5",
-      "title": "Shiritsu Para no Maru Koko ganha anime",
-      "excerpt": "Shiritsu Para no Maru Koko, série de curtas em anime exibida no YouTube, chegará à televisão japonesa em 2027.",
-      "body": [
-        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-24T12:48:41Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "AnimeNew",
-      "sourceUrl": "https://animenew.com.br/shiritsu-para-no-maru-koko-anime-tv-2027",
-      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Shiritsu-Para-no-Maru-Koko-1015x720.webp",
-      "alt": "Imagem publicada por AnimeNew",
-      "imageCredit": "Imagem: AnimeNew",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Shiritsu Para no Maru Koko ganha anime",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -788,6 +788,34 @@
       }
     },
     {
+      "id": "radar-940800ff79801856",
+      "title": "Irmãos Russo explicam experimento de Doutor Destino em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T10:59:07Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-explicam-experimento-de-doutor-destino-em-vingadores-doutor-destino",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-explicam-experimento-de-doutor-destino-em-vingadores-doutor-destino-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Irmãos Russo explicam experimento de Doutor Destino em Vingadores: Doutor Destino",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0e884a0a319c9381",
       "title": "Diretores confirmam as mortes de 3 personagens que ficaram no ar em 'Vingadores: Doutor Destino'",
       "excerpt": "",
@@ -807,6 +835,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Diretores confirmam as mortes de 3 personagens que ficaram no ar em 'Vingadores: Doutor Destino'",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-afdf70ce4f9058c4",
+      "title": "Vingadores: Doutor Destino precisa de US$ 2,5 bi? Entenda",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-24T10:12:27Z",
+      "displayDate": "24 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-2-5-bilhoes-lucro",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/08/Vingadores-Doutor-Destino-e1788961565441.webp",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino precisa de US$ 2,5 bi? Entenda",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -834,34 +888,6 @@
       "translated": false,
       "originalTitle": "Salvar o que resta da DCU parece ser uma tarefa para o Superman",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-afdf70ce4f9058c4",
-      "title": "Vingadores: Doutor Destino precisa de US$ 2,5 bi? Entenda",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-24T08:43:00Z",
-      "displayDate": "24 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/vingadores-doutor-destino-2-5-bilhoes-lucro",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/08/Vingadores-Doutor-Destino-e1788961565441.webp",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino precisa de US$ 2,5 bi? Entenda",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
