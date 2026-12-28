@@ -1,27 +1,27 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T15:43:55.726177Z",
+  "updatedAt": "2026-12-28T17:40:11.516761Z",
   "articles": [
     {
-      "id": "radar-edfed06913af81fa",
-      "title": "PlayStation treina IA com dados de jogadores, revelam e-mails da empresa",
+      "id": "radar-2d1d6239c2c33455",
+      "title": "Vingadores passa de US$ 1,5 bilhão e Disney supera US$ 6 bilhões",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Adrenaline. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Revista Empreende. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-28T15:34:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T17:35:00Z",
       "displayDate": "28 dez. 2026",
-      "sourceName": "Adrenaline",
-      "sourceUrl": "https://www.adrenaline.com.br/games/playstation/playstation-treina-ia-com-dados-de-jogadores-revelam-e-mails-da-empresa",
-      "image": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/playstation-treinamento-ia-termos-servico.jpg",
-      "alt": "Imagem publicada por Adrenaline",
-      "imageCredit": "Imagem: Adrenaline",
+      "sourceName": "Revista Empreende",
+      "sourceUrl": "https://revistaempreende.com.br/vingadores-doutor-destino-us-15-bilhao-disney-us-6-bilhoes-2026",
+      "image": "https://i0.wp.com/revistaempreende.com.br/wp-content/uploads/2026/12/capa-materia-7.jpg?fit=1080%2C675&quality=80&ssl=1",
+      "alt": "Imagem publicada por Revista Empreende",
+      "imageCredit": "Imagem: Revista Empreende",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "PlayStation treina IA com dados de jogadores, revelam e-mails da empresa",
+      "originalTitle": "Vingadores passa de US$ 1,5 bilhão e Disney supera US$ 6 bilhões",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -29,51 +29,79 @@
       }
     },
     {
-      "id": "radar-bf6f2650e9201521",
-      "title": "Designer da LEGO aponta possível origem da faixa de Doutor Destino",
-      "excerpt": "A faixa no braço de Doutor Destino pode ter um significado ligado à esposa do personagem.",
+      "id": "radar-8aa12e69ee0d519c",
+      "title": "Vingadores: Doutor Destino | Novo teaser recria visuais dos quadrinhos; assista",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-28T17:23:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-teaser-trailer-spot-quadrinhos",
+      "image": "https://cdn.ome.lt/dWfhTRCeB1W_VW01u_vNzPo8mpA=/1200x630/smart/filters:format(webp)/extras/conteudos/doutor_destino_5_hqs__28j212zo.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Novo teaser recria visuais dos quadrinhos; assista",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dd3200b103f292ef",
+      "title": "Desenvolvedor de Basement to the Sky critica protótipo feito por xQc com IA",
+      "excerpt": "O desenvolvedor independente de Basement to the Sky criticou um protótipo criado por xQc com ferramentas de inteligência artificial.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2026-12-28T15:24:42Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-28T17:14:16Z",
       "displayDate": "28 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/designer-da-lego-aponta-possivel-origem-da-faixa-de-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/designer-da-lego-aponta-possivel-origem-da-faixa-de-doutor-destino-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/games/desenvolvedor-de-basement-to-the-sky-critica-prototipo-feito-por-xqc-com-ia",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/desenvolvedor-de-basement-to-the-sky-critica-prototipo-feito-por-xqc-com-ia-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Designer da LEGO aponta possível origem da faixa de Doutor Destino",
-      "tags": [],
+      "originalTitle": "Desenvolvedor de Basement to the Sky critica protótipo feito por xQc com IA",
+      "tags": [
+        "analise"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
       }
     },
     {
-      "id": "radar-1682c7687a717d14",
-      "title": "Irmãos Russo alimentam especulações após Vingadores: Doutor Destino deixar destino de personagens em mistério",
-      "excerpt": "De assuntos polêmicos a coisas francamente estranhas, houve muito o que discutir",
+      "id": "radar-b5345d5df3f7b237",
+      "title": "Netflix remove cena com IA de The Further Mis-Adventures of Cliff Booth",
+      "excerpt": "A versão de The Further Mis-Adventures of Cliff Booth disponível na Netflix não traz mais dois homens que apareciam em uma carroça numa cena com IA.",
       "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T15:18:41Z",
+      "publishedAt": "2026-12-28T17:13:51Z",
       "displayDate": "28 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/avengers-doomsday/158828/irmaos-russo-alimentam-especulacoes-apos-vingadores-doutor-destino-deixar-destino-de-personagens-em",
-      "image": "https://sm.ign.com/ign_br/news/t/the-russo-/the-russo-brothers-fuel-speculation-after-avengers-doomsday_9tt9.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/netflix-remove-cena-com-ia-de-the-further-mis-adventures-of-cliff-booth",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/netflix-remove-cena-com-ia-de-the-further-mis-adventures-of-cliff-booth-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Irmãos Russo alimentam especulações após Vingadores: Doutor Destino deixar destino de personagens em mistério",
+      "originalTitle": "Netflix remove cena com IA de The Further Mis-Adventures of Cliff Booth",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -81,25 +109,51 @@
       }
     },
     {
-      "id": "radar-0cb9ca819a01f294",
-      "title": "Revelada origem da faixa no braço do Doutor Destino",
+      "id": "radar-2148959677356591",
+      "title": "Batman rende à Globo a segunda maior audiência do domingo",
+      "excerpt": "A exibição de Batman na Globo garantiu à Temperatura Máxima a segunda maior audiência da emissora no domingo (27), com 9,7 pontos na Grande São Paulo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T17:11:30Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/batman-rende-a-globo-a-segunda-maior-audiencia-do-domingo",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/batman-rende-a-globo-a-segunda-maior-audiencia-do-domingo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman rende à Globo a segunda maior audiência do domingo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cb216f4663ec2c14",
+      "title": "Batman de Matt Reeves tem audiência marcante na Globo, perdendo só para o Fantástico",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T15:18:04Z",
+      "publishedAt": "2026-12-28T17:00:29Z",
       "displayDate": "28 dez. 2026",
       "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/revelada-origem-da-faixa-no-braco-do-doutor-destino",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261219-destino-quem-morre.webp",
+      "sourceUrl": "https://ovicio.com.br/batman-de-matt-reeves-tem-audiencia-marcante-na-globo-perdendo-so-para-o-fantastico",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/11/20261117-robert-pattinson-e-batman-3.jpg",
       "alt": "Imagem publicada por O Vício",
       "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Revelada origem da faixa no braço do Doutor Destino",
+      "originalTitle": "Batman de Matt Reeves tem audiência marcante na Globo, perdendo só para o Fantástico",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -107,264 +161,498 @@
       }
     },
     {
-      "id": "radar-e7d99d22cc939d12",
-      "title": "Bilheteria Brasil | Vingadores: Doutor Destino tem 85% de toda a arrecadação do país em sua segunda semana",
+      "id": "radar-c5ecd3f58112207b",
+      "title": "Kit Harington critica lista de candidatos a James Bond por falta de diversidade",
+      "excerpt": "Kit Harington elogiou Robert Pattinson como o novo James Bond, mas questionou a falta de diversidade na lista de atores cotados para o papel.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-28T16:54:41Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/kit-harington-critica-lista-de-candidatos-a-james-bond-por-falta-de-diversidade",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/kit-harington-critica-lista-de-candidatos-a-james-bond-por-falta-de-diversidade-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Kit Harington critica lista de candidatos a James Bond por falta de diversidade",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-050fed759b045a99",
+      "title": "Produtor da Marvel quer criar nova série live-action de Death Note",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Metrópoles. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T16:53:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Metrópoles",
+      "sourceUrl": "https://www.metropoles.com/colunas/metropoles-games/produtor-da-marvel-quer-criar-nova-serie-live-action-de-death-note",
+      "image": "https://i.metroimg.com/9-j_fR7WKdtFbnnE316z3Vn6OG-nqVJU0aB-qNZ4ekk/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/12/produtor-da-marvel-quer-criar-nova-serie-live-action-de-death-note.jpg",
+      "alt": "Imagem publicada por Metrópoles",
+      "imageCredit": "Imagem: Metrópoles",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Produtor da Marvel quer criar nova série live-action de Death Note",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f506431986aa647c",
+      "title": "Morre Boots Southerland, ator de Yellowstone, aos 80 anos",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T15:16:00Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-28T16:45:00Z",
       "displayDate": "28 dez. 2026",
       "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/bilheteria-brasil-vingadores-doutor-destino-segunda-semana-24-a-27-dez",
-      "image": "https://cdn.ome.lt/sku-En1BQRqPXrhttTpPe3vR3Ko=/1200x630/smart/filters:format(webp)/extras/conteudos/big.webp",
+      "sourceUrl": "https://www.omelete.com.br/series-tv/morre-marlin-boots-southerland-yellowstone-ator-80",
+      "image": "https://cdn.ome.lt/D0dFslbRPgHlKGpRlB-K8LZevT8=/1200x630/smart/filters:format(webp)/extras/conteudos/images_-_2026-12-28T134833.494.webp",
       "alt": "Imagem publicada por Omelete",
       "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Bilheteria Brasil | Vingadores: Doutor Destino tem 85% de toda a arrecadação do país em sua segunda semana",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5af9a3e21cb142e8",
-      "title": "Cinemas brasileiros têm bom desempenho de bilheteria no Natal com ‘Vingadores’ e ‘Duna’",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Valor Econômico. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T15:10:59Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Valor Econômico",
-      "sourceUrl": "https://valor.globo.com/empresas/noticia/2026/12/28/cinemas-brasileiros-tm-bom-desempenho-de-bilheteria-no-natal-com-vingadores-e-duna.ghtml",
-      "image": "https://s2-valor.glbimg.com/VI0gbzYS03pKH4vL5FXmxaUMYb8=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/m/v/ja2DPwSuyMwTnKK08Vxw/ap26361668517873.jpg",
-      "alt": "Imagem publicada por Valor Econômico",
-      "imageCredit": "Imagem: Valor Econômico",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Cinemas brasileiros têm bom desempenho de bilheteria no Natal com ‘Vingadores’ e ‘Duna’",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c6244bc6ae1effe0",
-      "title": "'Vingadores: Doutor Destino' tem queda de 70% no público no segundo fim de semana em cartaz",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O GLOBO. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T15:09:03Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "O GLOBO",
-      "sourceUrl": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/vingadores-doutor-destino-tem-queda-de-70percent-no-publico-no-segundo-fim-de-semana-em-cartaz.ghtml",
-      "image": "https://s2-oglobo.glbimg.com/XdKTR2GTFtglvninh7l1vVZjndI=/4096x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/G/L/RgR5lgSRWP7aJOaggwkA/xec1440-comp-wta-v0650.1048.jpg",
-      "alt": "Imagem publicada por O GLOBO",
-      "imageCredit": "Imagem: O GLOBO",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "'Vingadores: Doutor Destino' tem queda de 70% no público no segundo fim de semana em cartaz",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e0d8aca4555dd9bc",
-      "title": "Slime Rancher 2 será lançado para Nintendo Switch 2 em 13 de janeiro",
-      "excerpt": "A Monomi Park confirmou que Slime Rancher 2 será lançado para Nintendo Switch 2 em 13 de janeiro de 2027.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-28T14:55:25.328000Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/slime-rancher-2-lancamento-switch-2.html",
-      "image": "https://lh3.googleusercontent.com/-Y8dkHTHk6wk/azJ4HB7TFFI/AAAAAAABna8/zp46LnZ5FeM3af1067yJanbl1v3W7gBrACNcBGAsYHQ/s72-w640-h367-c/slime-rancher-2-lancamento-switch-2.jpg",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Slime Rancher 2 será lançado para Nintendo Switch 2 em 13 de janeiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2f6b4cf2e6502e42",
-      "title": "Edição Lendária de Marvel’s Midnight Suns cai para R$ 49,95 no PS5",
-      "excerpt": "Quem ainda não comprou Marvel’s Midnight Suns pode encontrar a Edição Lendária por R$ 49,95 no PS5.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-28T14:54:48Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/ofertas/edicao-lendaria-de-marvels-midnight-suns-cai-para-r-4995-no-ps5",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/edicao-lendaria-de-marvels-midnight-suns-cai-para-r-4995-no-ps5-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Edição Lendária de Marvel’s Midnight Suns cai para R$ 49,95 no PS5",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7f6fd1420ae4e149",
-      "title": "X-Men ’97 deve estrear 3ª temporada entre março e setembro de 2027",
-      "excerpt": "Ross Marquand prevê que a 3ª temporada de X-Men ’97 chegue ao Disney+ entre março e setembro de 2027, período que corresponde à primavera e ao verão no hemisfério norte.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-28T14:53:53Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/x-men-97-deve-estrear-3a-temporada-entre-marco-e-setembro-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/x-men-97-deve-estrear-3a-temporada-entre-marco-e-setembro-de-2027-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "X-Men ’97 deve estrear 3ª temporada entre março e setembro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2689256e58ac73e8",
-      "title": "Silo prepara guerra contra o Silo 1 na temporada final",
-      "excerpt": "A guerra contra o Silo 1 deve conduzir a temporada final de Silo, que estreia em 9 de julho de 2027 na Apple TV+.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-28T14:45:15Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/silo-prepara-guerra-contra-o-silo-1-na-temporada-final",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/silo-prepara-guerra-contra-o-silo-1-na-temporada-final-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Silo prepara guerra contra o Silo 1 na temporada final",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a19c36c71bc4c3b9",
-      "title": "Os 5 Animes Isekai Mais Originais Já Feitos",
-      "excerpt": "Os animes isekai mais originais da lista se afastam dos cenários e das fórmulas mais comuns do gênero.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-28T14:44:15Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-5-animes-isekai-mais-originais-ja-feitos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-5-animes-isekai-mais-originais-ja-feitos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 5 Animes Isekai Mais Originais Já Feitos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-95ad55b46040e771",
-      "title": "Bem Moura entra para cinebiografia de Glauber Rocha",
-      "excerpt": "Bem Moura, filho de Wagner Moura, vai interpretar Fernando em A Primavera do Dragão, filme sobre os primeiros anos de Glauber Rocha.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T14:30:00Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/bem-moura-entra-para-cinebiografia-de-glauber-rocha",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/bem-moura-entra-para-cinebiografia-de-glauber-rocha-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Bem Moura entra para cinebiografia de Glauber Rocha",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ca9ed714a263fac6",
-      "title": "Ator de Yellowstone Boots Southerland morre aos 80 anos",
-      "excerpt": "Marlin “Boots” Southerland, ator e dublê que interpretou um adversário de John Dutton na terceira temporada de Yellowstone, morreu aos 80 anos no dia de Natal de 2026.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-28T14:28:30Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/ator-de-yellowstone-boots-southerland-morre-aos-80-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ator-de-yellowstone-boots-southerland-morre-aos-80-anos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ator de Yellowstone Boots Southerland morre aos 80 anos",
+      "originalTitle": "Morre Boots Southerland, ator de Yellowstone, aos 80 anos",
       "tags": [
         "luto"
       ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-54209fbc1c0184b0",
+      "title": "As 5 Adaptações de Anime Mais Difíceis de Assistir de Mangás Famosos",
+      "excerpt": "Algumas adaptações de anime não conseguiram reproduzir na tela o que tornou seus mangás tão populares.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T16:44:19Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-5-adaptacoes-de-anime-mais-dificeis-de-assistir-de-mangas-famosos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-5-adaptacoes-de-anime-mais-dificeis-de-assistir-de-mangas-famosos-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 5 Adaptações de Anime Mais Difíceis de Assistir de Mangás Famosos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1bfe8a74c816cdde",
+      "title": "Sony tira do YouTube filme de IA de 103 minutos de Kimetsu no Yaiba",
+      "excerpt": "Um filme de IA de 103 minutos baseado em Kimetsu no Yaiba foi removido do YouTube após um pedido de direitos autorais feito pela Sony Music Entertainment (Japan) Inc.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T16:41:05Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/sony-tira-do-youtube-filme-de-ia-de-103-minutos-de-kimetsu-no-yaiba",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/sony-tira-do-youtube-filme-de-ia-de-103-minutos-de-kimetsu-no-yaiba-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Sony tira do YouTube filme de IA de 103 minutos de Kimetsu no Yaiba",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fde60e9e790745af",
+      "title": "Doutor Destino: fotos revelam os soldados da Oscorp",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T16:31:16Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/soldados-oscorp-vingadores-doutor-destino",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/03/Duende-Verde.webp",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Doutor Destino: fotos revelam os soldados da Oscorp",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1acf5e7139b887a7",
+      "title": "Psyren volta em 28 de março de 2027 com três episódios inéditos",
+      "excerpt": "O anime Psyren volta em 2027 com três episódios exibidos em sequência no Japão, marcados para 28 de março.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T16:25:56Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/psyren-volta-em-28-de-marco-de-2027-com-tres-episodios-ineditos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/psyren-volta-em-28-de-marco-de-2027-com-tres-episodios-ineditos-featured.png",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Psyren volta em 28 de março de 2027 com três episódios inéditos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dd445197e7c089de",
+      "title": "Neymar compra réplica do Batmóvel avaliada em R$ 8,3 milhões",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Diário da Guanabara. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T16:07:18Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Diário da Guanabara",
+      "sourceUrl": "https://dgrj.com.br/cultura-entretenimento/neymar-compra-replica-do-batmovel-avaliada-em-r-83-milhoes",
+      "image": "https://dgrj.com.br/wp-content/uploads/2025/07/dg-editor-765-x-460-px109.png",
+      "alt": "Imagem publicada por Diário da Guanabara",
+      "imageCredit": "Imagem: Diário da Guanabara",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Neymar compra réplica do Batmóvel avaliada em R$ 8,3 milhões",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-740725c510c1a58d",
+      "title": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+      "excerpt": "RuriDragon vai estrear na TV japonesa no outono de 2027, especificamente entre setembro e dezembro.",
+      "body": [
+        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T16:01:33Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "AnimeNew",
+      "sourceUrl": "https://animenew.com.br/ruridragon-anime-kyoto-animation-2027",
+      "image": "https://animenew.com.br/wp-content/uploads/2026/12/RuriDragon-Anime.webp",
+      "alt": "Imagem publicada por AnimeNew",
+      "imageCredit": "Imagem: AnimeNew",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "RuriDragon: Anime da KyoAni estreia no outono de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b6db544a755f168e",
+      "title": "Zeekr transforma o 001 no automóvel do Batman: edição especial chega com até 912 cv",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Auto Gear. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Auto Gear",
+      "sourceUrl": "https://autogear.pt/zeekr-transforma-o-001-no-automovel-do-batman-edicao-especial-chega-com-ate-912-cv",
+      "image": "https://autogear.pt/wp-content/uploads/2026/12/zeekr_001_batman-edition-1.jpg",
+      "alt": "Imagem publicada por Auto Gear",
+      "imageCredit": "Imagem: Auto Gear",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Zeekr transforma o 001 no automóvel do Batman: edição especial chega com até 912 cv",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4808c427df703271",
+      "title": "Como os jogos indies modernos resgatam a era original do PlayStation",
+      "excerpt": "Quando o PlayStation surgiu no mundo do entretenimento, os visuais dos videogames mudaram para sempre.",
+      "body": [
+        "Confira a cobertura completa em PlayStation Blog Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-28T16:00:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "PlayStation Blog Brasil",
+      "sourceUrl": "https://blog.br.playstation.com/2026/12/28/como-os-jogos-indies-modernos-resgatam-a-era-original-do-playstation",
+      "image": "https://live.staticflickr.com/65535/55698801208_ee1dec724e_4k.jpg",
+      "alt": "Imagem publicada por PlayStation Blog Brasil",
+      "imageCredit": "Imagem: PlayStation Blog Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Como os jogos indies modernos resgatam a era original do PlayStation",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7d836dcea0714661",
+      "title": "Black Clover confirma temporada final do anime",
+      "excerpt": "Black Clover terá uma temporada final.",
+      "body": [
+        "Confira a cobertura completa em AnimeNew. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T15:58:01Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "AnimeNew",
+      "sourceUrl": "https://animenew.com.br/black-clover-temporada-final-anime",
+      "image": "https://animenew.com.br/wp-content/uploads/2026/12/Black-Clover-Temporada-Final.webp",
+      "alt": "Imagem publicada por AnimeNew",
+      "imageCredit": "Imagem: AnimeNew",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Black Clover confirma temporada final do anime",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-abeb25497c50dfce",
+      "title": "Batman faz Temperatura Máxima ter maior audiência em 2 meses e só fica atrás do Fantástico",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em NaTelinha. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T15:55:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "NaTelinha",
+      "sourceUrl": "https://natelinha.uol.com.br/audiencias/2026/12/28/batman-faz-temperatura-maxima-ter-maior-audiencia-em-2-meses-e-so-fica-atras-do-fantastico-252434.php",
+      "image": "https://imagem.natelinha.uol.com.br/original/batman-ibope-globo_7795.jpeg",
+      "alt": "Imagem publicada por NaTelinha",
+      "imageCredit": "Imagem: NaTelinha",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman faz Temperatura Máxima ter maior audiência em 2 meses e só fica atrás do Fantástico",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a447864da3bb7051",
+      "title": "Os 8 Animes da Crunchyroll Que Retornam em 2027",
+      "excerpt": "Oito animes da Crunchyroll retornam em 2027 com novas temporadas ou novas partes.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T15:44:17Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-8-animes-da-crunchyroll-que-retornam-em-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-8-animes-da-crunchyroll-que-retornam-em-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 8 Animes da Crunchyroll Que Retornam em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-46722d7631e66b02",
+      "title": "Glitch de GTA 6 pode render US$ 10 milhões em menos de cinco minutos",
+      "excerpt": "Um glitch de GTA 6 pode gerar até US$ 10 milhões em menos de cinco minutos, de acordo com uma demonstração publicada por OLL no X.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-28T15:37:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/glitch-de-gta-6-pode-render-us-10-milhoes-em-menos-de-cinco-minutos",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/glitch-de-gta-6-pode-render-us-10-milhoes-em-menos-de-cinco-minutos-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Glitch de GTA 6 pode render US$ 10 milhões em menos de cinco minutos",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-87c29c10e8356cef",
+      "title": "The End of History chega ao PS5, Xbox e PC em janeiro",
+      "excerpt": "O RPG de estratégia The End of History será lançado em 11 de janeiro de 2027 para PS5, Xbox Series X|S e PC, via Steam.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-28T15:31:11Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/the-end-of-history-chega-ao-ps5-xbox-e-pc-em-janeiro",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/the-end-of-history-chega-ao-ps5-xbox-e-pc-em-janeiro-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "The End of History chega ao PS5, Xbox e PC em janeiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2683846ebed86018",
+      "title": "Doutor Destino: LEGO revela segredo da faixa no braço",
+      "excerpt": "Um detalhe discreto no visual do vilão de Robert Downey Jr.",
+      "body": [
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2026-12-28T15:18:04Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/doutor-destino-faixa-braco-valeria",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-finally-reveals-the-story-behind-doctor-dooms-mysterious-arm-band-ab231717.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Doutor Destino: LEGO revela segredo da faixa no braço",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-bd01175266799692",
+      "title": "Cara de Barro (2026): Muito além de um vilão do Batman, uma história sobre perder a própria humanidade",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Pode Ver Sem Medo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T15:05:35Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Pode Ver Sem Medo",
+      "sourceUrl": "https://podeversemmedo.com/post/2026_12_28_cara-de-barro-2026-a-historia-do-vilao-do-batman-que-transforma-o-terror-em-uma-tragedia-humana",
+      "image": "https://mrbytesolutions.com/djangoapp_pvsm/uploads/posts/post_b4uV5RYw_cover.webp",
+      "alt": "Imagem publicada por Pode Ver Sem Medo",
+      "imageCredit": "Imagem: Pode Ver Sem Medo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Cara de Barro (2026): Muito além de um vilão do Batman, uma história sobre perder a própria humanidade",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4595a6858062957a",
+      "title": "Robert Pattinson usa maquiagem borrada em \"Batman\" por escolha narrativa",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Clube FM 100.5. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T14:29:00Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Clube FM 100.5",
+      "sourceUrl": "https://www.clubefm.com.br/noticias/robert-pattinson-usa-maquiagem-borrada-em-batman-por-escolha-narrativa",
+      "image": "https://assets.clubefm.com.br/uploads/post/image/63017/open_graph_dde635b9-1a36-4dc7-8e7d-1828616d2a1e.jpg",
+      "alt": "Imagem publicada por Clube FM 100.5",
+      "imageCredit": "Imagem: Clube FM 100.5",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Robert Pattinson usa maquiagem borrada em \"Batman\" por escolha narrativa",
+      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -423,34 +711,6 @@
       }
     },
     {
-      "id": "radar-075ab3fc0dba0386",
-      "title": "Vingadores: Doutor Destino teria Doombots, fotos de bastidores revelam visual abandonado; veja",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T13:11:00Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-previa-doombots-bastidores",
-      "image": "https://cdn.ome.lt/EqczihmL4-j1LoKKq0MsaVOHxtE=/1200x630/smart/filters:format(webp)/extras/conteudos/985_BJU5DrH.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino teria Doombots, fotos de bastidores revelam visual abandonado; veja",
-      "tags": [
-        "escalacao"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-175828ce058ccd12",
       "title": "James Gray Revela Como Seria Seu Filme do Batman e Brinca com Demissão Rápida",
       "excerpt": "",
@@ -471,34 +731,6 @@
       "translated": false,
       "originalTitle": "James Gray Revela Como Seria Seu Filme do Batman e Brinca com Demissão Rápida",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-10fc72ba0c61324f",
-      "title": "Editora da Weekly Shonen Jump promove mangá feito com IA generativa e recebe tonelada de críticas",
-      "excerpt": "A Shueisha promoveu o mangá para ser serializado no selo Shonen Jump Plus Indies A Shueisha, editora da Weekly Shonen Jump, se envolveu em polêmica após promover um mangá feito com inteligência artificial generativa para serialização em uma de seus selos.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-28T12:53:28Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/manga/158826/editora-da-weekly-shonen-jump-promove-manga-feito-com-ia-generativa-e-recebe-tonelada-de-criticas",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/re-20261228-093906-0000_7xqb.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Editora da Weekly Shonen Jump promove mangá feito com IA generativa e recebe tonelada de críticas",
-      "tags": [
-        "analise"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -639,17 +871,17 @@
       "title": "Filha de Carrie Fisher desabafa 10 anos após a morte da estrela de Star Wars: ?A dor não tem prazo?",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em www.bra1.com.br. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "geek",
       "categoryName": "Universo geek",
       "publishedAt": "2026-12-28T11:08:57Z",
       "displayDate": "28 dez. 2026",
-      "sourceName": "www.bra1.com.br",
+      "sourceName": "bra1.com.br",
       "sourceUrl": "https://www.bra1.com.br/variedades/id-760690/filha_de_carrie_fisher_desabafa_10_anos_apos_a_morte_da_estrela_de_star_wars_a_dor_nao_tem_prazo",
       "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1918/conteudo/posts/760690.webp",
-      "alt": "Imagem publicada por www.bra1.com.br",
-      "imageCredit": "Imagem: www.bra1.com.br",
+      "alt": "Imagem publicada por bra1.com.br",
+      "imageCredit": "Imagem: bra1.com.br",
       "syndicated": true,
       "meme": false,
       "translated": false,
@@ -663,53 +895,25 @@
       }
     },
     {
-      "id": "radar-7fd0324f9f2a1d41",
-      "title": "Lara Croft and the Temple of Osiris (iOS) | Review",
-      "excerpt": "Lara Croft and the Temple of Osiris chega ao iOS com a campanha completa, cooperativo online entre iOS e Android e controles por toque altamente personalizáveis, embora um gamepad ainda ofereça a melhor experiência.",
+      "id": "radar-aa2f1882f3600b17",
+      "title": "GTA 6: Médicos pedem à Rockstar para acabar com a violência nos hospitais",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em IGN Portugal. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "games",
       "categoryName": "Games",
-      "publishedAt": "2026-12-28T08:00:00Z",
+      "publishedAt": "2026-12-28T10:57:50Z",
       "displayDate": "28 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/analises/lara-croft-and-the-temple-of-osiris-ios-review",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2023/07/image-2-4-1024x576.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
+      "sourceName": "IGN Portugal",
+      "sourceUrl": "https://pt.ign.com/grand-theft-auto-vi/165787/gta-6-medicos-pedem-a-rockstar-para-acabar-com-a-violencia-nos-hospitais",
+      "image": "https://sm.ign.com/t/ign_pt/news/e/emergency-/emergency-doctors-say-they-want-violent-hospital-missions-re_6zmb.1200.jpg",
+      "alt": "Imagem publicada por IGN Portugal",
+      "imageCredit": "Imagem: IGN Portugal",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Lara Croft and the Temple of Osiris (iOS) | Review",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2b191752299f45ee",
-      "title": "Quem é o 'Batman de Uberlândia' que emocionou o Brasil? História foi exibida no Domingo Espetacular",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Paranaíba Mais. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-28T00:37:23Z",
-      "displayDate": "27 dez. 2026",
-      "sourceName": "Paranaíba Mais",
-      "sourceUrl": "https://paranaibamais.com.br/comportamento/quem-e-o-batman-de-uberlandia-que-emocionou-o-brasil-historia-foi-exibida-no-domingo-espetacular",
-      "image": "https://paranaibamais.com.br/wp-content/uploads/2026/12/batman-de-uberlandia-2.jpg",
-      "alt": "Imagem publicada por Paranaíba Mais",
-      "imageCredit": "Imagem: Paranaíba Mais",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Quem é o 'Batman de Uberlândia' que emocionou o Brasil? História foi exibida no Domingo Espetacular",
+      "originalTitle": "GTA 6: Médicos pedem à Rockstar para acabar com a violência nos hospitais",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -717,25 +921,53 @@
       }
     },
     {
-      "id": "radar-06797e3682c615ec",
-      "title": "PlayStation pode usar dados de jogadores para treinar IA",
+      "id": "radar-a2014e79153156e5",
+      "title": "Anime de Ruri Dragon estreia no outono de 2027",
       "excerpt": "",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-28T00:08:07Z",
-      "displayDate": "27 dez. 2026",
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T10:08:50Z",
+      "displayDate": "28 dez. 2026",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/playstation-pode-usar-dados-de-jogadores-para-treinar-ia",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/playstation-pode-usar-dados-de-jogadores-para-treinar-ia-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/anime/anime-de-ruri-dragon-estreia-no-outono-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/anime-de-ruri-dragon-estreia-no-outono-de-2027-featured.png",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "PlayStation pode usar dados de jogadores para treinar IA",
+      "originalTitle": "Anime de Ruri Dragon estreia no outono de 2027",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b9e573d6a5218c67",
+      "title": "Marvel Studios planeja lançar até três filmes por ano após Guerras Secretas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T07:18:52Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/marvel-studios-planeja-lancar-ate-tres-filmes-por-ano-apos-guerras-secretas",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-ainda-desenvolvem-vingadores-guerras-secretas-antes-das-filmagens-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marvel Studios planeja lançar até três filmes por ano após Guerras Secretas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -743,25 +975,131 @@
       }
     },
     {
-      "id": "radar-f394624e137ad9a7",
-      "title": "Irmãos Russo dizem ter mais tempo para preparar Vingadores: Guerras Secretas",
-      "excerpt": "Joe e Anthony Russo não estão preocupados com o cronograma de Vingadores: Guerras Secretas, previsto para estrear em 17 de dezembro de 2027.",
+      "id": "radar-0ef8437fa2987d56",
+      "title": "‘Vingadores’ e ‘Duna’ na programação do Cine Araújo em Manaus",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Portal Você Online. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-28T04:54:38Z",
+      "displayDate": "28 dez. 2026",
+      "sourceName": "Portal Você Online",
+      "sourceUrl": "https://portalvoce.com/vingadores-e-duna-na-programacao-do-cine-araujo-em-manaus",
+      "image": "https://portalvoce.com/wp-content/uploads/2026/12/VINGADORES-DOUTOR-DESTINO-e1798376318187.jpeg",
+      "alt": "Imagem publicada por Portal Você Online",
+      "imageCredit": "Imagem: Portal Você Online",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "‘Vingadores’ e ‘Duna’ na programação do Cine Araújo em Manaus",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-097143ae9526fc7f",
+      "title": "PlayStation pode usar dados de jogadores para treinar IA, diz política",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em GameHall. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-28T02:29:29Z",
+      "displayDate": "27 dez. 2026",
+      "sourceName": "GameHall",
+      "sourceUrl": "https://gamehall.com.br/playstation-dados-treinar-ia-politica-privacidade",
+      "image": "https://gamehall.com.br/wp-content/uploads/2026/12/sony-super-resolucao.webp",
+      "alt": "Imagem publicada por GameHall",
+      "imageCredit": "Imagem: GameHall",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "PlayStation pode usar dados de jogadores para treinar IA, diz política",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f901d9d301815528",
+      "title": "Luto no mundo da TV: morre Rogério Marcio, dublador famoso do gado",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em boca.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-28T00:17:40Z",
+      "displayDate": "27 dez. 2026",
+      "sourceName": "boca.com.br",
+      "sourceUrl": "https://boca.com.br/noticias/morre-rogerio-marcio-dublador",
+      "image": "https://images.boca.com.br/upload/imagens-resizes/eec9ca1d5d99cec708a5a08f0b7625f7_858x483.jpg",
+      "alt": "Imagem publicada por boca.com.br",
+      "imageCredit": "Imagem: boca.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Luto no mundo da TV: morre Rogério Marcio, dublador famoso do gado",
+      "tags": [
+        "luto"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7b2214afa9dc47d7",
+      "title": "Novo filme dos X-Men na Marvel explora raízes políticas das HQs",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-28T00:02:21Z",
+      "displayDate": "27 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/novo-filme-dos-x-men-na-marvel-explora-raizes-politicas-das-hqs",
+      "image": "https://www.maquinanerd.com.br/media/e116e497-e746-4ef3-b938-56c5ec0dff9e/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Novo filme dos X-Men na Marvel explora raízes políticas das HQs",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-55937bc1035b18fb",
+      "title": "Irmãos Russo dizem que não estão preocupados com o cronograma de Vingadores: Guerras Secretas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2026-12-27T23:52:40Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-dizem-ter-mais-tempo-para-preparar-vingadores-guerras-secretas",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/irmaos-russo-dizem-ter-mais-tempo-para-preparar-vingadores-guerras-secretas-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/irmaos-russo-dizem-que-nao-estao-preocupados-com-o-cronograma-de-vingadores-guerras-secretas",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261219-destino-quem-morre.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Irmãos Russo dizem ter mais tempo para preparar Vingadores: Guerras Secretas",
+      "originalTitle": "Irmãos Russo dizem que não estão preocupados com o cronograma de Vingadores: Guerras Secretas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -769,51 +1107,25 @@
       }
     },
     {
-      "id": "radar-91ef6dd8b3af4ef7",
-      "title": "2ª temporada de A Tale of the Secret Saint é anunciada",
-      "excerpt": "A primeira temporada do anime baseado na série de light novels de fantasia está disponível na Crunchyroll",
+      "id": "radar-20db1a036b570508",
+      "title": "Batman mineiro leva esperança a crianças internadas e transforma vidas com trabalho voluntário",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em R7. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-27T23:25:00Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-27T23:12:50Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/27/a-tale-of-the-secret-saint-anime-2-temporada-anunciada",
-      "image": "https://a.storyblok.com/f/178900/960x540/5100a76fb8/a_tale_of_the_secret_saint_header2.jpg",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "sourceName": "R7",
+      "sourceUrl": "https://record.r7.com/domingo-espetacular/video/batman-mineiro-leva-esperanca-a-criancas-internadas-e-transforma-vidas-com-trabalho-voluntario-27122026",
+      "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/https%3A%2F%2Fd22yf0mxeu0gma.cloudfront.net%2F12-27-2026%2Ft_ea26e330634c464aad9ea65dbefd2976_name_file_960x540_1600_v4_.jpg?smart=true&auth=1ce886f345e5de62fec398fe233aae6ca487ae933ab41dbc9197c036290010f1&width=1200&height=630",
+      "alt": "Imagem publicada por R7",
+      "imageCredit": "Imagem: R7",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "2ª temporada de A Tale of the Secret Saint é anunciada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-aeca981ce374eed4",
-      "title": "Ilustração celebra o fim dos animes You and I Are Polar Opposites e Parede de Gelo",
-      "excerpt": "You and I Are Polar Opposites está disponível na Crunchyroll",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-27T22:45:00Z",
-      "displayDate": "27 dez. 2026",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2026/12/27/you-and-i-are-polar-opposites-parede-de-gelo-ilustracao-conjunta",
-      "image": "https://a.storyblok.com/f/178900/1280x905/2a76a6cc71/you-and-i-are-polar-opposites-collab.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ilustração celebra o fim dos animes You and I Are Polar Opposites e Parede de Gelo",
+      "originalTitle": "Batman mineiro leva esperança a crianças internadas e transforma vidas com trabalho voluntário",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -873,25 +1185,25 @@
       }
     },
     {
-      "id": "radar-9cd129ce6e012bb6",
-      "title": "Ator de GTA 6 nunca jogou videojogos e diz que são uma perda de tempo",
+      "id": "radar-6ecd3ead8145033d",
+      "title": "Vingadores: Doutor Destino registra queda em sua segunda semana",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em OtakuPT. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-27T20:43:40Z",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-27T20:57:22Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "OtakuPT",
-      "sourceUrl": "https://www.otakupt.com/jogos/ator-gta-6-nunca-jogou-videojogos-perda-de-tempo",
-      "image": "https://www.otakupt.com/wp-content/uploads/2026/12/Michael-Jai-White-GTA-6.jpg",
-      "alt": "Imagem publicada por OtakuPT",
-      "imageCredit": "Imagem: OtakuPT",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/vingadores-doutor-destino-registra-queda-em-sua-segunda-semana",
+      "image": "https://www.maquinanerd.com.br/media/cfbc4458-0798-4d91-ab70-d90290fe2cc1/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Ator de GTA 6 nunca jogou videojogos e diz que são uma perda de tempo",
+      "originalTitle": "Vingadores: Doutor Destino registra queda em sua segunda semana",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -951,25 +1263,25 @@
       }
     },
     {
-      "id": "radar-b6711854f2597b07",
-      "title": "Batman com Robert Pattinson passa na Globo às 12h30",
+      "id": "radar-cfb2a8526f7b4d2b",
+      "title": "Superman ganha visual militar em Injustice 3",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em NCNews. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-27T17:37:54Z",
+      "publishedAt": "2026-12-27T19:38:56Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "NCNews",
-      "sourceUrl": "https://ncnews.com.br/2026/12/27/batman-robert-pattinson-passa-globo-12h30",
-      "image": "https://ncnews.com.br/app/uploads/2026/12/batman_jo0VLUy.webp",
-      "alt": "Imagem publicada por NCNews",
-      "imageCredit": "Imagem: NCNews",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/superman-ganha-visual-militar-em-injustice-3",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/superman-ganha-visual-militar-em-injustice-3-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Batman com Robert Pattinson passa na Globo às 12h30",
+      "originalTitle": "Superman ganha visual militar em Injustice 3",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -977,25 +1289,25 @@
       }
     },
     {
-      "id": "radar-7d86c271ef5228e6",
-      "title": "‘Vingadores: Doutor Destino’ supera US$ 1.5 BILHÃO e se torna a 3ª MAIOR arrecadação do ano",
-      "excerpt": "Em menos de duas semanas, ‘Vingadores: Doutor Destino‘ conseguiu ultrapassar a marca de US$ 1.54 bilhão nas bilheterias mundiais.",
+      "id": "radar-10ad33281b705388",
+      "title": "Vingadores: Doutor Destino | Longa ultrapassa US$ 1.5 bilhão na bilheteria mundial",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-27T17:07:09Z",
+      "publishedAt": "2026-12-27T19:34:00Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/vingadores-doutor-destino-supera-us-1-5-bilhao-e-se-torna-a-3a-maior-arrecadacao-do-ano-780621",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/vingadores-doutor-destino-1-1024x576.webp",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-ultrapassa-1-bilhao-e-meio-bilheteria-mundial",
+      "image": "https://cdn.ome.lt/zG1irt1zbzdnd5lHakzqR0rnnDA=/1200x630/smart/filters:format(webp)/extras/conteudos/vingadores_2.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ supera US$ 1.5 BILHÃO e se torna a 3ª MAIOR arrecadação do ano",
+      "originalTitle": "Vingadores: Doutor Destino | Longa ultrapassa US$ 1.5 bilhão na bilheteria mundial",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1003,77 +1315,25 @@
       }
     },
     {
-      "id": "radar-a6fcefb6df1262dc",
-      "title": "Modder transforma Xbox Series S em portátil capaz de rodar GTA 6 por cerca de 1h",
+      "id": "radar-beff43e667fafdc5",
+      "title": "Morre aos 96 anos Rogério Márcico, dublador de Barney em ‘Os Flintstones’",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em GameVicio. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-27T17:03:01Z",
-      "displayDate": "27 dez. 2026",
-      "sourceName": "GameVicio",
-      "sourceUrl": "https://www.gamevicio.com/noticias/2026/12/modder-xbox-series-s-portatil-gta-6",
-      "image": "https://www.gamevicio.com/wp-content/uploads/2026/12/modder-xbox-series-s-portatil-gta-vi.png",
-      "alt": "Imagem publicada por GameVicio",
-      "imageCredit": "Imagem: GameVicio",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Modder transforma Xbox Series S em portátil capaz de rodar GTA 6 por cerca de 1h",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-50d5edaec58029e0",
-      "title": "Robert Pattinson usa maquiagem borrada em \"Batman\" por escolha narrativa",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Band. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-27T16:19:37Z",
-      "displayDate": "27 dez. 2026",
-      "sourceName": "Band",
-      "sourceUrl": "https://www.band.com.br/entretenimento/filmes-e-series/robert-pattinson-usa-maquiagem-borrada-em-batman-por-escolha-narrativa",
-      "image": "https://img.band.com.br/image/2026/12/batman-robert-pattinson.webp",
-      "alt": "Imagem publicada por Band",
-      "imageCredit": "Imagem: Band",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Robert Pattinson usa maquiagem borrada em \"Batman\" por escolha narrativa",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-c643d6d35d234d52",
-      "title": "Morre Rogério Márcico, dublador de Barney aos 96 anos",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Portal ABC do ABC. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em ND Mais. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "animacao",
       "categoryName": "Anime",
-      "publishedAt": "2026-12-27T15:56:42Z",
+      "publishedAt": "2026-12-27T18:20:58Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "Portal ABC do ABC",
-      "sourceUrl": "https://abcdoabc.com.br/morre-rogerio-marcico-dublador-barney-96-anos",
-      "image": "https://cdn-imgs.s3.sa-east-1.amazonaws.com/wp-content/uploads/2026/12/Morre-Rogerio-Marcico-dublador-de-Barney-aos-96-anos.webp",
-      "alt": "Imagem publicada por Portal ABC do ABC",
-      "imageCredit": "Imagem: Portal ABC do ABC",
+      "sourceName": "ND Mais",
+      "sourceUrl": "https://ndmais.com.br/obituario/morre-aos-96-anos-rogerio-marcico-dublador-de-barney-em-os-flintstones",
+      "image": "https://static.ndmais.com.br/2026/12/morre-aos-96-anos-rogerio-marcico-dublador-de-barn-1200x675.jpg",
+      "alt": "Imagem publicada por ND Mais",
+      "imageCredit": "Imagem: ND Mais",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Morre Rogério Márcico, dublador de Barney aos 96 anos",
+      "originalTitle": "Morre aos 96 anos Rogério Márcico, dublador de Barney em ‘Os Flintstones’",
       "tags": [
         "luto"
       ],
@@ -1083,25 +1343,25 @@
       }
     },
     {
-      "id": "radar-7fdca9a9ab80e892",
-      "title": "Por que Batman: O Retorno se passa no Natal?",
-      "excerpt": "A festa deixou Gotham ainda mais sombria",
+      "id": "radar-6d9f7a33b8476e5d",
+      "title": "Emma Watson conclui mestrado em Oxford na semana de estreia da nova série de ‘Harry Potter’: “Foi um sonho para mim”",
+      "excerpt": "Emma Watson acaba de adicionar mais um diploma de peso ao seu currículo.",
       "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-27T15:55:07Z",
+      "publishedAt": "2026-12-27T18:06:45Z",
       "displayDate": "27 dez. 2026",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2026/por-que-batman-o-retorno-se-passa-no-natal.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_yCvJl4SiQsmM.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/emma-watson-conclui-mestrado-em-oxford-na-semana-de-estreia-da-nova-serie-de-harry-potter-foi-um-sonho-para-mim-780652",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/emma-watson-1024x576.jpg",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Por que Batman: O Retorno se passa no Natal?",
+      "originalTitle": "Emma Watson conclui mestrado em Oxford na semana de estreia da nova série de ‘Harry Potter’: “Foi um sonho para mim”",
       "tags": [],
       "editorialReview": {
         "status": "native",
