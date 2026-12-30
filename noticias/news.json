@@ -1,7 +1,111 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:51:02.008078Z",
+  "updatedAt": "2026-12-30T03:56:12.732019Z",
   "articles": [
+    {
+      "id": "radar-818212db8fc059a5",
+      "title": "Avengers: Doomsday mostra Doctor Doom como variante da FF",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em culpadolag.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-30T03:05:24Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "culpadolag.com.br",
+      "sourceUrl": "https://culpadolag.com.br/avengers-doomsday-mostra-doctor-doom-como-variante-da-ff",
+      "image": "https://culpadolag.com.br/storage/posts/74d62960-beb4-471f-9613-a1935ee79b4e.webp",
+      "alt": "Imagem publicada por culpadolag.com.br",
+      "imageCredit": "Imagem: culpadolag.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Avengers: Doomsday mostra Doctor Doom como variante da FF",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0f56905b0280b934",
+      "title": "Homem-Aranha, Shrek, Frozen e Vingadores estão entre as estreias mais aguardadas em 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Diário da Região. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-30T03:05:00Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "Diário da Região",
+      "sourceUrl": "https://www.diariodaregiao.com.br/m/homem-aranha-shrek-frozen-e-vingadores-estao-entre-as-estreias-mais-aguardadas-em-2027.1796265041584",
+      "image": "https://www.diariodaregiao.com.br/_image?href=https%3A%2F%2Fs3.diario.one%2Flinus%2Fcropped%2F01a2c3b6-c4fa-755a-b3ec-365b2d9993ab%2F01a2c3b6-c7c3-7568-9166-6ea236855f11.webp&w=1200&h=675&f=jpg&fit=cover",
+      "alt": "Imagem publicada por Diário da Região",
+      "imageCredit": "Imagem: Diário da Região",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Homem-Aranha, Shrek, Frozen e Vingadores estão entre as estreias mais aguardadas em 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-63b1d5b18cf52345",
+      "title": "Green Lantern retorna em Superman 2, mas ausência de Halogram acende alerta sobre futuro da DCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Rádio Geek. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-30T02:14:51Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Rádio Geek",
+      "sourceUrl": "https://radiogeekbr.com.br/green-lantern-retorna-superman-2-ausencia-halogram-alerta-dcu",
+      "image": "https://radiogeekbr.com.br/wp-content/uploads/2026/12/radiogeekbr-1798596901.jpg",
+      "alt": "Imagem publicada por Rádio Geek",
+      "imageCredit": "Imagem: Rádio Geek",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Green Lantern retorna em Superman 2, mas ausência de Halogram acende alerta sobre futuro da DCU",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-792bd63d726ac16f",
+      "title": "As 7 Transformações Bestiais Mais Fortes dos Animes",
+      "excerpt": "De Baek Yoon-ho a Naruto, as transformações bestiais dos animes dão aos personagens força, velocidade e habilidades que mudam o rumo das batalhas.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-30T02:11:28Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/as-7-transformacoes-bestiais-mais-fortes-dos-animes",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/as-7-transformacoes-bestiais-mais-fortes-dos-animes-4.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "As 7 Transformações Bestiais Mais Fortes dos Animes",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-76f08389a2e6e7ca",
       "title": "Dragon Ball resgata arte rara de Goku treinando com Senhor Kaioh",
@@ -100,32 +204,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Let Me Listen to Your Heartbeat chega ao fim e terá volume final em fevereiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-89d27ce4d7078896",
-      "title": "Vegeta mantém seu lugar entre os maiores rivais de Goku após 37 anos",
-      "excerpt": "Mesmo depois de 37 anos, Vegeta continua entre os maiores rivais de Goku e um dos personagens mais complexos de Dragon Ball.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-30T00:01:02Z",
-      "displayDate": "29 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/vegeta-mantem-seu-lugar-entre-os-maiores-rivais-de-goku-apos-37-anos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/vegeta-mantem-seu-lugar-entre-os-maiores-rivais-de-goku-apos-37-anos-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vegeta mantém seu lugar entre os maiores rivais de Goku após 37 anos",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -401,6 +479,32 @@
       }
     },
     {
+      "id": "radar-796a7313acd7204c",
+      "title": "Xbox lança controle Lunar New Year em 26 de janeiro de 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-29T20:09:18Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/xbox-lanca-controle-lunar-new-year-em-26-de-janeiro-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/xbox-lanca-controle-lunar-new-year-em-26-de-janeiro-de-2027-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Xbox lança controle Lunar New Year em 26 de janeiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-16c68054c3caebc3",
       "title": "Homem-Aranha: Um Novo Dia | Roteiro é disponibilizado online; veja como ler",
       "excerpt": "",
@@ -557,32 +661,6 @@
       }
     },
     {
-      "id": "radar-9c2f587c8b58de2f",
-      "title": "Where Brothers Go chega ao PC via Steam em 1º de abril de 2027, com demo gratuita em janeiro",
-      "excerpt": "A AzoresDeep anunciou que Where Brothers Go será lançado para PC, via Steam , em 1º de abril de 2027.",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-29T17:41:42Z",
-      "displayDate": "29 dez. 2026",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/news/where-brothers-go-pc-steam-abril-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/where-brothers-go-chega-ao-pc-em-abril-de-2027-e-tera-demo-em-janeiro-featured.webp",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Where Brothers Go chega ao PC via Steam em 1º de abril de 2027, com demo gratuita em janeiro",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-1a5410efef7a6417",
       "title": "A Equipe Editorial da Crunchyroll escolhe seus animes, donghua e momentos favoritos de 2026",
       "excerpt": "Nosso levantamento anual está aqui!",
@@ -602,32 +680,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "A Equipe Editorial da Crunchyroll escolhe seus animes, donghua e momentos favoritos de 2026",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-661c0d6db55546d0",
-      "title": "Médicos de emergência pedem que Rockstar tire violência de GTA 6",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Pasquale Pillitteri. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-29T16:41:29Z",
-      "displayDate": "29 dez. 2026",
-      "sourceName": "Pasquale Pillitteri",
-      "sourceUrl": "https://pasqualepillitteri.it/pt/news/49557/medicos-de-emergencia-pedem-que-rockstar-tire-violencia",
-      "image": "https://pasqualepillitteri.it/uploads/img/news/gta-6-medici-violenza-ospedale-cover.webp",
-      "alt": "Imagem publicada por Pasquale Pillitteri",
-      "imageCredit": "Imagem: Pasquale Pillitteri",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Médicos de emergência pedem que Rockstar tire violência de GTA 6",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -655,6 +707,34 @@
       "translated": false,
       "originalTitle": "Desenvolvedor espera que GTA 6 ensine uma geração de jovens a “respeitar as mulheres”",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3eb7b432732dfd8d",
+      "title": "Quem é Zidrou, quadrinista conhecido por personagens marcantes, que veio à CCXP",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Folha de S.Paulo. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2026-12-29T16:00:00Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Folha de S.Paulo",
+      "sourceUrl": "https://www1.folha.uol.com.br/ilustrada/2026/12/quem-e-zidrou-quadrinista-conhecido-por-personagens-marcantes-que-veio-a-ccxp.shtml",
+      "image": "https://f.i.uol.com.br/fotografia/2026/12/10/17969149616b1abf1110549_1796914961_3x2_lg.jpg",
+      "alt": "Imagem publicada por Folha de S.Paulo",
+      "imageCredit": "Imagem: Folha de S.Paulo",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Quem é Zidrou, quadrinista conhecido por personagens marcantes, que veio à CCXP",
+      "tags": [
+        "evento"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -869,6 +949,32 @@
       }
     },
     {
+      "id": "radar-8b856afa25c119f8",
+      "title": "3ª Temporada de Demolidor: Renascido revela conexao com Vingadores: Doutor Destino",
+      "excerpt": "Marvel confirma que a 3ª temporada de Demolidor: Renascido se passa antes de Vingadores: Doutor Destino.",
+      "body": [
+        "Confira a cobertura completa em Mix de Séries. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-29T12:30:48Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Mix de Séries",
+      "sourceUrl": "https://mixdeseries.com.br/3a-temporada-demolidor-renascido-vingadores",
+      "image": "https://cdn.mixdeseries.com.br/wp-content/uploads/2026/04/Demolidor-Renascido-2.webp",
+      "alt": "Imagem publicada por Mix de Séries",
+      "imageCredit": "Imagem: Mix de Séries",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "3ª Temporada de Demolidor: Renascido revela conexao com Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-a6d117582c53253a",
       "title": "Ator de GTA 6 afirma que jogar videogame é perda de tempo",
       "excerpt": "",
@@ -921,32 +1027,6 @@
       }
     },
     {
-      "id": "radar-4e8bc52ac7af46d9",
-      "title": "Joe Russo explica o significado da cena pós-créditos de 'Vingadores: Doutor Destino'",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-29T10:25:00Z",
-      "displayDate": "29 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/joe-russo-explica-o-significado-da-cena-pos-creditos-de-vingadores-doutor-destino,c892b920f8acc7d556ea4d97eb347853s4oi5yvt.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/29/606592192-joe-russo-explica-o-significado-da-cena-pos-creditos-de-vingadores-doutor-destino.jpg",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Joe Russo explica o significado da cena pós-créditos de 'Vingadores: Doutor Destino'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-18e73b612fa19473",
       "title": "Falha de GTA 6 deixa jogador continuar após morte de Jason ou Lucia",
       "excerpt": "",
@@ -969,6 +1049,32 @@
       "tags": [
         "luto"
       ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-93bbde31fc2da621",
+      "title": "Ator de GTA 6 processa Rockstar por suposto uso de imagem",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-29T10:09:41Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/ator-de-gta-6-processa-rockstar-por-suposto-uso-de-imagem",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/ator-de-gta-6-processa-rockstar-por-suposto-uso-de-imagem-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ator de GTA 6 processa Rockstar por suposto uso de imagem",
+      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -1001,25 +1107,25 @@
       }
     },
     {
-      "id": "radar-8b856afa25c119f8",
-      "title": "3ª Temporada de Demolidor: Renascido revela conexao com Vingadores: Doutor Destino",
-      "excerpt": "Marvel confirma que a 3ª temporada de Demolidor: Renascido se passa antes de Vingadores: Doutor Destino.",
+      "id": "radar-a2742cfabf397724",
+      "title": "GTA 6: ator processa a Rockstar e diz que o Boobie Ike tem a cara dele",
+      "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Mix de Séries. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Future Behind. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-29T03:03:59Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-29T09:34:22Z",
       "displayDate": "29 dez. 2026",
-      "sourceName": "Mix de Séries",
-      "sourceUrl": "https://mixdeseries.com.br/3a-temporada-demolidor-renascido-vingadores",
-      "image": "https://cdn.mixdeseries.com.br/wp-content/uploads/2026/04/Demolidor-Renascido-2.webp",
-      "alt": "Imagem publicada por Mix de Séries",
-      "imageCredit": "Imagem: Mix de Séries",
+      "sourceName": "Future Behind",
+      "sourceUrl": "https://www.futurebehind.com/noticias/gta-6-boobie-ike-processo",
+      "image": "https://www.futurebehind.com/wp-content/uploads/2026/12/gta-6-boobie-ike-processo.jpg",
+      "alt": "Imagem publicada por Future Behind",
+      "imageCredit": "Imagem: Future Behind",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "3ª Temporada de Demolidor: Renascido revela conexao com Vingadores: Doutor Destino",
+      "originalTitle": "GTA 6: ator processa a Rockstar e diz que o Boobie Ike tem a cara dele",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1027,26 +1133,54 @@
       }
     },
     {
-      "id": "radar-1983700b5dc4643d",
-      "title": "GTA VI: ator processa Rockstar por suposto uso indevido de imagem",
+      "id": "radar-50419f44a61660fe",
+      "title": "Atriz de Morgan Stark reage a Vingadores: Doutor Destino",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em MeuPlayStation. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-29T02:51:16Z",
-      "displayDate": "28 dez. 2026",
-      "sourceName": "MeuPlayStation",
-      "sourceUrl": "https://meups.com.br/noticias/ator-procssa-gta-vi",
-      "image": "https://meups.com.br/wp-content/uploads/2026/12/boobie-gta-vi.png",
-      "alt": "Imagem publicada por MeuPlayStation",
-      "imageCredit": "Imagem: MeuPlayStation",
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-29T08:13:49Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Ei Nerd",
+      "sourceUrl": "https://www.einerd.com/morgan-stark-reage-vingadores-doutor-destino",
+      "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-morgan-stark-actress-lexi-rabe-shares-fun-reaction-video-where-am-i-ab231750.jpg",
+      "alt": "Imagem publicada por Ei Nerd",
+      "imageCredit": "Imagem: Ei Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "GTA VI: ator processa Rockstar por suposto uso indevido de imagem",
+      "originalTitle": "Atriz de Morgan Stark reage a Vingadores: Doutor Destino",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c57959aead397677",
+      "title": "De CCXP a Anime Friends: os principais eventos geek de 2027 no Brasil",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Exame. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2026-12-29T08:03:51Z",
+      "displayDate": "29 dez. 2026",
+      "sourceName": "Exame",
+      "sourceUrl": "https://exame.com/pop/de-ccxp-a-anime-friends-os-principais-eventos-geek-de-2027-no-brasil",
+      "image": "https://classic.exame.com/wp-content/uploads/2026/12/Captura-de-tela-2026-12-08-122824.png",
+      "alt": "Imagem publicada por Exame",
+      "imageCredit": "Imagem: Exame",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "De CCXP a Anime Friends: os principais eventos geek de 2027 no Brasil",
+      "tags": [
+        "evento"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
