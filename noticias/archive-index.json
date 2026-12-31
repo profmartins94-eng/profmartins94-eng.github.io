@@ -1,7 +1,55 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:39:03.841014Z",
+  "updatedAt": "2026-12-31T18:43:45.663393Z",
   "articles": [
+    {
+      "id": "radar-ef366b43e8502b73",
+      "publishedAt": "2026-12-31T18:01:35Z",
+      "title": "Harry Potter: a dor por trás do ódio de Petúnia pela magia",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/harry-potter-a-dor-por-tras-do-odio-de-petunia-pela-magia.html",
+      "originalTitle": "Harry Potter: a dor por trás do ódio de Petúnia pela magia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-17130181a8e30976",
+      "publishedAt": "2026-12-31T18:00:24Z",
+      "title": "\"Nunca haverá nada igual\": GTA 6 pode muito bem marcar o fim de uma era na indústria dos games",
+      "sourceUrl": "https://br.ign.com/grand-theft-auto-vi/158927/nunca-havera-nada-igual-gta-6-pode-muito-bem-marcar-o-fim-de-uma-era-na-industria-dos-games",
+      "originalTitle": "\"Nunca haverá nada igual\": GTA 6 pode muito bem marcar o fim de uma era na indústria dos games",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6e27b8621443736f",
+      "publishedAt": "2026-12-31T17:51:07Z",
+      "title": "Harry Potter: novo trio quer participação dos atores dos filmes na série",
+      "sourceUrl": "https://www.legiaodosherois.com.br/2026/harry-potter-novo-trio-quer-participacao-dos-atores-dos-filmes-na-serie.html",
+      "originalTitle": "Harry Potter: novo trio quer participação dos atores dos filmes na série",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-86683805f2627def",
+      "publishedAt": "2026-12-31T17:00:27Z",
+      "title": "\"Para não decepcionar os fãs\": 34 anos depois, a 'sequência perdida' de Jurassic Park está chegando aos games com muita calma",
+      "sourceUrl": "https://br.ign.com/jurassic-park-survival/158926/para-nao-decepcionar-os-fas-34-anos-depois-a-sequencia-perdida-de-jurassic-park-esta-chegando-aos-ga",
+      "originalTitle": "\"Para não decepcionar os fãs\": 34 anos depois, a 'sequência perdida' de Jurassic Park está chegando aos games com muita calma",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-bfa7379d03bd0e9a",
       "publishedAt": "2026-12-31T16:08:55Z",
@@ -15,11 +63,59 @@
       }
     },
     {
+      "id": "radar-87c10ec3c382440b",
+      "publishedAt": "2026-12-31T16:08:03Z",
+      "title": "Mouse gamer Logitech G403 HERO está 34% mais barato na loja oficial do Mercado Livre",
+      "sourceUrl": "https://br.ign.com/descontos/158932/mouse-gamer-logitech-g403-hero-esta-34-mais-barato-na-loja-oficial-do-mercado-livre",
+      "originalTitle": "Mouse gamer Logitech G403 HERO está 34% mais barato na loja oficial do Mercado Livre",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-008ffe903845029a",
+      "publishedAt": "2026-12-31T16:00:30Z",
+      "title": "\"Uma conversa de meia hora\": homem que transformou BioShock em uma obra-prima praticamente não teve envolvimento no remake",
+      "sourceUrl": "https://br.ign.com/bioshock/158921/uma-conversa-de-meia-hora-homem-que-transformou-bioshock-em-uma-obra-prima-praticamente-nao-teve-env",
+      "originalTitle": "\"Uma conversa de meia hora\": homem que transformou BioShock em uma obra-prima praticamente não teve envolvimento no remake",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-0906345ec2b1fdb3",
       "publishedAt": "2026-12-31T16:00:00Z",
       "title": "10 dos melhores momentos dos animes de 2026 para virar o ano",
       "sourceUrl": "https://crunchyroll.com/pt-br/news/features/2026/12/31/animes-melhores-momentos-2026",
       "originalTitle": "10 dos melhores momentos dos animes de 2026 para virar o ano",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-25ec15fac3b605cb",
+      "publishedAt": "2026-12-31T16:00:00Z",
+      "title": "Melhores do Ano Arkade 2026: Call of the Elder Gods",
+      "sourceUrl": "https://arkade.com.br/melhores-do-ano-arkade-2026-call-of-the-elder-gods",
+      "originalTitle": "Melhores do Ano Arkade 2026: Call of the Elder Gods",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7b1256c7ce240e3e",
+      "publishedAt": "2026-12-31T15:55:17Z",
+      "title": "Para a coleção: Resident Evil 4 Remake de PS5 em disco está por menos de R$ 140",
+      "sourceUrl": "https://br.ign.com/descontos/158931/para-a-colecao-resident-evil-4-remake-de-ps5-em-disco-esta-por-menos-de-r-140",
+      "originalTitle": "Para a coleção: Resident Evil 4 Remake de PS5 em disco está por menos de R$ 140",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -51,11 +147,59 @@
       }
     },
     {
+      "id": "radar-be27bce124121d6b",
+      "publishedAt": "2026-12-31T15:00:31Z",
+      "title": "Com alma de Clair Obscur: Expedition 33 e visual de soulslike, próximo RPG sombrio deve conquistar pelo estilo",
+      "sourceUrl": "https://br.ign.com/steam/158918/com-alma-de-clair-obscur-expedition-33-e-visual-de-soulslike-proximo-rpg-sombrio-deve-conquistar-pel",
+      "originalTitle": "Com alma de Clair Obscur: Expedition 33 e visual de soulslike, próximo RPG sombrio deve conquistar pelo estilo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-623d4073cf9fde95",
       "publishedAt": "2026-12-31T15:00:29Z",
       "title": "Mais de uma década antes, filme cancelado de Neon Genesis Evangelion poderia ter \"evitado\" Attack on Titan",
       "sourceUrl": "https://br.ign.com/evangelion/158830/mais-de-uma-decada-antes-filme-cancelado-de-neon-genesis-evangelion-poderia-ter-evitado-attack-on-ti",
       "originalTitle": "Mais de uma década antes, filme cancelado de Neon Genesis Evangelion poderia ter \"evitado\" Attack on Titan",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-f942c18a5a4579f3",
+      "publishedAt": "2026-12-31T15:00:00Z",
+      "title": "Melhores do Ano Arkade 2026: Onimusha: Way of the Sword",
+      "sourceUrl": "https://arkade.com.br/melhores-do-ano-arkade-2026-onimusha-way-of-the-sword",
+      "originalTitle": "Melhores do Ano Arkade 2026: Onimusha: Way of the Sword",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-606fb5c16f84917b",
+      "publishedAt": "2026-12-31T14:47:34Z",
+      "title": "Comece 2027 com um Nintendo Switch 2: combo com jogo sai por menos de R$ 4 mil",
+      "sourceUrl": "https://br.ign.com/descontos/158930/comece-2027-com-um-nintendo-switch-2-combo-com-jogo-sai-por-menos-de-r-4-mil",
+      "originalTitle": "Comece 2027 com um Nintendo Switch 2: combo com jogo sai por menos de R$ 4 mil",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d87d1aae2be57b3c",
+      "publishedAt": "2026-12-31T14:45:25.838000Z",
+      "title": "Análise - Remothered: Red Nun's Legacy encerra trilogia de terror com perseguições de tirar o fôlego",
+      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/analise-remothered-red-nuns-legacy.html",
+      "originalTitle": "Análise - Remothered: Red Nun's Legacy encerra trilogia de terror com perseguições de tirar o fôlego",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -140,6 +284,18 @@
       "title": "Marvel publica homenagem à Viúva Negra e fãs pedem retorno de Scarlett Johansson em ‘Vingadores: Doutor Destino’’",
       "sourceUrl": "https://cinepop.com.br/marvel-publica-homenagem-a-viuva-negra-e-fas-pedem-retorno-de-scarlett-johansson-em-vingadores-doutor-destino-794036",
       "originalTitle": "Marvel publica homenagem à Viúva Negra e fãs pedem retorno de Scarlett Johansson em ‘Vingadores: Doutor Destino’’",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a2dcd59817bbad0e",
+      "publishedAt": "2026-12-31T13:03:00Z",
+      "title": "Marvel publica homenagem à Viúva Negra e fãs pedem retorno de Scarlett Johansson em ‘Vingadores: Guerras Secretas’",
+      "sourceUrl": "https://cinepop.com.br/marvel-publica-homenagem-a-viuva-negra-e-fas-pedem-retorno-de-scarlett-johansson-em-vingadores-guerras-secretas-794036",
+      "originalTitle": "Marvel publica homenagem à Viúva Negra e fãs pedem retorno de Scarlett Johansson em ‘Vingadores: Guerras Secretas’",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -459,6 +615,30 @@
       }
     },
     {
+      "id": "radar-e5cf1868fc0c9c6a",
+      "publishedAt": "2026-12-31T01:59:49Z",
+      "title": "Kana Ichinose assume papel principal em Otaku Vampire’s Love Bite",
+      "sourceUrl": "https://criticalhits.com.br/anime/kana-ichinose-assume-papel-principal-em-otaku-vampires-love-bite",
+      "originalTitle": "Kana Ichinose assume papel principal em Otaku Vampire’s Love Bite",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a9604ced34265693",
+      "publishedAt": "2026-12-31T01:59:27Z",
+      "title": "Johnny Depp negocia retorno a Piratas do Caribe 6 em papel menor",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/johnny-depp-negocia-retorno-a-piratas-do-caribe-6-em-papel-menor",
+      "originalTitle": "Johnny Depp negocia retorno a Piratas do Caribe 6 em papel menor",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-999a28f72ea4e29a",
       "publishedAt": "2026-12-31T01:59:04Z",
       "title": "Deep Space Nine reúne a tripulação mais complexa de Star Trek",
@@ -476,6 +656,42 @@
       "title": "Novo filme de Star Trek terá protagonistas inéditos e deixará Kirk e Spock de fora",
       "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/novo-filme-de-star-trek-tera-protagonistas-ineditos-e-deixara-kirk-e-spock-de-fora",
       "originalTitle": "Novo filme de Star Trek terá protagonistas inéditos e deixará Kirk e Spock de fora",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d4a32557edd8d3d9",
+      "publishedAt": "2026-12-31T01:58:54Z",
+      "title": "Insider aponta Kitty Pryde no reboot dos X-Men do MCU",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/insider-aponta-kitty-pryde-no-reboot-dos-x-men-do-mcu",
+      "originalTitle": "Insider aponta Kitty Pryde no reboot dos X-Men do MCU",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fc2c03b263279790",
+      "publishedAt": "2026-12-31T01:58:50Z",
+      "title": "Vingadores: Doutor Destino ganha Modo Destino em salas 4DX",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-ganha-modo-destino-em-salas-4dx",
+      "originalTitle": "Vingadores: Doutor Destino ganha Modo Destino em salas 4DX",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-30d069062ab459d4",
+      "publishedAt": "2026-12-31T01:58:46Z",
+      "title": "Vingadores: Doutor Destino chega a US$ 1,63 bilhão e supera Guerra Infinita nos EUA",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-chega-a-us-163-bilhao-e-supera-guerra-infinita-nos-eua",
+      "originalTitle": "Vingadores: Doutor Destino chega a US$ 1,63 bilhão e supera Guerra Infinita nos EUA",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -675,6 +891,18 @@
       }
     },
     {
+      "id": "radar-8728960493a4b627",
+      "publishedAt": "2026-12-30T19:52:07Z",
+      "title": "Desenvolvedor de Marbles on Stream mantém postura firme diante das críticas ao uso de IA",
+      "sourceUrl": "https://br.ign.com/marbles-on-stream/158924/desenvolvedor-de-marbles-on-stream-mantem-postura-firme-diante-das-criticas-ao-uso-de-ia",
+      "originalTitle": "Desenvolvedor de Marbles on Stream mantém postura firme diante das críticas ao uso de IA",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-bc502609d617d6c8",
       "publishedAt": "2026-12-30T19:48:09Z",
       "title": "As 8 Duplas de Irmãos Mais Poderosas dos Animes",
@@ -783,18 +1011,6 @@
       }
     },
     {
-      "id": "radar-d4a32557edd8d3d9",
-      "publishedAt": "2026-12-30T19:02:21Z",
-      "title": "Insider aponta Kitty Pryde no reboot dos X-Men do MCU",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/insider-aponta-kitty-pryde-no-reboot-dos-x-men-do-mcu",
-      "originalTitle": "Insider aponta Kitty Pryde no reboot dos X-Men do MCU",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-2f02b5f7524b2475",
       "publishedAt": "2026-12-30T19:02:03Z",
       "title": "Vingadores: Doutor Destino ganhará novo formato de exibição com foco nos poderes do vilão",
@@ -836,18 +1052,6 @@
       "title": "X-Men: Gambit e Fera devem ganhar novos intérpretes no MCU",
       "sourceUrl": "https://www.legiaodosherois.com.br/2026/x-men-gambit-e-fera-devem-ganhar-novos-interpretes-no-mcu.html",
       "originalTitle": "X-Men: Gambit e Fera devem ganhar novos intérpretes no MCU",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-30d069062ab459d4",
-      "publishedAt": "2026-12-30T18:33:32Z",
-      "title": "Vingadores: Doutor Destino chega a US$ 1,63 bilhão e supera Guerra Infinita nos EUA",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-chega-a-us-163-bilhao-e-supera-guerra-infinita-nos-eua",
-      "originalTitle": "Vingadores: Doutor Destino chega a US$ 1,63 bilhão e supera Guerra Infinita nos EUA",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -932,18 +1136,6 @@
       "title": "5 Animes Como Solo Leveling em Que Todo o Grupo Fica Mais Forte",
       "sourceUrl": "https://criticalhits.com.br/anime/5-animes-como-solo-leveling-em-que-todo-o-grupo-fica-mais-forte",
       "originalTitle": "5 Animes Como Solo Leveling em Que Todo o Grupo Fica Mais Forte",
-      "translated": false,
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-fc2c03b263279790",
-      "publishedAt": "2026-12-30T18:00:00Z",
-      "title": "Vingadores: Doutor Destino ganha Modo Destino em salas 4DX",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/vingadores-doutor-destino-ganha-modo-destino-em-salas-4dx",
-      "originalTitle": "Vingadores: Doutor Destino ganha Modo Destino em salas 4DX",
       "translated": false,
       "editorialReview": {
         "status": "native",
