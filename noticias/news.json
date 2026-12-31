@@ -1,27 +1,53 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T04:24:01.562967Z",
+  "updatedAt": "2026-12-31T06:27:06.612390Z",
   "articles": [
     {
-      "id": "radar-a4912c56bcaa6ad2",
-      "title": "Marvel desenvolve Canon Map para organizar cronologia do MCU",
+      "id": "radar-2ee9920dc42285db",
+      "title": "Novo Vingadores perde 75% do público no Brasil após estreia recorde",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Cafezinho. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-31T04:03:52Z",
+      "publishedAt": "2026-12-31T05:00:00Z",
       "displayDate": "31 dez. 2026",
-      "sourceName": "Máquina Nerd",
-      "sourceUrl": "https://www.maquinanerd.com.br/cinema/marvel-desenvolve-canon-map-para-organizar-cronologia-do-mcu-2",
-      "image": "https://www.maquinanerd.com.br/media/95042515-7c8e-4b6f-b243-09d71e1be0be/16x9-v1.jpg",
-      "alt": "Imagem publicada por Máquina Nerd",
-      "imageCredit": "Imagem: Máquina Nerd",
+      "sourceName": "O Cafezinho",
+      "sourceUrl": "https://www.ocafezinho.com/2026-12-31/novo-vingadores-perde-75-do-publico-no-brasil-apos-estreia-recorde",
+      "image": "https://www.ocafezinho.com/wp-content/uploads/2026/12/capa-338638-20261230100747.jpg",
+      "alt": "Imagem publicada por O Cafezinho",
+      "imageCredit": "Imagem: O Cafezinho",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Marvel desenvolve Canon Map para organizar cronologia do MCU",
+      "originalTitle": "Novo Vingadores perde 75% do público no Brasil após estreia recorde",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-364e5a2ed1ac5647",
+      "title": "Tom Holland, astro de \"Homem-Aranha\", estabelece um recorde histórico, superando seus antecessores da Marvel.",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Vietnam.vn. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-31T04:40:30Z",
+      "displayDate": "31 dez. 2026",
+      "sourceName": "Vietnam.vn",
+      "sourceUrl": "https://www.vietnam.vn/pt/nguoi-nhen-tom-holland-lap-ky-luc-moi-thoi-dai-vuot-mat-dan-anh-dan-chi-marvel",
+      "image": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2027/12/31/1798691746091_1-jpg.webp",
+      "alt": "Imagem publicada por Vietnam.vn",
+      "imageCredit": "Imagem: Vietnam.vn",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Tom Holland, astro de \"Homem-Aranha\", estabelece um recorde histórico, superando seus antecessores da Marvel.",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -48,84 +74,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "7 Animes de Ficção Científica Que Estreiam em Janeiro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7a54ca52d15f486d",
-      "title": "10 Livros de Agatha Christie Para Ler nas Férias de Fim de Ano",
-      "excerpt": "Os livros de Agatha Christie reúnem mistérios que combinam com as férias de fim de ano: há trens isolados pela neve, encontros familiares cheios de tensão e investigações que se desenrolam durante as festas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-31T02:03:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/livros/10-livros-de-agatha-christie-para-ler-nas-ferias-de-fim-de-ano",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/10-livros-de-agatha-christie-para-ler-nas-ferias-de-fim-de-ano-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "10 Livros de Agatha Christie Para Ler nas Férias de Fim de Ano",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d146ab2e9259e835",
-      "title": "Trailer de Ahsoka vaza antes da estreia da 2ª temporada",
-      "excerpt": "Um novo trailer de Ahsoka apareceu na internet antes de sua apresentação oficial e antecipa o retorno da série ao Disney+ em 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-31T02:01:45Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/trailer-de-ahsoka-vaza-antes-da-estreia-da-2a-temporada",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/trailer-de-ahsoka-vaza-antes-da-estreia-da-2a-temporada-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Trailer de Ahsoka vaza antes da estreia da 2ª temporada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-999a28f72ea4e29a",
-      "title": "Deep Space Nine reúne a tripulação mais complexa de Star Trek",
-      "excerpt": "A tripulação de Deep Space Nine se destaca como a mais complexa de Star Trek, com personagens moldados por dilemas morais e histórias que avançam ao longo de várias temporadas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-31T01:59:04Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/deep-space-nine-reune-a-tripulacao-mais-complexa-de-star-trek",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/deep-space-nine-reune-a-tripulacao-mais-complexa-de-star-trek-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Deep Space Nine reúne a tripulação mais complexa de Star Trek",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -265,32 +213,6 @@
       }
     },
     {
-      "id": "radar-da8cad9387fd316e",
-      "title": "Doutor Destino de 1994 senta no trono de Doom e cobra Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ei Nerd. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-30T21:00:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Ei Nerd",
-      "sourceUrl": "https://www.einerd.com/doutor-destino-1994-trono-doom-vingadores",
-      "image": "https://www.einerd.com/wp-content/uploads/2026/12/avengers-doomsday-original-doctor-doom-actor-shares-new-bts-photos-calls-for-the-release-of-90s-ff-movie-ab231765.jpg",
-      "alt": "Imagem publicada por Ei Nerd",
-      "imageCredit": "Imagem: Ei Nerd",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Doutor Destino de 1994 senta no trono de Doom e cobra Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-d2f98ffae3f9e0d1",
       "title": "Vendas de consoles PlayStation no KaBuM! crescem 123,3% em dezembro",
       "excerpt": "",
@@ -423,32 +345,6 @@
       }
     },
     {
-      "id": "radar-00fcc412673ab4b7",
-      "title": "O irmão gêmeo de Larissa Manoela é o Harry Potter? Comparações entre a atriz e o ator mirim da nova série da HBO viralizam e global revela detalhe: 'Temos uma foto juntos'",
-      "excerpt": "",
-      "body": [
-        "Confira o meme completo na publicação original de Terra."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-30T18:48:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Terra",
-      "sourceUrl": "https://www.terra.com.br/diversao/gente/o-irmao-gemeo-de-larissa-manoela-e-o-harry-potter-comparacoes-entre-a-atriz-e-o-ator-mirim-da-nova-serie-da-hbo-viralizam-e-global-revela-detalhe-temos-uma-foto-juntos,cbb226f7b8c4925811455ec3c47183ed1cbdrihy.html",
-      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2026/12/30/780453716-1235ac5ddd13375d-1400x823-1.png",
-      "alt": "Imagem publicada por Terra",
-      "imageCredit": "Imagem: Terra",
-      "syndicated": true,
-      "meme": true,
-      "translated": false,
-      "originalTitle": "O irmão gêmeo de Larissa Manoela é o Harry Potter? Comparações entre a atriz e o ator mirim da nova série da HBO viralizam e global revela detalhe: 'Temos uma foto juntos'",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-b880754ed85f7929",
       "title": "X-Men | Reboot da Marvel terá novos Gambit e Fera; atores ainda não foram escalados",
       "excerpt": "",
@@ -471,32 +367,6 @@
       "tags": [
         "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0e9f7f25e0c2882a",
-      "title": "Sequência de ‘Superman’ vai aproximar herói de Lex Luthor, revela ator",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Estadão. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-30T18:15:07Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Estadão",
-      "sourceUrl": "https://www.estadao.com.br/em-alta/minha-serie/radar-pop/sequencia-de-superman-vai-aproximar-heroi-de-lex-luthor-revela-ator",
-      "image": "https://www.estadao.com.br/resizer/v2/RZVRGTKBONH4XIUTEUJJ7TO4OQ.jpg?quality=80&auth=502710b5d500d9668b3e0a8021dfcac016a3a32efb4a37181e15f5aa7facb8a8&width=1200&height=630&smart=true",
-      "alt": "Imagem publicada por Estadão",
-      "imageCredit": "Imagem: Estadão",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Sequência de ‘Superman’ vai aproximar herói de Lex Luthor, revela ator",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -867,32 +737,6 @@
       }
     },
     {
-      "id": "radar-8a65bd234b162f2c",
-      "title": "Ator processa Rockstar por uso de sua semelhança em GTA 6",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-30T14:04:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "bra1.com.br",
-      "sourceUrl": "https://www.bra1.com.br/tecnologia/id-763461/ator_processa_rockstar_por_uso_de_sua_semelhanca_em_gta_6",
-      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1932/conteudo/posts/763461.jpg",
-      "alt": "Imagem publicada por bra1.com.br",
-      "imageCredit": "Imagem: bra1.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ator processa Rockstar por uso de sua semelhança em GTA 6",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-697d32415f0d9b6b",
       "title": "GTA 6 já teria vendido 65,4 milhões de cópias e movimentado US$ 5,7 bilhões, estima consultoria",
       "excerpt": "",
@@ -1075,58 +919,6 @@
       }
     },
     {
-      "id": "radar-d83354e31e2859c0",
-      "title": "‘Vingadores: Doutor Destino’ terá versão comentada pelos irmãos Russo nos cinemas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Diário do Centro do Mundo. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-30T11:31:46Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Diário do Centro do Mundo",
-      "sourceUrl": "https://www.diariodocentrodomundo.com.br/essencial/vingadores-doutor-destino-versao-comentada-irmaos-russo-cinemas",
-      "image": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-vingadores-doutor-destino-versao-comentada-irmaos-russo-cinemas-vingadores-doomsday-1.jpg",
-      "alt": "Imagem publicada por Diário do Centro do Mundo",
-      "imageCredit": "Imagem: Diário do Centro do Mundo",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Vingadores: Doutor Destino’ terá versão comentada pelos irmãos Russo nos cinemas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-606957ed32e76cc0",
-      "title": "2026 na cultura pop: de Michael Jackson a Homem-Aranha, tretas e fenômenos do entretenimento",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Jovem Pan. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-30T11:25:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Jovem Pan",
-      "sourceUrl": "https://jovempan.com.br/entretenimento/tv-e-cinema/2026-na-cultura-pop-de-michael-jackson-a-homem-aranha-tretas-e-fenomenos-do-entretenimento",
-      "image": "https://jovempan.com.br/wp-content/uploads/sites/2/2026/12/image_ece6d4.png?w=1200&h=630&crop=1",
-      "alt": "Imagem publicada por Jovem Pan",
-      "imageCredit": "Imagem: Jovem Pan",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "2026 na cultura pop: de Michael Jackson a Homem-Aranha, tretas e fenômenos do entretenimento",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-78828d960cc3c217",
       "title": "Rockstar muda sistema de relacionamento de Jason e Lucia em GTA VI sem aviso",
       "excerpt": "",
@@ -1227,32 +1019,6 @@
       "tags": [
         "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f08ec411a45ff956",
-      "title": "Indiana Jones Retorna à Marvel Comics com Nova HQ Sobrenatural em Março de 2027",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2026-12-30T05:45:18Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "popcollider.com.br",
-      "sourceUrl": "https://popcollider.com.br/materia/indiana-jones-retorna-a-marvel-comics-com-nova-hq-sobrenatural-em-marco-de-2027",
-      "image": "https://popcollider.com.br/wp-content/uploads/2026/12/indiana-jones-retorna-a-marvel-comics-com-nova-hq-sobrenatural-em-marco-de-2027-638e39e625-1024x576.avif",
-      "alt": "Imagem publicada por popcollider.com.br",
-      "imageCredit": "Imagem: popcollider.com.br",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Indiana Jones Retorna à Marvel Comics com Nova HQ Sobrenatural em Março de 2027",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
