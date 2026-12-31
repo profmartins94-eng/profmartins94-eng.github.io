@@ -1,7 +1,33 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T02:19:01.387844Z",
+  "updatedAt": "2026-12-31T04:24:01.562967Z",
   "articles": [
+    {
+      "id": "radar-a4912c56bcaa6ad2",
+      "title": "Marvel desenvolve Canon Map para organizar cronologia do MCU",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-31T04:03:52Z",
+      "displayDate": "31 dez. 2026",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/marvel-desenvolve-canon-map-para-organizar-cronologia-do-mcu-2",
+      "image": "https://www.maquinanerd.com.br/media/95042515-7c8e-4b6f-b243-09d71e1be0be/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marvel desenvolve Canon Map para organizar cronologia do MCU",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-0d68891082a78f12",
       "title": "7 Animes de Ficção Científica Que Estreiam em Janeiro de 2027",
@@ -107,32 +133,6 @@
       }
     },
     {
-      "id": "radar-5e41646ab390985e",
-      "title": "Novo filme de Star Trek terá protagonistas inéditos e deixará Kirk e Spock de fora",
-      "excerpt": "O novo filme de Star Trek deve apresentar uma equipe inédita, sem escalar novos atores para interpretar James T.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-31T01:58:57Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/novo-filme-de-star-trek-tera-protagonistas-ineditos-e-deixara-kirk-e-spock-de-fora",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/novo-filme-de-star-trek-tera-protagonistas-ineditos-e-deixara-kirk-e-spock-de-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Novo filme de Star Trek terá protagonistas inéditos e deixará Kirk e Spock de fora",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-91ac86aeb6b63051",
       "title": "One Piece: Brook pode estar perto de despertar sua Akuma no Mi?",
       "excerpt": "O Rei das Almas surpreendeu em Elbaph",
@@ -181,32 +181,6 @@
       "tags": [
         "luto"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-7844f80b675ade01",
-      "title": "Os 6 Feiticeiros Número 2 de Cada Era de Jujutsu Kaisen",
-      "excerpt": "Os seis segundos mais fortes de Jujutsu Kaisen variam conforme a época e, em alguns casos, ainda são motivo de debate.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2026-12-30T23:48:19Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-6-feiticeiros-numero-2-de-cada-era-de-jujutsu-kaisen",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/12/os-6-segundos-mais-fortes-de-jujutsu-kaisen-em-cada-era-3-scaled.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 6 Feiticeiros Número 2 de Cada Era de Jujutsu Kaisen",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -317,6 +291,32 @@
       }
     },
     {
+      "id": "radar-d2f98ffae3f9e0d1",
+      "title": "Vendas de consoles PlayStation no KaBuM! crescem 123,3% em dezembro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Gamers & Games. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-30T20:45:57Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "Gamers & Games",
+      "sourceUrl": "https://www.gamersegames.com.br/2026/12/30/vendas-de-consoles-playstation-no-kabum-crescem-1233-em-dezembro",
+      "image": "https://www.gamersegames.com.br/wp-content/uploads/2024/09/Playstation-5-Pro.webp",
+      "alt": "Imagem publicada por Gamers & Games",
+      "imageCredit": "Imagem: Gamers & Games",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vendas de consoles PlayStation no KaBuM! crescem 123,3% em dezembro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-d644f053e5a686d1",
       "title": "Motoqueiro Fantasma | Connor Storrie é confirmado como vilão de Ryan Gosling",
       "excerpt": "",
@@ -339,32 +339,6 @@
       "tags": [
         "escalacao"
       ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-bd6ebcb7b972a829",
-      "title": "Hank: Drowning On Dry Land será lançado para Nintendo Switch 2 em 15 de janeiro",
-      "excerpt": "A Digital Bards e a My Next Games lançarão Hank: Drowning On Dry Land para Nintendo Switch 2 em 15 de janeiro de 2027, conforme revela uma listagem na eShop.",
-      "body": [
-        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-30T19:21:31.547000Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Nintendo Blast",
-      "sourceUrl": "https://www.nintendoblast.com.br/2026/12/hank-drowning-on-dry-land-sera-lancado-para-nintendo-switch2-em-15de-janeiro.html",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhK1lCeAgH22wATe5REUCMuIpaQc5Rxz9Lg0ud1E_VFGMXHSb-jLXze6xnzdDYwLeNJ3fUYtQ5dzRH8nFo7ZDB6-s8PnSXrbcY0KO9K4OkyJ6Qq9kDEIWY22H1FaFdmdCvYBcmfNPxhqbrE8MPXbs8w4aOcP1S08wCGhgYf9QIz6YAufxfu5XiUbJoIKFlM/s72-w640-h360-c/hank.jpg",
-      "alt": "Imagem publicada por Nintendo Blast",
-      "imageCredit": "Imagem: Nintendo Blast",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Hank: Drowning On Dry Land será lançado para Nintendo Switch 2 em 15 de janeiro",
-      "tags": [],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
@@ -633,32 +607,6 @@
       }
     },
     {
-      "id": "radar-534bb3b061daca12",
-      "title": "PS Plus libera quatro jogos para assinantes em janeiro de 2027",
-      "excerpt": "A seleção mensal da Sony para janeiro de 2027 reúne quatro jogos de estilos diferentes, disponíveis para resgate entre 5 de janeiro e 1º de fevereiro.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-30T16:45:41Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/ps-plus-libera-quatro-jogos-para-assinantes-em-janeiro-de-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2026/05/Ghost-of-Yotei-Legends-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "PS Plus libera quatro jogos para assinantes em janeiro de 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-95e964dd89aaea6b",
       "title": "Jogadores de GTA 6 estão criando mapas e analisando o conteúdo cortado para prever possíveis DLCs para o modo single-player",
       "excerpt": "É muita dedicação Tênis, idas ao cinema, decoração de interiores, engatinhar de bruços e trabalhos manuais já fizeram parte do GTA 6 em algum momento, mas acabaram sendo deixados de lado à medida que a Rockstar se concentrou no que era essencial para o jogo.",
@@ -841,32 +789,6 @@
       }
     },
     {
-      "id": "radar-e9543676fa54b07a",
-      "title": "Super Mario Odyssey atinge 59,8 fps em um PS4 Pro modificado",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Notebookcheck.info. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2026-12-30T14:58:00Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Notebookcheck.info",
-      "sourceUrl": "https://www.notebookcheck.info/Super-Mario-Odyssey-atinge-59-8-fps-em-um-PS4-Pro-modificado.1492281.0.html",
-      "image": "https://www.notebookcheck.info/fileadmin/Notebooks/News/_nc5/download.png",
-      "alt": "Imagem publicada por Notebookcheck.info",
-      "imageCredit": "Imagem: Notebookcheck.info",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Super Mario Odyssey atinge 59,8 fps em um PS4 Pro modificado",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-eba82352db826e8f",
       "title": "GTA 6 ficou mais difícil",
       "excerpt": "",
@@ -938,6 +860,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Mangá de Silent Hill f focado em Fox Mask foi adiado para fevereiro de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-8a65bd234b162f2c",
+      "title": "Ator processa Rockstar por uso de sua semelhança em GTA 6",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em bra1.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-30T14:04:00Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "bra1.com.br",
+      "sourceUrl": "https://www.bra1.com.br/tecnologia/id-763461/ator_processa_rockstar_por_uso_de_sua_semelhanca_em_gta_6",
+      "image": "https://cdn.conexaohost.com.br/img/1200x675/3/0/webp/arquivos/1932/conteudo/posts/763461.jpg",
+      "alt": "Imagem publicada por bra1.com.br",
+      "imageCredit": "Imagem: bra1.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ator processa Rockstar por uso de sua semelhança em GTA 6",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1101,6 +1049,32 @@
       }
     },
     {
+      "id": "radar-0cee8b1439a9f518",
+      "title": "10 melhores jogos de Xbox lançados em 2026; confira as indicações",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Estadão. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2026-12-30T12:00:00Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "Estadão",
+      "sourceUrl": "https://www.estadao.com.br/tecmundo/voxel/10-melhores-jogos-de-xbox-lancados-em-2026-confira-as-indicacoes",
+      "image": "https://www.estadao.com.br/resizer/v2/2F67D6CY4VEXXA3OGH6ONU7TTA.jpg?quality=80&auth=de34238db09252baf4a4c7782d7aeef6b056f44afb0e082d1175a4fb43527022&width=1200&height=630&focal=1028,548",
+      "alt": "Imagem publicada por Estadão",
+      "imageCredit": "Imagem: Estadão",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "10 melhores jogos de Xbox lançados em 2026; confira as indicações",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-d83354e31e2859c0",
       "title": "‘Vingadores: Doutor Destino’ terá versão comentada pelos irmãos Russo nos cinemas",
       "excerpt": "",
@@ -1231,6 +1205,34 @@
       }
     },
     {
+      "id": "radar-d59ad2d49edeafe7",
+      "title": "Ator de ‘Vingadores: Doutor Destino’ pede lançamento oficial de filme engavetado da Marvel em 1994",
+      "excerpt": "Enquanto o Doutor Destino continua dominando as bilheterias mundiais, o primeiro ator a interpretar o vilão em live-action está lutando para que seu filme original finalmente veja a luz do dia.",
+      "body": [
+        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2026-12-30T08:00:29Z",
+      "displayDate": "30 dez. 2026",
+      "sourceName": "Cinepop",
+      "sourceUrl": "https://cinepop.com.br/ator-vingadores-doutor-destino-pede-lancamento-oficial-de-filme-engavetado-da-marvel-em-1994-781024",
+      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/doutor-destino-1994-1024x576.avif",
+      "alt": "Imagem publicada por Cinepop",
+      "imageCredit": "Imagem: Cinepop",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Ator de ‘Vingadores: Doutor Destino’ pede lançamento oficial de filme engavetado da Marvel em 1994",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-f08ec411a45ff956",
       "title": "Indiana Jones Retorna à Marvel Comics com Nova HQ Sobrenatural em Março de 2027",
       "excerpt": "",
@@ -1251,34 +1253,6 @@
       "translated": false,
       "originalTitle": "Indiana Jones Retorna à Marvel Comics com Nova HQ Sobrenatural em Março de 2027",
       "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-d59ad2d49edeafe7",
-      "title": "Ator de ‘Vingadores: Doutor Destino’ pede lançamento oficial de filme engavetado da Marvel em 1994",
-      "excerpt": "Enquanto o Doutor Destino continua dominando as bilheterias mundiais, o primeiro ator a interpretar o vilão em live-action está lutando para que seu filme original finalmente veja a luz do dia.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-30T03:49:08Z",
-      "displayDate": "30 dez. 2026",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/ator-vingadores-doutor-destino-pede-lancamento-oficial-de-filme-engavetado-da-marvel-em-1994-781024",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/12/doutor-destino-1994-1024x576.avif",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Ator de ‘Vingadores: Doutor Destino’ pede lançamento oficial de filme engavetado da Marvel em 1994",
-      "tags": [
-        "escalacao"
-      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
