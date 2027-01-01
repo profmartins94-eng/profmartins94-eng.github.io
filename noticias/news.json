@@ -1,7 +1,35 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:59:35.740457Z",
+  "updatedAt": "2027-01-01T05:02:27.513110Z",
   "articles": [
+    {
+      "id": "radar-032754c58c72921d",
+      "title": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
+      "excerpt": "Poucos jogos lançados em 2026 despertaram sentimentos tão controversos quanto Marathon .",
+      "body": [
+        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-01T03:15:00Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Pizza Fria",
+      "sourceUrl": "https://pizzafria.ig.com.br/artigos/marathon-vale-pena-jogar-2027-mudancas",
+      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/04/marathon-analise-review-2-1024x576.jpg",
+      "alt": "Imagem publicada por Pizza Fria",
+      "imageCredit": "Imagem: Pizza Fria",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-7e94976af2d30e80",
       "title": "Spider-Man: Brand New Day Perde Salas de Cinema com a Chegada de Avengers: Doomsday",
@@ -22,6 +50,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Spider-Man: Brand New Day Perde Salas de Cinema com a Chegada de Avengers: Doomsday",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2dc9c5dc75696bd4",
+      "title": "Moviecom Jaraguá abre 2027 com Angry Birds 3, Vingadores e Duna na programação",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Araraquara News. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T01:41:00Z",
+      "displayDate": "31 dez. 2026",
+      "sourceName": "Araraquara News",
+      "sourceUrl": "https://www.araraquaranews.com.br/noticia/moviecom-jaragua-abre-2027-com-angry-birds-3-vingadores-e-duna-na-programacao",
+      "image": "https://www.araraquaranews.com.br/uploads/images/2026/12/moviecom-jaragua-abre-2027-com-angry-birds-3-vingadores-e-duna-na-programacao.jpg",
+      "alt": "Imagem publicada por Araraquara News",
+      "imageCredit": "Imagem: Araraquara News",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Moviecom Jaraguá abre 2027 com Angry Birds 3, Vingadores e Duna na programação",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -152,32 +206,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "David Corenswet lista seus jogos favoritos, de Jedi Academy a Mass Effect 2",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-dea5e25d430c2a8d",
-      "title": "Marvel explica como os poderes do Homem-Aranha Meia-Noite funcionam",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-31T23:16:38Z",
-      "displayDate": "31 dez. 2026",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/marvel-explica-como-os-poderes-do-homem-aranha-meia-noite-funcionam",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/10/20261010-midnight.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Marvel explica como os poderes do Homem-Aranha Meia-Noite funcionam",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -341,7 +369,7 @@
       }
     },
     {
-      "id": "radar-98e81737e96277e7",
+      "id": "radar-17dcd4c3f57376a3",
       "title": "James Gunn perde comando da DC; futuro dos filmes está incerto",
       "excerpt": "",
       "body": [
@@ -352,7 +380,7 @@
       "publishedAt": "2026-12-31T14:34:11Z",
       "displayDate": "31 dez. 2026",
       "sourceName": "NCNews",
-      "sourceUrl": "https://ncnews.com.br/2026/12/31/james-gunn-perde-dc-futuro-incerto",
+      "sourceUrl": "https://ncnews.com.br/2026/12/31/james-gunn-perde-comando-dc-futuro-filmes-esta-incerto",
       "image": "https://ncnews.com.br/app/uploads/2026/12/51af2b55219ddb6713ce615f4272b505.webp",
       "alt": "Imagem publicada por NCNews",
       "imageCredit": "Imagem: NCNews",
@@ -523,25 +551,25 @@
       }
     },
     {
-      "id": "radar-3e29efbdbb4cdc4d",
-      "title": "Trailers do filme Vingadores: Doutor Destino",
+      "id": "radar-1ddb859ca920e175",
+      "title": "Vingadores: Doutor Destino supera Titanic na bilheteria doméstica",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Máquina Nerd. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
-      "publishedAt": "2026-12-31T03:15:27Z",
+      "publishedAt": "2026-12-31T05:06:21Z",
       "displayDate": "31 dez. 2026",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/vingadores-doutor-destino/trailers?partnership=e-commerce%3Fing_source%3Dapi",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/vingadores-doutor-destino/40c501ab-ca27-4a49-a2a2-2be45e2b4f21.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
+      "sourceName": "Máquina Nerd",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/vingadores-doutor-destino-supera-titanic-na-bilheteria-domestica",
+      "image": "https://www.maquinanerd.com.br/media/95fa461a-27f0-4931-babd-76e26e845a3e/16x9-v1.jpg",
+      "alt": "Imagem publicada por Máquina Nerd",
+      "imageCredit": "Imagem: Máquina Nerd",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Trailers do filme Vingadores: Doutor Destino",
+      "originalTitle": "Vingadores: Doutor Destino supera Titanic na bilheteria doméstica",
       "tags": [
         "escalacao"
       ],

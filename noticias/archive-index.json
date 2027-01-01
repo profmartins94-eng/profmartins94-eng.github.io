@@ -1,13 +1,37 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-01T02:59:35.740457Z",
+  "updatedAt": "2027-01-01T05:02:27.513110Z",
   "articles": [
+    {
+      "id": "radar-032754c58c72921d",
+      "publishedAt": "2027-01-01T03:15:00Z",
+      "title": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
+      "sourceUrl": "https://pizzafria.ig.com.br/artigos/marathon-vale-pena-jogar-2027-mudancas",
+      "originalTitle": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-7e94976af2d30e80",
       "publishedAt": "2027-01-01T02:09:02Z",
       "title": "Spider-Man: Brand New Day Perde Salas de Cinema com a Chegada de Avengers: Doomsday",
       "sourceUrl": "https://popcollider.com.br/materia/spider-man-brand-new-day-perde-salas-de-cinema-com-a-chegada-de-avengers-doomsday",
       "originalTitle": "Spider-Man: Brand New Day Perde Salas de Cinema com a Chegada de Avengers: Doomsday",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2dc9c5dc75696bd4",
+      "publishedAt": "2027-01-01T01:41:00Z",
+      "title": "Moviecom Jaraguá abre 2027 com Angry Birds 3, Vingadores e Duna na programação",
+      "sourceUrl": "https://www.araraquaranews.com.br/noticia/moviecom-jaragua-abre-2027-com-angry-birds-3-vingadores-e-duna-na-programacao",
+      "originalTitle": "Moviecom Jaraguá abre 2027 com Angry Birds 3, Vingadores e Duna na programação",
       "translated": false,
       "editorialReview": {
         "status": "native",
@@ -1148,6 +1172,18 @@
       "title": "'GTA 6' deve pautar mercado de videogames e medir força de grandes lançamentos",
       "sourceUrl": "https://www1.folha.uol.com.br/ilustrada/2026/12/gta-6-deve-pautar-mercado-de-videogames-e-medir-forca-de-grandes-lancamentos.shtml",
       "originalTitle": "'GTA 6' deve pautar mercado de videogames e medir força de grandes lançamentos",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1ddb859ca920e175",
+      "publishedAt": "2026-12-31T05:06:21Z",
+      "title": "Vingadores: Doutor Destino supera Titanic na bilheteria doméstica",
+      "sourceUrl": "https://www.maquinanerd.com.br/cinema/vingadores-doutor-destino-supera-titanic-na-bilheteria-domestica",
+      "originalTitle": "Vingadores: Doutor Destino supera Titanic na bilheteria doméstica",
       "translated": false,
       "editorialReview": {
         "status": "native",
