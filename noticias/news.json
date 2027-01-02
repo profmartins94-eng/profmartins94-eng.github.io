@@ -1,7 +1,633 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T13:56:20.738242Z",
+  "updatedAt": "2027-01-02T15:51:04.980033Z",
   "articles": [
+    {
+      "id": "radar-c650656b9155e335",
+      "title": "Criadores de Meccha Chameleon já preparam novo jogo multiplayer",
+      "excerpt": "O sucesso de Meccha Chameleon passou dos 22 milhões de cópias vendidas em 2026, e a equipe independente já trabalha em outro jogo multiplayer competitivo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T15:42:38Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/criadores-de-meccha-chameleon-ja-preparam-novo-jogo-multiplayer",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/meccha-chameleon-vende-22-milhoes-e-prepara-novo-jogo-competitivo-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Criadores de Meccha Chameleon já preparam novo jogo multiplayer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-68be8ca42db42367",
+      "title": "Fã recria F-Zero 2027 para PC com 15 pistas e multiplayer",
+      "excerpt": "Um projeto de fã reconstrói F-Zero 2027 para PC com as 15 pistas do clássico de corrida e opções de partidas multiplayer.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T15:41:13Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/fa-recria-f-zero-2027-para-pc-com-15-pistas-e-multiplayer",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/fa-recria-f-zero-2027-para-pc-com-15-pistas-e-multiplayer-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Fã recria F-Zero 2027 para PC com 15 pistas e multiplayer",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7ea28742eda334b1",
+      "title": "My Hero Academia: novo Funko Pop de Deku traz o herói em pose de combate",
+      "excerpt": "A figura Funko Pop 2589 apresenta Izuku Midoriya em uma versão bem diferente do aluno de uniforme verde: Deku aparece agachado em posição de combate, com os punhos cerrados e os tentáculos de Blackwhip ao redor do corpo.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2027-01-02T15:31:34Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/my-hero-academia-novo-funko-pop-de-deku-traz-o-heroi-em-pose-de-combate",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/funko-pop-2589-retrata-deku-em-combate-com-14-centimetros-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "My Hero Academia: novo Funko Pop de Deku traz o herói em pose de combate",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c4b6bf8dbc589250",
+      "title": "Bandai revela kit do Zaku Zenith para abril de 2027",
+      "excerpt": "A Bandai revelou o kit Gunpla do Zaku Zenith, Mobile Suit que aparecerá no anime Mobile Suit Gundam RG XARX-ZERO.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2027-01-02T15:30:41Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/bandai-revela-kit-do-zaku-zenith-para-abril-de-2027",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bandai-revela-kit-do-zaku-zenith-para-abril-de-2027-featured-scaled.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Bandai revela kit do Zaku Zenith para abril de 2027",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2dee9be87fc3fbca",
+      "title": "Snapmaker U1 roda GTA: Vice City a quase 45 FPS sem PC",
+      "excerpt": "Paweł Jarczak e Damian Borkowski fizeram GTA: Vice City rodar a quase 45 quadros por segundo na Snapmaker U1, uma impressora 3D.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T15:27:05Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/tech/snapmaker-u1-roda-gta-vice-city-a-quase-45-fps-sem-pc",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/snapmaker-u1-roda-gta-vice-city-a-quase-45-fps-sem-pc-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Snapmaker U1 roda GTA: Vice City a quase 45 FPS sem PC",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-4cd30f19f2b25592",
+      "title": "La Valeur ganha tradução completa em inglês para MSX2",
+      "excerpt": "O RPG japonês La Valeur recebeu uma nova tradução em inglês para MSX2 em 23 de dezembro de 2026.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2027-01-02T15:25:05Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/la-valeur-ganha-traducao-completa-em-ingles-para-msx2",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/la-valeur-ganha-traducao-completa-em-ingles-para-msx2-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "La Valeur ganha tradução completa em inglês para MSX2",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-fc9b7f88c0447070",
+      "title": "COMPILADO: Aconchegue-se com a lã mais fofinha de 2027 e com mais de 100 ilustrações de animes para receber o ano novo",
+      "excerpt": "Indo de A Reincarnated Witch Spells Doom até Witch on the Holy Night – O Filme!",
+      "body": [
+        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2027-01-02T15:25:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Crunchyroll Brasil",
+      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2027/1/2/anime-ilustracoes-ano-novo-2027-compilado",
+      "image": "https://a.storyblok.com/f/178900/1064x752/295bcd0ace/the-guy-she-was-interested-in-wasn-t-a-guy-at-all-new-years-artwork-2027.jpg",
+      "alt": "Imagem publicada por Crunchyroll Brasil",
+      "imageCredit": "Imagem: Crunchyroll Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "COMPILADO: Aconchegue-se com a lã mais fofinha de 2027 e com mais de 100 ilustrações de animes para receber o ano novo",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a64fcd2e399953c5",
+      "title": "Mod Heirs of the Nightfall leva Limveld de Nightreign a Elden Ring",
+      "excerpt": "Heirs of the Nightfall quer levar a região de Limveld e as histórias dos Notívagos para Elden Ring como uma expansão feita por fãs.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T15:23:28Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/games/mod-heirs-of-the-nightfall-leva-limveld-de-nightreign-a-elden-ring",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/mod-heirs-of-the-nightfall-leva-limveld-de-nightreign-a-elden-ring-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mod Heirs of the Nightfall leva Limveld de Nightreign a Elden Ring",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6939ccb2fccd537f",
+      "title": "Vingadores: Doutor Destino | Irmãos Russo falam sobre relação entre Namor e Sue Storm; veja",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T15:21:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-falam-sobre-namor-sue-storm",
+      "image": "https://cdn.ome.lt/tt879ycFUU5s2dZHBMBTqdOIWfo=/1200x630/smart/filters:format(webp)/extras/conteudos/suestorm.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Irmãos Russo falam sobre relação entre Namor e Sue Storm; veja",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3e88ebf9850b93d6",
+      "title": "Encontro de Star Wars com a Marvel é adiado para janeiro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Alternativa Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T15:20:57Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Alternativa Nerd",
+      "sourceUrl": "https://alternativanerd.com.br/hqs-livros/encontro-de-star-wars-com-a-marvel-e-adiado-para-janeiro",
+      "image": "https://uploads.alternativanerd.com.br/wp-content/uploads/2027/01/AN_Encontro-de-Star-Wars-com-a-Marvel-1.webp",
+      "alt": "Imagem publicada por Alternativa Nerd",
+      "imageCredit": "Imagem: Alternativa Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Encontro de Star Wars com a Marvel é adiado para janeiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d3648bccf9f0b93f",
+      "title": "Marvel Studios: MCU faturou mais de 4 bilhões nas bilheterias em 2026",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em ANMTV – Anime, Mangá e TV. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T15:18:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "ANMTV – Anime, Mangá e TV",
+      "sourceUrl": "https://anmtv.com.br/marvel-studios-mcu-faturou-mais-de-4-bilhoes-nas-bilheterias-em-2026",
+      "image": "https://i0.wp.com/anmtv.com.br/wp-content/uploads/2027/01/vingadores-homem-aranha-1-1-1.jpg?fit=600%2C300&ssl=1",
+      "alt": "Imagem publicada por ANMTV – Anime, Mangá e TV",
+      "imageCredit": "Imagem: ANMTV – Anime, Mangá e TV",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marvel Studios: MCU faturou mais de 4 bilhões nas bilheterias em 2026",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5d64e740e4ef5362",
+      "title": "Vingadores: Doutor Destino supera Titanic e Pantera Negra na América do Norte",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Cromossomo Nerd. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T15:13:02Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Cromossomo Nerd",
+      "sourceUrl": "https://cromossomonerd.com.br/filmes-series-tv/vingadores-doutor-destino-supera-titanic-pantera-negra-bilheteria",
+      "image": "https://cromossomonerd.com.br/wp-content/uploads/2027/01/compose.webp",
+      "alt": "Imagem publicada por Cromossomo Nerd",
+      "imageCredit": "Imagem: Cromossomo Nerd",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino supera Titanic e Pantera Negra na América do Norte",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6673f80cdf092446",
+      "title": "Motoqueiro Fantasma De Gosling : Filmagens Começam Em 2027",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em InMagazine. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T15:07:24Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "InMagazine",
+      "sourceUrl": "https://inmagazine.ig.com.br/cinema-tv/motoqueiro-fantasma-filmagens-2027",
+      "image": "https://inmagazine.ig.com.br/wp-content/uploads/2027/01/WhatsApp-Image-2027-01-02-at-08.13.42.jpeg",
+      "alt": "Imagem publicada por InMagazine",
+      "imageCredit": "Imagem: InMagazine",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Motoqueiro Fantasma De Gosling : Filmagens Começam Em 2027",
+      "tags": [
+        "escalacao"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-507fa0e6e8bbcaae",
+      "title": "Trailer do novo Homem-Aranha, hoje na HBO Max, bateu recorde mundial com 718,6 milhões de visualizações em 24 horas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Revista Bula. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:58:34Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Revista Bula",
+      "sourceUrl": "https://www.revistabula.com/184515-homem-aranha-um-novo-dia-trailer-tom-holland-hbo-max",
+      "image": "https://www.revistabula.com/wp/wp-content/uploads/2027/01/Spider-Man-Brand-New-Day-1280x720-1798899268.webp",
+      "alt": "Imagem publicada por Revista Bula",
+      "imageCredit": "Imagem: Revista Bula",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailer do novo Homem-Aranha, hoje na HBO Max, bateu recorde mundial com 718,6 milhões de visualizações em 24 horas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6615c52223ee2a07",
+      "title": "Vingadores: Doutor Destino | Saiba por quanto tempo Doom planejou sua vingança",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:43:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-saiba-por-quanto-tempo-doom-planejou-vinganca",
+      "image": "https://cdn.ome.lt/AWVS-Yk6a31BBGymJcjA75JWhXU=/1200x630/smart/filters:format(webp)/extras/conteudos/doom_kTcxHx3.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Saiba por quanto tempo Doom planejou sua vingança",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7e7c2bad47e30692",
+      "title": "Tim Sweeney sugeriu cena de Namor em Vingadores: Doutor Destino",
+      "excerpt": "Uma cena de Namor em Vingadores: Doutor Destino nasceu de uma ideia de Tim Sweeney, criador de Fortnite.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T14:40:52Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/tim-sweeney-sugeriu-cena-de-namor-em-vingadores-doutor-destino",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/tim-sweeney-sugeriu-cena-de-namor-em-vingadores-doutor-destino-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Tim Sweeney sugeriu cena de Namor em Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-5deb6183a4bf29c2",
+      "title": "Questry compra a produtora de anime GENCO",
+      "excerpt": "A produtora de anime GENCO passou a fazer parte da Questry, empresa japonesa de tecnologia financeira e blockchain.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "animacao",
+      "categoryName": "Anime",
+      "publishedAt": "2027-01-02T14:38:11Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/questry-compra-a-produtora-de-anime-genco",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/questry-compra-a-produtora-de-anime-genco-featured.webp",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Questry compra a produtora de anime GENCO",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-ca15b59c180bff8f",
+      "title": "Os 7 Filmes de Anime de Fantasia que Envelheceram Mal",
+      "excerpt": "Alguns filmes de anime de fantasia ainda chamam atenção pelo visual, mas têm histórias que hoje parecem apressadas ou difíceis de acompanhar.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T14:38:07Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-7-filmes-de-anime-de-fantasia-que-envelheceram-mal",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/os-7-filmes-de-anime-de-fantasia-que-envelheceram-mal-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 7 Filmes de Anime de Fantasia que Envelheceram Mal",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-1c6b83a753ace289",
+      "title": "7 vezes em que Trevor Slattery, o falso Mandarim, roubou a cena na Marvel!",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:34:20Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Legião dos Heróis",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/7-vezes-em-que-trevor-slattery-roubou-a-cena-no-mcu.html",
+      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2026/12/legiao_rz7TQHdUCvXt.jpg.webp",
+      "alt": "Imagem publicada por Legião dos Heróis",
+      "imageCredit": "Imagem: Legião dos Heróis",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "7 vezes em que Trevor Slattery, o falso Mandarim, roubou a cena na Marvel!",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a3b6722f58ca8db8",
+      "title": "Criador de Fortnite deu ideia sobre cena de Namor em Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T14:21:03Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/criador-de-fortnite-deu-ideia-sobre-cena-de-namor-em-vingadores-doutor-destino",
+      "image": "https://ovicio.com.br/wp-content/uploads/2026/09/20260902-doctor-doom-avengers-doomsday-namor.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Criador de Fortnite deu ideia sobre cena de Namor em Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-320ca754fb6b354a",
+      "title": "Doutor Destino passa 10 anos estudando antes de iniciar plano de vingança",
+      "excerpt": "O plano de vingança de Doutor Destino começa a tomar forma após uma década de estudos, segundo explicações dos diretores na versão comentada de Vingadores: Doutor Destino.",
+      "body": [
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:11:49Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Critical Hits",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/doutor-destino-passa-10-anos-estudando-antes-de-iniciar-plano-de-vinganca",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/doutor-destino-passa-10-anos-estudando-antes-de-iniciar-plano-de-vinganca-featured.jpg",
+      "alt": "Imagem publicada por Critical Hits",
+      "imageCredit": "Imagem: Critical Hits",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Doutor Destino passa 10 anos estudando antes de iniciar plano de vingança",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-2de6ac5be45921f2",
+      "title": "Vingadores: Doutor Destino | Irmãos Russo revelam como surgiu ideia de Namor abrir o mar",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:11:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-revelam-decisao-namor-abrir-o-mar",
+      "image": "https://cdn.ome.lt/auUkeSyfjnlmf43D2IxlKV2Vdbc=/1200x630/smart/filters:format(webp)/extras/conteudos/wakanda.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Irmãos Russo revelam como surgiu ideia de Namor abrir o mar",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-972e623de31ad7b8",
+      "title": "Da Marvel aos Dramas Clássicos: Dez Filmes Essenciais de Gwyneth Paltrow",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T14:09:30Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "popcollider.com.br",
+      "sourceUrl": "https://popcollider.com.br/materia/da-marvel-aos-dramas-classicos-dez-filmes-essenciais-de-gwyneth-paltrow",
+      "image": "https://popcollider.com.br/wp-content/uploads/2027/01/da-marvel-aos-dramas-classicos-dez-filmes-essenciais-de-gwyneth-paltrow-53cd4c5e5c-1024x576.avif",
+      "alt": "Imagem publicada por popcollider.com.br",
+      "imageCredit": "Imagem: popcollider.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Da Marvel aos Dramas Clássicos: Dez Filmes Essenciais de Gwyneth Paltrow",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-207728e72277a93d",
+      "title": "Vingadores: Doutor Destino | Irmãos Russo explicam o porquê de Steve Rogers não erguer mais Mjolnir",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T13:52:00Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-explicam-porque-steve-rogers-nao-erguer-mais-mjolnir",
+      "image": "https://cdn.ome.lt/ZytMthT8YVLkpFjUBzQP6n4-rkc=/1200x630/smart/filters:format(webp)/extras/conteudos/mjolnir.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Doutor Destino | Irmãos Russo explicam o porquê de Steve Rogers não erguer mais Mjolnir",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-d3e00401c72ffa55",
       "title": "Marvel homenageia Viúva Negra de Scarlett Johansson após referência em 'Vingadores: Doutor Destino'",
@@ -29,51 +655,25 @@
       }
     },
     {
-      "id": "radar-627bea23bc61840b",
-      "title": "Joe Russo diz que Steve Rogers é o filme mais perigoso do Universo Marvel",
-      "excerpt": "",
+      "id": "radar-661725d6a4dc97ef",
+      "title": "Joe Russo chama Steve Rogers de personagem mais perigoso da Marvel",
+      "excerpt": "Steve Rogers pode ser o responsável pela destruição do Multiverso em Vingadores: Doutor Destino.",
       "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2027-01-02T13:43:20Z",
       "displayDate": "2 jan. 2027",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/joe-russo-diz-que-steve-rogers-e-o-filme-mais-perigoso-do-universo-marvel",
-      "image": "https://ovicio.com.br/wp-content/uploads/2027/01/20270102-steve-rogers.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Joe Russo diz que Steve Rogers é o filme mais perigoso do Universo Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e81201a38eb1a211",
-      "title": "BLOODPULSE chega à Steam em 2027 com tiros que mudam durante a luta",
-      "excerpt": "A AzoresDeep apresentou BLOODPULSE, roguelite de ação com lançamento previsto para meados de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-02T13:39:17Z",
-      "displayDate": "2 jan. 2027",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/bloodpulse-chega-a-steam-em-2027-com-tiros-que-mudam-durante-a-luta",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/bloodpulse-chega-a-steam-em-2027-com-tiros-que-mudam-durante-a-luta-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/joe-russo-chama-steve-rogers-de-personagem-mais-perigoso-da-marvel",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/joe-russo-chama-steve-rogers-de-personagem-mais-perigoso-da-marvel-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "BLOODPULSE chega à Steam em 2027 com tiros que mudam durante a luta",
+      "originalTitle": "Joe Russo chama Steve Rogers de personagem mais perigoso da Marvel",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -133,292 +733,6 @@
       }
     },
     {
-      "id": "radar-d7c30ffc03e3ad1a",
-      "title": "Battlestate adia medidas contra SPT e promete suporte oficial a mods em Tarkov",
-      "excerpt": "A Battlestate Games vai adiar as medidas legais contra o SPT, projeto que permite jogar Escape from Tarkov em uma experiência modificada para um jogador.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-02T13:23:35Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/battlestate-adia-medidas-contra-spt-e-promete-suporte-oficial-a-mods-em-tarkov",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/battlestate-adia-medidas-contra-spt-e-promete-suporte-oficial-a-mods-em-tarkov-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Battlestate adia medidas contra SPT e promete suporte oficial a mods em Tarkov",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e1679f018e8e239d",
-      "title": "One Piece prepara quatro anúncios para celebrar 30 anos do mangá",
-      "excerpt": "Os 30 anos do mangá de One Piece devem trazer novidades para a franquia ao longo de 2027.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-02T13:07:19Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/one-piece-prepara-quatro-anuncios-para-celebrar-30-anos-do-manga",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/one-piece-prepara-quatro-anuncios-para-celebrar-30-anos-do-manga-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "One Piece prepara quatro anúncios para celebrar 30 anos do mangá",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-248fa92daac3be62",
-      "title": "Connor Storrie, de Rivalidade Ardente, será vilão de Ryan Gosling em Motoqueiro Fantasma",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Capricho. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T13:06:42Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Capricho",
-      "sourceUrl": "https://capricho.abril.com.br/entretenimento/connor-storrie-de-rivalidade-ardente-sera-vilao-de-ryan-gosling-em-motoqueiro-fantasma",
-      "image": "https://capricho.abril.com.br/wp-content/uploads/2027/01/Connor-Storrie-sera-vilao-em-Motoqueiro-Fantasma.png?quality=85&strip=info&resize=1200,630&crop=1",
-      "alt": "Imagem publicada por Capricho",
-      "imageCredit": "Imagem: Capricho",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Connor Storrie, de Rivalidade Ardente, será vilão de Ryan Gosling em Motoqueiro Fantasma",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-da3651b86323785a",
-      "title": "Meio milhão de avaliações no Steam ajudam a explicar por que usar IA gera tanta reação negativa nos jogos",
-      "excerpt": "Os jogadores nem sempre rejeitam a tecnologia em si, mas sim a forma como ela é utilizada Pesquisadores da Northeastern University desenvolveram um estudo sobre a recepção dos jogadores em relação à inteligência artificial.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2027-01-02T13:02:28Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/steam/158883/meio-milhao-de-avaliacoes-no-steam-ajudam-a-explicar-por-que-usar-ia-gera-tanta-reacao-negativa-nos",
-      "image": "https://sm.ign.com/ign_br/screenshot/default/imagem_5s87.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Meio milhão de avaliações no Steam ajudam a explicar por que usar IA gera tanta reação negativa nos jogos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-2a620afb6714b953",
-      "title": "Irmãos Russo dizem que foi difícil escrever o roteiro de Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T12:45:12Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/irmaos-russo-dizem-que-foi-dificil-escrever-o-roteiro-de-vingadores-doutor-destino",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261229-joe-russo-e-a-contratacao-de-downey-em-vingadores-doutor-destino.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Irmãos Russo dizem que foi difícil escrever o roteiro de Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9ebe818feef5894a",
-      "title": "Os 7 Grupos de Hunter x Hunter Mais Fortes que a Trupe Fantasma",
-      "excerpt": "A Trupe Fantasma é temida por sua força e pela experiência de seus integrantes, mas não é a única ameaça de peso em Hunter x Hunter.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-02T12:38:04Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/os-7-grupos-de-hunter-x-hunter-mais-fortes-que-a-trupe-fantasma",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/os-7-grupos-de-hunter-x-hunter-mais-fortes-que-a-trupe-fantasma-4.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Os 7 Grupos de Hunter x Hunter Mais Fortes que a Trupe Fantasma",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-5ecaa385433fbd0b",
-      "title": "Filme de abertura de Fate/EXTRA Record é divulgado",
-      "excerpt": "O jogo tem lançamento marcado para o final de janeiro.",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-02T12:33:00Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2027/1/2/fate-extra-record-jogo-abertura",
-      "image": "https://a.storyblok.com/f/178900/1280x720/8e219c1855/fate-extra-record-opening-movie.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Filme de abertura de Fate/EXTRA Record é divulgado",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ef7db59a57e1e23d",
-      "title": "Reed Richards será o braço direito de Destino, indica Joe Russo",
-      "excerpt": "Quem esperava ver Reed Richards batendo de frente com seu maior rival pode se surpreender em Guerras Secretas.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T12:26:25Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/reed-richards-sera-o-braco-direito-de-destino-indica-joe-russo",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/reed-richards-sera-o-braco-direito-do-doutor-destino-em-vingadores-doutor-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Reed Richards será o braço direito de Destino, indica Joe Russo",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-72db19e3e610e811",
-      "title": "Irmãos Russo confirmam que escreveram abertura de Doutor Destino com Ryan Reynolds e Hugh Jackman",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T12:18:07Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/irmaos-russo-confirmam-que-escreveram-abertura-de-doutor-destino-com-ryan-reynolds-e-hugh-jackman",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/12/20261201-tobey-maguire-ryan-reynolds-e-hugh-jackman-de-deadpool-wolverine.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Irmãos Russo confirmam que escreveram abertura de Doutor Destino com Ryan Reynolds e Hugh Jackman",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-a83a21467731cfb6",
-      "title": "4ª temporada de Laid-Back Camp ganha data de estreia",
-      "excerpt": "Série retorna no dia 1º de abril.",
-      "body": [
-        "Confira a cobertura completa em Crunchyroll Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-02T12:13:00Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Crunchyroll Brasil",
-      "sourceUrl": "https://crunchyroll.com/pt-br/news/latest/2027/1/2/laid-back-camp-4-temporada-1-abril-2027",
-      "image": "https://a.storyblok.com/f/178900/1920x1080/147062e229/laid-back-camp-season-3.png",
-      "alt": "Imagem publicada por Crunchyroll Brasil",
-      "imageCredit": "Imagem: Crunchyroll Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "4ª temporada de Laid-Back Camp ganha data de estreia",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-65cce3894771c2a9",
-      "title": "8 versões do Homem-Aranha que merecem uma série própria!",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T12:11:43Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/lista/8-versoes-do-homem-aranha-que-dariam-uma-otima-serie-propria.html",
-      "image": "https://kanto.legiaodosherois.com.br/w1200/wp-content/uploads/2023/06/legiao_grSc5yPOHGEK.jpg.webp",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "8 versões do Homem-Aranha que merecem uma série própria!",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-fe44070955bb3401",
       "title": "Avengers: Doomsday Estreia com Nota Baixa no Rotten Tomatoes e Histórico Desafiador para a Marvel",
       "excerpt": "",
@@ -447,165 +761,9 @@
       }
     },
     {
-      "id": "radar-55ad7b41fc7302ad",
-      "title": "Hotel Paraíso chega à Steam em março com demo grátis",
-      "excerpt": "Hotel Paraíso será lançado em 3 de março de 2027 para Windows, macOS e Linux, anunciou o estúdio Azulón Dev.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2027-01-02T12:04:22Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/hotel-paraiso-chega-a-steam-em-marco-com-demo-gratis",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/hotel-paraiso-chega-a-steam-em-marco-com-demo-gratis-featured.webp",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Hotel Paraíso chega à Steam em março com demo grátis",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-02a8dd7f3d092095",
-      "title": "Esperava há 15 anos que esperava por um jogo assim: veteranos de The Witcher 2 combinam estilo de Arcane com fantasia gótica sombria",
-      "excerpt": "Koshmar: The Last Reverie se inspira na série de American McGee e em Arcane, mas acrescenta opções de escolha, combate do tipo hack and slash e mundos oníricos Há uma decisão da EA que ainda tenho dificuldade em aceitar.",
-      "body": [
-        "Confira a cobertura completa em IGN Brasil. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-02T12:02:31Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "IGN Brasil",
-      "sourceUrl": "https://br.ign.com/koshmar-the-last-reverie/158913/esperava-ha-15-anos-que-esperava-por-um-jogo-assim-veteranos-de-the-witcher-2-combinam-estilo-de-arc",
-      "image": "https://sm.ign.com/ign_br/photo/default/blob_v4y1.jpg",
-      "alt": "Imagem publicada por IGN Brasil",
-      "imageCredit": "Imagem: IGN Brasil",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Esperava há 15 anos que esperava por um jogo assim: veteranos de The Witcher 2 combinam estilo de Arcane com fantasia gótica sombria",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ad9079b3f6a3a5d5",
-      "title": "Após Vingadores: Doutor Destino, Marvel realmente prepara o retorno de um herói querido do MCU",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em AdoroCinema. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T12:00:00Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "AdoroCinema",
-      "sourceUrl": "https://www.adorocinema.com/noticias/filmes/noticia-1000229648",
-      "image": "https://br.web.img3.acsta.net/img/40/6c/406c24bfa2f93c0f3abc11c058d3ed56.jpg",
-      "alt": "Imagem publicada por AdoroCinema",
-      "imageCredit": "Imagem: AdoroCinema",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Após Vingadores: Doutor Destino, Marvel realmente prepara o retorno de um herói querido do MCU",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-84a64d13613f5e2b",
-      "title": "Joe Russo diz que Loki não tinha um plano em Vingadores: Doutor Destino",
-      "excerpt": "Uma teoria sobre o plano de Loki em Vingadores: Doutor Destino pode não refletir as intenções do personagem.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T11:46:10Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/joe-russo-diz-que-loki-nao-tinha-um-plano-em-vingadores-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/joe-russo-diz-que-loki-nao-tinha-um-plano-em-vingadores-doutor-destino-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Joe Russo diz que Loki não tinha um plano em Vingadores: Doutor Destino",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-23734bfcd9a799e6",
-      "title": "'Vingadores: Doutor Destino' tem cópia oficial vazada e assusta a Marvel",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Estado de Minas. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T11:43:00Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Estado de Minas",
-      "sourceUrl": "https://www.em.com.br/cultura/2027/01/7562262-vingadores-doutor-destino-tem-copia-oficial-vazada-e-assusta-a-marvel.html",
-      "image": "https://midias.em.com.br/_midias/jpg/2027/01/02/7562262-e2df659a512242bc9fd982d8acdfb251-68537640.jpg?20270102084319?20270102084319",
-      "alt": "Imagem publicada por Estado de Minas",
-      "imageCredit": "Imagem: Estado de Minas",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "'Vingadores: Doutor Destino' tem cópia oficial vazada e assusta a Marvel",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-9f95a5a7b743e5c0",
-      "title": "5 Projetos do Studio Ghibli Podem Virar Sets de LEGO em 2027",
-      "excerpt": "Cinco projetos inspirados em filmes do Studio Ghibli chegaram à etapa de avaliação do LEGO Ideas e podem se tornar sets oficiais.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "colecionaveis",
-      "categoryName": "Colecionáveis",
-      "publishedAt": "2027-01-02T11:38:02Z",
-      "displayDate": "2 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/5-projetos-de-studio-ghibli-podem-virar-sets-de-lego-em-2027-6.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "5 Projetos do Studio Ghibli Podem Virar Sets de LEGO em 2027",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-0c69b6735cc85afa",
-      "title": "Irmãos Russo explicam influência de Hitchcock em Vingadores: Doutor Destino",
-      "excerpt": "A influência de Hitchcock ajuda a explicar por que Victor Von Doom é apresentado como possível aliado em Vingadores: Doutor Destino, apesar de o público saber que ele é o vilão.",
+      "id": "radar-d81783204271c639",
+      "title": "Irmãos Russo explicam por que Doutor Destino captura heróis",
+      "excerpt": "O Doutor Destino captura seus inimigos em vez de eliminá-los em Vingadores: Doutor Destino, e a decisão terá uma explicação ligada ao próximo filme dos Vingadores.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
@@ -614,14 +772,14 @@
       "publishedAt": "2027-01-02T11:25:20Z",
       "displayDate": "2 jan. 2027",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-explicam-influencia-de-hitchcock-em-vingadores-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/irmaos-russo-explicam-influencia-de-hitchcock-em-vingadores-doutor-destino-featured.webp",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-explicam-por-que-doutor-destino-captura-herois",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/irmaos-russo-explicam-por-que-doutor-destino-captura-herois-featured.jpg",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Irmãos Russo explicam influência de Hitchcock em Vingadores: Doutor Destino",
+      "originalTitle": "Irmãos Russo explicam por que Doutor Destino captura heróis",
       "tags": [
         "escalacao"
       ],
@@ -709,32 +867,6 @@
       }
     },
     {
-      "id": "radar-0258e685f268fae1",
-      "title": "Rumor: David Ellison não pretende reiniciar o DCU e vai esperar reação de Homem do Amanhã",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T23:42:51Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "O Vício",
-      "sourceUrl": "https://ovicio.com.br/rumor-david-ellison-nao-pretende-reiniciar-o-dcu-e-vai-esperar-reacao-de-homem-do-amanha",
-      "image": "https://ovicio.com.br/wp-content/uploads/2026/10/20261005-james-gunn-e-david-ellison-da-skydance.jpg",
-      "alt": "Imagem publicada por O Vício",
-      "imageCredit": "Imagem: O Vício",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Rumor: David Ellison não pretende reiniciar o DCU e vai esperar reação de Homem do Amanhã",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-7dee89fe93c84862",
       "title": "Em “Doomsday”, Robert Downey Jr. teve que enfrentar o desafio da Marvel sem seu maior amuleto: “Tudo fica mais difícil”",
       "excerpt": "",
@@ -780,6 +912,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Rumor: LEGO Star Wars - A Saga Skywalker pode ganhar versão para Nintendo Switch 2",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-95e16d0ef3e7f3ad",
+      "title": "MCU foi responsável por 12% da bilheteria mundial em 2026, e arrecadou mais que Warner e Paramount juntas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T23:00:00Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/mcu-foi-responsavel-12-por-cento-bilheteria-mundial-2026-superior-warner-e-paramount-juntas",
+      "image": "https://cdn.ome.lt/XH2NB78oARsC6Lr2iSPkgwBAJP4=/1200x630/smart/filters:format(webp)/extras/conteudos/avengers-2026-m.webp",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "MCU foi responsável por 12% da bilheteria mundial em 2026, e arrecadou mais que Warner e Paramount juntas",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -839,58 +997,6 @@
       }
     },
     {
-      "id": "radar-b00c0b9f187f5dab",
-      "title": "Novo filme dos Vingadores vaza em 4K e arrecadação poderá ser afetada",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T20:52:54Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "UOL",
-      "sourceUrl": "https://www.uol.com.br/splash/noticias/2027/01/01/disney-age-contra-contas-apos-vazamento-de-filme-dos-vingadores-em-4k.ghtm",
-      "image": "https://conteudo.imguol.com.br/c/splash/94/2026/12/16/vingadores-doutor-destino-e-o-filme-mais-mal-avaliado-da-franquia-1797450094516_v2_615x300.png",
-      "alt": "Imagem publicada por UOL",
-      "imageCredit": "Imagem: UOL",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Novo filme dos Vingadores vaza em 4K e arrecadação poderá ser afetada",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-43b12076f4bceece",
-      "title": "“Vingadores: Doutor Destino\" vaza em alta definição e Marvel inicia caça aos links piratas",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Bnews. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T20:46:00Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Bnews",
-      "sourceUrl": "https://www.bnews.com.br/noticias/bnews-pop/vingadores-doutor-destino-e-divulgado-ilegalmente-em-alta-definicao-e-marvel-inicia-caca-aos-links-piratas.html",
-      "image": "https://www.bnews.com.br/media/_versions/2027/01/vingadores_widelg.jpg",
-      "alt": "Imagem publicada por Bnews",
-      "imageCredit": "Imagem: Bnews",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "“Vingadores: Doutor Destino\" vaza em alta definição e Marvel inicia caça aos links piratas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-e35d5a181f41cbec",
       "title": "Spin-off de Superman de James Gunn deixa de lado problema que afetou o filme de 2025",
       "excerpt": "",
@@ -943,6 +1049,32 @@
       }
     },
     {
+      "id": "radar-b4159e12cfac1670",
+      "title": "Trailers do filme Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T19:44:44Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Ingresso.com",
+      "sourceUrl": "https://www.ingresso.com/filme/vingadores-doutor-destino/trailers?city=sao-paulo&partnership=home%3Futm_campaign%3DShare",
+      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/vingadores-doutor-destino/40c501ab-ca27-4a49-a2a2-2be45e2b4f21.webp",
+      "alt": "Imagem publicada por Ingresso.com",
+      "imageCredit": "Imagem: Ingresso.com",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Trailers do filme Vingadores: Doutor Destino",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-b28d8f3469a86087",
       "title": "Batman | Cena do funeral é destaque em novo teaser",
       "excerpt": "",
@@ -969,51 +1101,25 @@
       }
     },
     {
-      "id": "radar-cd7496eb480f8bac",
-      "title": "‘Brincando de Batman’",
+      "id": "radar-fe9879252514aaae",
+      "title": "Vingadores: Doutor Destino vaza em 4K na internet; Marvel remove publicações",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Angelo Rigon. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T19:06:57Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Angelo Rigon",
-      "sourceUrl": "https://angelorigon.com.br/2027/01/01/brincando-de-batman",
-      "image": "https://angelorigon.com.br/wp-content/uploads/2026/08/Moro.webp",
-      "alt": "Imagem publicada por Angelo Rigon",
-      "imageCredit": "Imagem: Angelo Rigon",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "‘Brincando de Batman’",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1c1c5a7e578623e5",
-      "title": "Loki chega ao topo do Disney+ após estreia de Vingadores: Doutor Destino",
-      "excerpt": "A série Loki chegou ao topo do Disney+ entre as produções de TV mais assistidas no mundo após a estreia de Vingadores: Doutor Destino.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Cinesia Geek. A matéria original reúne os detalhes desta atualização."
       ],
       "category": "cinema",
       "categoryName": "Cinema & séries",
       "publishedAt": "2027-01-01T19:03:59Z",
       "displayDate": "1 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/loki-chega-ao-topo-do-disney-apos-estreia-de-vingadores-doutor-destino",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/loki-volta-ao-topo-do-disney-apos-estreia-de-vingadores-doutor-destino-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
+      "sourceName": "Cinesia Geek",
+      "sourceUrl": "https://cinesiageek.com.br/vingadores-doutor-destino-vaza-em-4k-na-internet-marvel-remove-publicacoes",
+      "image": "https://cinesiageek.com.br/wp-content/uploads/2026/12/Vingadores-Doutor-Destino_bilheteria.webp",
+      "alt": "Imagem publicada por Cinesia Geek",
+      "imageCredit": "Imagem: Cinesia Geek",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Loki chega ao topo do Disney+ após estreia de Vingadores: Doutor Destino",
+      "originalTitle": "Vingadores: Doutor Destino vaza em 4K na internet; Marvel remove publicações",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -1067,6 +1173,60 @@
       "translated": false,
       "originalTitle": "‘Vingadores: Doutor Destino’ vaza em alta definição na internet duas semanas após estreia",
       "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-27bcf5ac3f657e7b",
+      "title": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-01T17:08:00Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/os-3-melhores-jogos-de-videogame-de-todos-os-tempos-segundo-david-corenswet,09c5a9c6adb4783967326db74b6330a5iuzbuij4.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2027/01/01/743714478-nepobaby-david-corenswet-o-superman-e-neto-de-autor-de-famosa-serie-de-livros-infantis-2224103825.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-d1846f935cd8f1a2",
+      "title": "Adria Arjona aparece com capa em foto do set de Man of Tomorrow",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Mix Vale. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T16:33:28Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Mix Vale",
+      "sourceUrl": "https://www.mixvale.com.br/2027/01/01/adria-arjona-aparece-com-capa-em-foto-do-set-de-man-of-tomorrow",
+      "image": "https://www.mixvale.com.br/wp-content/uploads/2026/04/Adria-Arjona-1200x675.jpg",
+      "alt": "Imagem publicada por Mix Vale",
+      "imageCredit": "Imagem: Mix Vale",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Adria Arjona aparece com capa em foto do set de Man of Tomorrow",
+      "tags": [
+        "escalacao"
+      ],
       "editorialReview": {
         "status": "native",
         "policyVersion": 2
