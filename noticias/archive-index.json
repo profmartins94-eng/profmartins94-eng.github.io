@@ -1,7 +1,235 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T09:47:46.716086Z",
+  "updatedAt": "2027-01-02T11:52:00.872735Z",
   "articles": [
+    {
+      "id": "radar-63e43d1fa5361c19",
+      "publishedAt": "2027-01-02T11:46:10Z",
+      "title": "Loki não tinha um plano em Vingadores: Doutor Destino, revela Joe Russo",
+      "sourceUrl": "https://ovicio.com.br/loki-nao-tinha-um-plano-em-vingadores-doutor-destino-revela-joe-russo",
+      "originalTitle": "Loki não tinha um plano em Vingadores: Doutor Destino, revela Joe Russo",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-9f95a5a7b743e5c0",
+      "publishedAt": "2027-01-02T11:38:02Z",
+      "title": "5 Projetos do Studio Ghibli Podem Virar Sets de LEGO em 2027",
+      "sourceUrl": "https://criticalhits.com.br/anime/5-projetos-do-studio-ghibli-podem-virar-sets-de-lego-em-2027",
+      "originalTitle": "5 Projetos do Studio Ghibli Podem Virar Sets de LEGO em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0c69b6735cc85afa",
+      "publishedAt": "2027-01-02T11:25:20Z",
+      "title": "Irmãos Russo explicam influência de Hitchcock em Vingadores: Doutor Destino",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/irmaos-russo-explicam-influencia-de-hitchcock-em-vingadores-doutor-destino",
+      "originalTitle": "Irmãos Russo explicam influência de Hitchcock em Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-66695537df2b6c50",
+      "publishedAt": "2027-01-02T11:24:48Z",
+      "title": "AMD mantém suporte ao AM4 em 2027 e destaca Ryzen 5 5500F",
+      "sourceUrl": "https://criticalhits.com.br/tech/amd-mantem-suporte-ao-am4-em-2027-e-destaca-ryzen-5-5500f",
+      "originalTitle": "AMD mantém suporte ao AM4 em 2027 e destaca Ryzen 5 5500F",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-7c12dc968f8ec891",
+      "publishedAt": "2027-01-02T11:24:02Z",
+      "title": "Motomu Toriyama temeu que Final Fantasy VII não vendesse bem",
+      "sourceUrl": "https://criticalhits.com.br/games/motomu-toriyama-temeu-que-final-fantasy-vii-nao-vendesse-bem",
+      "originalTitle": "Motomu Toriyama temeu que Final Fantasy VII não vendesse bem",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-0fe6885413d97de9",
+      "publishedAt": "2027-01-02T11:02:58Z",
+      "title": "10 personagens da Marvel que são ainda mais interessantes sem o uniforme",
+      "sourceUrl": "https://www.legiaodosherois.com.br/lista/10-personagens-da-marvel-cuja-vida-fora-do-uniforme-rende-as-melhores-historias.html",
+      "originalTitle": "10 personagens da Marvel que são ainda mais interessantes sem o uniforme",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e31ec3f97d74def5",
+      "publishedAt": "2027-01-02T11:02:32Z",
+      "title": "Ex-desenvolvedor do GTA 5 acredita que Rockstar já vem trabalhando EM Red Dead Redemption 3 há algum tempo, mas alerta para uma grande mudança",
+      "sourceUrl": "https://br.ign.com/red-dead-redemption-2/158910/ex-desenvolvedor-do-gta-5-acredita-que-rockstar-ja-vem-trabalhando-em-red-dead-redemption-3-ha-algum",
+      "originalTitle": "Ex-desenvolvedor do GTA 5 acredita que Rockstar já vem trabalhando EM Red Dead Redemption 3 há algum tempo, mas alerta para uma grande mudança",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-32f4093ed7b62755",
+      "publishedAt": "2027-01-02T10:56:20Z",
+      "title": "Criador de Phineas & Ferb diz que eles sobreviveram aos eventos de Vingadores: Doutor Destino",
+      "sourceUrl": "https://ovicio.com.br/criador-de-phineas-ferb-diz-que-eles-sobreviveram-aos-eventos-de-vingadores-doutor-destino",
+      "originalTitle": "Criador de Phineas & Ferb diz que eles sobreviveram aos eventos de Vingadores: Doutor Destino",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dd7dfcdc4025e47b",
+      "publishedAt": "2027-01-02T10:38:01Z",
+      "title": "Os 6 Personagens Mais Fortes de Naruto que Não Lutaram na Quarta Guerra Ninja",
+      "sourceUrl": "https://criticalhits.com.br/anime/os-6-personagens-mais-fortes-de-naruto-que-nao-lutaram-na-quarta-guerra-ninja",
+      "originalTitle": "Os 6 Personagens Mais Fortes de Naruto que Não Lutaram na Quarta Guerra Ninja",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-dbfe74483092020f",
+      "publishedAt": "2027-01-02T10:34:55Z",
+      "title": "Mangá de Enewald estreia na Comic Zenon e ganha capítulo em inglês",
+      "sourceUrl": "https://criticalhits.com.br/anime/manga-de-enewald-estreia-na-comic-zenon-e-ganha-capitulo-em-ingles",
+      "originalTitle": "Mangá de Enewald estreia na Comic Zenon e ganha capítulo em inglês",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a535d5bc075b37c4",
+      "publishedAt": "2027-01-02T10:24:07Z",
+      "title": "Liam Neeson não vê espaço para novo filme de Busca Implacável",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/liam-neeson-nao-ve-espaco-para-novo-filme-de-busca-implacavel",
+      "originalTitle": "Liam Neeson não vê espaço para novo filme de Busca Implacável",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6177cbd4dae4ad0c",
+      "publishedAt": "2027-01-02T10:23:15Z",
+      "title": "Walking in Your Tracks ganhará série live-action",
+      "sourceUrl": "https://criticalhits.com.br/anime/walking-in-your-tracks-ganhara-serie-live-action",
+      "originalTitle": "Walking in Your Tracks ganhará série live-action",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b81f3ac014c9239f",
+      "publishedAt": "2027-01-02T10:20:15Z",
+      "title": "Lucid Dream Hero chega grátis ao Android com chefes do cotidiano",
+      "sourceUrl": "https://criticalhits.com.br/games/lucid-dream-hero-chega-gratis-ao-android-com-chefes-do-cotidiano",
+      "originalTitle": "Lucid Dream Hero chega grátis ao Android com chefes do cotidiano",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-299c5312a416a6f7",
+      "publishedAt": "2027-01-02T10:18:15Z",
+      "title": "Deck of Ashes chega à GOG em versão sem DRM",
+      "sourceUrl": "https://criticalhits.com.br/games/deck-of-ashes-chega-a-gog-em-versao-sem-drm",
+      "originalTitle": "Deck of Ashes chega à GOG em versão sem DRM",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-6b8c0d2043de5a69",
+      "publishedAt": "2027-01-02T10:13:57Z",
+      "title": "Blackmere, comédia do criador de Black Mirror, estreia em 11 de fevereiro",
+      "sourceUrl": "https://criticalhits.com.br/cinema-e-tv/blackmere-comedia-do-criador-de-black-mirror-estreia-em-11-de-fevereiro",
+      "originalTitle": "Blackmere, comédia do criador de Black Mirror, estreia em 11 de fevereiro",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-cd46b59d697f223f",
+      "publishedAt": "2027-01-02T10:12:48Z",
+      "title": "BanG Dream! lança vídeo de Umiri Yahata antes da estreia",
+      "sourceUrl": "https://criticalhits.com.br/anime/bang-dream-lanca-video-de-umiri-yahata-antes-da-estreia",
+      "originalTitle": "BanG Dream! lança vídeo de Umiri Yahata antes da estreia",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a90f2b6c2d9195b1",
+      "publishedAt": "2027-01-02T10:12:02Z",
+      "title": "Firefly Wedding confirma 2ª temporada para 2027 e ganha trailer",
+      "sourceUrl": "https://criticalhits.com.br/anime/firefly-wedding-confirma-2a-temporada-para-2027-e-ganha-trailer",
+      "originalTitle": "Firefly Wedding confirma 2ª temporada para 2027 e ganha trailer",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-134f76c679dd55c4",
+      "publishedAt": "2027-01-02T10:00:00Z",
+      "title": "Calendário da Marvel: todos os filmes e séries que estreiam em 2027",
+      "sourceUrl": "https://tangerina.uol.com.br/filmes-series/calendario-da-marvel-todos-os-filmes-e-series-que-estreiam-em-2027",
+      "originalTitle": "Calendário da Marvel: todos os filmes e séries que estreiam em 2027",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-273974d4e2098de8",
+      "publishedAt": "2027-01-02T09:49:43Z",
+      "title": "Robert Downey Jr. superou 7 anos de depressão.",
+      "sourceUrl": "https://www.vietnam.vn/pt/robert-downey-jr-vuot-qua-7-nam-tram-cam",
+      "originalTitle": "Robert Downey Jr. superou 7 anos de depressão.",
+      "translated": false,
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
     {
       "id": "radar-e82a633675716806",
       "publishedAt": "2027-01-02T09:38:01Z",
