@@ -1,27 +1,183 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2027-01-02T01:31:17.581511Z",
+  "updatedAt": "2027-01-02T03:34:57.321863Z",
   "articles": [
     {
-      "id": "radar-a16fb695e51faae5",
-      "title": "Cozy Dungeons mistura masmorras e reformas em novo RPG",
-      "excerpt": "Cozy Dungeons combina exploração de masmorras, combate e quebra-cabeças com reformas e administração de uma guilda.",
+      "id": "radar-8fb7f69778b965a3",
+      "title": "Batman: Parte 2, com Robert Pattinson, tem estreia prevista para fevereiro de 2028",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em www.jwave.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T03:13:19Z",
+      "displayDate": "2 jan. 2027",
+      "sourceName": "www.jwave.com.br",
+      "sourceUrl": "https://www.jwave.com.br/2027/01/batman-parte-2-com-robert-pattinson-tem-estreia-prevista-para-fevereiro-de-2028",
+      "image": "https://www.jwave.com.br/wp-content/uploads/2027/01/batman-robert-pattinson-foto-divulgacao-warner-bros.webp",
+      "alt": "Imagem publicada por www.jwave.com.br",
+      "imageCredit": "Imagem: www.jwave.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Batman: Parte 2, com Robert Pattinson, tem estreia prevista para fevereiro de 2028",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-3789a4298adba667",
+      "title": "Os Heróis Subestimados do Universo Cinematográfico Marvel que Merecem Mais Espaço",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em popcollider.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T02:57:03Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "popcollider.com.br",
+      "sourceUrl": "https://popcollider.com.br/materia/os-herois-subestimados-do-universo-cinematografico-marvel-que-merecem-mais-espaco",
+      "image": "https://popcollider.com.br/wp-content/uploads/2027/01/os-herois-subestimados-do-universo-cinematografico-marvel-que-merecem-mais-espaco-b71dd94fd0.avif",
+      "alt": "Imagem publicada por popcollider.com.br",
+      "imageCredit": "Imagem: popcollider.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Os Heróis Subestimados do Universo Cinematográfico Marvel que Merecem Mais Espaço",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b8c016821d6f7c8e",
+      "title": "Rumor: LEGO Pokémon pode ganhar conjunto com Misty, Psyduck e Poké Bola em fevereiro",
+      "excerpt": "Um novo conjunto da linha LEGO Pokémon pode chegar às lojas em fevereiro de 2027 com uma minifigura de Misty, uma representação de Psyduck e uma Poké Bola.",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2027-01-02T02:29:29.836000Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2027/01/lego-pokemon-ganhar-misty-psyduck.html",
+      "image": "https://lh3.googleusercontent.com/-KrjaLO0slOI/azhgtYUnzfI/AAAAAAAAj5c/jzmK1oieggw1nCZIDRjOPJpXooEGciOhwCNcBGAsYHQ/s72-w640-h320-c/lego-pokemon-ganhar-misty-psyduck.jpg",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Rumor: LEGO Pokémon pode ganhar conjunto com Misty, Psyduck e Poké Bola em fevereiro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-a7177818ba05b88b",
+      "title": "Super Mario: LEGO divulga comercial para marcar chegada das minifiguras",
+      "excerpt": "A LEGO publicou um novo comercial para celebrar o lançamento das primeiras minifiguras tradicionais de Super Mario .",
+      "body": [
+        "Confira a cobertura completa em Nintendo Blast. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "colecionaveis",
+      "categoryName": "Colecionáveis",
+      "publishedAt": "2027-01-02T02:16:33.558000Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Nintendo Blast",
+      "sourceUrl": "https://www.nintendoblast.com.br/2027/01/super-mario-lego-comercial-marcar.html",
+      "image": "https://lh3.googleusercontent.com/-elLz4jnvouI/azhbpc5dHwI/AAAAAAAAj5U/N1qhP8pAH50WoWklkVdlJZKQhOgnlTSVACNcBGAsYHQ/s72-w640-h360-c/lego-comercial-marcar-chegada.jpg",
+      "alt": "Imagem publicada por Nintendo Blast",
+      "imageCredit": "Imagem: Nintendo Blast",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Super Mario: LEGO divulga comercial para marcar chegada das minifiguras",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-c9e1a9b003bfea1d",
+      "title": "Pantera Negra: O Primeiro Longa da Marvel com Indicação ao Oscar de Atuação",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em boca.com.br. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T02:11:25Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "boca.com.br",
+      "sourceUrl": "https://boca.com.br/cultura/pantera-negra-oscar-atuacao",
+      "image": "https://images.boca.com.br/upload/imagens-resizes/5ce37e3488829b4bc8a7db95e5071ebb_858x483.jpg",
+      "alt": "Imagem publicada por boca.com.br",
+      "imageCredit": "Imagem: boca.com.br",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Pantera Negra: O Primeiro Longa da Marvel com Indicação ao Oscar de Atuação",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-abfa807e3cb8a0d9",
+      "title": "Marvel fatura US$ 4,4 bi em 2026 e supera Warner e Paramount juntas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em TV Sim Brasil. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T02:11:00Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "TV Sim Brasil",
+      "sourceUrl": "https://tvsimbrasil.com.br/brasil/noticias/noticia/2027/01/01/marvel-fatura-4-4-bi-2026-supera-warner-paramount-juntas",
+      "image": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2Fd17b3fa3-a9a3-4785-a6f1-1036f2a33a3d.webp&w=1200&q=75",
+      "alt": "Imagem publicada por TV Sim Brasil",
+      "imageCredit": "Imagem: TV Sim Brasil",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Marvel fatura US$ 4,4 bi em 2026 e supera Warner e Paramount juntas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-19a9b954463c0efe",
+      "title": "BLACKBELL libera demo grátis com modo The Spire na Steam",
+      "excerpt": "A demo grátis de BLACKBELL já permite testar The Spire, modo de combate em torre que coloca a montagem da equipe no centro da estratégia.",
       "body": [
         "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2027-01-02T01:27:37Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-02T01:55:52Z",
       "displayDate": "1 jan. 2027",
       "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/cozy-dungeons-mistura-masmorras-e-reformas-em-novo-rpg",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/cozy-dungeons-mistura-masmorras-e-reformas-em-novo-rpg-featured.jpg",
+      "sourceUrl": "https://criticalhits.com.br/games/blackbell-libera-demo-gratis-com-modo-the-spire-na-steam",
+      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/blackbell-libera-demo-gratis-com-modo-the-spire-na-steam-featured.webp",
       "alt": "Imagem publicada por Critical Hits",
       "imageCredit": "Imagem: Critical Hits",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Cozy Dungeons mistura masmorras e reformas em novo RPG",
+      "originalTitle": "BLACKBELL libera demo grátis com modo The Spire na Steam",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -48,6 +204,32 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Vingadores: Doutor Destino passa a marca de 1.7 bilhão de dólares em bilheteria",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e08dd2f87dff94dd",
+      "title": "Vingadores: Guerras Secretas | Marvel revela Deus Imperador Destino em live oficial",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-02T01:13:49Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Omelete",
+      "sourceUrl": "https://www.omelete.com.br/filmes/vingadores-guerras-secretas-marvel-revela-deus-imperador-destino-em-live-oficial",
+      "image": "https://cdn.ome.lt/-6tarIExEcmq-N4G3L_-sHjumLg=/1200x630/smart/filters:format(webp)/extras/conteudos/Captura_de_Tela_2026-12-28_at_15.16.23.png",
+      "alt": "Imagem publicada por Omelete",
+      "imageCredit": "Imagem: Omelete",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Vingadores: Guerras Secretas | Marvel revela Deus Imperador Destino em live oficial",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -83,58 +265,6 @@
       }
     },
     {
-      "id": "radar-8551459030a65a35",
-      "title": "Quando a Mulher Invisível virou uma das ameaças do Quarteto Fantástico",
-      "excerpt": "Sue Storm precisou enfrentar seu lado sombrio",
-      "body": [
-        "Confira a cobertura completa em Legião dos Heróis. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "geek",
-      "categoryName": "Universo geek",
-      "publishedAt": "2027-01-02T00:56:35Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Legião dos Heróis",
-      "sourceUrl": "https://www.legiaodosherois.com.br/2027/quando-a-mulher-invisivel-virou-uma-das-ameacas-do-quarteto-fantastico.html",
-      "image": "https://johto.legiaodosherois.com.br/wp-content/uploads/2026/12/legiao_bMYhCxA1SGHF.jpg",
-      "alt": "Imagem publicada por Legião dos Heróis",
-      "imageCredit": "Imagem: Legião dos Heróis",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Quando a Mulher Invisível virou uma das ameaças do Quarteto Fantástico",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-ec23e5534c472936",
-      "title": "Vingadores: Doutor Destino vaza em 4K e Disney toma medidas contra pirataria",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Cine Set. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T00:33:44Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Cine Set",
-      "sourceUrl": "https://cineset.com.br/vingadores-doutor-destino-vazamento-4k-disney",
-      "image": "https://cineset.com.br/wp-content/uploads/2026/12/Vingadores-Doutor-Destino-2.jpg",
-      "alt": "Imagem publicada por Cine Set",
-      "imageCredit": "Imagem: Cine Set",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino vaza em 4K e Disney toma medidas contra pirataria",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-c78d6593498e6396",
       "title": "Os 6 Melhores Finais de Temporada de Anime em 2026",
       "excerpt": "Os finais de temporada de anime de 2026 combinaram batalhas decisivas, reencontros e momentos de forte carga emocional.",
@@ -154,84 +284,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Os 6 Melhores Finais de Temporada de Anime em 2026",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1da7771c9001df8c",
-      "title": "Filmes de 2027: Vingadores, Shrek 5, Star Wars e Zelda estão entre os mais aguardados",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Diário do Pará. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-02T00:24:11Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Diário do Pará",
-      "sourceUrl": "https://diariodopara.com.br/noticias/de-shrek-5-a-vingadores-guerras-secretas-veja-os-filmes-mais-aguardados-de-2027",
-      "image": "https://uploads.diariodopara.com.br/imagens/2027/01/social-thumb_a6ab6046dca46b12460064bd11cdb4b3-752952.jpg",
-      "alt": "Imagem publicada por Diário do Pará",
-      "imageCredit": "Imagem: Diário do Pará",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Filmes de 2027: Vingadores, Shrek 5, Star Wars e Zelda estão entre os mais aguardados",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-1a23257d482c2bf4",
-      "title": "Pearl Abyss quer transformar BlackSpace em ferramenta para criar jogos",
-      "excerpt": "A Pearl Abyss pretende abrir o BlackSpace Engine para que jogadores e criadores possam criar jogos usando a tecnologia do estúdio.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-02T00:12:55Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/games/pearl-abyss-quer-transformar-blackspace-em-ferramenta-para-criar-jogos",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/pearl-abyss-quer-transformar-blackspace-em-ferramenta-para-criar-jogos-featured-scaled.png",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Pearl Abyss quer transformar BlackSpace em ferramenta para criar jogos",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-8b3a8396712eedfd",
-      "title": "Motoqueiro Fantasma | Filme com Ryan Gosling ganha previsão de início de gravações; veja",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Omelete. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-02T00:00:00Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Omelete",
-      "sourceUrl": "https://www.omelete.com.br/filmes/motoqueiro-fantasma-filme-com-ryan-gosling-ganha-previsao-de-inicio-de-gravacoes-veja",
-      "image": "https://cdn.ome.lt/WkZInjCtSbSnxfB_ljDd2qSAdcs=/1200x630/smart/filters:format(webp)/extras/conteudos/AAAABZNDc6tWVc3Ahn8UzMiv42XZe4rR.webp",
-      "alt": "Imagem publicada por Omelete",
-      "imageCredit": "Imagem: Omelete",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Motoqueiro Fantasma | Filme com Ryan Gosling ganha previsão de início de gravações; veja",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -291,32 +343,6 @@
       }
     },
     {
-      "id": "radar-4d2f667897620d54",
-      "title": "Prime Video traz Dragon Ball Z de volta com 117 episódios",
-      "excerpt": "Dragon Ball Z voltou ao catálogo do Prime Video após sair do serviço em agosto de 2025.",
-      "body": [
-        "Confira a cobertura completa em Critical Hits. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "animacao",
-      "categoryName": "Anime",
-      "publishedAt": "2027-01-01T23:39:19Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Critical Hits",
-      "sourceUrl": "https://criticalhits.com.br/anime/prime-video-traz-dragon-ball-z-de-volta-com-117-episodios",
-      "image": "https://criticalhits.com.br/wp-content/uploads/2027/01/prime-video-traz-dragon-ball-z-de-volta-com-117-episodios-featured.jpg",
-      "alt": "Imagem publicada por Critical Hits",
-      "imageCredit": "Imagem: Critical Hits",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Prime Video traz Dragon Ball Z de volta com 117 episódios",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-7dee89fe93c84862",
       "title": "Em “Doomsday”, Robert Downey Jr. teve que enfrentar o desafio da Marvel sem seu maior amuleto: “Tudo fica mais difícil”",
       "excerpt": "",
@@ -343,6 +369,112 @@
       }
     },
     {
+      "id": "radar-2f802ba4b744d5e3",
+      "title": "Grant Morrison solta seu review de Vingadores: Doutor Destino",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T21:09:47Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/grant-morrison-solta-seu-review-de-vingadores-doutor-destino",
+      "image": "https://ovicio.com.br/wp-content/uploads/2027/01/20270101-doomsday-morrison.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Grant Morrison solta seu review de Vingadores: Doutor Destino",
+      "tags": [
+        "analise"
+      ],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-e2d17fe9695a5f7a",
+      "title": "Mundo Melhor: Batman visita crianças que lutam contra o cancro",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em R7. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T21:00:30Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "R7",
+      "sourceUrl": "https://record.r7.com/record-europa/fala-portugal/mundo-melhor-batman-visita-criancas-que-lutam-contra-o-cancro-01012027",
+      "image": "https://newr7-r7-prod.web.arc-cdn.net/resizer/v2/5X6R637TJBA7DGYWNIIFHHHRLI.jpg?smart=true&auth=e3d7c116723d0567fa37e4f82e770763814e4926731a282370091491e5661469&width=1200&height=630",
+      "alt": "Imagem publicada por R7",
+      "imageCredit": "Imagem: R7",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Mundo Melhor: Batman visita crianças que lutam contra o cancro",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-b00c0b9f187f5dab",
+      "title": "Novo filme dos Vingadores vaza em 4K e arrecadação poderá ser afetada",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em UOL. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T20:52:54Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "UOL",
+      "sourceUrl": "https://www.uol.com.br/splash/noticias/2027/01/01/disney-age-contra-contas-apos-vazamento-de-filme-dos-vingadores-em-4k.ghtm",
+      "image": "https://conteudo.imguol.com.br/c/splash/94/2026/12/16/vingadores-doutor-destino-e-o-filme-mais-mal-avaliado-da-franquia-1797450094516_v2_615x300.png",
+      "alt": "Imagem publicada por UOL",
+      "imageCredit": "Imagem: UOL",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "Novo filme dos Vingadores vaza em 4K e arrecadação poderá ser afetada",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
+      "id": "radar-43b12076f4bceece",
+      "title": "“Vingadores: Doutor Destino\" vaza em alta definição e Marvel inicia caça aos links piratas",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Bnews. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T20:46:00Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Bnews",
+      "sourceUrl": "https://www.bnews.com.br/noticias/bnews-pop/vingadores-doutor-destino-e-divulgado-ilegalmente-em-alta-definicao-e-marvel-inicia-caca-aos-links-piratas.html",
+      "image": "https://www.bnews.com.br/media/_versions/2027/01/vingadores_widelg.jpg",
+      "alt": "Imagem publicada por Bnews",
+      "imageCredit": "Imagem: Bnews",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "“Vingadores: Doutor Destino\" vaza em alta definição e Marvel inicia caça aos links piratas",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-c754a85201235c93",
       "title": "A solução óbvia para Lanternas é manter a série na HBO e levar Hal Jordan aos cinemas",
       "excerpt": "",
@@ -362,32 +494,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "A solução óbvia para Lanternas é manter a série na HBO e levar Hal Jordan aos cinemas",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-e35d5a181f41cbec",
-      "title": "Spin-off de Superman de James Gunn deixa de lado problema que afetou o filme de 2025",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Rádio Geek. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T20:14:07Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Rádio Geek",
-      "sourceUrl": "https://radiogeekbr.com.br/spin-off-superman-james-gunn-evita-problema-filme-2025",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2027/01/radiogeekbr-1798834458.jpg",
-      "alt": "Imagem publicada por Rádio Geek",
-      "imageCredit": "Imagem: Rádio Geek",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Spin-off de Superman de James Gunn deixa de lado problema que afetou o filme de 2025",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -447,6 +553,32 @@
       }
     },
     {
+      "id": "radar-cd7496eb480f8bac",
+      "title": "‘Brincando de Batman’",
+      "excerpt": "",
+      "body": [
+        "Confira a cobertura completa em Angelo Rigon. A matéria original reúne os detalhes desta atualização."
+      ],
+      "category": "cinema",
+      "categoryName": "Cinema & séries",
+      "publishedAt": "2027-01-01T19:06:57Z",
+      "displayDate": "1 jan. 2027",
+      "sourceName": "Angelo Rigon",
+      "sourceUrl": "https://angelorigon.com.br/2027/01/01/brincando-de-batman",
+      "image": "https://angelorigon.com.br/wp-content/uploads/2026/08/Moro.webp",
+      "alt": "Imagem publicada por Angelo Rigon",
+      "imageCredit": "Imagem: Angelo Rigon",
+      "syndicated": true,
+      "meme": false,
+      "translated": false,
+      "originalTitle": "‘Brincando de Batman’",
+      "tags": [],
+      "editorialReview": {
+        "status": "native",
+        "policyVersion": 2
+      }
+    },
+    {
       "id": "radar-e34a0a54b9611e59",
       "title": "Dubladora de Angelina Jolie cobra R$ 80 mil da Meta por uso de voz",
       "excerpt": "Publicidade sem autorizaçãoA dubladora Miriam Ficher notificou extrajudicialmente a Meta e a influenciadora Maria Braz por suposto uso indevido de sua voz numa campanha publicitária do Muse, ferramenta de inteligência artificial da empresa.",
@@ -473,25 +605,25 @@
       }
     },
     {
-      "id": "radar-3da5d40d39df21f7",
-      "title": "Estreia de Static no Universo DC em Live-Action Ganha Força Após Saída de James Gunn",
+      "id": "radar-27bcf5ac3f657e7b",
+      "title": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Rádio Geek. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em Terra. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T17:13:52Z",
+      "category": "games",
+      "categoryName": "Games",
+      "publishedAt": "2027-01-01T17:08:00Z",
       "displayDate": "1 jan. 2027",
-      "sourceName": "Rádio Geek",
-      "sourceUrl": "https://radiogeekbr.com.br/estreia-static-universo-dc-live-action-apos-saida-james-gunn",
-      "image": "https://radiogeekbr.com.br/wp-content/uploads/2027/01/radiogeekbr-1798823665.jpg",
-      "alt": "Imagem publicada por Rádio Geek",
-      "imageCredit": "Imagem: Rádio Geek",
+      "sourceName": "Terra",
+      "sourceUrl": "https://www.terra.com.br/diversao/entre-telas/os-3-melhores-jogos-de-videogame-de-todos-os-tempos-segundo-david-corenswet,09c5a9c6adb4783967326db74b6330a5iuzbuij4.html",
+      "image": "https://p2.trrsf.com/image/fget/cf/1200/630/middle/images.terra.com/2027/01/01/743714478-nepobaby-david-corenswet-o-superman-e-neto-de-autor-de-famosa-serie-de-livros-infantis-2224103825.jpg",
+      "alt": "Imagem publicada por Terra",
+      "imageCredit": "Imagem: Terra",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Estreia de Static no Universo DC em Live-Action Ganha Força Após Saída de James Gunn",
+      "originalTitle": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -499,25 +631,25 @@
       }
     },
     {
-      "id": "radar-19443a06240f1087",
-      "title": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
+      "id": "radar-2abf6c3d49575ced",
+      "title": "7 HQs para ler e ficar preparado para Batman: Parte II",
       "excerpt": "",
       "body": [
-        "Confira a cobertura completa em Rolling Stone Brasil. A matéria original reúne os detalhes desta atualização."
+        "Confira a cobertura completa em O Vício. A matéria original reúne os detalhes desta atualização."
       ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-01T17:10:27Z",
+      "category": "geek",
+      "categoryName": "Universo geek",
+      "publishedAt": "2027-01-01T16:00:00Z",
       "displayDate": "1 jan. 2027",
-      "sourceName": "Rolling Stone Brasil",
-      "sourceUrl": "https://rollingstone.com.br/rs-gaming/david-corenswet-revela-seus-videogames-favoritos-de-todos-os-tempos",
-      "image": "https://rollingstone.com.br/wp-content/uploads/2025/07/nepobaby-david-corenswet-o-superman-e-neto-de-autor-de-famosa-serie-de-livros-infantis-2224103825.jpg",
-      "alt": "Imagem publicada por Rolling Stone Brasil",
-      "imageCredit": "Imagem: Rolling Stone Brasil",
+      "sourceName": "O Vício",
+      "sourceUrl": "https://ovicio.com.br/7-hqs-para-ler-e-ficar-preparado-para-batman-parte-ii",
+      "image": "https://ovicio.com.br/wp-content/uploads/2027/01/20261230-batman-parte-ii-hqs-corte-das-corujas.webp",
+      "alt": "Imagem publicada por O Vício",
+      "imageCredit": "Imagem: O Vício",
       "syndicated": true,
       "meme": false,
       "translated": false,
-      "originalTitle": "Os 3 melhores jogos de videogame de todos os tempos, segundo David Corenswet",
+      "originalTitle": "7 HQs para ler e ficar preparado para Batman: Parte II",
       "tags": [],
       "editorialReview": {
         "status": "native",
@@ -657,32 +789,6 @@
       }
     },
     {
-      "id": "radar-723aadad0644794d",
-      "title": "A guerra começa no novo trailer da 2ª temporada de ‘Ahsoka’; Confira DUBLADO e LEGENDADO!",
-      "excerpt": "O Disney+ divulgou o novo trailer da 2ª temporada de ‘Ahsoka‘, que conta com o retorno de Hayden Christensen – reprisando seu papel como Anakin Skywalker.",
-      "body": [
-        "Confira a cobertura completa em Cinepop. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T12:19:01Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Cinepop",
-      "sourceUrl": "https://cinepop.com.br/a-guerra-comeca-no-novo-trailer-da-2a-temporada-de-ahsoka-confira-dublado-e-legendado-794074",
-      "image": "https://cinepop.com.br/wp-content/uploads/2026/08/ahsoka-1-1024x576.jpg",
-      "alt": "Imagem publicada por Cinepop",
-      "imageCredit": "Imagem: Cinepop",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "A guerra começa no novo trailer da 2ª temporada de ‘Ahsoka’; Confira DUBLADO e LEGENDADO!",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
       "id": "radar-7b4cec5acf918112",
       "title": "3ª temporada de The Pitt, Minions & Monstros e mais: todas as estreias da HBO Max em janeiro de 2027",
       "excerpt": "Confira a lista completa das obras que chegam à plataforma de streaming O ano de 2027 chegou e o serviço de streaming HBO Max revelou quais títulos chegarão à plataforma em janeiro.",
@@ -728,60 +834,6 @@
       "meme": false,
       "translated": false,
       "originalTitle": "Filmes de 2027: \"Vingadores\", \"Shrek 5\" e \"Frozen 3\" lideram estreias do ano",
-      "tags": [],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-032754c58c72921d",
-      "title": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
-      "excerpt": "Poucos jogos lançados em 2026 despertaram sentimentos tão controversos quanto Marathon .",
-      "body": [
-        "Confira a cobertura completa em Pizza Fria. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "games",
-      "categoryName": "Games",
-      "publishedAt": "2027-01-01T03:15:00Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Pizza Fria",
-      "sourceUrl": "https://pizzafria.ig.com.br/artigos/marathon-vale-pena-jogar-2027-mudancas",
-      "image": "https://pizzafria.ig.com.br/wp-content/uploads/2026/04/marathon-analise-review-2-1024x576.jpg",
-      "alt": "Imagem publicada por Pizza Fria",
-      "imageCredit": "Imagem: Pizza Fria",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Marathon vale a pena em 2027? O que mudou desde o lançamento do FPS",
-      "tags": [
-        "analise"
-      ],
-      "editorialReview": {
-        "status": "native",
-        "policyVersion": 2
-      }
-    },
-    {
-      "id": "radar-f58683974e750e6e",
-      "title": "Vingadores: Doutor Destino",
-      "excerpt": "",
-      "body": [
-        "Confira a cobertura completa em Ingresso.com. A matéria original reúne os detalhes desta atualização."
-      ],
-      "category": "cinema",
-      "categoryName": "Cinema & séries",
-      "publishedAt": "2027-01-01T03:13:32Z",
-      "displayDate": "1 jan. 2027",
-      "sourceName": "Ingresso.com",
-      "sourceUrl": "https://www.ingresso.com/filme/vingadores-doutor-destino?city=sao-paulo&partnership=oglobo&ing_source=api&ing_medium=link-filme&ing_campaign=oglobo&ing_content=cavalo-selvagem-nove",
-      "image": "https://ingresso-a.akamaihd.net/prd/img/movie/vingadores-doutor-destino/40c501ab-ca27-4a49-a2a2-2be45e2b4f21.webp",
-      "alt": "Imagem publicada por Ingresso.com",
-      "imageCredit": "Imagem: Ingresso.com",
-      "syndicated": true,
-      "meme": false,
-      "translated": false,
-      "originalTitle": "Vingadores: Doutor Destino",
       "tags": [],
       "editorialReview": {
         "status": "native",
